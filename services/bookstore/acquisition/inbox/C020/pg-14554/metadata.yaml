@@ -1,0 +1,29 @@
+_repo: Baltimore-Catechism-No.-4--13-Sunday-School-Teachers-and-Advanced-Classes_14554
+_version: 0.1.0
+covers:
+- cover_type: generated
+  image_path: cover.png
+creator:
+  author:
+    agent_name: Kinkead, Thomas L.
+    gutenberg_agent_id: '5573'
+    url: http://www.gutenberg.org/2009/agents/5573
+description: ''
+edition_identifiers:
+  edition_id: http://www.gutenberg.org/ebooks/14554#Baltimore-Catechism-No.-4--13-Sunday-School-Teachers-and-Advanced-Classes
+gutenberg_issued: '2005-01-01'
+gutenberg_type: Text
+identifiers:
+  gutenberg: '14554'
+language: en
+publisher: Project Gutenberg
+rights: Public domain in the USA.
+rights_url: http://creativecommons.org/about/pdm
+subjects:
+- !lcc 'BX'
+- !lcsh 'Catholic Church -- Catechisms -- English'
+- !lcsh 'Baltimore catechism'
+- GITenberg
+title: "Baltimore Catechism, No. 4\r\nAn Explanation of the Baltimore Catechism of\
+  \ Christian Doctrine for the Use of\r\nSunday-School Teachers and Advanced Classes"
+url: http://www.gutenberg.org/ebooks/14554

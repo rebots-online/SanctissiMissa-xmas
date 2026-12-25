@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<title>Liturgical Workspace - Homily Writer</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "primary": "#7b0c1e",
+            "outline": "#8b7170",
+            "on-primary": "#ffffff",
+            "ink-light": "#221c14",
+            "nav-muted": "#a89b84",
+            "nav-active": "#ffffff",
+            "secondary-fixed-dim": "#e7c268",
+            "surface-tint": "#ab323d",
+            "surface-dim": "#ebd5d4",
+            "card-dark": "#201a13",
+            "surface-container-lowest": "#ffffff",
+            "on-primary-container": "#ffb5b5",
+            "liturgical-green": "#3f6b3a",
+            "on-secondary-fixed": "#251a00",
+            "nav-surface": "#241e17",
+            "surface-bright": "#fff8f7",
+            "tertiary-container": "#005f51",
+            "on-background": "#251918",
+            "inverse-primary": "#ffb3b3",
+            "background": "#fff8f7",
+            "liturgical-rose": "#94435b",
+            "error": "#ba1a1a",
+            "inverse-surface": "#3b2d2d",
+            "on-tertiary": "#ffffff",
+            "liturgical-black": "#3a3530",
+            "tertiary-fixed": "#a5f1de",
+            "secondary-fixed": "#ffdf96",
+            "liturgical-violet": "#5d3a80",
+            "on-secondary-fixed-variant": "#5a4400",
+            "secondary-container": "#ffd87c",
+            "on-surface": "#251918",
+            "surface-container-high": "#fae3e2",
+            "card-light": "#fcf9f1",
+            "surface-container-highest": "#f4dddc",
+            "on-error-container": "#93000a",
+            "gold-mark": "#d9a520",
+            "surface-variant": "#f4dddc",
+            "outline-variant": "#dfbfbe",
+            "soft-text-light": "#4a4034",
+            "hairline-dark": "#3a3024",
+            "background-dark": "#17130e",
+            "on-secondary-container": "#795d08",
+            "ink-dark": "#efe6d4",
+            "brand-gold": "#e9c46a",
+            "on-tertiary-container": "#8bd6c4",
+            "rubric-dark": "#e8959a",
+            "on-surface-variant": "#584141",
+            "secondary": "#765a05",
+            "surface": "#fff8f7",
+            "on-error": "#ffffff",
+            "liturgical-gold": "#a97e13",
+            "on-primary-fixed-variant": "#8a1927",
+            "hairline-light": "#e2d7bf",
+            "on-tertiary-fixed": "#00201a",
+            "faint-text-dark": "#a3977f",
+            "inverse-on-surface": "#ffedec",
+            "soft-text-dark": "#cfc3ad",
+            "nav-text": "#d9cdb8",
+            "primary-fixed-dim": "#ffb3b3",
+            "primary-fixed": "#ffdad9",
+            "surface-container-low": "#fff0ef",
+            "tertiary-fixed-dim": "#8ad5c3",
+            "tertiary": "#00453b",
+            "on-secondary": "#ffffff",
+            "error-container": "#ffdad6",
+            "on-primary-fixed": "#400009",
+            "rubric-red": "#9c2733",
+            "on-tertiary-fixed-variant": "#005144",
+            "faint-text-light": "#6f6452",
+            "background-light": "#f4eee0",
+            "surface-container": "#ffe9e8",
+            "primary-container": "#9c2733"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-2xl": "32px",
+            "margin": "16px",
+            "space-sm": "8px",
+            "space-xs": "4px",
+            "space-lg": "16px",
+            "space-md": "12px",
+            "space-xl": "24px",
+            "gutter": "16px"
+          },
+          "fontFamily": {
+            "section-title": ["EB Garamond"],
+            "label-md": ["Inter"],
+            "screen-title-mobile": ["EB Garamond"],
+            "overline": ["Inter"],
+            "reading-latin": ["EB Garamond"],
+            "reading-english": ["EB Garamond"],
+            "label-sm": ["Inter"],
+            "screen-title": ["EB Garamond"]
+          },
+          "fontSize": {
+            "section-title": ["20px", { "lineHeight": "1.4", "fontWeight": "600" }],
+            "label-md": ["14px", { "lineHeight": "1.4", "fontWeight": "500" }],
+            "screen-title-mobile": ["22px", { "lineHeight": "1.3", "fontWeight": "600" }],
+            "overline": ["11px", { "lineHeight": "1.4", "letterSpacing": "0.08em", "fontWeight": "600" }],
+            "reading-latin": ["19px", { "lineHeight": "1.5", "fontWeight": "500" }],
+            "reading-english": ["17px", { "lineHeight": "1.5", "fontWeight": "400" }],
+            "label-sm": ["13px", { "lineHeight": "1.4", "fontWeight": "500" }],
+            "screen-title": ["28px", { "lineHeight": "1.3", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f4eee0;
+      color: #251918;
+    }
+    .font-garamond {
+      font-family: 'EB Garamond', serif;
+    }
+  </style>
+</head>
+<body class="bg-background-light text-on-background flex h-screen w-screen overflow-hidden selection:bg-surface-container-high">
+<!-- Left Navigation Rail -->
+<aside class="fixed left-0 top-0 h-full w-[232px] bg-nav-surface text-nav-text flex flex-col justify-between p-4 z-20 border-r border-hairline-dark">
+<div class="flex flex-col space-y-6">
+<!-- Header -->
+<div class="flex flex-col space-y-1 px-2 pt-2">
+<span class="text-brand-gold font-garamond font-semibold text-xl tracking-wide">SanctissiMissa</span>
+<span class="text-[11px] text-nav-muted font-overline tracking-wider uppercase">Vatican Rite</span>
+</div>
+<!-- Navigation Links -->
+<div class="flex flex-col space-y-4 overflow-y-auto pr-1 text-[13px]">
+<!-- WORSHIP Group -->
+<div class="flex flex-col space-y-1">
+<span class="text-overline font-overline text-nav-muted px-3 py-1">WORSHIP</span>
+<a class="flex items-center space-x-3 px-3 py-2 rounded-xl text-nav-text hover:bg-card-dark hover:text-ink-dark transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]">church</span>
+<span>Holy Mass</span>
+</a>
+<a class="flex items-center space-x-3 px-3 py-2 rounded-xl text-nav-text hover:bg-card-dark hover:text-ink-dark transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]">menu_book</span>
+<span>Missal Reader</span>
+</a>
+<a class="flex items-center space-x-3 px-3 py-2 rounded-xl text-nav-text hover:bg-card-dark hover:text-ink-dark transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]">auto_stories</span>
+<span>Mass Reference</span>
+</a>
+<a class="flex items-center space-x-3 px-3 py-2 rounded-xl text-nav-text hover:bg-card-dark hover:text-ink-dark transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]">calendar_today</span>
+<span>Perpetual Calendar</span>
+</a>
+<a class="flex items-center space-x-3 px-3 py-2 rounded-xl text-nav-text hover:bg-card-dark hover:text-ink-dark transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]">schedule</span>
+<span>Divine Office</span>
+</a>
+<a class="flex items-center space-x-3 px-3 py-2 rounded-xl text-nav-text hover:bg-card-dark hover:text-ink-dark transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]">book_2</span>
+<span>Sacred Scripture</span>
+</a>
+</div>
+<!-- LIBRARY Group -->
+<div class="flex flex-col space-y-1">
+<span class="text-overline font-overline text-nav-muted px-3 py-1">LIBRARY</span>
+<a class="flex items-center space-x-3 px-3 py-2 rounded-xl text-nav-text hover:bg-card-dark hover:text-ink-dark transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]">local_library</span>
+<span>Bookstore</span>
+</a>
+<a class="flex items-center space-x-3 px-3 py-2 rounded-xl text-nav-text hover:bg-card-dark hover:text-ink-dark transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]">library_books</span>
+<span>My Library</span>
+</a>
+</div>
+<!-- STUDY Group -->
+<div class="flex flex-col space-y-1">
+<span class="text-overline font-overline text-nav-muted px-3 py-1">STUDY</span>
+<a class="flex items-center space-x-3 px-3 py-2 rounded-xl text-nav-text hover:bg-card-dark hover:text-ink-dark transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]">edit_note</span>
+<span>Journal</span>
+</a>
+<!-- Active Homily Writer -->
+<a class="flex items-center space-x-3 px-3 py-2 rounded-xl bg-card-dark text-ink-dark font-semibold shadow-sm transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">ink_pen</span>
+<span>Homily Writer</span>
+</a>
+<a class="flex items-center space-x-3 px-3 py-2 rounded-xl text-nav-text hover:bg-card-dark hover:text-ink-dark transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]">bookmark</span>
+<span>Annotations</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Bottom Rail Elements -->
+<div class="flex flex-col space-y-4 pt-3 border-t border-hairline-dark">
+<!-- Day Card at Bottom of Rail -->
+<div class="bg-card-dark border border-hairline-dark rounded-xl p-3 flex flex-col space-y-2">
+<div class="flex items-center justify-between">
+<div class="flex items-center space-x-2">
+<span class="w-2 h-2 rounded-full bg-liturgical-rose"></span>
+<span class="text-[12px] font-medium text-ink-dark">Sun 13 Dec 2026</span>
+</div>
+<div class="flex items-center space-x-1 text-nav-muted">
+<button class="hover:text-ink-dark"><span class="material-symbols-outlined text-[16px]">chevron_left</span></button>
+<button class="hover:text-ink-dark"><span class="material-symbols-outlined text-[16px]">chevron_right</span></button>
+</div>
+</div>
+<div class="flex flex-col">
+<span class="font-garamond font-semibold text-[15px] text-ink-dark leading-tight">Third Sunday of Advent</span>
+<span class="text-[11px] text-nav-muted mt-0.5">Advent · rose vestments</span>
+</div>
+</div>
+<!-- Settings & Help Footer Links -->
+<div class="flex items-center justify-between text-[12px] text-nav-muted px-1">
+<div class="flex items-center space-x-3">
+<a class="hover:text-ink-dark flex items-center space-x-1" href="#"><span class="material-symbols-outlined text-[16px]">settings</span><span>Settings</span></a>
+<a class="hover:text-ink-dark flex items-center space-x-1" href="#"><span class="material-symbols-outlined text-[16px]">help</span><span>Help</span></a>
+</div>
+<span class="text-[10px] text-nav-muted opacity-70">v3.2.50828</span>
+</div>
+</div>
+</aside>
+<!-- Main Content Area (Three Panes beside the 232px rail) -->
+<main class="ml-[232px] flex flex-1 h-screen overflow-hidden">
+<!-- Pane 1: Day Chooser (~280px) -->
+<section class="w-[280px] bg-background-light border-r border-hairline-light flex flex-col h-full overflow-y-auto p-4 space-y-6">
+<!-- Header & Month Switcher -->
+<div class="flex flex-col space-y-3">
+<h1 class="font-garamond text-screen-title font-semibold text-on-background">Homily Writer</h1>
+<div class="flex items-center justify-between bg-card-light border border-hairline-light rounded-lg px-3 py-2">
+<button class="text-soft-text-light hover:text-on-background"><span class="material-symbols-outlined text-[18px]">chevron_left</span></button>
+<span class="text-[14px] font-medium text-on-background font-garamond text-base">December 2026</span>
+<button class="text-soft-text-light hover:text-on-background"><span class="material-symbols-outlined text-[18px]">chevron_right</span></button>
+</div>
+</div>
+<!-- Sundays and Feasts List -->
+<div class="flex flex-col space-y-2">
+<span class="text-overline font-overline text-faint-text-light tracking-wider">SUNDAYS AND FEASTS</span>
+<div class="flex flex-col space-y-1">
+<!-- Row 1 -->
+<div class="flex items-center justify-between p-2 rounded-lg hover:bg-card-light transition-colors cursor-pointer">
+<div class="flex items-center space-x-3">
+<div class="w-1.5 h-6 rounded-full bg-liturgical-violet"></div>
+<span class="text-[13px] font-medium text-on-surface">Second Sunday of Advent</span>
+</div>
+<span class="text-[12px] font-semibold text-faint-text-light">6</span>
+</div>
+<!-- Row 2 -->
+<div class="flex items-center justify-between p-2 rounded-lg hover:bg-card-light transition-colors cursor-pointer">
+<div class="flex items-center space-x-3">
+<div class="w-1.5 h-6 rounded-full bg-liturgical-gold"></div>
+<span class="text-[13px] font-medium text-on-surface">Immaculate Conception</span>
+</div>
+<span class="text-[12px] font-semibold text-faint-text-light">8</span>
+</div>
+<!-- Row 3 (Selected) -->
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface-container-high border border-outline-variant/30 cursor-pointer shadow-xs">
+<div class="flex items-center space-x-3">
+<div class="w-1.5 h-6 rounded-full bg-liturgical-rose"></div>
+<span class="text-[13px] font-semibold text-primary">Third Sunday of Advent</span>
+</div>
+<span class="text-[12px] font-bold text-primary">13</span>
+</div>
+<!-- Row 4 -->
+<div class="flex items-center justify-between p-2 rounded-lg hover:bg-card-light transition-colors cursor-pointer">
+<div class="flex items-center space-x-3">
+<div class="w-1.5 h-6 rounded-full bg-liturgical-violet"></div>
+<span class="text-[13px] font-medium text-on-surface">Fourth Sunday of Advent</span>
+</div>
+<span class="text-[12px] font-semibold text-faint-text-light">20</span>
+</div>
+<!-- Row 5 -->
+<div class="flex items-center justify-between p-2 rounded-lg hover:bg-card-light transition-colors cursor-pointer">
+<div class="flex items-center space-x-3">
+<div class="w-1.5 h-6 rounded-full bg-liturgical-gold"></div>
+<span class="text-[13px] font-medium text-on-surface">Nativity of Our Lord</span>
+</div>
+<span class="text-[12px] font-semibold text-faint-text-light">25</span>
+</div>
+<!-- Row 6 -->
+<div class="flex items-center justify-between p-2 rounded-lg hover:bg-card-light transition-colors cursor-pointer">
+<div class="flex items-center space-x-3">
+<div class="w-1.5 h-6 rounded-full bg-liturgical-gold"></div>
+<span class="text-[13px] font-medium text-on-surface">Sunday in the Octave</span>
+</div>
+<span class="text-[12px] font-semibold text-faint-text-light">27</span>
+</div>
+</div>
+</div>
+<!-- Texts of the Day -->
+<div class="flex flex-col space-y-3 pt-2">
+<span class="text-overline font-overline text-faint-text-light tracking-wider">TEXTS OF THE DAY</span>
+<!-- Card 1 -->
+<div class="bg-card-light border border-hairline-light rounded-lg p-3 flex flex-col space-y-2">
+<div class="flex flex-col">
+<span class="text-[12px] font-semibold text-primary">Introit · Philippians 4:4–6</span>
+<p class="font-garamond italic text-[14px] text-soft-text-light mt-1 leading-snug">"Gaudete in Domino semper: iterum dico, gaudete."</p>
+</div>
+<button class="self-start text-[12px] font-medium text-primary hover:underline flex items-center space-x-1 pt-1">
+<span class="material-symbols-outlined text-[14px]">add</span>
+<span>Insert quote</span>
+</button>
+</div>
+<!-- Card 2 -->
+<div class="bg-card-light border border-hairline-light rounded-lg p-3 flex flex-col space-y-2">
+<div class="flex flex-col">
+<span class="text-[12px] font-semibold text-primary">Epistle · Philippians 4:4–7</span>
+<p class="font-garamond text-[14px] text-soft-text-light mt-1 leading-snug">"Et pax Dei, quæ exsuperat omnem sensum..."</p>
+</div>
+<button class="self-start text-[12px] font-medium text-primary hover:underline flex items-center space-x-1 pt-1">
+<span class="material-symbols-outlined text-[14px]">add</span>
+<span>Insert quote</span>
+</button>
+</div>
+<!-- Card 3 -->
+<div class="bg-card-light border border-hairline-light rounded-lg p-3 flex flex-col space-y-2">
+<div class="flex flex-col">
+<span class="text-[12px] font-semibold text-primary">Gospel · John 1:19–28</span>
+<p class="font-garamond text-[14px] text-soft-text-light mt-1 leading-snug">"Ego vox clamantis in deserto."</p>
+</div>
+<button class="self-start text-[12px] font-medium text-primary hover:underline flex items-center space-x-1 pt-1">
+<span class="material-symbols-outlined text-[14px]">add</span>
+<span>Insert quote</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Pane 2: Editor / Writing Column (~680px) -->
+<section class="flex-1 bg-card-light flex flex-col h-full overflow-y-auto border-r border-hairline-light">
+<!-- Top Action Bar -->
+<div class="sticky top-0 bg-card-light/95 backdrop-blur-xs border-b border-hairline-light px-6 py-3 flex items-center justify-between z-10">
+<span class="text-[13px] font-medium text-faint-text-light">Homily notes · Third Sunday of Advent · 13 December 2026</span>
+<div class="flex items-center space-x-3">
+<button class="px-3 py-1.5 rounded-lg border border-hairline-light text-[13px] font-medium text-soft-text-light hover:bg-surface-container transition-colors">Export</button>
+<button class="px-3 py-1.5 rounded-lg border border-hairline-light text-[13px] font-medium text-soft-text-light hover:bg-surface-container transition-colors">Print</button>
+<button class="px-4 py-1.5 rounded-lg bg-primary text-on-primary text-[13px] font-medium hover:bg-primary/90 transition-colors shadow-xs">Save</button>
+</div>
+</div>
+<!-- Writing Canvas Wrapper (max-w-[680px] centered) -->
+<div class="max-w-[680px] w-full mx-auto px-8 py-8 flex flex-col space-y-6">
+<!-- Large Title Input Field -->
+<input class="w-full font-garamond text-[32px] font-semibold text-on-background border-0 border-b border-hairline-light focus:border-primary focus:ring-0 bg-transparent px-0 pb-2 placeholder:text-faint-text-light" placeholder="Title" type="text" value="Rejoice in the Lord Always"/>
+<!-- Toolbar of 44px icon buttons -->
+<div class="flex items-center space-x-1 border border-hairline-light rounded-lg bg-background-light p-1 w-fit">
+<button class="w-[44px] h-[44px] flex items-center justify-center rounded hover:bg-surface-container text-soft-text-light hover:text-on-background transition-colors" title="Bold">
+<span class="material-symbols-outlined text-[20px]">format_bold</span>
+</button>
+<button class="w-[44px] h-[44px] flex items-center justify-center rounded hover:bg-surface-container text-soft-text-light hover:text-on-background transition-colors" title="Italic">
+<span class="material-symbols-outlined text-[20px]">format_italic</span>
+</button>
+<button class="w-[44px] h-[44px] flex items-center justify-center rounded hover:bg-surface-container text-soft-text-light hover:text-on-background transition-colors" title="Heading">
+<span class="material-symbols-outlined text-[20px]">title</span>
+</button>
+<button class="w-[44px] h-[44px] flex items-center justify-center rounded hover:bg-surface-container text-soft-text-light hover:text-on-background transition-colors" title="Quote">
+<span class="material-symbols-outlined text-[20px]">format_quote</span>
+</button>
+<button class="w-[44px] h-[44px] flex items-center justify-center rounded hover:bg-surface-container text-soft-text-light hover:text-on-background transition-colors" title="Bulleted List">
+<span class="material-symbols-outlined text-[20px]">format_list_bulleted</span>
+</button>
+</div>
+<!-- Text Area Content -->
+<div class="flex flex-col space-y-6 text-[17px] font-reading-english text-on-background leading-relaxed pt-2">
+<!-- Rose-tinted Quote Block -->
+<div class="border-l-4 border-liturgical-rose bg-surface-container-high/40 p-4 rounded-r-lg flex flex-col space-y-1">
+<p class="font-garamond italic text-reading-latin text-primary">"Gaudete in Domino semper: iterum dico, gaudete."</p>
+<span class="text-[12px] font-overline text-faint-text-light tracking-wide uppercase">Introit · Philippians 4:4</span>
+</div>
+<!-- Body Draft -->
+<p class="font-garamond text-[18px]">
+            As we cross the midpoint of our Advent journey, the Church breaks the austere silence of penance with a sudden note of profound spiritual joy. The rose vestments worn today symbolize this anticipated dawn. Saint Paul reminds us that the Lord is nigh; therefore, anxiety gives way to constant prayer and thanksgiving.
+          </p>
+<p class="font-garamond text-[18px] text-faint-text-light italic">
+            [Your homily draft] Continue developing the theme of interior joy amidst worldly trials, referencing the witness of John the Baptist as a voice crying out in the wilderness, preparing the straight highway for the coming King.
+          </p>
+</div>
+</div>
+</section>
+<!-- Pane 3: Right Study Pane (~300px) -->
+<aside class="w-[300px] bg-background-light flex flex-col h-full p-4 space-y-6 overflow-y-auto">
+<div class="flex flex-col space-y-1">
+<h2 class="font-garamond font-semibold text-[18px] text-on-background">From your journal</h2>
+<p class="text-[13px] text-soft-text-light">Notes already linked to this day's texts.</p>
+</div>
+<!-- Journal Entry Card -->
+<div class="bg-card-light border border-hairline-light rounded-lg p-4 flex flex-col space-y-3 shadow-xs">
+<div class="flex flex-col space-y-1">
+<span class="text-[11px] font-overline text-primary tracking-wider">Journal entry · linked to the Introit</span>
+<h3 class="font-garamond font-semibold text-[16px] text-on-surface">Reflections on Gaudete Sunday</h3>
+</div>
+<p class="text-[13px] text-soft-text-light font-reading-english leading-relaxed">
+          The concept of Christian joy is distinct from mere happiness. It anchors itself firmly in the unchanging proximity of grace, even when outer circumstances test our patience.
+        </p>
+<div class="pt-1">
+<a class="text-[12px] font-medium text-primary hover:underline flex items-center space-x-1" href="#">
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+<span>Read full entry</span>
+</a>
+</div>
+</div>
+<!-- Open Journal Button -->
+<div class="pt-2">
+<button class="w-full py-2.5 px-4 rounded-lg border border-hairline-light bg-card-light text-[13px] font-medium text-on-surface hover:bg-surface-container transition-colors flex items-center justify-center space-x-2 shadow-xs">
+<span class="material-symbols-outlined text-[16px]">edit_note</span>
+<span>Open Journal</span>
+</button>
+</div>
+</aside>
+</main>
+</body></html>

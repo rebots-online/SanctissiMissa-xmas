@@ -1,0 +1,52 @@
+{
+  "product": "sanctissimissa",
+  "platform": "android",
+  "version": "3.16.66214",
+  "versionCode": 3000016,
+  "revision": "c54c7e58e9c9ae4905b5aed4940ce7fd2af7aff0",
+  "builtAt": 1797972964,
+  "status": "built",
+  "artifacts": [
+    {
+      "name": "sanctissimissa-v3.16.66214-android-native-debug-symbols.zip",
+      "bytes": 140252703,
+      "sha256": "30f958098efa34f4f3618a0b05e67590554c5fdab6b1d69275b3738348bd93cd"
+    },
+    {
+      "name": "sanctissimissa-v3.16.66214-android-arm64-release.apk",
+      "bytes": 322160980,
+      "sha256": "51f4e7f5333be4d2e22e3254332be8c97df5cd5c12e040843c9b77f79963eb5f"
+    },
+    {
+      "name": "sanctissimissa-v3.16.66214-android-arm64-release.aab",
+      "bytes": 146689946,
+      "sha256": "9d9ec7549195529fd5343807a58fb18a6e23b16251b5ae54cf051404fc67866a"
+    }
+  ],
+  "acceptance": "pending",
+  "dirty": false,
+  "androidBuildProfile": {
+    "cargoTarget": "aarch64-linux-android",
+    "crateTypes": [
+      "cdylib"
+    ],
+    "profile": "release",
+    "overrides": {
+      "CARGO_PROFILE_RELEASE_LTO": "false",
+      "CARGO_PROFILE_RELEASE_DEBUG": "1",
+      "CARGO_PROFILE_RELEASE_STRIP": "none"
+    }
+  },
+  "androidDiskBytes": {
+    "before": {
+      "total": 76887154688,
+      "used": 68864647168,
+      "free": 8005730304
+    },
+    "after": {
+      "total": 76887154688,
+      "used": 75196674048,
+      "free": 1673703424
+    }
+  }
+}
