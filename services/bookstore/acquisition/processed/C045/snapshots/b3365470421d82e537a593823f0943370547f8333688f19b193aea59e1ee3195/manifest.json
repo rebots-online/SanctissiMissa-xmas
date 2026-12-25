@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.1.0",
+  "catalogueId": "C045",
+  "title": "Friendship of Christ",
+  "sourceStatus": "acquired",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "archivedSources": [
+      {
+        "bytes": 4050,
+        "format": "html",
+        "notes": null,
+        "path": "inbox/C045/2026-12-23/fc.htm",
+        "repositoryPath": "services/bookstore/acquisition/inbox/C045/2026-12-23/fc.htm",
+        "retrievedUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc.htm",
+        "rightsEvidence": [],
+        "rightsStatus": "Internal only; rights not adjudicated, source archive and links retained; not a publication decision.",
+        "sha256": "1e6f2db832fd943fc8f61da6f07e51feb463a3a6eb28a5fa691105439073f038",
+        "sourceGitBlobSha": null,
+        "sourceUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc.htm"
+      },
+      {
+        "bytes": 17387,
+        "format": "html",
+        "notes": null,
+        "path": "inbox/C045/2026-12-23/fc01.htm",
+        "repositoryPath": "services/bookstore/acquisition/inbox/C045/2026-12-23/fc01.htm",
+        "retrievedUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc01.htm",
+        "rightsEvidence": [],
+        "rightsStatus": "Internal only; rights not adjudicated, source archive and links retained; not a publication decision.",
+        "sha256": "fa0dd34aa561735bcfc7ec81d1c3a8cd2b414abde1c9b0b17e47d9eba7b826ee",
+        "sourceGitBlobSha": null,
+        "sourceUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc01.htm"
+      },
+      {
+        "bytes": 11915,
+        "format": "html",
+        "notes": null,
+        "path": "inbox/C045/2026-12-23/fc02.htm",
+        "repositoryPath": "services/bookstore/acquisition/inbox/C045/2026-12-23/fc02.htm",
+        "retrievedUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc02.htm",
+        "rightsEvidence": [],
+        "rightsStatus": "Internal only; rights not adjudicated, source archive and links retained; not a publication decision.",
+        "sha256": "e1ab39da9800cc1eff52a2e1b5fa9133e34dfef5980e046dc2d0bd21942737ea",
+        "sourceGitBlobSha": null,
+        "sourceUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc02.htm"
+      },
+      {
+        "bytes": 16897,
+        "format": "html",
+        "notes": null,
+        "path": "inbox/C045/2026-12-23/fc03.htm",
+        "repositoryPath": "services/bookstore/acquisition/inbox/C045/2026-12-23/fc03.htm",
+        "retrievedUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc03.htm",
+        "rightsEvidence": [],
+        "rightsStatus": "Internal only; rights not adjudicated, source archive and links retained; not a publication decision.",
+        "sha256": "2bb1dd27d14cc7c064aa6adb0d026ac790add3c02f082258b72969e2273e91e8",
+        "sourceGitBlobSha": null,
+        "sourceUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc03.htm"
+      },
+      {
+        "bytes": 15603,
+        "format": "html",
+        "notes": null,
+        "path": "inbox/C045/2026-12-23/fc04.htm",
+        "repositoryPath": "services/bookstore/acquisition/inbox/C045/2026-12-23/fc04.htm",
+        "retrievedUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc04.htm",
+        "rightsEvidence": [],
+        "rightsStatus": "Internal only; rights not adjudicated, source archive and links retained; not a publication decision.",
+        "sha256": "89617495d8ba809602ac33d89eaed1040933b9e04b55ce0693d99994b58856ef",
+        "sourceGitBlobSha": null,
+        "sourceUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc04.htm"
+      },
+      {
+        "bytes": 16127,
+        "format": "html",
+        "notes": null,
+        "path": "inbox/C045/2026-12-23/fc05.htm",
+        "repositoryPath": "services/bookstore/acquisition/inbox/C045/2026-12-23/fc05.htm",
+        "retrievedUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc05.htm",
+        "rightsEvidence": [],
+        "rightsStatus": "Internal only; rights not adjudicated, source archive and links retained; not a publication decision.",
+        "sha256": "4d8a3a2c200b22f357e4c18db331d72ac56d4b2392defda571a707400d2f72bf",
+        "sourceGitBlobSha": null,
+        "sourceUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc05.htm"
+      },
+      {
+        "bytes": 17454,
+        "format": "html",
+        "notes": null,
+        "path": "inbox/C045/2026-12-23/fc06.htm",
+        "repositoryPath": "services/bookstore/acquisition/inbox/C045/2026-12-23/fc06.htm",
+        "retrievedUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc06.htm",
+        "rightsEvidence": [],
+        "rightsStatus": "Internal only; rights not adjudicated, source archive and links retained; not a publication decision.",
+        "sha256": "7ed032ea7d3feb10e06825b4daa1838a5d2ac2f742535d23a5422b9b801a1258",
+        "sourceGitBlobSha": null,
+        "sourceUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc06.htm"
+      },
+      {
+        "bytes": 15558,
+        "format": "html",
+        "notes": null,
+        "path": "inbox/C045/2026-12-23/fc07.htm",
+        "repositoryPath": "services/bookstore/acquisition/inbox/C045/2026-12-23/fc07.htm",
+        "retrievedUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc07.htm",
+        "rightsEvidence": [],
+        "rightsStatus": "Internal only; rights not adjudicated, source archive and links retained; not a publication decision.",
+        "sha256": "4e6bf4224fc8fcf16335a9fa5903167cd60d029842b4f45e7ffa33561912b95c",
+        "sourceGitBlobSha": null,
+        "sourceUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc07.htm"
+      },
+      {
+        "bytes": 14892,
+        "format": "html",
+        "notes": null,
+        "path": "inbox/C045/2026-12-23/fc08.htm",
+        "repositoryPath": "services/bookstore/acquisition/inbox/C045/2026-12-23/fc08.htm",
+        "retrievedUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc08.htm",
+        "rightsEvidence": [],
+        "rightsStatus": "Internal only; rights not adjudicated, source archive and links retained; not a publication decision.",
+        "sha256": "57e6785eeeb9d5dc0650c82653de3fdb6773441a69254ee2619f68230f09db49",
+        "sourceGitBlobSha": null,
+        "sourceUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc08.htm"
+      },
+      {
+        "bytes": 12529,
+        "format": "html",
+        "notes": null,
+        "path": "inbox/C045/2026-12-23/fc09.htm",
+        "repositoryPath": "services/bookstore/acquisition/inbox/C045/2026-12-23/fc09.htm",
+        "retrievedUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc09.htm",
+        "rightsEvidence": [],
+        "rightsStatus": "Internal only; rights not adjudicated, source archive and links retained; not a publication decision.",
+        "sha256": "f0cb92a230a91688d1ecd29335e992c31eed89a06cd4553e6d98ce84e41ac25d",
+        "sourceGitBlobSha": null,
+        "sourceUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc09.htm"
+      },
+      {
+        "bytes": 13044,
+        "format": "html",
+        "notes": null,
+        "path": "inbox/C045/2026-12-23/fc10.htm",
+        "repositoryPath": "services/bookstore/acquisition/inbox/C045/2026-12-23/fc10.htm",
+        "retrievedUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc10.htm",
+        "rightsEvidence": [],
+        "rightsStatus": "Internal only; rights not adjudicated, source archive and links retained; not a publication decision.",
+        "sha256": "85ff69985d347012d9b9794837aca532799cf95ef3846c8acea359d276ed7949",
+        "sourceGitBlobSha": null,
+        "sourceUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc10.htm"
+      },
+      {
+        "bytes": 12421,
+        "format": "html",
+        "notes": null,
+        "path": "inbox/C045/2026-12-23/fc11.htm",
+        "repositoryPath": "services/bookstore/acquisition/inbox/C045/2026-12-23/fc11.htm",
+        "retrievedUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc11.htm",
+        "rightsEvidence": [],
+        "rightsStatus": "Internal only; rights not adjudicated, source archive and links retained; not a publication decision.",
+        "sha256": "3377c465fa64698b0eac9cfef36054f97bec92e3187563cb5b96e6547c4b2875",
+        "sourceGitBlobSha": null,
+        "sourceUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc11.htm"
+      },
+      {
+        "bytes": 14515,
+        "format": "html",
+        "notes": null,
+        "path": "inbox/C045/2026-12-23/fc12.htm",
+        "repositoryPath": "services/bookstore/acquisition/inbox/C045/2026-12-23/fc12.htm",
+        "retrievedUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc12.htm",
+        "rightsEvidence": [],
+        "rightsStatus": "Internal only; rights not adjudicated, source archive and links retained; not a publication decision.",
+        "sha256": "db39b6dfe65df298118a64834ed4c367b8cee3cccbadfb15f8e614cab249dc60",
+        "sourceGitBlobSha": null,
+        "sourceUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc12.htm"
+      },
+      {
+        "bytes": 19742,
+        "format": "html",
+        "notes": null,
+        "path": "inbox/C045/2026-12-23/fc19.htm",
+        "repositoryPath": "services/bookstore/acquisition/inbox/C045/2026-12-23/fc19.htm",
+        "retrievedUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc19.htm",
+        "rightsEvidence": [],
+        "rightsStatus": "Internal only; rights not adjudicated, source archive and links retained; not a publication decision.",
+        "sha256": "0466e5c8ac4b4a91601be4555a35bb5fc15273f58cea2bec115293e959ba6006",
+        "sourceGitBlobSha": null,
+        "sourceUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc19.htm"
+      },
+      {
+        "bytes": 170780,
+        "format": "text",
+        "notes": "Earlier transformation retained, superseded due missing non-inline HTML text tails in front matter; not selected.",
+        "path": "inbox/C045/2026-12-23/selected.txt",
+        "repositoryPath": "services/bookstore/acquisition/inbox/C045/2026-12-23/selected.txt",
+        "retrievedUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc.htm",
+        "rightsEvidence": [
+          "https://archives.nd.edu/episodes/visitors/rhb/fc.htm",
+          "https://openlibrary.org/works/OL50094W/The_friendship_of_Christ"
+        ],
+        "rightsStatus": "Internal only; rights not adjudicated, source archive and links retained; not a publication decision.",
+        "sha256": "1047dc29070769ffc5cf3feae32f0f36ab97505459a5c4f943b9076b7712fc3d",
+        "sourceGitBlobSha": null,
+        "sourceUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc.htm"
+      }
+    ],
+    "author": "Robert Hugh Benson",
+    "catalogueId": "C045",
+    "previousSourceCandidates": [],
+    "rights": "Internal only; rights not adjudicated, source archive and links retained; not a publication decision.",
+    "rightsEvidence": [
+      "https://archives.nd.edu/episodes/visitors/rhb/fc.htm",
+      "https://openlibrary.org/works/OL50094W/The_friendship_of_Christ"
+    ],
+    "sourceCompleteness": "1912 edition, complete chapter I–XIII based on Notre Dame index; source HTML preserved, markup and navigation removed, title/preface/contents and footnotes retained.",
+    "sourceUrls": [
+      "https://archives.nd.edu/episodes/visitors/rhb/fc01.htm"
+    ],
+    "status": "acquired",
+    "title": "Friendship of Christ"
+  },
+  "sources": [
+    {
+      "source_identity": "C045:source:0:1504795609d0bf5cea4d128d2427715e3834cf7ecc2e802a6a019f8d921d4757",
+      "sha256": "1504795609d0bf5cea4d128d2427715e3834cf7ecc2e802a6a019f8d921d4757",
+      "byte_length": 170962,
+      "source_url": "https://archives.nd.edu/episodes/visitors/rhb/fc.htm"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 1,
+    "nodes": 528,
+    "edges": 527,
+    "text_blocks": 525,
+    "reader_order": 525,
+    "search": 525,
+    "embedding_inputs": 525,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "CITES": 1,
+    "HAS_SECTION": 526
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 525,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 1388544,
+    "sha256": "b3365470421d82e537a593823f0943370547f8333688f19b193aea59e1ee3195",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-24T16:12:45Z",
+  "readerExclusions": {
+    "frontMatterBlocks": 0,
+    "linkParagraphs": 0
+  },
+  "phaseSeconds": 0.065,
+  "archive": {
+    "format": "zstd",
+    "bytes": 226629,
+    "sha256": "cb6c764a6b6e78f6b19746696e39d02d18c93037662d11418d01771d66e9e734",
+    "rawSha256": "b3365470421d82e537a593823f0943370547f8333688f19b193aea59e1ee3195",
+    "repositoryPath": "services/bookstore/acquisition/processed/C045/snapshots/b3365470421d82e537a593823f0943370547f8333688f19b193aea59e1ee3195/book.sqlite.zst"
+  }
+}

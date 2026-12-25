@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-23",
+  "purpose": "Source and graph/reader stage only; vectors are separate asynchronous checkpoint; no customer edition or publication attestation.",
+  "works": [
+    {
+      "catalogueId": "C021",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 2372,
+        "edges": 2371,
+        "text_blocks": 2370,
+        "reader_order": 2370,
+        "search": 2370,
+        "embedding_inputs": 2491,
+        "embeddings": 0
+      },
+      "manifestSha256": "7a607bc415c7fb670249380a812c9eaaa1680019ce464dfaa1ce43a3c7280984",
+      "databaseSha256AtReceipt": "2334064aab832eb34011ac69954865f682d47b45af5f156342a424b739b22ebb",
+      "publication": "hold/internal-preparation"
+    },
+    {
+      "catalogueId": "C022",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 86,
+        "nodes": 4214,
+        "edges": 4213,
+        "text_blocks": 4127,
+        "reader_order": 4127,
+        "search": 4127,
+        "embedding_inputs": 4142,
+        "embeddings": 0
+      },
+      "manifestSha256": "8055994ad908f3d8686c06fca69bd719fb61e9eff3d53d4d00ff248e69f27fe9",
+      "databaseSha256AtReceipt": "6cedb80fd7e55b529ade112c9cfd7ad98f9897b0809b3d789e4642c16e074a21",
+      "publication": "hold/internal-preparation"
+    },
+    {
+      "catalogueId": "C060",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 45,
+        "nodes": 748,
+        "edges": 747,
+        "text_blocks": 702,
+        "reader_order": 702,
+        "search": 702,
+        "embedding_inputs": 719,
+        "embeddings": 0
+      },
+      "manifestSha256": "ad246177bd3e2d4f2a8eb1b71788b6cf637cbfaa6b93ea8b0764fd0527c49c6d",
+      "databaseSha256AtReceipt": "dc37e1cb09ae40cacf5d1080d41a4146d7b5d41c9ea640905de2fdd417860809",
+      "publication": "hold/internal-preparation"
+    },
+    {
+      "catalogueId": "C061",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 15,
+        "nodes": 97950,
+        "edges": 97949,
+        "text_blocks": 97934,
+        "reader_order": 97934,
+        "search": 97934,
+        "embedding_inputs": 98219,
+        "embeddings": 0
+      },
+      "manifestSha256": "32e3e7ed49da604e03d99ff7365741fca717f662d5cf60c12d315fc9bf0f9009",
+      "databaseSha256AtReceipt": "99a6ace07ac59eaf8fa397e7f4882e854a6d352bbf29ee70ab149d74fd96a643",
+      "publication": "hold/internal-preparation"
+    },
+    {
+      "catalogueId": "C065",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 2,
+        "nodes": 1307,
+        "edges": 1306,
+        "text_blocks": 1304,
+        "reader_order": 1304,
+        "search": 1304,
+        "embedding_inputs": 1307,
+        "embeddings": 0
+      },
+      "manifestSha256": "6333baf7d6dc2d6e1298531977f143e0f02e7d29a20399736ebc156c49130c1a",
+      "databaseSha256AtReceipt": "7005eba264c93bf6bf8e9ade016d6738dd2878338cb9da6291bd970ac834a49c",
+      "publication": "hold/internal-preparation"
+    }
+  ],
+  "totals": {
+    "sources": 149,
+    "nodes": 106591,
+    "edges": 106586,
+    "text_blocks": 106437,
+    "reader_order": 106437,
+    "search": 106437,
+    "embedding_inputs": 106878,
+    "embeddings": 0
+  }
+}
