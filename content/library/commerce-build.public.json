@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "adminManualSource": {
+    "repository": "rebots-online/Admin-Manual",
+    "path": "CREDENTIALS/SanctissiMissa/client-build.env",
+    "blob": "5ace3805ce3ed925ba0a43c6cffb7df4d2538d43"
+  },
+  "revenueCat": {
+    "projectId": "proja6953637",
+    "playAppId": "app3f13788948",
+    "webAppId": "app714b760e8a",
+    "playPublicSdkKey": "goog_rzKGUlCuIYcNOowQVgpbxPyRtSy",
+    "webPublicSdkKey": "rcb_ZkDRvssRHoTSfBLfLpknbWDpDGjY"
+  },
+  "bookstore": {
+    "apiUrl": "https://hg5iggi7gw6k.sanctissimissa.com",
+    "publicKeys": {
+      "ed-edition-20261216": "MCowBQYDK2VwAyEAs5aEH8BwGKtRXiuyXsJGcJKSZN+/1csdxn0uXRYbLWk=",
+      "ed-license-20261216": "MCowBQYDK2VwAyEANMga6tKH1IXwUJcgW6HC0jLSrp27lIP78gmTrc/9ZMM="
+    }
+  }
+}

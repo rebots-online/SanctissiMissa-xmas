@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.0.0",
+  "catalogueId": "C034",
+  "title": "Interior Castle / The Mansions",
+  "sourceStatus": "acquired",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "archivedSources": [],
+    "author": "Teresa of Ávila; Benedictines of Stanbrook; Benedict Zimmerman revision",
+    "catalogueId": "C034",
+    "rights": "CCEL source internally acquired; source metadata explicitly says Public Domain; publication rights not adjudicated; CCEL terms recorded.",
+    "rightsEvidence": [
+      "https://www.ccel.org/ccel/teresa/castle2/cache/castle2.txt",
+      "https://www.ccel.org/about/copyright.html"
+    ],
+    "sourceCompleteness": "Whole source download; no deliberate excerpts. CCEL full text includes source apparatus where present; printed-page completeness not independently certified.",
+    "sourceUrls": [
+      "https://sacred-texts.com/chr/tic/tic00.htm"
+    ],
+    "status": "acquired",
+    "title": "Interior Castle / The Mansions"
+  },
+  "sources": [
+    {
+      "source_identity": "C034:source:0:7313d5ea4c70c51c69572a04fad72e7ac6fdd824f45bbf50c36f1183d2bed958",
+      "sha256": "7313d5ea4c70c51c69572a04fad72e7ac6fdd824f45bbf50c36f1183d2bed958",
+      "byte_length": 549208,
+      "source_url": "https://www.ccel.org/ccel/teresa/castle2/cache/castle2.txt"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 1,
+    "nodes": 1397,
+    "edges": 1396,
+    "text_blocks": 1395,
+    "reader_order": 1395,
+    "search": 1395,
+    "embedding_inputs": 1436,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "HAS_SECTION": 1396
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 1436,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 3928064,
+    "sha256": "d59d254fffccf9b33924a9b9bbec96a89ffdac0db038988d1014d58ee197f1e3",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-23T20:26:27Z",
+  "archive": {
+    "format": "zstd",
+    "bytes": 1033544,
+    "sha256": "400664c5e05854be0888acf7c4dc52f70a1d1454d82e8d2dd145f14277d40d76",
+    "rawSha256": "d59d254fffccf9b33924a9b9bbec96a89ffdac0db038988d1014d58ee197f1e3",
+    "parts": [
+      {
+        "filename": "book.sqlite.zst",
+        "bytes": 1033544,
+        "sha256": "400664c5e05854be0888acf7c4dc52f70a1d1454d82e8d2dd145f14277d40d76"
+      }
+    ],
+    "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length.",
+    "verifiedBy": "Local compressed/decompressed digest, SQLite quick_check, foreign_key_check and all table counts checked against manifest."
+  }
+}

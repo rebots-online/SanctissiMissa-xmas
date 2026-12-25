@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.0.0",
+  "catalogueId": "C005",
+  "title": "City of God, volumes I–II",
+  "sourceStatus": "acquired",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "author": "Augustine",
+    "catalogueId": "C005",
+    "rights": "No complete rights clearance recorded; internal acquisition only, publication hold.",
+    "rightsEvidence": [
+      {
+        "checkedDate": "2026-12-23",
+        "evidenceUrl": "https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/blob/05d0029395cee697416d1634d2d9a8c2adeb44d1/services/bookstore/acquisition/inbox/C005/pg-45304/metadata.yaml",
+        "licencePolicyUrl": "https://www.gutenberg.org/policy/license.html",
+        "metadataBlobSha": "fd5987f8a010bb5c24a1e4567946b654314c6bd3",
+        "originalCatalogueUrl": "https://www.gutenberg.org/ebooks/45304",
+        "scope": "Source assertion only; US public domain, not territorial clearance or publication approval",
+        "sourceId": "45304",
+        "sourceSha256": "f24b475a29c2d7b5c3e450fabc98d566e9d4c99d8098c2fb4e51a95cf52d082b",
+        "statement": "Public domain in the USA."
+      },
+      {
+        "checkedDate": "2026-12-23",
+        "evidenceUrl": "https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/blob/05d0029395cee697416d1634d2d9a8c2adeb44d1/services/bookstore/acquisition/inbox/C005/pg-45305/metadata.yaml",
+        "licencePolicyUrl": "https://www.gutenberg.org/policy/license.html",
+        "metadataBlobSha": "2c46c78ad1ddc43fdfbf85083bf2b4e9523c2e1a",
+        "originalCatalogueUrl": "https://www.gutenberg.org/ebooks/45305",
+        "scope": "Source assertion only; US public domain, not territorial clearance or publication approval",
+        "sourceId": "45305",
+        "sourceSha256": "21fa05433501585255469ff7733dc272e7fc0e585d14cf79f7480b497acc53ec",
+        "statement": "Public domain in the USA."
+      }
+    ],
+    "sourceCompleteness": "exact acquisition batch source(s) verified; edition completeness and publication rights not yet verified",
+    "sourceUrls": [
+      "https://www.gutenberg.org/ebooks/45304",
+      "https://www.gutenberg.org/ebooks/45305"
+    ],
+    "status": "acquired",
+    "title": "City of God, volumes I–II"
+  },
+  "sources": [
+    {
+      "source_identity": "C005:source:0:f24b475a29c2d7b5c3e450fabc98d566e9d4c99d8098c2fb4e51a95cf52d082b",
+      "sha256": "f24b475a29c2d7b5c3e450fabc98d566e9d4c99d8098c2fb4e51a95cf52d082b",
+      "byte_length": 1357446,
+      "source_url": "https://github.com/GITenberg/The-City-of-God-Volume-I_45304/blob/master/45304-0.txt"
+    },
+    {
+      "source_identity": "C005:source:1:21fa05433501585255469ff7733dc272e7fc0e585d14cf79f7480b497acc53ec",
+      "sha256": "21fa05433501585255469ff7733dc272e7fc0e585d14cf79f7480b497acc53ec",
+      "byte_length": 1435048,
+      "source_url": "https://github.com/GITenberg/The-City-of-God-Volume-II_45305/blob/master/45305-0.txt"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 2,
+    "nodes": 5603,
+    "edges": 5602,
+    "text_blocks": 5600,
+    "reader_order": 5600,
+    "search": 5600,
+    "embedding_inputs": 6380,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "HAS_SECTION": 5602
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 6380,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 19730432,
+    "sha256": "0187599dc7b5f35eb7ad3e3ea557b2ed5f6d07cba64e1b87bce7b3e19f95ccf7",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-23T20:19:27Z",
+  "archive": {
+    "format": "zstd",
+    "bytes": 4040118,
+    "sha256": "7c0a244fa5b5a2e8235c78a9557cab0bb3500c54c05603846828ca2d42a49c1f",
+    "rawSha256": "0187599dc7b5f35eb7ad3e3ea557b2ed5f6d07cba64e1b87bce7b3e19f95ccf7",
+    "parts": [
+      {
+        "filename": "book.sqlite.zst.part000",
+        "bytes": 3000000,
+        "sha256": "9ca79b51f3154a48315e4c7e9f8d7927f7bafe73b80c5cf104ddfaf5f72a5551"
+      },
+      {
+        "filename": "book.sqlite.zst.part001",
+        "bytes": 1040118,
+        "sha256": "7b5707590871d117c92c95ae9b0b4d6733f7abc79e42808718aa94578b2f5cd9"
+      }
+    ],
+    "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length.",
+    "verifiedBy": "Local compressed/decompressed digest, SQLite quick_check, foreign_key_check and all table counts checked against manifest."
+  }
+}

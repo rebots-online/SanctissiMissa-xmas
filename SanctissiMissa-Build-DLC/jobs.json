@@ -1,0 +1,136 @@
+{
+  "pack": "SM-RC-20261216.1",
+  "project": "SanctissiMissa Lite",
+  "repository": "rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05",
+  "reviewed_sha": "9ce155318ac8827ffa57fd0ed3cfd8e9cb91d7bc",
+  "branch": "design/stitch-journeys-20261215",
+  "default_branch": "master",
+  "execution": "build-only",
+  "publication": false,
+  "launch": "00-START-HERE.md",
+  "jobs": [
+    {
+      "id": "SM-01",
+      "title": "Establish the release source",
+      "role": "Release lead",
+      "requires": [],
+      "scope": "Read-only inspection, then integration branch preparation",
+      "brief": "briefs/01-baseline.md",
+      "sha256": "6f88e55990ea09bfd4e20c38a01807bf0861d460456974f2e558972d5d727994"
+    },
+    {
+      "id": "SM-02",
+      "title": "Record the architecture and executable checklist",
+      "role": "Architect and checklist editor",
+      "requires": [
+        "SM-01"
+      ],
+      "scope": "DOCS/ARCHITECTURE.md first, then CHECKLIST.md and approved integration",
+      "brief": "briefs/02-architecture.md",
+      "sha256": "c13b3a186316242177f0799cc655bf9efdf8c1e54c8b48ecd5de049946acc7b3"
+    },
+    {
+      "id": "SM-03",
+      "title": "Restore the Android upgrade path",
+      "role": "Versioning engineer",
+      "requires": [
+        "SM-02"
+      ],
+      "scope": "scripts/stamp-version.mjs, version tests and related approved validation",
+      "brief": "briefs/03-version.md",
+      "sha256": "a965254a23351c133aedf8bc0643f1091352db150ea0df1f0003455f057549be"
+    },
+    {
+      "id": "SM-04",
+      "title": "Migrate RevenueCat and prove the packaged billing version",
+      "role": "Android commerce engineer",
+      "requires": [
+        "SM-02"
+      ],
+      "scope": "src-tauri/gen/android/app/build.gradle.kts, CommercePlugin.kt, src-tauri/src/commerce.rs and billing tests",
+      "brief": "briefs/04-billing.md",
+      "sha256": "ad8090a1fc089ab2a3b75738c0311de79037d108904c79245aa8c923e0ab504e"
+    },
+    {
+      "id": "SM-05",
+      "title": "Repair literal prayer directives in both languages",
+      "role": "Corpus and reader engineer",
+      "requires": [
+        "SM-02"
+      ],
+      "scope": "scripts/do-parse.mjs, scripts/ingest-corpus.mjs, reader filters, tests and generated corpus",
+      "brief": "briefs/05-directives.md",
+      "sha256": "fdb2178e1eba01e46e5f51a073ce72996ba10c03e5f8b14f28985aea6a467ba6"
+    },
+    {
+      "id": "SM-06",
+      "title": "Make the complete build runnable without publication",
+      "role": "Release tooling engineer",
+      "requires": [
+        "SM-02"
+      ],
+      "scope": "scripts/release-state.mjs, scripts/collect-artifacts.mjs, pre-build gate, wrappers, receipts and release tests",
+      "brief": "briefs/06-build-driver.md",
+      "sha256": "0079e28fc0d535c5430386ed2b8762549724c0819ec9fce6a6061a12a026ae04"
+    },
+    {
+      "id": "SM-07",
+      "title": "Integrate repairs and qualify the source",
+      "role": "Independent reviewer and integration lead",
+      "requires": [
+        "SM-03",
+        "SM-04",
+        "SM-05",
+        "SM-06"
+      ],
+      "scope": "Integration worktree, release tests and preflight evidence",
+      "brief": "briefs/07-preflight.md",
+      "sha256": "c5a057ff39ca42df8e255807d9f8c1a1b796eac7903bfcd4069bb3570e8fb834"
+    },
+    {
+      "id": "SM-08",
+      "title": "Run the coordinated build on native Linux",
+      "role": "Linux release operator",
+      "requires": [
+        "SM-07"
+      ],
+      "scope": "Native Linux host and canonical release state",
+      "brief": "briefs/08-linux-build.md",
+      "sha256": "1bb7a87eac0b4a90ac948d61474610ff5cfb1b4366339b361ceec58da68c656c"
+    },
+    {
+      "id": "SM-09",
+      "title": "Build native Windows packages and return the release state",
+      "role": "Windows release operator",
+      "requires": [
+        "SM-08"
+      ],
+      "scope": "Native Windows checkout, MSI, MSIX and Windows receipt",
+      "brief": "briefs/09-windows-return.md",
+      "sha256": "9335269d678fc690efa48dfd6acba9c7cd504e08784891729aa24113083a0064"
+    },
+    {
+      "id": "SM-10",
+      "title": "Verify the signed APK, AAB and native symbols",
+      "role": "Android QA reviewer",
+      "requires": [
+        "SM-08"
+      ],
+      "scope": "Read-only artifact inspection and designated test devices",
+      "brief": "briefs/10-android-proof.md",
+      "sha256": "81385955359906898ff7a031acfb90a8b9a226c2090d5ae5e75d8e4d26d6e19d"
+    },
+    {
+      "id": "SM-11",
+      "title": "Collect all formats and report the build",
+      "role": "Release lead and independent reviewer",
+      "requires": [
+        "SM-09",
+        "SM-10"
+      ],
+      "scope": "Native Linux final collection, archive, evidence and handoff",
+      "brief": "briefs/11-collect.md",
+      "sha256": "a3d06842ebc63f69f7995321751df7a6ae481e7f0cc8264bfa1701a27fa0d463"
+    }
+  ]
+}

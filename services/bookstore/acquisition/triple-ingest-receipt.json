@@ -1,0 +1,3044 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-24T16:50:21Z",
+  "scope": "Internal exact-source private ingestion only. Rights review is not an ingestion blocker; no publication implied. Counts are actual observed SQLite rows; artifacts marked local are not yet persisted. Previous receipt preserved in git and archive.",
+  "corpusSha256": "0ca3a578bc69feafe51257e4f950f7fdc563995982c67617a45fe81bc06b4238",
+  "works": [
+    {
+      "catalogueId": "C001",
+      "title": "Douay–Rheims Bible, complete",
+      "sourceStatus": "corpus",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 37220,
+        "edges": 37219,
+        "text_blocks": 35812,
+        "reader_order": 35812,
+        "search": 35812,
+        "embedding_inputs": 35813,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 35813,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 51503104,
+        "sha256": "03639efee79ae7b2247e3fddd70018c7c4eb4573cdcbbb8319c806742a47c858",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 11847801,
+        "sha256": "ad7bca88fe04e81ed76f5f1e03cb64bdfa4255afef52c5ef25051766bfb4a369",
+        "rawSha256": "03639efee79ae7b2247e3fddd70018c7c4eb4573cdcbbb8319c806742a47c858",
+        "parts": [
+          {
+            "filename": "book.sqlite.zst.part000",
+            "bytes": 3000000,
+            "sha256": "145f5dbcc19d614a5fcfd308c2de3018cf626e0b4c8e97899ae19fefc15f4d26"
+          },
+          {
+            "filename": "book.sqlite.zst.part001",
+            "bytes": 3000000,
+            "sha256": "c377a48d8613d031318e725192fe2b2164b4522bc9e3b69f1d10b26d0d897147"
+          },
+          {
+            "filename": "book.sqlite.zst.part002",
+            "bytes": 3000000,
+            "sha256": "2bc05ad308582b8ed3fdea88b7b892b7bf8d71754e175e5949163b079ae2a518"
+          },
+          {
+            "filename": "book.sqlite.zst.part003",
+            "bytes": 2847801,
+            "sha256": "c1c811ccc4fe619d7767a99eb3c5eb530f33bc636983e48410c33ccb3d045d0e"
+          }
+        ],
+        "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length."
+      }
+    },
+    {
+      "catalogueId": "C002",
+      "title": "Haydock Catholic Bible Commentary",
+      "sourceStatus": "corpus",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 42256,
+        "edges": 42269,
+        "text_blocks": 20955,
+        "reader_order": 20955,
+        "search": 20955,
+        "embedding_inputs": 21533,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 21533,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 53915648,
+        "sha256": "b99ddae1fe960fa99f5709df7422a91be21ed4b265686894ba77343ce5001122",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 10819214,
+        "sha256": "149c1933e439edbf2c36285d1c34a1a35ea510af1bd394205a23c15f7dabf12e",
+        "rawSha256": "b99ddae1fe960fa99f5709df7422a91be21ed4b265686894ba77343ce5001122",
+        "parts": [
+          {
+            "filename": "book.sqlite.zst.part000",
+            "bytes": 3000000,
+            "sha256": "96bda009dae009c2b79b342a6bf1cd21392810b566a13f268a30d800277bd32b"
+          },
+          {
+            "filename": "book.sqlite.zst.part001",
+            "bytes": 3000000,
+            "sha256": "75106422a7c6b270c858b699345fba2cea4b004f240e60cb51d3b14056e22f44"
+          },
+          {
+            "filename": "book.sqlite.zst.part002",
+            "bytes": 3000000,
+            "sha256": "b4b64d3aaed30cb7012dc2e66db5b3d853a4856e825384ab803b037ff59f28a3"
+          },
+          {
+            "filename": "book.sqlite.zst.part003",
+            "bytes": 1819214,
+            "sha256": "ed430268b5fafc38164490e130a62eec542fd2ae3c6f5daf8b3fb63001633428"
+          }
+        ],
+        "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length."
+      }
+    },
+    {
+      "catalogueId": "C003",
+      "title": "Catena Aurea, commentary on the four Gospels",
+      "sourceStatus": "corpus",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 4582,
+        "edges": 4599,
+        "text_blocks": 815,
+        "reader_order": 815,
+        "search": 815,
+        "embedding_inputs": 3724,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 3724,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 25337856,
+        "sha256": "9ac37d39fd6d106d254f33131abca9ba29bf4702ebe5d9b4242183ffce6366da",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 4362417,
+        "sha256": "07397bd5ba1a70b13b633a631cb6590bd5e501f904d4900d2badcec002008253",
+        "rawSha256": "9ac37d39fd6d106d254f33131abca9ba29bf4702ebe5d9b4242183ffce6366da",
+        "parts": [
+          {
+            "filename": "book.sqlite.zst.part000",
+            "bytes": 3000000,
+            "sha256": "6253d2f25398a2caa3bced4f4e68efc33846bcff37fd658b33cf827db3734c97"
+          },
+          {
+            "filename": "book.sqlite.zst.part001",
+            "bytes": 1362417,
+            "sha256": "1c30e2377e44c47c079283b6344c9d8c15d56e3a10652d318c051e403bf5ec0f"
+          }
+        ],
+        "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length."
+      }
+    },
+    {
+      "catalogueId": "C004",
+      "title": "Confessions",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 484,
+        "edges": 483,
+        "text_blocks": 482,
+        "reader_order": 482,
+        "search": 482,
+        "embedding_inputs": 558,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 558,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 3764224,
+        "sha256": "1143bb0f5c434846d167385c88fd75e8bb0da3f7cbaea618e0c27f8c52ff41e4",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 535844,
+        "sha256": "c7af88cf8c369dd07e58d4aa9b99cf34e92261df46e909f54a5837dd826773fc",
+        "rawSha256": "1143bb0f5c434846d167385c88fd75e8bb0da3f7cbaea618e0c27f8c52ff41e4",
+        "repositoryPath": "services/bookstore/acquisition/processed/C004/snapshots/1143bb0f5c434846d167385c88fd75e8bb0da3f7cbaea618e0c27f8c52ff41e4/book.sqlite.zst"
+      }
+    },
+    {
+      "catalogueId": "C005",
+      "title": "City of God, volumes I–II",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 2,
+        "nodes": 5603,
+        "edges": 5602,
+        "text_blocks": 5600,
+        "reader_order": 5600,
+        "search": 5600,
+        "embedding_inputs": 6380,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 6380,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 19730432,
+        "sha256": "cee1bec2603810288eb8f6bcd14f416199d2bf4903464ab2b8560c8d2d745bc3",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 2946377,
+        "sha256": "98deaf3a6d269f6989a89cd8603c70f3579b05c526dc93549c884c10482efa61",
+        "rawSha256": "cee1bec2603810288eb8f6bcd14f416199d2bf4903464ab2b8560c8d2d745bc3",
+        "repositoryPath": "services/bookstore/acquisition/processed/C005/snapshots/cee1bec2603810288eb8f6bcd14f416199d2bf4903464ab2b8560c8d2d745bc3/book.sqlite.zst"
+      }
+    },
+    {
+      "catalogueId": "C007",
+      "title": "Epistles of Ignatius",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 9,
+        "nodes": 672,
+        "edges": 671,
+        "text_blocks": 662,
+        "reader_order": 662,
+        "search": 662,
+        "embedding_inputs": 686,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 686,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 2428928,
+        "sha256": "6d59f1c8f845a564ffadcf6059ca94190fa7fb7405295c2094b8152a47178518",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 351662,
+        "sha256": "28a0fbdda314632ac88b15b230e4d881830d8abf770d0f502c08e4db18158af2",
+        "rawSha256": "6d59f1c8f845a564ffadcf6059ca94190fa7fb7405295c2094b8152a47178518",
+        "repositoryPath": "services/bookstore/acquisition/processed/C007/snapshots/6d59f1c8f845a564ffadcf6059ca94190fa7fb7405295c2094b8152a47178518/book.sqlite.zst"
+      }
+    },
+    {
+      "catalogueId": "C008",
+      "title": "Epistle to the Philippians",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 57,
+        "edges": 56,
+        "text_blocks": 55,
+        "reader_order": 55,
+        "search": 55,
+        "embedding_inputs": 55,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 55,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 282624,
+        "sha256": "6828f5e9ff1779b851f6a6c657406d17d28846a6c87300545a106cd2f7439d40",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 35272,
+        "sha256": "376f0109b35ff0df911252a51bf1476d43329d9c7f1e991acba46a949a725716",
+        "rawSha256": "6828f5e9ff1779b851f6a6c657406d17d28846a6c87300545a106cd2f7439d40",
+        "repositoryPath": "services/bookstore/acquisition/processed/C008/snapshots/6828f5e9ff1779b851f6a6c657406d17d28846a6c87300545a106cd2f7439d40/book.sqlite.zst"
+      }
+    },
+    {
+      "catalogueId": "C009",
+      "title": "Martyrdom of Polycarp",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 79,
+        "edges": 78,
+        "text_blocks": 77,
+        "reader_order": 77,
+        "search": 77,
+        "embedding_inputs": 78,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 78,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 319488,
+        "sha256": "a49ab86693469d40557ca5290f052b2f6d786b2ad861124e72f818f51da81dbd",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 45125,
+        "sha256": "47cbe66c4133867527eb2f53a60058d6b0cf7f804c6030edc604eb79f0aab719",
+        "rawSha256": "a49ab86693469d40557ca5290f052b2f6d786b2ad861124e72f818f51da81dbd",
+        "repositoryPath": "services/bookstore/acquisition/processed/C009/snapshots/a49ab86693469d40557ca5290f052b2f6d786b2ad861124e72f818f51da81dbd/book.sqlite.zst"
+      }
+    },
+    {
+      "catalogueId": "C010",
+      "title": "Epistle to Diognetus",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 49,
+        "edges": 48,
+        "text_blocks": 47,
+        "reader_order": 47,
+        "search": 47,
+        "embedding_inputs": 56,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 56,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 348160,
+        "sha256": "5beb4844fbb73b8a584c5228d814644247b50e78f538fb17e3d3fef98636e081",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 44777,
+        "sha256": "611021ae948c538a807d1d23a0f48049250230bfdaa4343e2b61d9a052fb2d01",
+        "rawSha256": "5beb4844fbb73b8a584c5228d814644247b50e78f538fb17e3d3fef98636e081",
+        "repositoryPath": "services/bookstore/acquisition/processed/C010/snapshots/5beb4844fbb73b8a584c5228d814644247b50e78f538fb17e3d3fef98636e081/book.sqlite.zst"
+      }
+    },
+    {
+      "catalogueId": "C011",
+      "title": "First Apology",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 224,
+        "edges": 223,
+        "text_blocks": 222,
+        "reader_order": 222,
+        "search": 222,
+        "embedding_inputs": 246,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 246,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 1114112,
+        "sha256": "213492e0fa57bbbd338b7ac8325843b2a60fc605043f77cdb6be12cd12254fc4",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 165789,
+        "sha256": "e8af4cf8fa205c05e765cdd341b4257e0499616f9be9a2f7bf50e6619df827a1",
+        "rawSha256": "213492e0fa57bbbd338b7ac8325843b2a60fc605043f77cdb6be12cd12254fc4",
+        "repositoryPath": "services/bookstore/acquisition/processed/C011/snapshots/213492e0fa57bbbd338b7ac8325843b2a60fc605043f77cdb6be12cd12254fc4/book.sqlite.zst"
+      }
+    },
+    {
+      "catalogueId": "C012",
+      "title": "Second Apology",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 44,
+        "edges": 43,
+        "text_blocks": 42,
+        "reader_order": 42,
+        "search": 42,
+        "embedding_inputs": 49,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 49,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 303104,
+        "sha256": "30e4aa6b8da2135c9b0140c6cafc253fdffc13686fb0ffd1f56f0af53208fe4f",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 38610,
+        "sha256": "ea9aeca5fdd433825a3bc744b64df63c676ca02a5656bb9e9735fbc3b6a68742",
+        "rawSha256": "30e4aa6b8da2135c9b0140c6cafc253fdffc13686fb0ffd1f56f0af53208fe4f",
+        "repositoryPath": "services/bookstore/acquisition/processed/C012/snapshots/30e4aa6b8da2135c9b0140c6cafc253fdffc13686fb0ffd1f56f0af53208fe4f/book.sqlite.zst"
+      }
+    },
+    {
+      "catalogueId": "C013",
+      "title": "Against Heresies, books I–V",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 1137,
+        "edges": 1136,
+        "text_blocks": 1135,
+        "reader_order": 1135,
+        "search": 1135,
+        "embedding_inputs": 1515,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 1515,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 9764864,
+        "sha256": "62ba161d6ed5907f1be7bd2817976ef5793e0ecdbb1c84e3b14df40d3cb53484",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 1227858,
+        "sha256": "d38ec7f3cdc02ba7a3b95ae0a8aad121295bce600ebe757c7ae4d87c2e9d910b",
+        "rawSha256": "62ba161d6ed5907f1be7bd2817976ef5793e0ecdbb1c84e3b14df40d3cb53484",
+        "repositoryPath": "services/bookstore/acquisition/processed/C013/snapshots/62ba161d6ed5907f1be7bd2817976ef5793e0ecdbb1c84e3b14df40d3cb53484/book.sqlite.zst"
+      }
+    },
+    {
+      "catalogueId": "C014",
+      "title": "Select Works and Letters",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 21,
+        "nodes": 4197,
+        "edges": 4196,
+        "text_blocks": 4175,
+        "reader_order": 4175,
+        "search": 4175,
+        "embedding_inputs": 5415,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 5415,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 26763264,
+        "sha256": "b3376b23a1bc9b810b565b911ef70203e09a87b49826ce4bb08b78ab9834beb1",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 3952144,
+        "sha256": "eca69db898dc6e79e906a103a41dc77003251ef94fce3c6389daedb1707fedd7",
+        "rawSha256": "b3376b23a1bc9b810b565b911ef70203e09a87b49826ce4bb08b78ab9834beb1",
+        "parts": [
+          {
+            "filename": "book.sqlite.zst.part000",
+            "bytes": 3000000,
+            "sha256": "55bf8a23e3048bbed6c06328fa4107d7a4061b97805b4e0bb382638fcff89626"
+          },
+          {
+            "filename": "book.sqlite.zst.part001",
+            "bytes": 952144,
+            "sha256": "bc7c1330d1cf3bbdd5c25c8ccda90c9b59a65e3dd202f0eacbef601606f1ca96"
+          }
+        ],
+        "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length."
+      }
+    },
+    {
+      "catalogueId": "C015",
+      "title": "Selected Works and Letters",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 10,
+        "nodes": 4397,
+        "edges": 4396,
+        "text_blocks": 4386,
+        "reader_order": 4386,
+        "search": 4386,
+        "embedding_inputs": 4450,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 4450,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 16883712,
+        "sha256": "cf664ce975486be235abaaf0886f8626fc55dae76be620f1e3b8727592aa35c0",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 2535950,
+        "sha256": "014ae24db6ae5bd26c4702571f7d2c6c5a49761455d58e5906e4619eda82a905",
+        "rawSha256": "cf664ce975486be235abaaf0886f8626fc55dae76be620f1e3b8727592aa35c0",
+        "repositoryPath": "services/bookstore/acquisition/processed/C015/snapshots/cf664ce975486be235abaaf0886f8626fc55dae76be620f1e3b8727592aa35c0/book.sqlite.zst"
+      }
+    },
+    {
+      "catalogueId": "C016",
+      "title": "Sulpitius Severus, Vincent of Lérins, John Cassian",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 11,
+        "nodes": 4456,
+        "edges": 4455,
+        "text_blocks": 4444,
+        "reader_order": 4444,
+        "search": 4444,
+        "embedding_inputs": 5295,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 5295,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 21159936,
+        "sha256": "42aff5b867ad471a9ef3e2ef3379c49b43e6bba64ac534e88324c568380b53a4",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 3108285,
+        "sha256": "f77f49b900bf6d1d558c1b0247dde1f793696181818668432162bfd9f8db3960",
+        "rawSha256": "42aff5b867ad471a9ef3e2ef3379c49b43e6bba64ac534e88324c568380b53a4",
+        "parts": [
+          {
+            "filename": "book.sqlite.zst.part000",
+            "bytes": 3000000,
+            "sha256": "3894b051ddcc95a290521e41db35cfa5eb5e2e79e75fd5abe1e6b325b67d3cbe"
+          },
+          {
+            "filename": "book.sqlite.zst.part001",
+            "bytes": 108285,
+            "sha256": "e2653f3e9bf9ffbe6dae9622d87b530d8a61b764ba2aa94de283b936154624e6"
+          }
+        ],
+        "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length."
+      }
+    },
+    {
+      "catalogueId": "C017",
+      "title": "Baltimore Catechism No. 1",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 517,
+        "edges": 516,
+        "text_blocks": 515,
+        "reader_order": 515,
+        "search": 515,
+        "embedding_inputs": 515,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 515,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 860160,
+        "sha256": "a012ea00328535086cae760cbc1dbacb040629479a3524342df63336fe96e521",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 148018,
+        "sha256": "6f62c99534b797b1e89c79b6dd5f76c997d9490d1a3df995272d93b8aa2a023e",
+        "rawSha256": "a012ea00328535086cae760cbc1dbacb040629479a3524342df63336fe96e521",
+        "repositoryPath": "services/bookstore/acquisition/processed/C017/snapshots/a012ea00328535086cae760cbc1dbacb040629479a3524342df63336fe96e521/book.sqlite.zst"
+      }
+    },
+    {
+      "catalogueId": "C018",
+      "title": "Baltimore Catechism No. 2",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 734,
+        "edges": 733,
+        "text_blocks": 732,
+        "reader_order": 732,
+        "search": 732,
+        "embedding_inputs": 732,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 732,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 1216512,
+        "sha256": "25e29d5460fddff9006cf8f56bc750cbf57928f63e30273984009c588b5968b1",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 207167,
+        "sha256": "017c35c1df2ef8576460e904167cad2a73482b98f164fbc2d9a08bb130284fd3",
+        "rawSha256": "25e29d5460fddff9006cf8f56bc750cbf57928f63e30273984009c588b5968b1",
+        "repositoryPath": "services/bookstore/acquisition/processed/C018/snapshots/25e29d5460fddff9006cf8f56bc750cbf57928f63e30273984009c588b5968b1/book.sqlite.zst"
+      }
+    },
+    {
+      "catalogueId": "C019",
+      "title": "Baltimore Catechism No. 3",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 1532,
+        "edges": 1531,
+        "text_blocks": 1530,
+        "reader_order": 1530,
+        "search": 1530,
+        "embedding_inputs": 1531,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 1531,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 3223552,
+        "sha256": "37674fe9369334b9d6bf2824b5e19459c58600f9b2e625f783096aaae683e1b9",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 508014,
+        "sha256": "029633ed2e7f8524c051f0f14b6d37699627572e48c8ccb1178f77261604a418",
+        "rawSha256": "37674fe9369334b9d6bf2824b5e19459c58600f9b2e625f783096aaae683e1b9",
+        "repositoryPath": "services/bookstore/acquisition/processed/C019/snapshots/37674fe9369334b9d6bf2824b5e19459c58600f9b2e625f783096aaae683e1b9/book.sqlite.zst"
+      }
+    },
+    {
+      "catalogueId": "C020",
+      "title": "Explanation of the Baltimore Catechism",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 1379,
+        "edges": 1378,
+        "text_blocks": 1337,
+        "reader_order": 1337,
+        "search": 1337,
+        "embedding_inputs": 1439,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 1439,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 5017600,
+        "sha256": "f5f81c115f174c02ba57232aec9c5eb9d6c6e38aee2cc5479463363d60cd12be",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 747724,
+        "sha256": "5d762a896f124c0bb8b28691d58ef9504d0aa3bb0597ebf691ca928539e8ea0f",
+        "rawSha256": "f5f81c115f174c02ba57232aec9c5eb9d6c6e38aee2cc5479463363d60cd12be",
+        "repositoryPath": "services/bookstore/acquisition/processed/C020/snapshots/f5f81c115f174c02ba57232aec9c5eb9d6c6e38aee2cc5479463363d60cd12be/book.sqlite.zst"
+      }
+    },
+    {
+      "catalogueId": "C021",
+      "title": "Catechism of the Council of Trent",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 5416,
+        "edges": 5415,
+        "text_blocks": 5414,
+        "reader_order": 5414,
+        "search": 5414,
+        "embedding_inputs": 5578,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 5578,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 12197888,
+        "sha256": "2ffa8ca4b8d95107a49c2bc3025cdc7d963164734f11bb1cd4132e30f54ce989",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 1926677,
+        "sha256": "baad5f52e49466ba64b7eff33a2dc871aedf92a302bade6fdd09da072baf806d",
+        "rawSha256": "2ffa8ca4b8d95107a49c2bc3025cdc7d963164734f11bb1cd4132e30f54ce989",
+        "repositoryPath": "services/bookstore/acquisition/processed/C021/snapshots/2ffa8ca4b8d95107a49c2bc3025cdc7d963164734f11bb1cd4132e30f54ce989/book.sqlite.zst"
+      }
+    },
+    {
+      "catalogueId": "C022",
+      "title": "A Full Catechism of Catholic Religion",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 86,
+        "nodes": 4214,
+        "edges": 4213,
+        "text_blocks": 4127,
+        "reader_order": 4127,
+        "search": 4127,
+        "embedding_inputs": 4142,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 4142,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 6533120,
+        "sha256": "57f45410c54f5a791ee8d820b04f693b898f7da2fd6e7769ee51cc9f5b3c8fa6",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 1131020,
+        "sha256": "4b00579191ad81061226e563676364f9d028ce9fb6b0a32181c28666176ab3ab",
+        "rawSha256": "57f45410c54f5a791ee8d820b04f693b898f7da2fd6e7769ee51cc9f5b3c8fa6",
+        "repositoryPath": "services/bookstore/acquisition/processed/C022/snapshots/57f45410c54f5a791ee8d820b04f693b898f7da2fd6e7769ee51cc9f5b3c8fa6/book.sqlite.zst"
+      }
+    },
+    {
+      "catalogueId": "C023",
+      "title": "The Faith of Our Fathers",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 2506,
+        "edges": 2505,
+        "text_blocks": 2504,
+        "reader_order": 2504,
+        "search": 2504,
+        "embedding_inputs": 2511,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 2511,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 5636096,
+        "sha256": "2eca36b144dab13b0da7666d07d01886c8c6f7e3c4f10c90d90e537b300fd83c",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 938555,
+        "sha256": "2d574024117dc0518ce5642d127cba104d3f8b57733f47b36cbff046b5adc82e",
+        "rawSha256": "2eca36b144dab13b0da7666d07d01886c8c6f7e3c4f10c90d90e537b300fd83c",
+        "repositoryPath": "services/bookstore/acquisition/processed/C023/snapshots/2eca36b144dab13b0da7666d07d01886c8c6f7e3c4f10c90d90e537b300fd83c/book.sqlite.zst"
+      }
+    },
+    {
+      "catalogueId": "C024",
+      "title": "Summa Theologica: Prima Pars",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 8255,
+        "edges": 8401,
+        "text_blocks": 7859,
+        "reader_order": 7859,
+        "search": 7859,
+        "embedding_inputs": 7953,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 7953,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 20226048,
+        "sha256": "d714ef5b3ed33febc5759d75465d49ec2db1cd8f25e0f43f29160fa876882609",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 3368501,
+        "sha256": "0ff8b2a89cc54854ccae5f316a39a351f60688d28553294091d1029ecff9a94a",
+        "rawSha256": "d714ef5b3ed33febc5759d75465d49ec2db1cd8f25e0f43f29160fa876882609",
+        "parts": [
+          {
+            "filename": "book.sqlite.zst.part000",
+            "bytes": 3000000,
+            "sha256": "398e0f093fd6fc9efdfb56fa94da0d26daf32548707f3cf99fd7be26b60a61f0"
+          },
+          {
+            "filename": "book.sqlite.zst.part001",
+            "bytes": 368501,
+            "sha256": "0ae4810854dee2f9f040a16974cedc360611ce0e202ebb05ec6aaac9df6832b1"
+          }
+        ],
+        "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length."
+      }
+    },
+    {
+      "catalogueId": "C025",
+      "title": "Summa Theologica: Prima Secundae",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 8981,
+        "edges": 9244,
+        "text_blocks": 8196,
+        "reader_order": 8196,
+        "search": 8196,
+        "embedding_inputs": 8259,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 8259,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 20951040,
+        "sha256": "5a77b6f9035db25d9284e2ec9ee5eee6bcd2afe9e4a6132b10ffab3d0559eba2",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 3543706,
+        "sha256": "2c215405bbb54ba5227b0b77c11b404d6ce6444544cbee6007b9006f9b38e51e",
+        "rawSha256": "5a77b6f9035db25d9284e2ec9ee5eee6bcd2afe9e4a6132b10ffab3d0559eba2",
+        "parts": [
+          {
+            "filename": "book.sqlite.zst.part000",
+            "bytes": 3000000,
+            "sha256": "cf70bafddbc96aa5a42cb1ab884cd8645f9878354c2dde9a08c0b2f65262a1aa"
+          },
+          {
+            "filename": "book.sqlite.zst.part001",
+            "bytes": 543706,
+            "sha256": "4074e2ff5dc3505316d1a05c637763cb3ab591044523cf2336421d3e0893b6ba"
+          }
+        ],
+        "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length."
+      }
+    },
+    {
+      "catalogueId": "C026",
+      "title": "Summa Theologica: Secunda Secundae",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 13437,
+        "edges": 14050,
+        "text_blocks": 12082,
+        "reader_order": 12082,
+        "search": 12082,
+        "embedding_inputs": 12147,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 12147,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 30711808,
+        "sha256": "da64c5ae6e9d4b739533c5fc71524da187fe8d654450d1dedf84d661d235407d",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 5547787,
+        "sha256": "81249b6cbc3587f1371478707ef576f876f18633d8bcbde993991e5d428f7e5a",
+        "rawSha256": "da64c5ae6e9d4b739533c5fc71524da187fe8d654450d1dedf84d661d235407d",
+        "parts": [
+          {
+            "filename": "book.sqlite.zst.part000",
+            "bytes": 3000000,
+            "sha256": "f17ea48694b28c209b510ef5ccc698f8d226f82dd9abba78efa65c5974e74852"
+          },
+          {
+            "filename": "book.sqlite.zst.part001",
+            "bytes": 2547787,
+            "sha256": "5f52180586d85af2fb6bfbb8c08c279457a14f3e4166c08e3b28170b2bd3ad4e"
+          }
+        ],
+        "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length."
+      }
+    },
+    {
+      "catalogueId": "C027",
+      "title": "Summa Theologica: Tertia Pars",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 8493,
+        "edges": 9253,
+        "text_blocks": 7409,
+        "reader_order": 7409,
+        "search": 7409,
+        "embedding_inputs": 7456,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 7456,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 19730432,
+        "sha256": "e601002dcb24e9bf84279b6e86dbdc2fe38862d537397e33d3e04dfccf926516",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 3371178,
+        "sha256": "8862c24ec1b0493974c7c9dcde58accb3f3099a2e3197be10a1bbb7a6e02fe42",
+        "rawSha256": "e601002dcb24e9bf84279b6e86dbdc2fe38862d537397e33d3e04dfccf926516",
+        "parts": [
+          {
+            "filename": "book.sqlite.zst.part000",
+            "bytes": 3000000,
+            "sha256": "a1b7a72dfc7b1cf7b91a13b79672541b851f4bdbcc15e980c732c05865cc37d2"
+          },
+          {
+            "filename": "book.sqlite.zst.part001",
+            "bytes": 371178,
+            "sha256": "ddc5e7ddf5991322d0a65444c4665581e0c4f4720ac20f436d520876515b0812"
+          }
+        ],
+        "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length."
+      }
+    },
+    {
+      "catalogueId": "C028",
+      "title": "On Prayer and the Contemplative Life",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 1756,
+        "edges": 1755,
+        "text_blocks": 1754,
+        "reader_order": 1754,
+        "search": 1754,
+        "embedding_inputs": 1769,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 1769,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 3571712,
+        "sha256": "9a0728bc7b6c87a01451e133350cead5e0854146af59e04eadb637ee9d93035b",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 585031,
+        "sha256": "0fff7a207bfc00ff4cf13a3cc812e86233488eb9d94c5a179d6b04da75f0ed45",
+        "rawSha256": "9a0728bc7b6c87a01451e133350cead5e0854146af59e04eadb637ee9d93035b",
+        "repositoryPath": "services/bookstore/acquisition/processed/C028/snapshots/9a0728bc7b6c87a01451e133350cead5e0854146af59e04eadb637ee9d93035b/book.sqlite.zst"
+      }
+    },
+    {
+      "catalogueId": "C029",
+      "title": "Essay on the Development of Christian Doctrine",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 1682,
+        "edges": 1681,
+        "text_blocks": 1680,
+        "reader_order": 1680,
+        "search": 1680,
+        "embedding_inputs": 1807,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 1807,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 5881856,
+        "sha256": "fa0b3fa0ee5853536a1657d06e755575ea0f2c19f0f7693908e5b3816f58cbf6",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 893104,
+        "sha256": "6455c04579f3fcb785eba67b21e4774afbc20a8eedb9f2ac9711ed03aeffac04",
+        "rawSha256": "fa0b3fa0ee5853536a1657d06e755575ea0f2c19f0f7693908e5b3816f58cbf6",
+        "repositoryPath": "services/bookstore/acquisition/processed/C029/snapshots/fa0b3fa0ee5853536a1657d06e755575ea0f2c19f0f7693908e5b3816f58cbf6/book.sqlite.zst"
+      }
+    },
+    {
+      "catalogueId": "C030",
+      "title": "Essay in Aid of a Grammar of Assent",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 907,
+        "edges": 906,
+        "text_blocks": 905,
+        "reader_order": 905,
+        "search": 905,
+        "embedding_inputs": 996,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 996,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 5066752,
+        "sha256": "3c4a7bb8e253ca9a5b9aca34d77fbd5f0d852ccbfac55d3acf84f368653a0fda",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 725891,
+        "sha256": "32aee4f107c2eedb722d1be70098ec1f426cc91a99b3a4f3388d56b822ab93cf",
+        "rawSha256": "3c4a7bb8e253ca9a5b9aca34d77fbd5f0d852ccbfac55d3acf84f368653a0fda",
+        "repositoryPath": "services/bookstore/acquisition/processed/C030/snapshots/3c4a7bb8e253ca9a5b9aca34d77fbd5f0d852ccbfac55d3acf84f368653a0fda/book.sqlite.zst"
+      }
+    },
+    {
+      "catalogueId": "C031",
+      "title": "Imitation of Christ",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 947,
+        "edges": 946,
+        "text_blocks": 945,
+        "reader_order": 945,
+        "search": 945,
+        "embedding_inputs": 945,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 945,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 2560000,
+        "sha256": "781e9293e861f6359495dcb9fb15693616a3287e93262d2996ff008e5dbaaa03",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 415826,
+        "sha256": "8d5619232d964fb9b8b3dccb002c14df4f46f7f76fcf0bdcd8ced1445950e259",
+        "rawSha256": "781e9293e861f6359495dcb9fb15693616a3287e93262d2996ff008e5dbaaa03",
+        "repositoryPath": "services/bookstore/acquisition/processed/C031/snapshots/781e9293e861f6359495dcb9fb15693616a3287e93262d2996ff008e5dbaaa03/book.sqlite.zst"
+      }
+    },
+    {
+      "catalogueId": "C032",
+      "title": "Introduction to the Devout Life",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 836,
+        "edges": 835,
+        "text_blocks": 834,
+        "reader_order": 834,
+        "search": 834,
+        "embedding_inputs": 869,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 869,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 3375104,
+        "sha256": "5b259954a1ffeaba5575caf6715f1d2e8dc69d694978b8b8464edf8a024cf9b2",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 512661,
+        "sha256": "c297c22be74f6ec5fe06a255667c04870b8dabc8fa770385a9ece364ecf195d3",
+        "rawSha256": "5b259954a1ffeaba5575caf6715f1d2e8dc69d694978b8b8464edf8a024cf9b2",
+        "repositoryPath": "services/bookstore/acquisition/processed/C032/snapshots/5b259954a1ffeaba5575caf6715f1d2e8dc69d694978b8b8464edf8a024cf9b2/book.sqlite.zst"
+      }
+    },
+    {
+      "catalogueId": "C033",
+      "title": "Treatise on the Love of God",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 2855,
+        "edges": 2854,
+        "text_blocks": 2853,
+        "reader_order": 2853,
+        "search": 2853,
+        "embedding_inputs": 3035,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 3035,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 9756672,
+        "sha256": "08b1759a3ad2027d39c5e9cf4934d097aef52b080b802bf0aaf16abcc1dae28c",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 1398426,
+        "sha256": "732e92fcbc0bf0138c84d3b333d9acf6a8d2207cd79c38d0943191f61ac9af00",
+        "rawSha256": "08b1759a3ad2027d39c5e9cf4934d097aef52b080b802bf0aaf16abcc1dae28c",
+        "repositoryPath": "services/bookstore/acquisition/processed/C033/snapshots/08b1759a3ad2027d39c5e9cf4934d097aef52b080b802bf0aaf16abcc1dae28c/book.sqlite.zst"
+      }
+    },
+    {
+      "catalogueId": "C034",
+      "title": "Interior Castle / The Mansions",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 1396,
+        "edges": 1395,
+        "text_blocks": 1394,
+        "reader_order": 1394,
+        "search": 1394,
+        "embedding_inputs": 1418,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 1418,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 3817472,
+        "sha256": "7590a063a2918eafb1d3ce4212e4b500dc40ea880ac91efa0c218b0712efd8af",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 608777,
+        "sha256": "f0da2b47b03d1681dd7a111dcdc24179ac0b71bae6439e8d03ca028e9d36ba16",
+        "rawSha256": "7590a063a2918eafb1d3ce4212e4b500dc40ea880ac91efa0c218b0712efd8af",
+        "repositoryPath": "services/bookstore/acquisition/processed/C034/snapshots/7590a063a2918eafb1d3ce4212e4b500dc40ea880ac91efa0c218b0712efd8af/book.sqlite.zst"
+      }
+    },
+    {
+      "catalogueId": "C035",
+      "title": "Way of Perfection",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 502,
+        "edges": 501,
+        "text_blocks": 500,
+        "reader_order": 500,
+        "search": 500,
+        "embedding_inputs": 518,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 518,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 2465792,
+        "sha256": "b9a576ceb3e467604c49d7e694bffb3e82cc731ba1140a0399954e93ac6ef5f2",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 373748,
+        "sha256": "b41a831a3a8da37be74e97ef0ff81f587376bf316f58cb0a45bcfcad0c0941f6",
+        "rawSha256": "b9a576ceb3e467604c49d7e694bffb3e82cc731ba1140a0399954e93ac6ef5f2",
+        "repositoryPath": "services/bookstore/acquisition/processed/C035/snapshots/b9a576ceb3e467604c49d7e694bffb3e82cc731ba1140a0399954e93ac6ef5f2/book.sqlite.zst"
+      }
+    },
+    {
+      "catalogueId": "C036",
+      "title": "Life of St. Teresa of Jesus",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 2463,
+        "edges": 2462,
+        "text_blocks": 2461,
+        "reader_order": 2461,
+        "search": 2461,
+        "embedding_inputs": 2493,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 2493,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 7536640,
+        "sha256": "ce1c11be023594f9507b0e9e8bf93dd8a19ca9211ade25102e0d13bd5edf3c14",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 1174892,
+        "sha256": "54f9bef8fc9aa868e1f733e1d4fa1e673ab9f8953133a67736f6c1772889ec48",
+        "rawSha256": "ce1c11be023594f9507b0e9e8bf93dd8a19ca9211ade25102e0d13bd5edf3c14",
+        "repositoryPath": "services/bookstore/acquisition/processed/C036/snapshots/ce1c11be023594f9507b0e9e8bf93dd8a19ca9211ade25102e0d13bd5edf3c14/book.sqlite.zst"
+      }
+    },
+    {
+      "catalogueId": "C037",
+      "title": "Ascent of Mount Carmel",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 975,
+        "edges": 974,
+        "text_blocks": 973,
+        "reader_order": 973,
+        "search": 973,
+        "embedding_inputs": 991,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 991,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 3809280,
+        "sha256": "cfe37060ed84dc7abba327a4b332730881edcc5e4d758887d853232deb82276c",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 561302,
+        "sha256": "de8b9cbe00ad0a78e33272abc5cda10c6760b4a418ed74290c039c07b21eae48",
+        "rawSha256": "cfe37060ed84dc7abba327a4b332730881edcc5e4d758887d853232deb82276c",
+        "repositoryPath": "services/bookstore/acquisition/processed/C037/snapshots/cfe37060ed84dc7abba327a4b332730881edcc5e4d758887d853232deb82276c/book.sqlite.zst"
+      }
+    },
+    {
+      "catalogueId": "C038",
+      "title": "Dark Night of the Soul",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 606,
+        "edges": 605,
+        "text_blocks": 604,
+        "reader_order": 604,
+        "search": 604,
+        "embedding_inputs": 607,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 607,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 1884160,
+        "sha256": "b755de2c3893d17d8ff67721bf622e6f37671331f677ff8396e11c81bf74514c",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 296029,
+        "sha256": "a5adc9c5eb0d11f0c81afd2d35e9178d55501c1b1e78fdbfa693bf6e17768daf",
+        "rawSha256": "b755de2c3893d17d8ff67721bf622e6f37671331f677ff8396e11c81bf74514c",
+        "repositoryPath": "services/bookstore/acquisition/processed/C038/snapshots/b755de2c3893d17d8ff67721bf622e6f37671331f677ff8396e11c81bf74514c/book.sqlite.zst"
+      }
+    },
+    {
+      "catalogueId": "C039",
+      "title": "Spiritual Canticle",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 1889,
+        "edges": 1920,
+        "text_blocks": 1706,
+        "reader_order": 1706,
+        "search": 1706,
+        "embedding_inputs": 1708,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 1708,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 3522560,
+        "sha256": "0d4847ca58c3177ecc689ccb3eb60cd262b132071fac60fe3f4ff4012e42d965",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 567853,
+        "sha256": "6897bdc8c910223632c7663c6bc7a679df777c5cb87d14ad9c6367cd4bbabb9d",
+        "rawSha256": "0d4847ca58c3177ecc689ccb3eb60cd262b132071fac60fe3f4ff4012e42d965",
+        "repositoryPath": "services/bookstore/acquisition/processed/C039/snapshots/0d4847ca58c3177ecc689ccb3eb60cd262b132071fac60fe3f4ff4012e42d965/book.sqlite.zst"
+      }
+    },
+    {
+      "catalogueId": "C040",
+      "title": "Dialogue",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 439,
+        "edges": 438,
+        "text_blocks": 437,
+        "reader_order": 437,
+        "search": 437,
+        "embedding_inputs": 572,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 572,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 3215360,
+        "sha256": "12cd99e2fc73c8297cdd32fe241dd684d4314b8cdfe932293dcf4c1e338b8b6b",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 428205,
+        "sha256": "8dcc894abe5f0637d3793395ae92c2c0041d65a7209c12899f2a66f6cd2afee3",
+        "rawSha256": "12cd99e2fc73c8297cdd32fe241dd684d4314b8cdfe932293dcf4c1e338b8b6b",
+        "repositoryPath": "services/bookstore/acquisition/processed/C040/snapshots/12cd99e2fc73c8297cdd32fe241dd684d4314b8cdfe932293dcf4c1e338b8b6b/book.sqlite.zst"
+      }
+    },
+    {
+      "catalogueId": "C041",
+      "title": "Spiritual Exercises",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 1343,
+        "edges": 1342,
+        "text_blocks": 1341,
+        "reader_order": 1341,
+        "search": 1341,
+        "embedding_inputs": 1341,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 1341,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 1986560,
+        "sha256": "98fec3a8fb6156fe25ba89403ae051f7f36f232d7223241581ccc3d024ea802f",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 341993,
+        "sha256": "dadad67c7b6ae0d7a9c00e448c65da8861e7e86c8a883337cc619a2fe2035d0f",
+        "rawSha256": "98fec3a8fb6156fe25ba89403ae051f7f36f232d7223241581ccc3d024ea802f",
+        "repositoryPath": "services/bookstore/acquisition/processed/C041/snapshots/98fec3a8fb6156fe25ba89403ae051f7f36f232d7223241581ccc3d024ea802f/book.sqlite.zst"
+      }
+    },
+    {
+      "catalogueId": "C042",
+      "title": "Spiritual Combat, with supplement and Path of Paradise",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 2479,
+        "edges": 2478,
+        "text_blocks": 2477,
+        "reader_order": 2477,
+        "search": 2477,
+        "embedding_inputs": 2477,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 2477,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 4030464,
+        "sha256": "708f5235f0cee52c30f5dfba6b61041e5e4529b171426b9c75b0fdc4412c8511",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 680192,
+        "sha256": "d5768234e1d2ea8aeeb8abdf883e60d11e343415ee17cb41191d1a9faa492d26",
+        "rawSha256": "708f5235f0cee52c30f5dfba6b61041e5e4529b171426b9c75b0fdc4412c8511",
+        "repositoryPath": "services/bookstore/acquisition/processed/C042/snapshots/708f5235f0cee52c30f5dfba6b61041e5e4529b171426b9c75b0fdc4412c8511/book.sqlite.zst"
+      }
+    },
+    {
+      "catalogueId": "C044",
+      "title": "On Loving God",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 177,
+        "edges": 176,
+        "text_blocks": 175,
+        "reader_order": 175,
+        "search": 175,
+        "embedding_inputs": 189,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 189,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 688128,
+        "sha256": "01e8ff39c3b9732d77b8f10b1bb0c37b1fbc2fa22cf7b795e482fc89268992b3",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 101335,
+        "sha256": "85e13d53943b2ec7b4ebb79a5d28180cd8c1b2d114a4711f42a7db00da43b713",
+        "rawSha256": "01e8ff39c3b9732d77b8f10b1bb0c37b1fbc2fa22cf7b795e482fc89268992b3",
+        "repositoryPath": "services/bookstore/acquisition/processed/C044/snapshots/01e8ff39c3b9732d77b8f10b1bb0c37b1fbc2fa22cf7b795e482fc89268992b3/book.sqlite.zst"
+      }
+    },
+    {
+      "catalogueId": "C045",
+      "title": "Friendship of Christ",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 528,
+        "edges": 527,
+        "text_blocks": 525,
+        "reader_order": 525,
+        "search": 525,
+        "embedding_inputs": 525,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 525,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 1388544,
+        "sha256": "b3365470421d82e537a593823f0943370547f8333688f19b193aea59e1ee3195",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 226629,
+        "sha256": "cb6c764a6b6e78f6b19746696e39d02d18c93037662d11418d01771d66e9e734",
+        "rawSha256": "b3365470421d82e537a593823f0943370547f8333688f19b193aea59e1ee3195",
+        "repositoryPath": "services/bookstore/acquisition/processed/C045/snapshots/b3365470421d82e537a593823f0943370547f8333688f19b193aea59e1ee3195/book.sqlite.zst"
+      }
+    },
+    {
+      "catalogueId": "C046",
+      "title": "Story of a Soul, with additional writings",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 1891,
+        "edges": 1904,
+        "text_blocks": 1744,
+        "reader_order": 1744,
+        "search": 1744,
+        "embedding_inputs": 1747,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 1747,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 4452352,
+        "sha256": "98093e9950fd1d9e8005260fa5067a81f3c5b42a04d6502cc12b345f16324149",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 745689,
+        "sha256": "bc84a27a47be24fd6204a34442fd5608d79dab880115f615d196fc5e208084ba",
+        "rawSha256": "98093e9950fd1d9e8005260fa5067a81f3c5b42a04d6502cc12b345f16324149",
+        "repositoryPath": "services/bookstore/acquisition/processed/C046/snapshots/98093e9950fd1d9e8005260fa5067a81f3c5b42a04d6502cc12b345f16324149/book.sqlite.zst"
+      }
+    },
+    {
+      "catalogueId": "C047",
+      "title": "Autobiography of St. Ignatius",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 327,
+        "edges": 326,
+        "text_blocks": 325,
+        "reader_order": 325,
+        "search": 325,
+        "embedding_inputs": 332,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 332,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 1044480,
+        "sha256": "a7d8b176d0ed6b545285a200ade1b4fb455a6132189063dee7c64b815ce43930",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 172132,
+        "sha256": "b432d1a2fba4bd429f2b8bb871b9df5cbce8777006e18c058a25b52a5609a4c9",
+        "rawSha256": "a7d8b176d0ed6b545285a200ade1b4fb455a6132189063dee7c64b815ce43930",
+        "repositoryPath": "services/bookstore/acquisition/processed/C047/snapshots/a7d8b176d0ed6b545285a200ade1b4fb455a6132189063dee7c64b815ce43930/book.sqlite.zst"
+      }
+    },
+    {
+      "catalogueId": "C048",
+      "title": "Apologia pro Vita Sua",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 960,
+        "edges": 959,
+        "text_blocks": 958,
+        "reader_order": 958,
+        "search": 958,
+        "embedding_inputs": 1064,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 1064,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 4927488,
+        "sha256": "1bfc1bfda693cc31dc0eff0a39f7c7be484c8678ca4c2d488e09b738393c4296",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 751132,
+        "sha256": "740093072be86108eb03dfd5cf82a5c12221cd4906ada53d2d3a56c09858aebb",
+        "rawSha256": "1bfc1bfda693cc31dc0eff0a39f7c7be484c8678ca4c2d488e09b738393c4296",
+        "repositoryPath": "services/bookstore/acquisition/processed/C048/snapshots/1bfc1bfda693cc31dc0eff0a39f7c7be484c8678ca4c2d488e09b738393c4296/book.sqlite.zst"
+      }
+    },
+    {
+      "catalogueId": "C049",
+      "title": "Lives of the Saints, with reflections for every day",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 1286,
+        "edges": 1285,
+        "text_blocks": 1284,
+        "reader_order": 1284,
+        "search": 1284,
+        "embedding_inputs": 1407,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 1407,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 5378048,
+        "sha256": "ef847ba6a4020db862aa7944c09eba1f66b1dc5f3ef10d4b5c94041fabe7fab8",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 786919,
+        "sha256": "0e36412001f1f7f9ed5c84cba0141fa95c69fefc34b9e7a46e80b0ae37aa2a50",
+        "rawSha256": "ef847ba6a4020db862aa7944c09eba1f66b1dc5f3ef10d4b5c94041fabe7fab8",
+        "repositoryPath": "services/bookstore/acquisition/processed/C049/snapshots/ef847ba6a4020db862aa7944c09eba1f66b1dc5f3ef10d4b5c94041fabe7fab8/book.sqlite.zst"
+      }
+    },
+    {
+      "catalogueId": "C050",
+      "title": "Little Flowers of St. Francis",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 544,
+        "edges": 543,
+        "text_blocks": 542,
+        "reader_order": 542,
+        "search": 542,
+        "embedding_inputs": 675,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 675,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 2998272,
+        "sha256": "f87597157cfc3f071054b83d1d5546f71f3dfbd779fab71e5865d54f5ad9fbf3",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 422497,
+        "sha256": "d7ba8718239482a4d04c726d9cdbe8facbddf9be1629472bc4d45f76f5e8f465",
+        "rawSha256": "f87597157cfc3f071054b83d1d5546f71f3dfbd779fab71e5865d54f5ad9fbf3",
+        "repositoryPath": "services/bookstore/acquisition/processed/C050/snapshots/f87597157cfc3f071054b83d1d5546f71f3dfbd779fab71e5865d54f5ad9fbf3/book.sqlite.zst"
+      }
+    },
+    {
+      "catalogueId": "C051",
+      "title": "Glories of Mary",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 3257,
+        "edges": 3256,
+        "text_blocks": 3255,
+        "reader_order": 3255,
+        "search": 3255,
+        "embedding_inputs": 3393,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 3393,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 8708096,
+        "sha256": "2427078068d2a5f833304092d209f07bc17a0ddd35567b88edeee90f0ca5b416",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 1367622,
+        "sha256": "15fb7f781bb39749482f3170da58041778244b48497325dbd4766ec63c6d418e",
+        "rawSha256": "2427078068d2a5f833304092d209f07bc17a0ddd35567b88edeee90f0ca5b416",
+        "repositoryPath": "services/bookstore/acquisition/processed/C051/snapshots/2427078068d2a5f833304092d209f07bc17a0ddd35567b88edeee90f0ca5b416/book.sqlite.zst"
+      }
+    },
+    {
+      "catalogueId": "C052",
+      "title": "True Devotion to the Blessed Virgin",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 363,
+        "edges": 362,
+        "text_blocks": 361,
+        "reader_order": 361,
+        "search": 361,
+        "embedding_inputs": 378,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 378,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 1650688,
+        "sha256": "feee94ddec11cc7174ad1b20673bfe6733df20252bbf378a69ffa44132e8cdd6",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 250591,
+        "sha256": "06084be26ebf520e0912017808ceace00d846bca21d002e56aa4d1c5b9c8f12d",
+        "rawSha256": "feee94ddec11cc7174ad1b20673bfe6733df20252bbf378a69ffa44132e8cdd6",
+        "repositoryPath": "services/bookstore/acquisition/processed/C052/snapshots/feee94ddec11cc7174ad1b20673bfe6733df20252bbf378a69ffa44132e8cdd6/book.sqlite.zst"
+      }
+    },
+    {
+      "catalogueId": "C053",
+      "title": "Mary, the Help of Christians: novenas",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 723,
+        "edges": 722,
+        "text_blocks": 721,
+        "reader_order": 721,
+        "search": 721,
+        "embedding_inputs": 722,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 722,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 1331200,
+        "sha256": "5bae925c36a13ef265810525cb2ff50774d4f92d9b7667ac04b3c77ec9488e20",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 202487,
+        "sha256": "789f0bb55d6f2848473087c9155de65fccc94561c2550a30f466d3d3dc6ac995",
+        "rawSha256": "5bae925c36a13ef265810525cb2ff50774d4f92d9b7667ac04b3c77ec9488e20",
+        "repositoryPath": "services/bookstore/acquisition/processed/C053/snapshots/5bae925c36a13ef265810525cb2ff50774d4f92d9b7667ac04b3c77ec9488e20/book.sqlite.zst"
+      }
+    },
+    {
+      "catalogueId": "C054",
+      "title": "General Catholic Devotions",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 329,
+        "edges": 328,
+        "text_blocks": 327,
+        "reader_order": 327,
+        "search": 327,
+        "embedding_inputs": 334,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 334,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 753664,
+        "sha256": "82903249a753f3db04f05bcee7494798656513f802f414d1675dbcfe805b3eee",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 122073,
+        "sha256": "01462e2d53441b596b88e721a33718384c2ca32d5bc3a373315fdba2e9811bf2",
+        "rawSha256": "82903249a753f3db04f05bcee7494798656513f802f414d1675dbcfe805b3eee",
+        "repositoryPath": "services/bookstore/acquisition/processed/C054/snapshots/82903249a753f3db04f05bcee7494798656513f802f414d1675dbcfe805b3eee/book.sqlite.zst"
+      }
+    },
+    {
+      "catalogueId": "C055",
+      "title": "Our Monthly Devotions",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 3886,
+        "edges": 3885,
+        "text_blocks": 3884,
+        "reader_order": 3884,
+        "search": 3884,
+        "embedding_inputs": 3924,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 3924,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 7548928,
+        "sha256": "b4c8fef63f8d249c75117c0bfc5f2676cc21343e6ca627445d57dad38e3e091b",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 1154559,
+        "sha256": "9febc0e27953da4ecf71aa554391d4d2ecf69e7d4f017fc318b9266bb8064514",
+        "rawSha256": "b4c8fef63f8d249c75117c0bfc5f2676cc21343e6ca627445d57dad38e3e091b",
+        "repositoryPath": "services/bookstore/acquisition/processed/C055/snapshots/b4c8fef63f8d249c75117c0bfc5f2676cc21343e6ca627445d57dad38e3e091b/book.sqlite.zst"
+      }
+    },
+    {
+      "catalogueId": "C056",
+      "title": "Golden Manual",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 15587,
+        "edges": 15586,
+        "text_blocks": 15585,
+        "reader_order": 15585,
+        "search": 15585,
+        "embedding_inputs": 15602,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 15602,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 19333120,
+        "sha256": "781b42103f9927adb4bcfaf28df310bb0a5495686d0f97d41e76f1aaaa8c3533",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 3532363,
+        "sha256": "9ff32a9792354f4263a96f6721825c6d784f5738996f0b05a71c5e01350d2d8d",
+        "rawSha256": "781b42103f9927adb4bcfaf28df310bb0a5495686d0f97d41e76f1aaaa8c3533",
+        "parts": [
+          {
+            "filename": "book.sqlite.zst.part000",
+            "bytes": 3000000,
+            "sha256": "39bffa7bd02bd53c8b607059024c31f688109a32e876282f25448c32f0fa25ef"
+          },
+          {
+            "filename": "book.sqlite.zst.part001",
+            "bytes": 532363,
+            "sha256": "db986c000a7a131bef0af8a74e16f2a127896682b5e0175738daac5ad7f067a7"
+          }
+        ],
+        "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length."
+      }
+    },
+    {
+      "catalogueId": "C057",
+      "title": "Raccolta",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 5096,
+        "edges": 5095,
+        "text_blocks": 5094,
+        "reader_order": 5094,
+        "search": 5094,
+        "embedding_inputs": 5100,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 5100,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 7004160,
+        "sha256": "cd7b106c66d0f704b15eb2448b845694a5dbfce7cacdeb463c2479e4349994f4",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 1306790,
+        "sha256": "8a61c536435cef31d0474875c5706bb715252d27015d005bb8613ad543f1c07a",
+        "rawSha256": "cd7b106c66d0f704b15eb2448b845694a5dbfce7cacdeb463c2479e4349994f4",
+        "repositoryPath": "services/bookstore/acquisition/processed/C057/snapshots/cd7b106c66d0f704b15eb2448b845694a5dbfce7cacdeb463c2479e4349994f4/book.sqlite.zst"
+      }
+    },
+    {
+      "catalogueId": "C058",
+      "title": "My Prayer Book: Happiness in Goodness",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 9018,
+        "edges": 9017,
+        "text_blocks": 9016,
+        "reader_order": 9016,
+        "search": 9016,
+        "embedding_inputs": 9028,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 9028,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 12754944,
+        "sha256": "a35515fde8b5aa9e6a487427fa502055fda925c99c26abf3d598d9cef83a1470",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 2251117,
+        "sha256": "a461bb06eacbe72cf1e7ec72c5985c5d949ee10f35d9b0525b631b69fd1bcb65",
+        "rawSha256": "a35515fde8b5aa9e6a487427fa502055fda925c99c26abf3d598d9cef83a1470",
+        "repositoryPath": "services/bookstore/acquisition/processed/C058/snapshots/a35515fde8b5aa9e6a487427fa502055fda925c99c26abf3d598d9cef83a1470/book.sqlite.zst"
+      }
+    },
+    {
+      "catalogueId": "C059",
+      "title": "Holy Sacrifice of the Mass",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 5540,
+        "edges": 5539,
+        "text_blocks": 5538,
+        "reader_order": 5538,
+        "search": 5538,
+        "embedding_inputs": 5842,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 5842,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 19824640,
+        "sha256": "e71f9bed724293b515f11e7af792751cbce357a495260310f477652b48eff350",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 3465465,
+        "sha256": "b3effcd74307a3422c44eed3396cc865c22d5c3f3c46251208d3e7b482c79c37",
+        "rawSha256": "e71f9bed724293b515f11e7af792751cbce357a495260310f477652b48eff350",
+        "parts": [
+          {
+            "filename": "book.sqlite.zst.part000",
+            "bytes": 3000000,
+            "sha256": "37d25e8bcbd6afa0a686bd8696bf908e5fd6df8dd0d1421a60916699f9e1e07a"
+          },
+          {
+            "filename": "book.sqlite.zst.part001",
+            "bytes": 465465,
+            "sha256": "9caafc2658dc9fd0e0eeb8a74ee650a5b76afec2ebafe9e0d562e1a5e38aa353"
+          }
+        ],
+        "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length."
+      }
+    },
+    {
+      "catalogueId": "C060",
+      "title": "Explanation of the Prayers and Ceremonies of Holy Mass",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 45,
+        "nodes": 748,
+        "edges": 747,
+        "text_blocks": 702,
+        "reader_order": 702,
+        "search": 702,
+        "embedding_inputs": 719,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 719,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 2363392,
+        "sha256": "bf6d30189f14a742ec882a58997d80f72f173c78d5b1d0bb522feeacc79aa80c",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 366965,
+        "sha256": "e72d141ba1b0391fb94783fb61e247f792a5d0ceb7e9d0a8981c512f4acec4f6",
+        "rawSha256": "bf6d30189f14a742ec882a58997d80f72f173c78d5b1d0bb522feeacc79aa80c",
+        "repositoryPath": "services/bookstore/acquisition/processed/C060/snapshots/bf6d30189f14a742ec882a58997d80f72f173c78d5b1d0bb522feeacc79aa80c/book.sqlite.zst"
+      }
+    },
+    {
+      "catalogueId": "C061",
+      "title": "The Liturgical Year",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 15,
+        "nodes": 81802,
+        "edges": 81801,
+        "text_blocks": 81786,
+        "reader_order": 81786,
+        "search": 81786,
+        "embedding_inputs": 82071,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 82071,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 137879552,
+        "sha256": "ba450531f0d0f3565cb065b80fe0a09bd2bb484963658f50d16db990778a43fb",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 25250353,
+        "sha256": "458a46a5e9ae6c9a285818a8d242f37bf22b877655fa8f7da16bf6343b3ab215",
+        "rawSha256": "ba450531f0d0f3565cb065b80fe0a09bd2bb484963658f50d16db990778a43fb",
+        "parts": [
+          {
+            "filename": "book.sqlite.zst.part000",
+            "bytes": 3000000,
+            "sha256": "826da14c3feb011cdcbc70724e4539ccf90efcec4da226b1cecc107a15b5df6c"
+          },
+          {
+            "filename": "book.sqlite.zst.part001",
+            "bytes": 3000000,
+            "sha256": "a7a6ca776e815d490769ebdc744b05e3b3f17cde2405904beac07d44ce5e75bb"
+          },
+          {
+            "filename": "book.sqlite.zst.part002",
+            "bytes": 3000000,
+            "sha256": "ec753e00d9375bd4f66e1a6e661aa0061d08c41abc890fa96a89be474d23a702"
+          },
+          {
+            "filename": "book.sqlite.zst.part003",
+            "bytes": 3000000,
+            "sha256": "b85e6b2a3253b9f6215a11592f2ba5c0f071f3fc338b8b5bb17f1ed58277b603"
+          },
+          {
+            "filename": "book.sqlite.zst.part004",
+            "bytes": 3000000,
+            "sha256": "605db4409c118c78f73cd465c0239a7212a296fdf2e37a3814562312d7a0f215"
+          },
+          {
+            "filename": "book.sqlite.zst.part005",
+            "bytes": 3000000,
+            "sha256": "cfc042cf628ad424d19ba3c533bc0b119f681292fd2a9fadd266dbad5e7fd2ae"
+          },
+          {
+            "filename": "book.sqlite.zst.part006",
+            "bytes": 3000000,
+            "sha256": "36f3632eda7db4e8e0c736271c2184a39493f9f6fca9893392ce8257835e8c8a"
+          },
+          {
+            "filename": "book.sqlite.zst.part007",
+            "bytes": 3000000,
+            "sha256": "5c9e933aa5b9bdf9fa0fa2118ac58783e47b2791f99d1bf53e0d5e12c1147b18"
+          },
+          {
+            "filename": "book.sqlite.zst.part008",
+            "bytes": 1250353,
+            "sha256": "2394c3fb0951ce336d19cd8c627a72796ecb21addfcc5c1e5ff4ef30a2083710"
+          }
+        ],
+        "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length."
+      }
+    },
+    {
+      "catalogueId": "C062",
+      "title": "Clementine Vulgate Bible",
+      "sourceStatus": "corpus",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 37220,
+        "edges": 37219,
+        "text_blocks": 35812,
+        "reader_order": 35812,
+        "search": 35812,
+        "embedding_inputs": 35812,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 35812,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 31432704,
+        "sha256": "01f8f4d6272db39029194feb0112764bebb1ed53b78d1ab8b14dc3488b94ce25",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 7868433,
+        "sha256": "90d962b1b4863b67d946d19a0cbcf0748bcd87f614e26c6a764113d4c02f031a",
+        "rawSha256": "01f8f4d6272db39029194feb0112764bebb1ed53b78d1ab8b14dc3488b94ce25",
+        "parts": [
+          {
+            "filename": "book.sqlite.zst.part000",
+            "bytes": 3000000,
+            "sha256": "ebf0748acf17c89b5f493268eb8f2216877d205228de2c026cc8c5f5ab310d6b"
+          },
+          {
+            "filename": "book.sqlite.zst.part001",
+            "bytes": 3000000,
+            "sha256": "c260f69fcc6c19f0ff87411403582b175006d5974ef82bfa73093324d1e3a590"
+          },
+          {
+            "filename": "book.sqlite.zst.part002",
+            "bytes": 1868433,
+            "sha256": "cbf8d5afbcaef0b20a56a2ebadbead1734dc3fca7eed34c08e99266bdbed39fd"
+          }
+        ],
+        "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length."
+      }
+    },
+    {
+      "catalogueId": "C063",
+      "title": "Roman Martyrology",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "counts": {
+        "sources": 1,
+        "nodes": 6750,
+        "edges": 6749,
+        "text_blocks": 6748,
+        "reader_order": 6748,
+        "search": 6748,
+        "embedding_inputs": 6749,
+        "embeddings": 0
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 6749,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 8433664,
+        "sha256": "b67f10b1efe5943cfe9091cdaf84f7b615c0e3a4e5671dd044192710b9bc5d75",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      },
+      "archive": {
+        "format": "zstd",
+        "bytes": 1352588,
+        "sha256": "311177da07eef529b2539fd9a4a7264882df71d09f1d0c0f2fa797b828025421",
+        "rawSha256": "b67f10b1efe5943cfe9091cdaf84f7b615c0e3a4e5671dd044192710b9bc5d75",
+        "repositoryPath": "services/bookstore/acquisition/processed/C063/snapshots/b67f10b1efe5943cfe9091cdaf84f7b615c0e3a4e5671dd044192710b9bc5d75/book.sqlite.zst"
+      }
+    }
+  ],
+  "totals": {
+    "catalogue": 68,
+    "actualPackages": 61,
+    "missingPackages": 7,
+    "text_blocks": 325860,
+    "nodes": 358028,
+    "edges": 359831,
+    "embedding_inputs": 335275,
+    "embeddings": 0
+  },
+  "priorReceipt": {
+    "gitBlobSha": "50292bb40a92bcdf84e615202cfc3f5b1a7649b8",
+    "updatedAt": "2026-12-23T20:22:14.073Z"
+  }
+}

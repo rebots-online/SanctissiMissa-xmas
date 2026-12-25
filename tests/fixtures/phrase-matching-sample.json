@@ -1,0 +1,8780 @@
+{
+ "section": "L.54",
+ "table": "501aa7393ec24a212604cdc97aaadd031ef80919d09a225092ad1654bae85441",
+ "corpus": "9c35b030e7c228660d77acc1e82d7dbac2e4ba0e03e54ac9b0265d11ee05f57b",
+ "judgedBy": "Claude, by reading both lines; not checked by a Latinist",
+ "items": [
+  {
+   "id": "ML0",
+   "node": "section:Horas/Tempora/Pasc7-5#Responsory2",
+   "line": 2,
+   "source": "latin",
+   "word": [
+    10,
+    13
+   ],
+   "phrase": [
+    3,
+    26
+   ],
+   "phraseOther": [
+    3,
+    43
+   ],
+   "link": [
+    16,
+    18
+   ],
+   "strong": [
+    16,
+    18
+   ],
+   "wordText": "est",
+   "phraseText": "Omnium est enim ártifex",
+   "phraseOtherText": "For [Wisdom] is the worker of all things",
+   "strongText": "is",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ML1",
+   "node": "section:Horas/Tempora/113-0#Lectio2",
+   "line": 3,
+   "source": "latin",
+   "word": [
+    68,
+    74
+   ],
+   "phrase": [
+    68,
+    74
+   ],
+   "phraseOther": [
+    71,
+    81
+   ],
+   "link": [
+    74,
+    81
+   ],
+   "strong": [
+    74,
+    81
+   ],
+   "wordText": "Ananíæ",
+   "phraseText": "Ananíæ",
+   "phraseOtherText": "to Ananias",
+   "strongText": "Ananias",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ML2",
+   "node": "section:Psalterium/Psalmorum/Psalm23#Psalmus",
+   "line": 6,
+   "source": "latin",
+   "word": [
+    63,
+    72
+   ],
+   "phrase": [
+    57,
+    72
+   ],
+   "phraseOther": [
+    60,
+    75
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "æternáles",
+   "phraseText": "portæ æternáles",
+   "phraseOtherText": "O eternal gates",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ML3",
+   "node": "section:Psalterium/Psalmi/Psalmi major#Day5 Laudes1",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    0,
+    8
+   ],
+   "phrase": [
+    0,
+    31
+   ],
+   "phraseOther": [
+    0,
+    27
+   ],
+   "link": [
+    0,
+    5
+   ],
+   "strong": [
+    0,
+    5
+   ],
+   "wordText": "Exaltáte",
+   "phraseText": "Exaltáte * Dóminum Deum nostrum",
+   "phraseOtherText": "Exalt ye the Lord * our God",
+   "strongText": "Exalt",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ML4",
+   "node": "section:Horas/Tempora/Quadp1-1#Officium",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    6,
+    8
+   ],
+   "phrase": [
+    0,
+    38
+   ],
+   "phraseOther": [
+    0,
+    27
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "II",
+   "phraseText": "Feria II infra Hebdomadam Septuagesimæ",
+   "phraseOtherText": "Monday in Septuagesima Week",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ML5",
+   "node": "section:Horas/Sancti/12-25#Versum Sexta",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    31,
+    39
+   ],
+   "phrase": [
+    31,
+    39
+   ],
+   "phraseOther": [
+    40,
+    48
+   ],
+   "link": [
+    40,
+    48
+   ],
+   "strong": [
+    40,
+    48
+   ],
+   "wordText": "allelúja",
+   "phraseText": "allelúja",
+   "phraseOtherText": "Alleluia",
+   "strongText": "Alleluia",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ML6",
+   "node": "section:Horas/Sancti/06-28r#Lectio2",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    271,
+    275
+   ],
+   "phrase": [
+    261,
+    275
+   ],
+   "phraseOther": [
+    370,
+    390
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "tuas",
+   "phraseText": "non sicut tuas",
+   "phraseOtherText": "and not as thine own",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ML7",
+   "node": "section:Horas/Tempora/Quad5-0#Postcommunio",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    22,
+    26
+   ],
+   "phrase": [
+    14,
+    33
+   ],
+   "phraseOther": [
+    13,
+    27
+   ],
+   "link": [
+    24,
+    27
+   ],
+   "strong": [
+    24,
+    27
+   ],
+   "wordText": "Deus",
+   "phraseText": "Dómine, Deus noster",
+   "phraseOtherText": "O Lord our God",
+   "strongText": "God",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ML8",
+   "node": "section:Horas/Sancti/03-12#Lectio7",
+   "line": 2,
+   "source": "latin",
+   "word": [
+    130,
+    137
+   ],
+   "phrase": [
+    98,
+    137
+   ],
+   "phraseOther": [
+    100,
+    140
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "hóminis",
+   "phraseText": "Quem dicunt hómines esse Fílium hóminis",
+   "phraseOtherText": "Whom do men say that I the Son of man am",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ML9",
+   "node": "section:Psalterium/Psalmi/Psalmi matutinum#Day1",
+   "line": 11,
+   "source": "latin",
+   "word": [
+    21,
+    24
+   ],
+   "phrase": [
+    0,
+    38
+   ],
+   "phraseOther": [
+    0,
+    43
+   ],
+   "link": [
+    23,
+    26
+   ],
+   "strong": [
+    23,
+    26
+   ],
+   "wordText": "tua",
+   "phraseText": "Dómine, * in virtúte tua lætábitur rex",
+   "phraseOtherText": "The king rejoices * in Thy strength, O Lord",
+   "strongText": "Thy",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ML10",
+   "node": "section:Horas/Tempora/Pent04-0o#Lectio3",
+   "line": 2,
+   "source": "latin",
+   "word": [
+    15,
+    19
+   ],
+   "phrase": [
+    3,
+    27
+   ],
+   "phraseOther": [
+    3,
+    29
+   ],
+   "link": [
+    13,
+    16
+   ],
+   "strong": [
+    13,
+    16
+   ],
+   "wordText": "erat",
+   "phraseText": "David autem erat minimus",
+   "phraseOtherText": "But David was the youngest",
+   "strongText": "was",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ML11",
+   "node": "section:Horas/Tempora/Pasc7-6#Introitus",
+   "line": 3,
+   "source": "latin",
+   "word": [
+    0,
+    7
+   ],
+   "phrase": [
+    0,
+    26
+   ],
+   "phraseOther": [
+    0,
+    25
+   ],
+   "link": [
+    0,
+    5
+   ],
+   "strong": [
+    0,
+    5
+   ],
+   "wordText": "Benedic",
+   "phraseText": "Benedic, anima mea, Dómino",
+   "phraseOtherText": "Bless the Lord, O my soul",
+   "strongText": "Bless",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ML12",
+   "node": "section:Horas/Tempora/Pasc6-4r#Lectio2",
+   "line": 6,
+   "source": "latin",
+   "word": [
+    87,
+    90
+   ],
+   "phrase": [
+    59,
+    90
+   ],
+   "phraseOther": [
+    72,
+    111
+   ],
+   "link": [
+    109,
+    111
+   ],
+   "strong": [
+    109,
+    111
+   ],
+   "wordText": "nos",
+   "phraseText": "verbis malígnis gárriens in nos",
+   "phraseOtherText": "with malicious words prating against us",
+   "strongText": "us",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ML13",
+   "node": "section:Horas/Tempora/103-6#Lectio2",
+   "line": 2,
+   "source": "latin",
+   "word": [
+    49,
+    57
+   ],
+   "phrase": [
+    46,
+    92
+   ],
+   "phraseOther": [
+    46,
+    96
+   ],
+   "link": [
+    57,
+    65
+   ],
+   "strong": [
+    57,
+    65
+   ],
+   "wordText": "tribúnis",
+   "phraseText": "et tribúnis misit epístolas, ut venírent ad se",
+   "phraseOtherText": "and to the tribunes he sent letters to come to him",
+   "strongText": "tribunes",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ML14",
+   "node": "section:Horas/Tempora/Quadp1-4#Lectio1",
+   "line": 2,
+   "source": "latin",
+   "word": [
+    28,
+    32
+   ],
+   "phrase": [
+    2,
+    38
+   ],
+   "phraseOther": [
+    2,
+    28
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "suam",
+   "phraseText": "Adam vero cognóvit uxórem suam Hevam",
+   "phraseOtherText": "And Adam knew Eve his wife",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ML15",
+   "node": "section:Psalterium/Common/Prayers#Te Deum",
+   "line": 22,
+   "source": "latin",
+   "word": [
+    35,
+    37
+   ],
+   "phrase": [
+    35,
+    60
+   ],
+   "phraseOther": [
+    27,
+    51
+   ],
+   "link": [
+    27,
+    30
+   ],
+   "strong": [
+    27,
+    30
+   ],
+   "wordText": "et",
+   "phraseText": "et bénedic hereditáti tuæ",
+   "phraseOtherText": "and bless thine heritage",
+   "strongText": "and",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ML16",
+   "node": "section:Horas/Sancti/10-10#Lectio5",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    451,
+    466
+   ],
+   "phrase": [
+    432,
+    484
+   ],
+   "phraseOther": [
+    549,
+    597
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "verberatiónibus",
+   "phraseText": "cruentis longisque verberatiónibus, somno brevíssimo",
+   "phraseOtherText": "and by denying himself any but very little sleep",
+   "strongText": null,
+   "phraseVerdict": "wrong",
+   "strongVerdict": null,
+   "note": "The counterpart \"flagellations\" is in the phrase before."
+  },
+  {
+   "id": "ML17",
+   "node": "section:Horas/Sancti/03-09#Invit",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    9,
+    13
+   ],
+   "phrase": [
+    0,
+    55
+   ],
+   "phraseOther": [
+    0,
+    63
+   ],
+   "link": [
+    60,
+    63
+   ],
+   "strong": [
+    60,
+    63
+   ],
+   "wordText": "Deum",
+   "phraseText": "Laudémus Deum nostrum, * In confessióne beátæ Francíscæ",
+   "phraseOtherText": "For the confession of Blessed Francisca * let us praise our God",
+   "strongText": "God",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ML18",
+   "node": "section:Horas/Tempora/Pasc3-4#Lectio1",
+   "line": 4,
+   "source": "latin",
+   "word": [
+    151,
+    154
+   ],
+   "phrase": [
+    128,
+    154
+   ],
+   "phraseOther": [
+    151,
+    177
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "tuæ",
+   "phraseText": "justæ et veræ sunt viæ tuæ",
+   "phraseOtherText": "just and true are thy ways",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ML19",
+   "node": "section:Horas/Tempora/Epi1-0#Ant Vespera 3",
+   "line": 4,
+   "source": "latin",
+   "word": [
+    0,
+    2
+   ],
+   "phrase": [
+    0,
+    11
+   ],
+   "phraseOther": [
+    0,
+    13
+   ],
+   "link": [
+    0,
+    3
+   ],
+   "strong": [
+    0,
+    3
+   ],
+   "wordText": "Et",
+   "phraseText": "Et dicébant",
+   "phraseOtherText": "And they said",
+   "strongText": "And",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ML20",
+   "node": "section:Horas/Sancti/12-08#Lectio9",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    1012,
+    1026
+   ],
+   "phrase": [
+    978,
+    1044
+   ],
+   "phraseOther": [
+    1206,
+    1236
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "splendidíssimo",
+   "phraseText": "quam modo celebrámus, festivitáte splendidíssimo éxitu transigámus",
+   "phraseOtherText": "and at last be found with thee",
+   "strongText": null,
+   "phraseVerdict": "wrong",
+   "strongVerdict": null,
+   "note": "Loose translation; the lit phrase does not carry \"splendidissimo\"."
+  },
+  {
+   "id": "ML21",
+   "node": "section:Horas/Sancti/08-10#Responsory8",
+   "line": 2,
+   "source": "latin",
+   "word": [
+    59,
+    64
+   ],
+   "phrase": [
+    38,
+    73
+   ],
+   "phraseOther": [
+    46,
+    88
+   ],
+   "link": [
+    76,
+    81
+   ],
+   "strong": [
+    76,
+    81
+   ],
+   "wordText": "Jesum",
+   "phraseText": "Si credis in Dóminum Jesum Christum",
+   "phraseOtherText": "If thou believest in the Lord Jesus Christ",
+   "strongText": "Jesus",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ML22",
+   "node": "section:Ordo/Prayers#Asperges me",
+   "line": 11,
+   "source": "latin",
+   "word": [
+    18,
+    21
+   ],
+   "phrase": [
+    3,
+    21
+   ],
+   "phraseOther": [
+    3,
+    22
+   ],
+   "link": [
+    12,
+    15
+   ],
+   "strong": [
+    12,
+    15
+   ],
+   "wordText": "tuo",
+   "phraseText": "Et cum spíritu tuo",
+   "phraseOtherText": "And with thy spirit",
+   "strongText": "thy",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ML23",
+   "node": "section:Horas/Sancti/12-28#Capitulum Sexta",
+   "line": 1,
+   "source": "latin",
+   "word": [
+    67,
+    71
+   ],
+   "phrase": [
+    53,
+    71
+   ],
+   "phraseOther": [
+    51,
+    71
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "sunt",
+   "phraseText": "vírgines enim sunt",
+   "phraseOtherText": "for they are virgins",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ML24",
+   "node": "section:Horas/Sancti/07-22#Secreta",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    138,
+    142
+   ],
+   "phrase": [
+    93,
+    170
+   ],
+   "phraseOther": [
+    97,
+    166
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "tuus",
+   "phraseText": "cujus oblatiónis obséquium unigénitus Fílius tuus cleménter suscépit impénsum",
+   "phraseOtherText": "whose offering of homage Your only-begotten Son did mercifully accept",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ML25",
+   "node": "section:Psalterium/Special/Major Special#Hymnus Quad5 Laudes",
+   "line": 21,
+   "source": "latin",
+   "word": [
+    7,
+    12
+   ],
+   "phrase": [
+    0,
+    24
+   ],
+   "phraseOther": [
+    0,
+    32
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "ramos",
+   "phraseText": "Flecte ramos, arbor alta",
+   "phraseOtherText": "Bend thy boughs, O tree of glory",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ML26",
+   "node": "section:Horas/Tempora/Quad6-0#Responsory6",
+   "line": 2,
+   "source": "latin",
+   "word": [
+    35,
+    38
+   ],
+   "phrase": [
+    3,
+    58
+   ],
+   "phraseOther": [
+    3,
+    62
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "qui",
+   "phraseText": "Confundántur omnes inimíci mei, qui quærunt ánimam meam",
+   "phraseOtherText": "Let all mine enemies which seek after my soul be confounded",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ML27",
+   "node": "section:Horas/Tempora/Pasc2-3#Offertorium",
+   "line": 1,
+   "source": "latin",
+   "word": [
+    62,
+    68
+   ],
+   "phrase": [
+    27,
+    68
+   ],
+   "phraseOther": [
+    50,
+    109
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "tuárum",
+   "phraseText": "quóniam confortávit seras portárum tuárum",
+   "phraseOtherText": "O Sion. Because he hath strengthened the bolts of thy gates",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ML28",
+   "node": "section:Horas/Tempora/082-0#Ant 1",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    55,
+    60
+   ],
+   "phrase": [
+    28,
+    60
+   ],
+   "phraseOther": [
+    25,
+    68
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "nubis",
+   "phraseText": "et thronus meus in colúmna nubis",
+   "phraseOtherText": "places, and my throne is in a cloudy pillar",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ML29",
+   "node": "section:Horas/Sancti/12-07#Lectio6",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    822,
+    828
+   ],
+   "phrase": [
+    822,
+    862
+   ],
+   "phraseOther": [
+    1172,
+    1221
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "ánimam",
+   "phraseText": "ánimam Deo réddidit prídie Nonas Aprílis",
+   "phraseOtherText": "gave his spirit to God, upon the 4th day of April",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ML30",
+   "node": "section:Horas/Sancti/07-02#Responsory4",
+   "line": 2,
+   "source": "latin",
+   "word": [
+    26,
+    35
+   ],
+   "phrase": [
+    3,
+    40
+   ],
+   "phraseOther": [
+    3,
+    44
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "curréndam",
+   "phraseText": "Exsultávit ut gigas ad curréndam viam",
+   "phraseOtherText": "He rejoiceth as a giant to run his course",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ML31",
+   "node": "section:Horas/Tempora/Pent09-0#Lectio7",
+   "line": 2,
+   "source": "latin",
+   "word": [
+    117,
+    119
+   ],
+   "phrase": [
+    97,
+    122
+   ],
+   "phraseOther": [
+    99,
+    129
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "et",
+   "phraseText": "Quia si cognovísses et tu",
+   "phraseOtherText": "If thou hadst known, even thou",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ML32",
+   "node": "section:Horas/Tempora/Quad6-5#Ant Laudes",
+   "line": 3,
+   "source": "latin",
+   "word": [
+    43,
+    55
+   ],
+   "phrase": [
+    43,
+    66
+   ],
+   "phraseOther": [
+    34,
+    58
+   ],
+   "link": [
+    53,
+    58
+   ],
+   "strong": [
+    53,
+    58
+   ],
+   "wordText": "misericórdiæ",
+   "phraseText": "misericórdiæ memor eris",
+   "phraseOtherText": "thou wilt remember mercy",
+   "strongText": "mercy",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ML33",
+   "node": "section:Horas/Tempora/Epi1-1#Lectio2",
+   "line": 3,
+   "source": "latin",
+   "word": [
+    75,
+    82
+   ],
+   "phrase": [
+    67,
+    104
+   ],
+   "phraseOther": [
+    74,
+    123
+   ],
+   "link": [
+    110,
+    114
+   ],
+   "strong": [
+    110,
+    114
+   ],
+   "wordText": "Dóminum",
+   "phraseText": "nunquam Dóminum glóriæ crucifixíssent",
+   "phraseOtherText": "they would never have crucified the Lord of glory",
+   "strongText": "Lord",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ML34",
+   "node": "section:Commune/C4#Ant Vespera",
+   "line": 3,
+   "source": "latin",
+   "word": [
+    59,
+    65
+   ],
+   "phrase": [
+    52,
+    79
+   ],
+   "phraseOther": [
+    76,
+    101
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "dícite",
+   "phraseText": "hymnum dícite Deo. Allelúja",
+   "phraseOtherText": "sing praises unto our God",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ML35",
+   "node": "section:Psalterium/Psalmi/Psalmi minor#Sexta",
+   "line": 6,
+   "source": "latin",
+   "word": [
+    51,
+    55
+   ],
+   "phrase": [
+    28,
+    60
+   ],
+   "phraseOther": [
+    40,
+    84
+   ],
+   "link": [
+    82,
+    84
+   ],
+   "strong": [
+    82,
+    84
+   ],
+   "wordText": "mihi",
+   "phraseText": "non timébo quid fáciat mihi homo",
+   "phraseOtherText": "I will not fear what flesh can do against me",
+   "strongText": "me",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ML36",
+   "node": "section:Horas/Tempora/Quad6-0#Evangelium1",
+   "line": 31,
+   "source": "latin",
+   "word": [
+    3,
+    8
+   ],
+   "phrase": [
+    0,
+    14
+   ],
+   "phraseOther": [
+    0,
+    22
+   ],
+   "link": [
+    18,
+    22
+   ],
+   "strong": [
+    18,
+    22
+   ],
+   "wordText": "hymno",
+   "phraseText": "Et hymno dicto",
+   "phraseOtherText": "And having sung a hymn",
+   "strongText": "hymn",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ML37",
+   "node": "section:Horas/Tempora/105-6#Lectio1",
+   "line": 3,
+   "source": "latin",
+   "word": [
+    39,
+    47
+   ],
+   "phrase": [
+    21,
+    56
+   ],
+   "phraseOther": [
+    29,
+    66
+   ],
+   "link": [
+    45,
+    51
+   ],
+   "strong": [
+    45,
+    51
+   ],
+   "wordText": "advéntum",
+   "phraseText": "ne formidárent ad advéntum natiónum",
+   "phraseOtherText": "not to fear the coming of the nations",
+   "strongText": "coming",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ML38",
+   "node": "section:Horas/Sancti/11-09#Lectio1",
+   "line": 3,
+   "source": "latin",
+   "word": [
+    39,
+    45
+   ],
+   "phrase": [
+    3,
+    54
+   ],
+   "phraseOther": [
+    3,
+    59
+   ],
+   "link": [
+    36,
+    41
+   ],
+   "strong": [
+    36,
+    41
+   ],
+   "wordText": "magnum",
+   "phraseText": "Et sústulit me in spíritu in montem magnum et altum",
+   "phraseOtherText": "And he took me up in spirit to a great and high mountain",
+   "strongText": "great",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ML39",
+   "node": "section:Horas/Tempora/Quad5-4#Lectio1",
+   "line": 2,
+   "source": "latin",
+   "word": [
+    0,
+    2
+   ],
+   "phrase": [
+    0,
+    15
+   ],
+   "phraseOther": [
+    0,
+    12
+   ],
+   "link": [
+    0,
+    2
+   ],
+   "strong": [
+    0,
+    2
+   ],
+   "wordText": "In",
+   "phraseText": "In illo témpore",
+   "phraseOtherText": "In that time",
+   "strongText": "In",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ML40",
+   "node": "section:Horas/Sancti/05-29#Lectio5",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    164,
+    169
+   ],
+   "phrase": [
+    100,
+    173
+   ],
+   "phraseOther": [
+    127,
+    218
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "passa",
+   "phraseText": "Extra sensus frequenter rapta, diuturnas et admirábiles éxtases passa est",
+   "phraseOtherText": "She was oftentimes rapt in the spirit, and that most marvellously, for whole days at a time",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ML41",
+   "node": "section:Horas/Sancti/10-07#Communio",
+   "line": 1,
+   "source": "latin",
+   "word": [
+    62,
+    69
+   ],
+   "phrase": [
+    47,
+    69
+   ],
+   "phraseOther": [
+    58,
+    89
+   ],
+   "link": [
+    84,
+    89
+   ],
+   "strong": [
+    84,
+    89
+   ],
+   "wordText": "grátiam",
+   "phraseText": "et frondéte in grátiam",
+   "phraseOtherText": "and bring forth leaves in grace",
+   "strongText": "grace",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ML42",
+   "node": "section:Commune/C2#Tractus",
+   "line": 2,
+   "source": "latin",
+   "word": [
+    38,
+    44
+   ],
+   "phrase": [
+    35,
+    71
+   ],
+   "phraseOther": [
+    31,
+    83
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "fílius",
+   "phraseText": "et fílius iniquitátis non nocébit ei",
+   "phraseOtherText": "nor shall the wicked afflict him. Alleluia, alleluia",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ML43",
+   "node": "section:Horas/Tempora/Pasc2-6#Lectio2",
+   "line": 2,
+   "source": "latin",
+   "word": [
+    68,
+    73
+   ],
+   "phrase": [
+    58,
+    85
+   ],
+   "phraseOther": [
+    82,
+    106
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "nobis",
+   "phraseText": "notum est nobis quia ubíque",
+   "phraseOtherText": "we know that it is every",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ML44",
+   "node": "section:Psalterium/Psalmorum/Psalm67#Psalmus",
+   "line": 16,
+   "source": "latin",
+   "word": [
+    50,
+    52
+   ],
+   "phrase": [
+    41,
+    55
+   ],
+   "phraseOther": [
+    39,
+    55
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "in",
+   "phraseText": "habitáre in eo",
+   "phraseOtherText": "pleased to dwell",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ML45",
+   "node": "section:Horas/Tempora/Quad2-1#Responsory2",
+   "line": 2,
+   "source": "latin",
+   "word": [
+    41,
+    50
+   ],
+   "phrase": [
+    34,
+    50
+   ],
+   "phraseOther": [
+    37,
+    54
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "nesciébam",
+   "phraseText": "et ego nesciébam",
+   "phraseOtherText": "and I knew it not",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ML46",
+   "node": "section:Horas/Sancti/10-23r#Graduale",
+   "line": 1,
+   "source": "latin",
+   "word": [
+    3,
+    13
+   ],
+   "phrase": [
+    3,
+    34
+   ],
+   "phraseOther": [
+    0,
+    40
+   ],
+   "link": [
+    4,
+    11
+   ],
+   "strong": [
+    4,
+    11
+   ],
+   "wordText": "Sacerdótes",
+   "phraseText": "Sacerdótes ejus índuam salutári",
+   "phraseOtherText": "Her priests I will clothe with salvation",
+   "strongText": "priests",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ML47",
+   "node": "section:Horas/Tempora/Epi1-0#Oratio",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    21,
+    24
+   ],
+   "phrase": [
+    21,
+    50
+   ],
+   "phraseOther": [
+    21,
+    61
+   ],
+   "link": [
+    25,
+    28
+   ],
+   "strong": [
+    25,
+    28
+   ],
+   "wordText": "qui",
+   "phraseText": "qui, Maríæ et Joseph súbditus",
+   "phraseOtherText": "You Who while subject to Mary and Joseph",
+   "strongText": "Who",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ML48",
+   "node": "section:Horas/Tempora/Adv3-0#Lectio7",
+   "line": 2,
+   "source": "latin",
+   "word": [
+    98,
+    101
+   ],
+   "phrase": [
+    81,
+    101
+   ],
+   "phraseOther": [
+    67,
+    77
+   ],
+   "link": [
+    74,
+    77
+   ],
+   "strong": [
+    74,
+    77
+   ],
+   "wordText": "eum",
+   "phraseText": "ut interrogárent eum",
+   "phraseOtherText": "to ask him",
+   "strongText": "him",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ML49",
+   "node": "section:Horas/Sancti/10-02#Responsory8",
+   "line": 3,
+   "source": "latin",
+   "word": [
+    79,
+    86
+   ],
+   "phrase": [
+    66,
+    112
+   ],
+   "phraseOther": [
+    62,
+    108
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "tremóre",
+   "phraseText": "in timóre et tremóre magnitúdinis brácchii tui",
+   "phraseOtherText": "for a fear and dread of the might of thine arm",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ML50",
+   "node": "section:Horas/Tempora/Quad4-4#Introitus",
+   "line": 3,
+   "source": "latin",
+   "word": [
+    32,
+    37
+   ],
+   "phrase": [
+    20,
+    42
+   ],
+   "phraseOther": [
+    25,
+    40
+   ],
+   "link": [
+    36,
+    40
+   ],
+   "strong": [
+    36,
+    40
+   ],
+   "wordText": "nomen",
+   "phraseText": "et invocáte nomen ejus",
+   "phraseOtherText": "invoke His Name",
+   "strongText": "Name",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ML51",
+   "node": "section:Horas/Sancti/03-27#Lectio6",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    1208,
+    1215
+   ],
+   "phrase": [
+    1180,
+    1240
+   ],
+   "phraseOther": [
+    1351,
+    1446
+   ],
+   "link": [
+    1376,
+    1380
+   ],
+   "strong": [
+    1376,
+    1380
+   ],
+   "wordText": "décimus",
+   "phraseText": "Ejus Offícium et Missam Leo décimus tertius Pontifex maximus",
+   "phraseOtherText": "The supreme Pontiff, Leo XIII., established his office and Mass throughout the universal church",
+   "strongText": "XIII",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ML52",
+   "node": "section:Psalterium/Psalmi/Psalmi matutinum#Daym4",
+   "line": 8,
+   "source": "latin",
+   "word": [
+    0,
+    9
+   ],
+   "phrase": [
+    0,
+    31
+   ],
+   "phraseOther": [
+    0,
+    34
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "Exsultáte",
+   "phraseText": "Exsultáte Deo * adjutóri nostro",
+   "phraseOtherText": "Sing aloud * unto God our strength",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ML53",
+   "node": "section:Horas/Sancti/09-22o#Officium",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    4,
+    12
+   ],
+   "phrase": [
+    4,
+    33
+   ],
+   "phraseOther": [
+    4,
+    35
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "Mauritii",
+   "phraseText": "Mauritii et Sociorum Martyrum",
+   "phraseOtherText": "Maurice and companions, Martyrs",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ML54",
+   "node": "section:Horas/Sancti/08-03#Officium",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    0,
+    2
+   ],
+   "phrase": [
+    0,
+    39
+   ],
+   "phraseOther": [
+    0,
+    39
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "De",
+   "phraseText": "De Inventione S. Stephani Protomartyris",
+   "phraseOtherText": "Finding of St. Stephen the First Martyr",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ML55",
+   "node": "section:Horas/Sancti/02-12#Capitulum Laudes",
+   "line": 1,
+   "source": "latin",
+   "word": [
+    63,
+    65
+   ],
+   "phrase": [
+    57,
+    111
+   ],
+   "phraseOther": [
+    91,
+    169
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "in",
+   "phraseText": "ut et in revelatióne glóriæ ejus gaudeátis exsultántes",
+   "phraseOtherText": "that, when His glory shall be revealed, ye may be glad also with exceeding joy",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ML56",
+   "node": "section:Horas/Sancti/08-15t#Responsory Breve Nona",
+   "line": 2,
+   "source": "latin",
+   "word": [
+    6,
+    9
+   ],
+   "phrase": [
+    3,
+    40
+   ],
+   "phraseOther": [
+    3,
+    61
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "quo",
+   "phraseText": "In quo Rex regum stelláto sedet sólio",
+   "phraseOtherText": "Where the King of kings sitteth on a throne amid the stars",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ML57",
+   "node": "section:Horas/Tempora/101-0#Lectio5",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    478,
+    481
+   ],
+   "phrase": [
+    455,
+    491
+   ],
+   "phraseOther": [
+    603,
+    654
+   ],
+   "link": [
+    623,
+    627
+   ],
+   "strong": [
+    623,
+    627
+   ],
+   "wordText": "rex",
+   "phraseText": "Unde póstea stimulátus rex Antíochus",
+   "phraseOtherText": "and afterward, when King Antiochus had been stirred",
+   "strongText": "King",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ML58",
+   "node": "section:Horas/Sancti/06-26#Lectio9",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    36,
+    40
+   ],
+   "phrase": [
+    36,
+    57
+   ],
+   "phraseOther": [
+    42,
+    103
+   ],
+   "link": [
+    241,
+    244
+   ],
+   "strong": null,
+   "wordText": "unum",
+   "phraseText": "unum palam sæviéntium",
+   "phraseOtherText": "of such as do openly rage in cruelty against us and, secondly",
+   "strongText": null,
+   "phraseVerdict": "wrong",
+   "strongVerdict": null,
+   "note": "The counterpart \"first\" is in the phrase before."
+  },
+  {
+   "id": "ML59",
+   "node": "section:Horas/Tempora/Pent04-3#Lectio2",
+   "line": 1,
+   "source": "latin",
+   "word": [
+    41,
+    46
+   ],
+   "phrase": [
+    2,
+    46
+   ],
+   "phraseOther": [
+    2,
+    48
+   ],
+   "link": [
+    27,
+    32
+   ],
+   "strong": [
+    27,
+    32
+   ],
+   "wordText": "David",
+   "phraseText": "Non rectis ergo óculis Saul aspiciébat David",
+   "phraseOtherText": "And Saul did not look on David with a good eye",
+   "strongText": "David",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ML60",
+   "node": "section:Horas/Tempora/103-4#Lectio1",
+   "line": 7,
+   "source": "latin",
+   "word": [
+    92,
+    96
+   ],
+   "phrase": [
+    76,
+    112
+   ],
+   "phraseOther": [
+    79,
+    121
+   ],
+   "link": [
+    100,
+    103
+   ],
+   "strong": [
+    100,
+    103
+   ],
+   "wordText": "sunt",
+   "phraseText": "quia congregátæ sunt univérsæ gentes",
+   "phraseOtherText": "for all the heathens are gathered together",
+   "strongText": "are",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ML61",
+   "node": "section:Horas/Tempora/Quad2-0#Responsory2",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    19,
+    22
+   ],
+   "phrase": [
+    3,
+    44
+   ],
+   "phraseOther": [
+    3,
+    53
+   ],
+   "link": [
+    20,
+    22
+   ],
+   "strong": [
+    20,
+    22
+   ],
+   "wordText": "mei",
+   "phraseText": "Ecce odor fílii mei sicut odor agri pleni",
+   "phraseOtherText": "See the smell of my son is as the smell of a field",
+   "strongText": "my",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ML62",
+   "node": "section:Psalterium/Psalmorum/Psalm36#Psalmus",
+   "line": 23,
+   "source": "latin",
+   "word": [
+    27,
+    34
+   ],
+   "phrase": [
+    6,
+    45
+   ],
+   "phraseOther": [
+    6,
+    56
+   ],
+   "link": [
+    41,
+    44
+   ],
+   "strong": [
+    41,
+    44
+   ],
+   "wordText": "hóminis",
+   "phraseText": "Apud Dóminum gressus hóminis dirigéntur",
+   "phraseOtherText": "With the Lord shall the steps of a man be directed",
+   "strongText": "man",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ML63",
+   "node": "section:Horas/Tempora/Pasc4-0#Responsory6",
+   "line": 3,
+   "source": "latin",
+   "word": [
+    41,
+    46
+   ],
+   "phrase": [
+    3,
+    53
+   ],
+   "phraseOther": [
+    3,
+    54
+   ],
+   "link": [
+    50,
+    54
+   ],
+   "strong": [
+    50,
+    54
+   ],
+   "wordText": "terra",
+   "phraseText": "Quómodo cantábimus cánticum Dómini in terra aliéna",
+   "phraseOtherText": "How shall we sing the Lord's song in a strange land",
+   "strongText": "land",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ML64",
+   "node": "section:Commune/C9#Missa",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    39,
+    46
+   ],
+   "phrase": [
+    0,
+    46
+   ],
+   "phraseOther": [
+    0,
+    47
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "æternam",
+   "phraseText": "Missa Defunctorum quotidianis: Requiem æternam",
+   "phraseOtherText": "Missa Defunctorum quotidianis: Requiem aeternam",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ML65",
+   "node": "section:Horas/Tempora/Quadp3-0#Responsory4",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    3,
+    10
+   ],
+   "phrase": [
+    3,
+    41
+   ],
+   "phraseOther": [
+    3,
+    53
+   ],
+   "link": [
+    7,
+    12
+   ],
+   "strong": [
+    7,
+    12
+   ],
+   "wordText": "Angelus",
+   "phraseText": "Angelus Dómini vocávit Abraham, dicens",
+   "phraseOtherText": "The Angel of the Lord called unto Abraham and said",
+   "strongText": "Angel",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ML66",
+   "node": "section:Psalterium/Common/Prayers#Domine labia",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    3,
+    9
+   ],
+   "phrase": [
+    3,
+    9
+   ],
+   "phraseOther": [
+    3,
+    9
+   ],
+   "link": [
+    5,
+    9
+   ],
+   "strong": [
+    5,
+    9
+   ],
+   "wordText": "Dómine",
+   "phraseText": "Dómine",
+   "phraseOtherText": "O Lord",
+   "strongText": "Lord",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ML67",
+   "node": "section:Horas/Sancti/09-27#Lectio94",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    121,
+    129
+   ],
+   "phrase": [
+    111,
+    138
+   ],
+   "phraseOther": [
+    176,
+    220
+   ],
+   "link": [
+    207,
+    215
+   ],
+   "strong": [
+    207,
+    215
+   ],
+   "wordText": "medicínæ",
+   "phraseText": "non magis medicínæ sciéntia",
+   "phraseOtherText": "Not more by their knowledge of medicine than",
+   "strongText": "medicine",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ML68",
+   "node": "section:Horas/Sancti/08-29#Ant Vespera",
+   "line": 4,
+   "source": "latin",
+   "word": [
+    11,
+    16
+   ],
+   "phrase": [
+    0,
+    41
+   ],
+   "phraseOther": [
+    0,
+    49
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "disco",
+   "phraseText": "Da mihi in disco * caput Joánnis Baptístæ",
+   "phraseOtherText": "Give me in a charger the head of John the Baptist",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ML69",
+   "node": "section:Horas/Sancti/12-28#Hymnus Laudes",
+   "line": 3,
+   "source": "latin",
+   "word": [
+    4,
+    9
+   ],
+   "phrase": [
+    0,
+    25
+   ],
+   "phraseOther": [
+    0,
+    32
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "turbo",
+   "phraseText": "Ceu turbo nascéntes rosas",
+   "phraseOtherText": "Ye fell as bloom before the wind",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ML70",
+   "node": "section:Horas/Sancti/02-05#Lectio6",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    346,
+    347
+   ],
+   "phrase": [
+    331,
+    372
+   ],
+   "phraseOther": [
+    389,
+    479
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "a",
+   "phraseText": "qui abstulísti a me amórem sæculi, qui me",
+   "phraseOtherText": "Who hast taken from me all love for this present world, Who hast strengthened me so that I",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ML71",
+   "node": "section:Psalterium/Psalmorum/Psalm138#Psalmus",
+   "line": 22,
+   "source": "latin",
+   "word": [
+    63,
+    66
+   ],
+   "phrase": [
+    48,
+    73
+   ],
+   "phraseOther": [
+    56,
+    86
+   ],
+   "link": [
+    83,
+    86
+   ],
+   "strong": [
+    83,
+    86
+   ],
+   "wordText": "via",
+   "phraseText": "et deduc me in via ætérna",
+   "phraseOtherText": "and lead me in the eternal way",
+   "strongText": "way",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ML72",
+   "node": "section:Horas/Tempora/Nat29#Lectio1",
+   "line": 3,
+   "source": "latin",
+   "word": [
+    27,
+    36
+   ],
+   "phrase": [
+    2,
+    63
+   ],
+   "phraseOther": [
+    2,
+    71
+   ],
+   "link": [
+    39,
+    47
+   ],
+   "strong": [
+    39,
+    47
+   ],
+   "wordText": "prophétas",
+   "phraseText": "quod ante promíserat per prophétas suos in Scriptúris sanctis",
+   "phraseOtherText": "Which he had promised before, by his prophets, in the holy scriptures",
+   "strongText": "prophets",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ML73",
+   "node": "section:Horas/Tempora/Quad2-0#Responsory3",
+   "line": 2,
+   "source": "latin",
+   "word": [
+    6,
+    17
+   ],
+   "phrase": [
+    3,
+    42
+   ],
+   "phraseOther": [
+    3,
+    45
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "incurvéntur",
+   "phraseText": "Et incurvéntur ante te fílii matris tuæ",
+   "phraseOtherText": "And let thy mother's sons bow down to thee",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ML74",
+   "node": "section:Psalterium/Psalmorum/Psalm54#Psalmus",
+   "line": 24,
+   "source": "latin",
+   "word": [
+    26,
+    31
+   ],
+   "phrase": [
+    6,
+    36
+   ],
+   "phraseOther": [
+    6,
+    33
+   ],
+   "link": [
+    15,
+    19
+   ],
+   "strong": [
+    15,
+    19
+   ],
+   "wordText": "curam",
+   "phraseText": "Jacta super Dóminum curam tuam",
+   "phraseOtherText": "Cast thy care upon the Lord",
+   "strongText": "care",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ME0",
+   "node": "section:Psalterium/Special/Major Special#Hymnus Adv Vespera",
+   "line": 25,
+   "source": "english",
+   "word": [
+    15,
+    18
+   ],
+   "phrase": [
+    0,
+    30
+   ],
+   "phraseOther": [
+    0,
+    27
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "and",
+   "phraseText": "Be glory given and honour done",
+   "phraseOtherText": "Virtus, honor, laus, glória",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ME1",
+   "node": "section:Psalterium/Psalmorum/Psalm114#Psalmus",
+   "line": 7,
+   "source": "english",
+   "word": [
+    18,
+    27
+   ],
+   "phrase": [
+    6,
+    46
+   ],
+   "phraseOther": [
+    6,
+    39
+   ],
+   "link": [
+    11,
+    18
+   ],
+   "strong": [
+    11,
+    18
+   ],
+   "wordText": "delivered",
+   "phraseText": "For he hath delivered my soul from death",
+   "phraseOtherText": "Quia erípuit ánimam meam de morte",
+   "strongText": "erípuit",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ME2",
+   "node": "section:Commune/C1#Lectio7 in 2 loco",
+   "line": 2,
+   "source": "english",
+   "word": [
+    96,
+    105
+   ],
+   "phrase": [
+    67,
+    119
+   ],
+   "phraseOther": [
+    67,
+    107
+   ],
+   "link": [
+    92,
+    96
+   ],
+   "strong": [
+    92,
+    96
+   ],
+   "wordText": "therefore",
+   "phraseText": "and have followed thee: what therefore shall we have",
+   "phraseOtherText": "et secúti sumus te: quid ergo erit nobis",
+   "strongText": "ergo",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ME3",
+   "node": "section:Psalterium/Special/Matutinum Special#MM LB2",
+   "line": 6,
+   "source": "english",
+   "word": [
+    21,
+    23
+   ],
+   "phrase": [
+    3,
+    32
+   ],
+   "phraseOther": [
+    3,
+    38
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "by",
+   "phraseText": "Save me, O God, * by thy name",
+   "phraseOtherText": "Deus, in nómine tuo * Salvum me fac",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ME4",
+   "node": "section:Horas/Sancti/02-05#Responsory7",
+   "line": 0,
+   "source": "english",
+   "word": [
+    118,
+    120
+   ],
+   "phrase": [
+    104,
+    164
+   ],
+   "phraseOther": [
+    83,
+    125
+   ],
+   "link": [
+    87,
+    89
+   ],
+   "strong": [
+    87,
+    89
+   ],
+   "wordText": "me",
+   "phraseText": "Who hast made me to overcome the cruelty of the executioners",
+   "phraseOtherText": "qui me fecísti víncere torménta carníficum",
+   "strongText": "me",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ME5",
+   "node": "section:Horas/Sancti/03-25#Responsory5",
+   "line": 2,
+   "source": "english",
+   "word": [
+    72,
+    75
+   ],
+   "phrase": [
+    51,
+    89
+   ],
+   "phraseOther": [
+    44,
+    77
+   ],
+   "link": [
+    63,
+    65
+   ],
+   "strong": [
+    63,
+    65
+   ],
+   "wordText": "and",
+   "phraseText": "the Spirit of wisdom and understanding",
+   "phraseOtherText": "spíritus sapiéntiæ et intelléctus",
+   "strongText": "et",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ME6",
+   "node": "section:Horas/Sancti/08-15#Lectio1",
+   "line": 8,
+   "source": "english",
+   "word": [
+    113,
+    118
+   ],
+   "phrase": [
+    104,
+    143
+   ],
+   "phraseOther": [
+    100,
+    132
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "shalt",
+   "phraseText": "and thou shalt lie in wait for her heel",
+   "phraseOtherText": "et tu insidiáberis calcáneo ejus",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ME7",
+   "node": "section:Horas/Tempora/094-0#Lectio4",
+   "line": 0,
+   "source": "english",
+   "word": [
+    5,
+    8
+   ],
+   "phrase": [
+    0,
+    79
+   ],
+   "phraseOther": [
+    0,
+    52
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "the",
+   "phraseText": "From the Book upon Elijah and Fasting, written by St. Ambrose, Bishop (of Milan",
+   "phraseOtherText": "Ex libro sancti Ambrósii Epíscopi de Elía et jejúnio",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ME8",
+   "node": "section:Horas/Tempora/Adv4-4#Lectio1",
+   "line": 4,
+   "source": "english",
+   "word": [
+    79,
+    83
+   ],
+   "phrase": [
+    63,
+    83
+   ],
+   "phraseOther": [
+    43,
+    54
+   ],
+   "link": [
+    43,
+    54
+   ],
+   "strong": [
+    43,
+    54
+   ],
+   "wordText": "down",
+   "phraseText": "thou didst come down",
+   "phraseOtherText": "descendísti",
+   "strongText": "descendísti",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ME9",
+   "node": "section:Commune/C3#Lectio4 in 2 loco",
+   "line": 0,
+   "source": "english",
+   "word": [
+    10,
+    12
+   ],
+   "phrase": [
+    0,
+    29
+   ],
+   "phraseOther": [
+    0,
+    32
+   ],
+   "link": [
+    6,
+    12
+   ],
+   "strong": [
+    6,
+    12
+   ],
+   "wordText": "St",
+   "phraseText": "Sermon of St. John Chrysostom",
+   "phraseOtherText": "Sermo sancti Joánnis Chrysóstomi",
+   "strongText": "sancti",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ME10",
+   "node": "section:Horas/Tempora/Quad4-0t#Communio",
+   "line": 1,
+   "source": "english",
+   "word": [
+    51,
+    53
+   ],
+   "phrase": [
+    48,
+    70
+   ],
+   "phraseOther": [
+    74,
+    103
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "it",
+   "phraseText": "to it the tribes go up",
+   "phraseOtherText": "illuc enim ascendérunt tribus",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ME11",
+   "node": "section:Horas/Sancti/05-28#Graduale",
+   "line": 2,
+   "source": "english",
+   "word": [
+    69,
+    72
+   ],
+   "phrase": [
+    49,
+    84
+   ],
+   "phraseOther": [
+    31,
+    58
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "for",
+   "phraseText": "I will place a lamp for My anointed",
+   "phraseOtherText": "parávi lucérnam Christo meo",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ME12",
+   "node": "section:Horas/Sancti/02-22#Hymnus Vespera",
+   "line": 4,
+   "source": "english",
+   "word": [
+    51,
+    53
+   ],
+   "phrase": [
+    0,
+    58
+   ],
+   "phraseOther": [
+    0,
+    31
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "is",
+   "phraseText": "To judgement shalt thou come, when the world's end is nigh",
+   "phraseOtherText": "In fine mundi judicábis sǽculum",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ME13",
+   "node": "section:Psalterium/Psalmorum/Psalm88#Psalmus",
+   "line": 3,
+   "source": "english",
+   "word": [
+    50,
+    55
+   ],
+   "phrase": [
+    43,
+    75
+   ],
+   "phraseOther": [
+    40,
+    63
+   ],
+   "link": [
+    40,
+    46
+   ],
+   "strong": [
+    40,
+    46
+   ],
+   "wordText": "sworn",
+   "phraseText": "I have sworn to David my servant",
+   "phraseOtherText": "jurávi David, servo meo",
+   "strongText": "jurávi",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ME14",
+   "node": "section:Ordo/Missae#Incipit",
+   "line": 45,
+   "source": "english",
+   "word": [
+    3,
+    6
+   ],
+   "phrase": [
+    3,
+    29
+   ],
+   "phraseOther": [
+    3,
+    28
+   ],
+   "link": [
+    3,
+    5
+   ],
+   "strong": [
+    3,
+    5
+   ],
+   "wordText": "And",
+   "phraseText": "And grant us Thy salvation",
+   "phraseOtherText": "Et salutáre tuum da nobis",
+   "strongText": "Et",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ME15",
+   "node": "section:Horas/Tempora/Quad5-5#Lectio5",
+   "line": 0,
+   "source": "english",
+   "word": [
+    128,
+    134
+   ],
+   "phrase": [
+    128,
+    219
+   ],
+   "phraseOther": [
+    113,
+    166
+   ],
+   "link": [
+    120,
+    129
+   ],
+   "strong": [
+    120,
+    129
+   ],
+   "wordText": "suffer",
+   "phraseText": "suffer along with thy Son, wrung thy heart more bitterly than any pang of bodily pain could",
+   "phraseOtherText": "sensum passiónis excésserit compassiónis afféctus. An",
+   "strongText": "passiónis",
+   "phraseVerdict": "right",
+   "strongVerdict": "wrong",
+   "note": "The strongly lit word \"passionis\" does not translate \"suffer\"; the phrase is right."
+  },
+  {
+   "id": "ME16",
+   "node": "section:Horas/Tempora/Pent05-4#Lectio3",
+   "line": 4,
+   "source": "english",
+   "word": [
+    119,
+    122
+   ],
+   "phrase": [
+    84,
+    136
+   ],
+   "phraseOther": [
+    69,
+    118
+   ],
+   "link": [
+    102,
+    107
+   ],
+   "strong": [
+    102,
+    107
+   ],
+   "wordText": "all",
+   "phraseText": "and the Lord blessed Obededom, and all his household",
+   "phraseOtherText": "et benedíxit Dóminus Obédedom et omnem domum ejus",
+   "strongText": "omnem",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ME17",
+   "node": "section:Commune/C12A#Lectio2",
+   "line": 1,
+   "source": "english",
+   "word": [
+    25,
+    33
+   ],
+   "phrase": [
+    21,
+    47
+   ],
+   "phraseOther": [
+    21,
+    48
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "troubled",
+   "phraseText": "was troubled at his saying",
+   "phraseOtherText": "turbáta est in sermóne ejus",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ME18",
+   "node": "section:Horas/Sancti/03-18#Postcommunio",
+   "line": 0,
+   "source": "english",
+   "word": [
+    2,
+    6
+   ],
+   "phrase": [
+    0,
+    85
+   ],
+   "phraseOther": [
+    0,
+    72
+   ],
+   "link": [
+    53,
+    59
+   ],
+   "strong": [
+    53,
+    59
+   ],
+   "wordText": "Lord",
+   "phraseText": "O Lord, Jesus Christ, may the sacrament of Your Body and Blood which we have received",
+   "phraseOtherText": "Sacraménta Córporis et Sánguinis tui, quæ súmpsimus, Dómine Jesu Christe",
+   "strongText": "Dómine",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ME19",
+   "node": "section:Horas/Tempora/Quad5-0#Graduale",
+   "line": 10,
+   "source": "english",
+   "word": [
+    3,
+    7
+   ],
+   "phrase": [
+    3,
+    35
+   ],
+   "phraseOther": [
+    3,
+    34
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "Long",
+   "phraseText": "Long did they make their furrows",
+   "phraseOtherText": "Prolongavérunt iniquitátes suas",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ME20",
+   "node": "section:Horas/Sancti/06-30#Officium",
+   "line": 0,
+   "source": "english",
+   "word": [
+    21,
+    25
+   ],
+   "phrase": [
+    21,
+    37
+   ],
+   "phraseOther": [
+    21,
+    35
+   ],
+   "link": [
+    21,
+    26
+   ],
+   "strong": [
+    21,
+    26
+   ],
+   "wordText": "Paul",
+   "phraseText": "Paul the Apostle",
+   "phraseOtherText": "Pauli Apostoli",
+   "strongText": "Pauli",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ME21",
+   "node": "section:Psalterium/Mariaant#Postpentecost",
+   "line": 2,
+   "source": "english",
+   "word": [
+    19,
+    23
+   ],
+   "phrase": [
+    0,
+    48
+   ],
+   "phraseOther": [
+    0,
+    33
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "poor",
+   "phraseText": "To thee do we cry, poor banished children of Eve",
+   "phraseOtherText": "Ad te clamámus éxsules fílii Hevæ",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ME22",
+   "node": "section:Horas/Tempora/Nat2-0#Versum Nona",
+   "line": 1,
+   "source": "english",
+   "word": [
+    23,
+    28
+   ],
+   "phrase": [
+    3,
+    28
+   ],
+   "phraseOther": [
+    3,
+    28
+   ],
+   "link": [
+    22,
+    28
+   ],
+   "strong": [
+    22,
+    28
+   ],
+   "wordText": "earth",
+   "phraseText": "Who made heaven and earth",
+   "phraseOtherText": "Qui fecit cælum et terram",
+   "strongText": "terram",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ME23",
+   "node": "section:Horas/Tempora/Pasc1-5#Lectio3",
+   "line": 5,
+   "source": "english",
+   "word": [
+    7,
+    8
+   ],
+   "phrase": [
+    3,
+    77
+   ],
+   "phraseOther": [
+    3,
+    72
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "I",
+   "phraseText": "For I see thou art in the gall of bitterness, and in the bonds of iniquity",
+   "phraseOtherText": "In felle enim amaritúdinis, et obligatióne iniquitátis, vídeo te esse",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ME24",
+   "node": "section:Horas/Sancti/02-22#Responsory2",
+   "line": 2,
+   "source": "english",
+   "word": [
+    37,
+    40
+   ],
+   "phrase": [
+    30,
+    50
+   ],
+   "phraseOther": [
+    32,
+    45
+   ],
+   "link": [
+    32,
+    35
+   ],
+   "strong": [
+    32,
+    35
+   ],
+   "wordText": "not",
+   "phraseText": "I will not deny thee",
+   "phraseOtherText": "non te negábo",
+   "strongText": "non",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ME25",
+   "node": "section:Psalterium/Special/Minor Special#Versum Dominica Sexta",
+   "line": 0,
+   "source": "english",
+   "word": [
+    7,
+    11
+   ],
+   "phrase": [
+    3,
+    21
+   ],
+   "phraseOther": [
+    3,
+    19
+   ],
+   "link": [
+    3,
+    10
+   ],
+   "strong": [
+    3,
+    10
+   ],
+   "wordText": "Lord",
+   "phraseText": "The Lord ruleth me",
+   "phraseOtherText": "Dóminus regit me",
+   "strongText": "Dóminus",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ME26",
+   "node": "section:Horas/Tempora/Adv1-3#Responsory1",
+   "line": 3,
+   "source": "english",
+   "word": [
+    12,
+    16
+   ],
+   "phrase": [
+    3,
+    71
+   ],
+   "phraseOther": [
+    3,
+    46
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "hath",
+   "phraseText": "And John hath testified of Him, that He is the Lamb that should come",
+   "phraseOtherText": "Quem Joánnes prædicávit Agnum esse ventúrum",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ME27",
+   "node": "section:Horas/Tempora/Pasc1-0#Graduale",
+   "line": 4,
+   "source": "english",
+   "word": [
+    46,
+    51
+   ],
+   "phrase": [
+    40,
+    64
+   ],
+   "phraseOther": [
+    32,
+    53
+   ],
+   "link": [
+    32,
+    38
+   ],
+   "strong": [
+    32,
+    38
+   ],
+   "wordText": "stood",
+   "phraseText": "Jesus stood in the midst",
+   "phraseOtherText": "stetit Jesus in médio",
+   "strongText": "stetit",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ME28",
+   "node": "section:Psalterium/Special/Prima Special#Responsory Pent",
+   "line": 0,
+   "source": "english",
+   "word": [
+    36,
+    38
+   ],
+   "phrase": [
+    0,
+    49
+   ],
+   "phraseOther": [
+    0,
+    28
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "of",
+   "phraseText": "Thou, who sittest at the right hand of the Father",
+   "phraseOtherText": "Qui sedes ad déxteram Patris",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ME29",
+   "node": "section:Horas/Sancti/02-05#Lectio6",
+   "line": 0,
+   "source": "english",
+   "word": [
+    709,
+    711
+   ],
+   "phrase": [
+    689,
+    726
+   ],
+   "phraseOther": [
+    489,
+    525
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "by",
+   "phraseText": "Her body was buried by the Christians",
+   "phraseOtherText": "cujus corpus a Christiánis sepelítur",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ME30",
+   "node": "section:Horas/Sancti/06-30#Ant 1",
+   "line": 0,
+   "source": "english",
+   "word": [
+    46,
+    49
+   ],
+   "phrase": [
+    23,
+    73
+   ],
+   "phraseOther": [
+    25,
+    63
+   ],
+   "link": [
+    46,
+    48
+   ],
+   "strong": [
+    46,
+    48
+   ],
+   "wordText": "and",
+   "phraseText": "Preacher of the truth, and Teacher of the Gentiles",
+   "phraseOtherText": "prædicátor veritátis et doctor géntium",
+   "strongText": "et",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ME31",
+   "node": "section:Horas/Tempora/Quad5-0#Ant Tertia",
+   "line": 0,
+   "source": "english",
+   "word": [
+    42,
+    46
+   ],
+   "phrase": [
+    29,
+    66
+   ],
+   "phraseOther": [
+    30,
+    56
+   ],
+   "link": [
+    34,
+    37
+   ],
+   "strong": [
+    34,
+    37
+   ],
+   "wordText": "That",
+   "phraseText": "there is One That seeketh and judgeth",
+   "phraseOtherText": "est qui quærat, et júdicet",
+   "strongText": "qui",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ME32",
+   "node": "section:Horas/Tempora/091-6#Lectio1",
+   "line": 5,
+   "source": "english",
+   "word": [
+    2,
+    4
+   ],
+   "phrase": [
+    2,
+    24
+   ],
+   "phraseOther": [
+    2,
+    20
+   ],
+   "link": [
+    2,
+    4
+   ],
+   "strong": [
+    2,
+    4
+   ],
+   "wordText": "If",
+   "phraseText": "If I lie down to sleep",
+   "phraseOtherText": "Si dormíero, dicam",
+   "strongText": "Si",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ME33",
+   "node": "section:Horas/Sancti/09-17#Lectio1",
+   "line": 4,
+   "source": "english",
+   "word": [
+    41,
+    44
+   ],
+   "phrase": [
+    12,
+    50
+   ],
+   "phraseOther": [
+    11,
+    58
+   ],
+   "link": [
+    44,
+    50
+   ],
+   "strong": [
+    44,
+    50
+   ],
+   "wordText": "any",
+   "phraseText": "and if a man be overtaken in any fault",
+   "phraseOtherText": "etsi præoccupátus fúerit homo in aliquo delícto",
+   "strongText": "aliquo",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ME34",
+   "node": "section:Horas/Tempora/Epi2-1#Lectio1",
+   "line": 3,
+   "source": "english",
+   "word": [
+    2,
+    5
+   ],
+   "phrase": [
+    2,
+    21
+   ],
+   "phraseOther": [
+    2,
+    27
+   ],
+   "link": [
+    18,
+    21
+   ],
+   "strong": [
+    18,
+    21
+   ],
+   "wordText": "You",
+   "phraseText": "You are our epistle",
+   "phraseOtherText": "Epístola nostra vos estis",
+   "strongText": "vos",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ME35",
+   "node": "section:Commune/Votiva/V6#Responsory Breve Sexta",
+   "line": 0,
+   "source": "english",
+   "word": [
+    2,
+    4
+   ],
+   "phrase": [
+    2,
+    4
+   ],
+   "phraseOther": [
+    2,
+    4
+   ],
+   "link": [
+    2,
+    4
+   ],
+   "strong": [
+    2,
+    4
+   ],
+   "wordText": "br",
+   "phraseText": "br",
+   "phraseOtherText": "br",
+   "strongText": "br",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ME36",
+   "node": "section:Psalterium/Psalmorum/Psalm43#Psalmus",
+   "line": 2,
+   "source": "english",
+   "word": [
+    9,
+    13
+   ],
+   "phrase": [
+    5,
+    36
+   ],
+   "phraseOther": [
+    5,
+    33
+   ],
+   "link": [
+    5,
+    10
+   ],
+   "strong": [
+    5,
+    10
+   ],
+   "wordText": "hand",
+   "phraseText": "Thy hand destroyed the Gentiles",
+   "phraseOtherText": "Manus tua gentes dispérdidit",
+   "strongText": "Manus",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ME37",
+   "node": "section:Psalterium/Special/Major Special#Responsory Feria Vespera (feria 7)",
+   "line": 0,
+   "source": "english",
+   "word": [
+    25,
+    28
+   ],
+   "phrase": [
+    25,
+    47
+   ],
+   "phraseOther": [
+    31,
+    51
+   ],
+   "link": [
+    31,
+    33
+   ],
+   "strong": [
+    31,
+    33
+   ],
+   "wordText": "and",
+   "phraseText": "and great is his power",
+   "phraseOtherText": "et magna virtus ejus",
+   "strongText": "et",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ME38",
+   "node": "section:Horas/Sancti/01-25#Capitulum Sexta",
+   "line": 1,
+   "source": "english",
+   "word": [
+    205,
+    208
+   ],
+   "phrase": [
+    186,
+    218
+   ],
+   "phraseOther": [
+    162,
+    191
+   ],
+   "link": [
+    169,
+    179
+   ],
+   "strong": [
+    169,
+    179
+   ],
+   "wordText": "eat",
+   "phraseText": "and he did neither eat nor drink",
+   "phraseOtherText": "et non manducávit neque bibit",
+   "strongText": "manducávit",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ME39",
+   "node": "section:Horas/Tempora/115-1#Lectio3",
+   "line": 1,
+   "source": "english",
+   "word": [
+    14,
+    18
+   ],
+   "phrase": [
+    2,
+    60
+   ],
+   "phraseOther": [
+    2,
+    51
+   ],
+   "link": [
+    2,
+    7
+   ],
+   "strong": [
+    2,
+    7
+   ],
+   "wordText": "good",
+   "phraseText": "The Lord is good and giveth strength in the day of trouble",
+   "phraseOtherText": "Bonus Dóminus, et confórtans in die tribulatiónis",
+   "strongText": "Bonus",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ME40",
+   "node": "section:Psalterium/Psalmi/Psalmi major#Day5 Laudes2",
+   "line": 4,
+   "source": "english",
+   "word": [
+    0,
+    6
+   ],
+   "phrase": [
+    0,
+    14
+   ],
+   "phraseOther": [
+    0,
+    17
+   ],
+   "link": [
+    0,
+    5
+   ],
+   "strong": [
+    0,
+    5
+   ],
+   "wordText": "Praise",
+   "phraseText": "Praise thy God",
+   "phraseOtherText": "Lauda * Deum tuum",
+   "strongText": "Lauda",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ME41",
+   "node": "section:Horas/Sancti/01-21#Secreta",
+   "line": 0,
+   "source": "english",
+   "word": [
+    69,
+    72
+   ],
+   "phrase": [
+    62,
+    126
+   ],
+   "phraseOther": [
+    57,
+    109
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "the",
+   "phraseText": "and by the intercession of blessed Agnes, Your Virgin and Martyr",
+   "phraseOtherText": "et, intercedénte beáta Agnéte Vírgine et Mártyre tua",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ME42",
+   "node": "section:Horas/Sancti/12-24#Responsory Breve Tertia",
+   "line": 0,
+   "source": "english",
+   "word": [
+    24,
+    28
+   ],
+   "phrase": [
+    6,
+    28
+   ],
+   "phraseOther": [
+    6,
+    19
+   ],
+   "link": [
+    12,
+    19
+   ],
+   "strong": [
+    12,
+    19
+   ],
+   "wordText": "know",
+   "phraseText": "This day ye shall know",
+   "phraseOtherText": "Hódie sciétis",
+   "strongText": "sciétis",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ME43",
+   "node": "section:Horas/Tempora/Quad6-1#Ant Laudes",
+   "line": 3,
+   "source": "english",
+   "word": [
+    60,
+    64
+   ],
+   "phrase": [
+    53,
+    78
+   ],
+   "phraseOther": [
+    44,
+    70
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "call",
+   "phraseText": "I will call upon thy Name",
+   "phraseOtherText": "Périi: invocábo nomen tuum",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ME44",
+   "node": "section:Horas/Tempora/Pasc7-1#Graduale",
+   "line": 2,
+   "source": "english",
+   "word": [
+    64,
+    67
+   ],
+   "phrase": [
+    3,
+    67
+   ],
+   "phraseOther": [
+    0,
+    48
+   ],
+   "link": [
+    45,
+    48
+   ],
+   "strong": [
+    45,
+    48
+   ],
+   "wordText": "God",
+   "phraseText": "The Apostles spoke in foreign tongues the wonderful works of God",
+   "phraseOtherText": "Loquebántur váriis linguis Apóstoli magnália Dei",
+   "strongText": "Dei",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ME45",
+   "node": "section:Horas/Tempora/Pasc2-6#Officium",
+   "line": 0,
+   "source": "english",
+   "word": [
+    42,
+    44
+   ],
+   "phrase": [
+    42,
+    55
+   ],
+   "phraseOther": [
+    32,
+    41
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "of",
+   "phraseText": "of St. Joseph",
+   "phraseOtherText": "St Joseph",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ME46",
+   "node": "section:Horas/Sancti/01-09#Lectio7",
+   "line": 6,
+   "source": "english",
+   "word": [
+    528,
+    530
+   ],
+   "phrase": [
+    524,
+    560
+   ],
+   "phraseOther": [
+    441,
+    483
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "by",
+   "phraseText": "and by curbing the fleshly appetites",
+   "phraseOtherText": "atque appetítum carnis refrenando redeamus",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ME47",
+   "node": "section:Psalterium/Common/Prayers#deus veniae_",
+   "line": 0,
+   "source": "english",
+   "word": [
+    89,
+    93
+   ],
+   "phrase": [
+    89,
+    137
+   ],
+   "phraseOther": [
+    75,
+    107
+   ],
+   "link": [
+    75,
+    77
+   ],
+   "strong": [
+    75,
+    77
+   ],
+   "wordText": "that",
+   "phraseText": "that thou grant the brethren of our congregation",
+   "phraseOtherText": "ut nostræ congregatiónis fratres",
+   "strongText": "ut",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ME48",
+   "node": "section:Commune/C1#Responsory3",
+   "line": 3,
+   "source": "english",
+   "word": [
+    7,
+    9
+   ],
+   "phrase": [
+    3,
+    55
+   ],
+   "phraseOther": [
+    3,
+    50
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "it",
+   "phraseText": "For it shall be given you in that hour what to speak",
+   "phraseOtherText": "Dábitur enim vobis in illa hora, quid loquámini",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ME49",
+   "node": "section:Horas/Tempora/Quadp3-0#Responsory7",
+   "line": 0,
+   "source": "english",
+   "word": [
+    3,
+    4
+   ],
+   "phrase": [
+    3,
+    32
+   ],
+   "phraseOther": [
+    3,
+    28
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "I",
+   "phraseText": "I came this day unto the well",
+   "phraseOtherText": "Veni hódie ad fontem aquæ",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ME50",
+   "node": "section:Psalterium/Psalmorum/Psalm89#Psalmus",
+   "line": 15,
+   "source": "english",
+   "word": [
+    75,
+    78
+   ],
+   "phrase": [
+    53,
+    105
+   ],
+   "phraseOther": [
+    45,
+    103
+   ],
+   "link": [
+    62,
+    64
+   ],
+   "strong": [
+    62,
+    64
+   ],
+   "wordText": "and",
+   "phraseText": "and we have rejoiced, and are delighted all our days",
+   "phraseOtherText": "et exsultávimus, et delectáti sumus ómnibus diébus nostris",
+   "strongText": "et",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ME51",
+   "node": "section:Horas/Tempora/Epi6-4#Lectio3",
+   "line": 1,
+   "source": "english",
+   "word": [
+    56,
+    63
+   ],
+   "phrase": [
+    33,
+    77
+   ],
+   "phraseOther": [
+    34,
+    71
+   ],
+   "link": [
+    60,
+    71
+   ],
+   "strong": [
+    60,
+    71
+   ],
+   "wordText": "blessed",
+   "phraseText": "that which is less, is blessed by the better",
+   "phraseOtherText": "quod minus est, a melióre benedícitur",
+   "strongText": "benedícitur",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ME52",
+   "node": "section:Horas/Tempora/091-5#Lectio1",
+   "line": 3,
+   "source": "english",
+   "word": [
+    28,
+    32
+   ],
+   "phrase": [
+    18,
+    47
+   ],
+   "phraseOther": [
+    36,
+    53
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "have",
+   "phraseText": "whereby I have deserved wrath",
+   "phraseOtherText": "quibus iram mérui",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ME53",
+   "node": "section:Horas/Sancti/03-25#Lectio9",
+   "line": 0,
+   "source": "english",
+   "word": [
+    235,
+    238
+   ],
+   "phrase": [
+    235,
+    248
+   ],
+   "phraseOther": [
+    145,
+    156
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "and",
+   "phraseText": "and believeth",
+   "phraseOtherText": "et créditur",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ME54",
+   "node": "section:Sancti/12-25m2#Evangelium",
+   "line": 2,
+   "source": "english",
+   "word": [
+    497,
+    505
+   ],
+   "phrase": [
+    479,
+    505
+   ],
+   "phraseOther": [
+    466,
+    490
+   ],
+   "link": [
+    469,
+    476
+   ],
+   "strong": [
+    469,
+    476
+   ],
+   "wordText": "returned",
+   "phraseText": "And the shepherds returned",
+   "phraseOtherText": "Et revérsi sunt pastores",
+   "strongText": "revérsi",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ME55",
+   "node": "section:Horas/Tempora/Pent02-5o#Ant Laudes",
+   "line": 2,
+   "source": "english",
+   "word": [
+    95,
+    98
+   ],
+   "phrase": [
+    87,
+    127
+   ],
+   "phraseOther": [
+    86,
+    113
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "the",
+   "phraseText": "for all the day long have I been plagued",
+   "phraseOtherText": "et fui flagellátus tota die",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ME56",
+   "node": "section:Commune/C5#Nocturn 3 Versum",
+   "line": 0,
+   "source": "english",
+   "word": [
+    25,
+    27
+   ],
+   "phrase": [
+    3,
+    37
+   ],
+   "phraseOther": [
+    3,
+    31
+   ],
+   "link": [
+    16,
+    18
+   ],
+   "strong": [
+    16,
+    18
+   ],
+   "wordText": "in",
+   "phraseText": "The law of his God is in his heart",
+   "phraseOtherText": "Lex Dei ejus in corde ipsíus",
+   "strongText": "in",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ME57",
+   "node": "section:Horas/Sancti/05-08#Responsory1",
+   "line": 0,
+   "source": "english",
+   "word": [
+    71,
+    74
+   ],
+   "phrase": [
+    37,
+    84
+   ],
+   "phraseOther": [
+    37,
+    85
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "the",
+   "phraseText": "the dragon fought against Michael the Archangel",
+   "phraseOtherText": "commítteret bellum draco cum Michaéle Archángelo",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ME58",
+   "node": "section:Horas/Tempora/Pent02-5#Hymnus Matutinum",
+   "line": 11,
+   "source": "english",
+   "word": [
+    11,
+    14
+   ],
+   "phrase": [
+    0,
+    38
+   ],
+   "phraseOther": [
+    0,
+    28
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "the",
+   "phraseText": "The earth, the stars, and wondrous sea",
+   "phraseOtherText": "Terræ marísqu[e], et síderum",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ME59",
+   "node": "section:Horas/Tempora/Quad2-1#Responsory2",
+   "line": 0,
+   "source": "english",
+   "word": [
+    89,
+    99
+   ],
+   "phrase": [
+    78,
+    110
+   ],
+   "phraseOther": [
+    73,
+    92
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "anointedst",
+   "phraseText": "where thou anointedst the pillar",
+   "phraseOtherText": "ubi unxísti lápidem",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ME60",
+   "node": "section:Horas/Tempora/Pasc7-3#Oratio",
+   "line": 0,
+   "source": "english",
+   "word": [
+    78,
+    79
+   ],
+   "phrase": [
+    0,
+    84
+   ],
+   "phraseOther": [
+    0,
+    74
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "O",
+   "phraseText": "May the Paraclete Who proceeds from You, enlighten our minds, we beseech You, O Lord",
+   "phraseOtherText": "Mentes nostras, quǽsumus, Dómine, Paráclitus, qui a te procédit, illúminet",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ME61",
+   "node": "section:Horas/Tempora/Quad6-4#Responsory5",
+   "line": 2,
+   "source": "english",
+   "word": [
+    36,
+    38
+   ],
+   "phrase": [
+    36,
+    56
+   ],
+   "phraseOther": [
+    24,
+    41
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "he",
+   "phraseText": "he had not been born",
+   "phraseOtherText": "natus non fuísset",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ME62",
+   "node": "section:Commune/C4#Hymnus Vespera",
+   "line": 12,
+   "source": "english",
+   "word": [
+    10,
+    14
+   ],
+   "phrase": [
+    0,
+    53
+   ],
+   "phraseOther": [
+    0,
+    29
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "have",
+   "phraseText": "Oft-times have welcomed health and strength returning",
+   "phraseOtherText": "Víribus morbi dómitis, salúti",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null,
+   "note": "Loose hymn verse; the whole line is lit."
+  },
+  {
+   "id": "ME63",
+   "node": "section:Horas/Sancti/08-10#Ant Matutinum",
+   "line": 4,
+   "source": "english",
+   "word": [
+    0,
+    7
+   ],
+   "phrase": [
+    0,
+    12
+   ],
+   "phraseOther": [
+    0,
+    13
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "Romanus",
+   "phraseText": "Romanus said",
+   "phraseOtherText": "Dixit Románus",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ME64",
+   "node": "section:Horas/Tempora/Epi4-5#Lectio2",
+   "line": 3,
+   "source": "english",
+   "word": [
+    82,
+    86
+   ],
+   "phrase": [
+    73,
+    114
+   ],
+   "phraseOther": [
+    57,
+    103
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "hath",
+   "phraseText": "who also hath given his holy Spirit in us",
+   "phraseOtherText": "qui étiam dedit Spíritum suum Sanctum in nobis",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ME65",
+   "node": "section:Horas/Sancti/03-24#Responsory6",
+   "line": 2,
+   "source": "english",
+   "word": [
+    46,
+    51
+   ],
+   "phrase": [
+    40,
+    80
+   ],
+   "phraseOther": [
+    43,
+    70
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "shall",
+   "phraseText": "which shall be fulfilled in their season",
+   "phraseOtherText": "quæ implebúntur témpore suo",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ME66",
+   "node": "section:Horas/Sancti/12-25#Lectio9",
+   "line": 6,
+   "source": "english",
+   "word": [
+    178,
+    188
+   ],
+   "phrase": [
+    131,
+    188
+   ],
+   "phraseOther": [
+    122,
+    162
+   ],
+   "link": [
+    145,
+    154
+   ],
+   "strong": [
+    145,
+    154
+   ],
+   "wordText": "unbeliever",
+   "phraseText": "Now perhaps there will come forward some Arian unbeliever",
+   "phraseOtherText": "Exeat nunc néscio quis infidélis Ariánus",
+   "strongText": "infidélis",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ME67",
+   "node": "section:Psalterium/Special/Preces#Litania",
+   "line": 164,
+   "source": "english",
+   "word": [
+    7,
+    11
+   ],
+   "phrase": [
+    3,
+    29
+   ],
+   "phraseOther": [
+    3,
+    23
+   ],
+   "link": [
+    6,
+    8
+   ],
+   "strong": [
+    6,
+    8
+   ],
+   "wordText": "from",
+   "phraseText": "And from Sion protect them",
+   "phraseOtherText": "Et de Sion tuére eos",
+   "strongText": "de",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ME68",
+   "node": "section:Commune/C2#Lectio4",
+   "line": 2,
+   "source": "english",
+   "word": [
+    565,
+    568
+   ],
+   "phrase": [
+    560,
+    645
+   ],
+   "phraseOther": [
+    459,
+    529
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "not",
+   "phraseText": "Fret not thyself because of the evil-doers, for they shall soon dry up like the grass",
+   "phraseOtherText": "Noli æmulári in malignántibus quóniam tamquam fœnum velóciter aréscent",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ME69",
+   "node": "section:Horas/Tempora/Pasc3-1#Lectio3",
+   "line": 1,
+   "source": "english",
+   "word": [
+    67,
+    72
+   ],
+   "phrase": [
+    53,
+    112
+   ],
+   "phraseOther": [
+    38,
+    88
+   ],
+   "link": [
+    42,
+    47
+   ],
+   "strong": [
+    42,
+    47
+   ],
+   "wordText": "saith",
+   "phraseText": "These things, saith he, that hath the sharp two edged sword",
+   "phraseOtherText": "Hæc dicit qui habet rhomphǽam utráque parte acútam",
+   "strongText": "dicit",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ME70",
+   "node": "section:Horas/Sancti/10-17#Communio",
+   "line": 1,
+   "source": "english",
+   "word": [
+    44,
+    51
+   ],
+   "phrase": [
+    41,
+    68
+   ],
+   "phraseOther": [
+    40,
+    64
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "browses",
+   "phraseText": "He browses among the lilies",
+   "phraseOtherText": "qui páscitur inter lília",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ME71",
+   "node": "section:Horas/Tempora/Pasc6-0#Lectio7",
+   "line": 6,
+   "source": "english",
+   "word": [
+    593,
+    595
+   ],
+   "phrase": [
+    567,
+    629
+   ],
+   "phraseOther": [
+    377,
+    401
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "it",
+   "phraseText": "that they might know that it was by the grace of God that they",
+   "phraseOtherText": "ut scirent se Dei grátia",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ME72",
+   "node": "section:Horas/Tempora/Pent10-4#Lectio1",
+   "line": 5,
+   "source": "english",
+   "word": [
+    29,
+    37
+   ],
+   "phrase": [
+    2,
+    88
+   ],
+   "phraseOther": [
+    2,
+    65
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "offended",
+   "phraseText": "And the children of Israel offended the Lord their God with things that were not right",
+   "phraseOtherText": "Et offendérunt fílii Israël verbis non rectis Dóminum Deum suum",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "ME73",
+   "node": "section:Commune/C4#Responsory1",
+   "line": 2,
+   "source": "english",
+   "word": [
+    48,
+    54
+   ],
+   "phrase": [
+    48,
+    99
+   ],
+   "phraseOther": [
+    44,
+    79
+   ],
+   "link": [
+    44,
+    48
+   ],
+   "strong": [
+    44,
+    48
+   ],
+   "wordText": "behold",
+   "phraseText": "behold, I have gained beside them five talents more",
+   "phraseOtherText": "ecce ália quinque superlucrátus sum",
+   "strongText": "ecce",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "ME74",
+   "node": "section:Horas/Sancti/05-08#Introitus",
+   "line": 1,
+   "source": "english",
+   "word": [
+    51,
+    57
+   ],
+   "phrase": [
+    38,
+    69
+   ],
+   "phraseOther": [
+    42,
+    71
+   ],
+   "link": [
+    42,
+    50
+   ],
+   "strong": [
+    42,
+    50
+   ],
+   "wordText": "mighty",
+   "phraseText": "you that are mighty in strength",
+   "phraseOtherText": "poténtes virtúte, qui tácitis",
+   "strongText": "poténtes",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL0",
+   "node": "verse:Act/9/5",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    48,
+    53
+   ],
+   "phrase": [
+    40,
+    53
+   ],
+   "phraseOther": [
+    41,
+    51
+   ],
+   "link": [
+    46,
+    51
+   ],
+   "strong": [
+    46,
+    51
+   ],
+   "wordText": "Jesus",
+   "phraseText": "Ego sum Jesus",
+   "phraseOtherText": "I am Jesus",
+   "strongText": "Jesus",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL1",
+   "node": "verse:2Cor/13/10",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    32,
+    40
+   ],
+   "phrase": [
+    25,
+    72
+   ],
+   "phraseOther": [
+    45,
+    117
+   ],
+   "link": [
+    56,
+    63
+   ],
+   "strong": [
+    56,
+    63
+   ],
+   "wordText": "praesens",
+   "phraseText": "ut non praesens durius agam secundum potestatem",
+   "phraseOtherText": "that being present, I may not deal more severely, according to the power",
+   "strongText": "present",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL2",
+   "node": "verse:Apoc/2/27",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    16,
+    21
+   ],
+   "phrase": [
+    0,
+    28
+   ],
+   "phraseOther": [
+    0,
+    41
+   ],
+   "link": [
+    30,
+    33
+   ],
+   "strong": [
+    30,
+    33
+   ],
+   "wordText": "virga",
+   "phraseText": "et reget eas in virga ferrea",
+   "phraseOtherText": "And he shall rule them with a rod of iron",
+   "strongText": "rod",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL3",
+   "node": "verse:Luc/11/21",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    0,
+    3
+   ],
+   "phrase": [
+    0,
+    39
+   ],
+   "phraseOther": [
+    0,
+    43
+   ],
+   "link": [
+    0,
+    4
+   ],
+   "strong": [
+    0,
+    4
+   ],
+   "wordText": "Cum",
+   "phraseText": "Cum fortis armatus custodit atrium suum",
+   "phraseOtherText": "When a strong man, armed, keepeth his court",
+   "strongText": "When",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL4",
+   "node": "verse:Job/39/7",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    0,
+    9
+   ],
+   "phrase": [
+    0,
+    32
+   ],
+   "phraseOther": [
+    0,
+    37
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "Contemnit",
+   "phraseText": "Contemnit multitudinem civitatis",
+   "phraseOtherText": "He scorneth the multitude of the city",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BL5",
+   "node": "verse:Luc/2/5",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    26,
+    36
+   ],
+   "phrase": [
+    26,
+    58
+   ],
+   "phraseOther": [
+    26,
+    63
+   ],
+   "link": [
+    30,
+    38
+   ],
+   "strong": [
+    30,
+    38
+   ],
+   "wordText": "desponsata",
+   "phraseText": "desponsata sibi uxore praegnante",
+   "phraseOtherText": "his espoused wife, who was with child",
+   "strongText": "espoused",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL6",
+   "node": "verse:Ex/29/46",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    56,
+    61
+   ],
+   "phrase": [
+    39,
+    69
+   ],
+   "phraseOther": [
+    50,
+    96
+   ],
+   "link": [
+    83,
+    87
+   ],
+   "strong": [
+    83,
+    87
+   ],
+   "wordText": "terra",
+   "phraseText": "qui eduxi eos de terra Aegypti",
+   "phraseOtherText": "who have brought them out of the land of Egypt",
+   "strongText": "land",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL7",
+   "node": "verse:Apoc/2/28",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    20,
+    21
+   ],
+   "phrase": [
+    0,
+    31
+   ],
+   "phraseOther": [
+    0,
+    33
+   ],
+   "link": [
+    19,
+    23
+   ],
+   "strong": [
+    19,
+    23
+   ],
+   "wordText": "a",
+   "phraseText": "sicut et ego accepi a Patre meo",
+   "phraseOtherText": "As I also received from my Father",
+   "strongText": "from",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL8",
+   "node": "verse:Dan/11/19",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    50,
+    52
+   ],
+   "phrase": [
+    50,
+    61
+   ],
+   "phraseOther": [
+    58,
+    78
+   ],
+   "link": [
+    58,
+    61
+   ],
+   "strong": [
+    58,
+    61
+   ],
+   "wordText": "et",
+   "phraseText": "et impinget",
+   "phraseOtherText": "and he shall stumble",
+   "strongText": "and",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL9",
+   "node": "verse:Job/10/15",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    20,
+    23
+   ],
+   "phrase": [
+    20,
+    32
+   ],
+   "phraseOther": [
+    20,
+    31
+   ],
+   "link": [
+    20,
+    23
+   ],
+   "strong": [
+    20,
+    23
+   ],
+   "wordText": "vae",
+   "phraseText": "vae mihi est",
+   "phraseOtherText": "woe unto me",
+   "strongText": "woe",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL10",
+   "node": "verse:2Reg/20/6",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    10,
+    15
+   ],
+   "phrase": [
+    0,
+    25
+   ],
+   "phraseOther": [
+    0,
+    24
+   ],
+   "link": [
+    4,
+    9
+   ],
+   "strong": [
+    4,
+    9
+   ],
+   "wordText": "David",
+   "phraseText": "Ait autem David ad Abisai",
+   "phraseOtherText": "And David said to Abisai",
+   "strongText": "David",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL11",
+   "node": "verse:Rom/13/3",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    110,
+    116
+   ],
+   "phrase": [
+    99,
+    124
+   ],
+   "phraseOther": [
+    129,
+    169
+   ],
+   "link": [
+    149,
+    155
+   ],
+   "strong": [
+    149,
+    155
+   ],
+   "wordText": "laudem",
+   "phraseText": "et habebis laudem ex illa",
+   "phraseOtherText": "and thou shalt have praise from the same",
+   "strongText": "praise",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL12",
+   "node": "verse:Joann/4/26",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    37,
+    42
+   ],
+   "phrase": [
+    26,
+    42
+   ],
+   "phraseOther": [
+    29,
+    54
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "tecum",
+   "phraseText": "qui loquor tecum",
+   "phraseOtherText": "who am speaking with thee",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BL13",
+   "node": "verse:1Reg/16/5",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    144,
+    147
+   ],
+   "phrase": [
+    144,
+    162
+   ],
+   "phraseOther": [
+    173,
+    194
+   ],
+   "link": [
+    173,
+    177
+   ],
+   "strong": [
+    173,
+    177
+   ],
+   "wordText": "eos",
+   "phraseText": "eos ad sacrificium",
+   "phraseOtherText": "them to the sacrifice",
+   "strongText": "them",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL14",
+   "node": "verse:Act/1/12",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    38,
+    41
+   ],
+   "phrase": [
+    30,
+    57
+   ],
+   "phraseOther": [
+    33,
+    69
+   ],
+   "link": [
+    48,
+    52
+   ],
+   "strong": [
+    48,
+    52
+   ],
+   "wordText": "qui",
+   "phraseText": "a monte qui vocatur Oliveti",
+   "phraseOtherText": "from the mount that is called Olivet",
+   "strongText": "that",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL15",
+   "node": "verse:Joann/19/41",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    79,
+    81
+   ],
+   "phrase": [
+    79,
+    114
+   ],
+   "phraseOther": [
+    97,
+    129
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "in",
+   "phraseText": "in quo nondum quisquam positus erat",
+   "phraseOtherText": "wherein no man had yet been laid",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BL16",
+   "node": "verse:Joann/5/7",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    88,
+    90
+   ],
+   "phrase": [
+    81,
+    102
+   ],
+   "phraseOther": [
+    76,
+    99
+   ],
+   "link": [
+    83,
+    85
+   ],
+   "strong": [
+    83,
+    85
+   ],
+   "wordText": "me",
+   "phraseText": "mittat me in piscinam",
+   "phraseOtherText": "to put me into the pond",
+   "strongText": "me",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL17",
+   "node": "verse:Act/6/8",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    73,
+    78
+   ],
+   "phrase": [
+    46,
+    88
+   ],
+   "phraseOther": [
+    42,
+    89
+   ],
+   "link": [
+    46,
+    51
+   ],
+   "strong": [
+    46,
+    51
+   ],
+   "wordText": "magna",
+   "phraseText": "faciebat prodigia et signa magna in populo",
+   "phraseOtherText": "did great wonders and miracles among the people",
+   "strongText": "great",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL18",
+   "node": "verse:Dan/3/45",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    54,
+    59
+   ],
+   "phrase": [
+    41,
+    74
+   ],
+   "phraseOther": [
+    56,
+    87
+   ],
+   "link": [
+    69,
+    73
+   ],
+   "strong": [
+    69,
+    73
+   ],
+   "wordText": "super",
+   "phraseText": "et gloriosus super orbem terrarum",
+   "phraseOtherText": "and glorious over all the world",
+   "strongText": "over",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL19",
+   "node": "verse:3Reg/9/24",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    69,
+    82
+   ],
+   "phrase": [
+    64,
+    93
+   ],
+   "phraseOther": [
+    74,
+    105
+   ],
+   "link": [
+    92,
+    97
+   ],
+   "strong": [
+    92,
+    97
+   ],
+   "wordText": "aedificaverat",
+   "phraseText": "quam aedificaverat ei Salomon",
+   "phraseOtherText": "which Solomon had built for her",
+   "strongText": "built",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL20",
+   "node": "verse:Job/38/39",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    57,
+    65
+   ],
+   "phrase": [
+    32,
+    65
+   ],
+   "phraseOther": [
+    41,
+    79
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "implebis",
+   "phraseText": "et animam catulorum ejus implebis",
+   "phraseOtherText": "and satisfy the appetite of her whelps",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BL21",
+   "node": "verse:Cant/3/10",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    80,
+    88
+   ],
+   "phrase": [
+    74,
+    125
+   ],
+   "phraseOther": [
+    81,
+    145
+   ],
+   "link": [
+    107,
+    114
+   ],
+   "strong": [
+    107,
+    114
+   ],
+   "wordText": "caritate",
+   "phraseText": "media caritate constravit, propter filias Jerusalem",
+   "phraseOtherText": "the midst he covered with charity for the daughters of Jerusalem",
+   "strongText": "charity",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL22",
+   "node": "verse:Hebr/10/15",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    25,
+    33
+   ],
+   "phrase": [
+    0,
+    41
+   ],
+   "phraseOther": [
+    0,
+    47
+   ],
+   "link": [
+    13,
+    18
+   ],
+   "strong": [
+    13,
+    18
+   ],
+   "wordText": "Spiritus",
+   "phraseText": "Contestatur autem nos et Spiritus Sanctus",
+   "phraseOtherText": "And the Holy Ghost also doth testify this to us",
+   "strongText": "Ghost",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL23",
+   "node": "verse:Ex/38/10",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    16,
+    23
+   ],
+   "phrase": [
+    0,
+    23
+   ],
+   "phraseOther": [
+    0,
+    23
+   ],
+   "link": [
+    0,
+    6
+   ],
+   "strong": [
+    0,
+    6
+   ],
+   "wordText": "viginti",
+   "phraseText": "columnae aeneae viginti",
+   "phraseOtherText": "Twenty pillars of brass",
+   "strongText": "Twenty",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL24",
+   "node": "verse:Lev/12/4",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    153,
+    167
+   ],
+   "phrase": [
+    131,
+    172
+   ],
+   "phraseOther": [
+    152,
+    199
+   ],
+   "link": [
+    174,
+    186
+   ],
+   "strong": [
+    174,
+    186
+   ],
+   "wordText": "purificationis",
+   "phraseText": "donec impleantur dies purificationis suae",
+   "phraseOtherText": "until the days of her purification be fulfilled",
+   "strongText": "purification",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL25",
+   "node": "verse:Luc/7/13",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    70,
+    74
+   ],
+   "phrase": [
+    70,
+    80
+   ],
+   "phraseOther": [
+    72,
+    80
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "Noli",
+   "phraseText": "Noli flere",
+   "phraseOtherText": "Weep not",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BL26",
+   "node": "verse:Luc/4/11",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    19,
+    26
+   ],
+   "phrase": [
+    0,
+    29
+   ],
+   "phraseOther": [
+    0,
+    47
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "tollent",
+   "phraseText": "et quia in manibus tollent te",
+   "phraseOtherText": "And that in their hands they shall bear thee up",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BL27",
+   "node": "verse:Lev/8/24",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    115,
+    123
+   ],
+   "phrase": [
+    112,
+    145
+   ],
+   "phraseOther": [
+    152,
+    227
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "pollices",
+   "phraseText": "et pollices manus ac pedis dextri",
+   "phraseOtherText": "and the thumbs of their right hands, and the great toes of their right feet",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BL28",
+   "node": "verse:3Reg/16/13",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    17,
+    24
+   ],
+   "phrase": [
+    0,
+    30
+   ],
+   "phraseOther": [
+    0,
+    25
+   ],
+   "link": [
+    12,
+    16
+   ],
+   "strong": [
+    12,
+    16
+   ],
+   "wordText": "peccata",
+   "phraseText": "propter universa peccata Baasa",
+   "phraseOtherText": "For all the sins of Baasa",
+   "strongText": "sins",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL29",
+   "node": "verse:Joann/14/1",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    44,
+    46
+   ],
+   "phrase": [
+    44,
+    60
+   ],
+   "phraseOther": [
+    52,
+    70
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "et",
+   "phraseText": "et in me credite",
+   "phraseOtherText": "believe also in me",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BL30",
+   "node": "verse:1Reg/16/9",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    45,
+    49
+   ],
+   "phrase": [
+    39,
+    68
+   ],
+   "phraseOther": [
+    44,
+    77
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "hunc",
+   "phraseText": "Etiam hunc non elegit Dominus",
+   "phraseOtherText": "Neither hath the Lord chosen this",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BL31",
+   "node": "verse:Job/38/3",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    18,
+    24
+   ],
+   "phrase": [
+    0,
+    29
+   ],
+   "phraseOther": [
+    0,
+    28
+   ],
+   "link": [
+    12,
+    17
+   ],
+   "strong": [
+    12,
+    17
+   ],
+   "wordText": "lumbos",
+   "phraseText": "Accinge sicut vir lumbos tuos",
+   "phraseOtherText": "Gird up thy loins like a man",
+   "strongText": "loins",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL32",
+   "node": "verse:Job/34/21",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    0,
+    5
+   ],
+   "phrase": [
+    0,
+    34
+   ],
+   "phraseOther": [
+    0,
+    37
+   ],
+   "link": [
+    8,
+    12
+   ],
+   "strong": [
+    8,
+    12
+   ],
+   "wordText": "Oculi",
+   "phraseText": "Oculi enim ejus super vias hominum",
+   "phraseOtherText": "For his eyes are upon the ways of men",
+   "strongText": "eyes",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL33",
+   "node": "verse:1Joann/4/12",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    37,
+    44
+   ],
+   "phrase": [
+    24,
+    44
+   ],
+   "phraseOther": [
+    34,
+    56
+   ],
+   "link": [
+    49,
+    56
+   ],
+   "strong": [
+    49,
+    56
+   ],
+   "wordText": "invicem",
+   "phraseText": "Si diligamus invicem",
+   "phraseOtherText": "If we love one another",
+   "strongText": "another",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL34",
+   "node": "verse:2Par/12/7",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    107,
+    111
+   ],
+   "phrase": [
+    92,
+    111
+   ],
+   "phraseOther": [
+    92,
+    116
+   ],
+   "link": [
+    105,
+    108
+   ],
+   "strong": [
+    105,
+    108
+   ],
+   "wordText": "sunt",
+   "phraseText": "Quia humiliati sunt",
+   "phraseOtherText": "Because they are humbled",
+   "strongText": "are",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL35",
+   "node": "verse:4Reg/16/7",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    12,
+    17
+   ],
+   "phrase": [
+    0,
+    62
+   ],
+   "phraseOther": [
+    0,
+    68
+   ],
+   "link": [
+    4,
+    9
+   ],
+   "strong": [
+    4,
+    9
+   ],
+   "wordText": "Achaz",
+   "phraseText": "Misit autem Achaz nuntios ad Theglathphalasar regem Assyriorum",
+   "phraseOtherText": "And Achaz sent messengers to Theglathphalasar, king of the Assyrians",
+   "strongText": "Achaz",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL36",
+   "node": "verse:4Reg/20/6",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    87,
+    96
+   ],
+   "phrase": [
+    46,
+    101
+   ],
+   "phraseOther": [
+    61,
+    124
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "civitatem",
+   "phraseText": "de manu regis Assyriorum liberabo te, et civitatem hanc",
+   "phraseOtherText": "thee and this city out of the hand of the king of the Assyrians",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BL37",
+   "node": "verse:Hab/3/16",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    123,
+    130
+   ],
+   "phrase": [
+    110,
+    130
+   ],
+   "phraseOther": [
+    110,
+    128
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "scateat",
+   "phraseText": "et subter me scateat",
+   "phraseOtherText": "and swarm under me",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BL38",
+   "node": "verse:Eccle/3/21",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    5,
+    10
+   ],
+   "phrase": [
+    0,
+    31
+   ],
+   "phraseOther": [
+    0,
+    41
+   ],
+   "link": [
+    4,
+    11
+   ],
+   "strong": [
+    4,
+    11
+   ],
+   "wordText": "novit",
+   "phraseText": "Quis novit si spiritus filiorum",
+   "phraseOtherText": "Who knoweth if the spirit of the children",
+   "strongText": "knoweth",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL39",
+   "node": "verse:Job/27/16",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    17,
+    22
+   ],
+   "phrase": [
+    0,
+    38
+   ],
+   "phraseOther": [
+    0,
+    41
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "quasi",
+   "phraseText": "Si comportaverit quasi terram argentum",
+   "phraseOtherText": "If he shall heap together silver as earth",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BL40",
+   "node": "verse:2Par/10/4",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    21,
+    25
+   ],
+   "phrase": [
+    0,
+    37
+   ],
+   "phraseOther": [
+    0,
+    49
+   ],
+   "link": [
+    45,
+    49
+   ],
+   "strong": [
+    45,
+    49
+   ],
+   "wordText": "jugo",
+   "phraseText": "Pater tuus durissimo jugo nos pressit",
+   "phraseOtherText": "Thy father oppressed us with a most grievous yoke",
+   "strongText": "yoke",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL41",
+   "node": "verse:2Reg/23/31",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    9,
+    19
+   ],
+   "phrase": [
+    0,
+    19
+   ],
+   "phraseOther": [
+    0,
+    23
+   ],
+   "link": [
+    14,
+    23
+   ],
+   "strong": [
+    14,
+    23
+   ],
+   "wordText": "Arbathites",
+   "phraseText": "Abialbon Arbathites",
+   "phraseOtherText": "Abialbon, the Arbathite",
+   "strongText": "Arbathite",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL42",
+   "node": "verse:Marc/10/19",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    87,
+    89
+   ],
+   "phrase": [
+    87,
+    105
+   ],
+   "phraseOther": [
+    106,
+    118
+   ],
+   "link": [
+    109,
+    112
+   ],
+   "strong": [
+    109,
+    112
+   ],
+   "wordText": "ne",
+   "phraseText": "ne fraudem feceris",
+   "phraseOtherText": "do not fraud",
+   "strongText": "not",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL43",
+   "node": "verse:Sap/6/20",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    0,
+    11
+   ],
+   "phrase": [
+    0,
+    41
+   ],
+   "phraseOther": [
+    0,
+    37
+   ],
+   "link": [
+    4,
+    16
+   ],
+   "strong": [
+    4,
+    16
+   ],
+   "wordText": "incorruptio",
+   "phraseText": "incorruptio autem facit esse proximum Deo",
+   "phraseOtherText": "And incorruption bringeth near to God",
+   "strongText": "incorruption",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL44",
+   "node": "verse:Act/25/9",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    110,
+    113
+   ],
+   "phrase": [
+    100,
+    130
+   ],
+   "phraseOther": [
+    101,
+    146
+   ],
+   "link": [
+    124,
+    129
+   ],
+   "strong": [
+    124,
+    129
+   ],
+   "wordText": "his",
+   "phraseText": "et ibi de his judicari apud me",
+   "phraseOtherText": "and there be judged of these things before me",
+   "strongText": "these",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL45",
+   "node": "verse:Act/7/51",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    105,
+    111
+   ],
+   "phrase": [
+    92,
+    111
+   ],
+   "phraseOther": [
+    86,
+    105
+   ],
+   "link": [
+    89,
+    93
+   ],
+   "strong": [
+    89,
+    93
+   ],
+   "wordText": "vestri",
+   "phraseText": "sicut patres vestri",
+   "phraseOtherText": "as your fathers did",
+   "strongText": "your",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL46",
+   "node": "verse:Luc/9/18",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    30,
+    35
+   ],
+   "phrase": [
+    14,
+    35
+   ],
+   "phraseOther": [
+    21,
+    44
+   ],
+   "link": [
+    37,
+    44
+   ],
+   "strong": [
+    37,
+    44
+   ],
+   "wordText": "orans",
+   "phraseText": "cum solus esset orans",
+   "phraseOtherText": "as he was alone praying",
+   "strongText": "praying",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL47",
+   "node": "verse:Marc/8/22",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    46,
+    48
+   ],
+   "phrase": [
+    46,
+    79
+   ],
+   "phraseOther": [
+    63,
+    97
+   ],
+   "link": [
+    63,
+    66
+   ],
+   "strong": [
+    63,
+    66
+   ],
+   "wordText": "et",
+   "phraseText": "et rogabant eum ut illum tangeret",
+   "phraseOtherText": "and they besought him to touch him",
+   "strongText": "and",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL48",
+   "node": "verse:Marc/14/59",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    7,
+    11
+   ],
+   "phrase": [
+    0,
+    42
+   ],
+   "phraseOther": [
+    0,
+    31
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "erat",
+   "phraseText": "Et non erat conveniens testimonium illorum",
+   "phraseOtherText": "And their witness did not agree",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BL49",
+   "node": "verse:Joann/9/41",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    40,
+    49
+   ],
+   "phrase": [
+    36,
+    58
+   ],
+   "phraseOther": [
+    39,
+    62
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "haberetis",
+   "phraseText": "non haberetis peccatum",
+   "phraseOtherText": "you should not have sin",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BL50",
+   "node": "verse:Ex/23/11",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    140,
+    143
+   ],
+   "phrase": [
+    140,
+    177
+   ],
+   "phraseOther": [
+    172,
+    224
+   ],
+   "link": [
+    172,
+    174
+   ],
+   "strong": [
+    172,
+    174
+   ],
+   "wordText": "ita",
+   "phraseText": "ita facies in vinea et in oliveto tuo",
+   "phraseOtherText": "so shalt thou do with thy vineyard and thy oliveyard",
+   "strongText": "so",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL51",
+   "node": "verse:4Reg/7/1",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    113,
+    117
+   ],
+   "phrase": [
+    86,
+    117
+   ],
+   "phraseOther": [
+    97,
+    145
+   ],
+   "link": [
+    119,
+    124
+   ],
+   "strong": [
+    119,
+    124
+   ],
+   "wordText": "erit",
+   "phraseText": "modius similae uno statere erit",
+   "phraseOtherText": "a bushel of fine hour shall be sold for a stater",
+   "strongText": "shall",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL52",
+   "node": "verse:Lev/7/12",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    89,
+    91
+   ],
+   "phrase": [
+    89,
+    115
+   ],
+   "phraseOther": [
+    95,
+    134
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "et",
+   "phraseText": "et lagana azyma uncta oleo",
+   "phraseOtherText": "and unleavened wafers anointed with oil",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BL53",
+   "node": "verse:Job/8/20",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    19,
+    28
+   ],
+   "phrase": [
+    0,
+    28
+   ],
+   "phraseOther": [
+    0,
+    33
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "simplicem",
+   "phraseText": "Deus non projiciet simplicem",
+   "phraseOtherText": "God will not cast away the simple",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BL54",
+   "node": "verse:1Reg/23/4",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    72,
+    76
+   ],
+   "phrase": [
+    69,
+    86
+   ],
+   "phraseOther": [
+    82,
+    97
+   ],
+   "link": [
+    86,
+    88
+   ],
+   "strong": [
+    86,
+    88
+   ],
+   "wordText": "vade",
+   "phraseText": "et vade in Ceilam",
+   "phraseOtherText": "and go to Ceila",
+   "strongText": "go",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL55",
+   "node": "verse:Luc/10/24",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    126,
+    129
+   ],
+   "phrase": [
+    123,
+    139
+   ],
+   "phraseOther": [
+    154,
+    177
+   ],
+   "link": [
+    163,
+    166
+   ],
+   "strong": [
+    163,
+    166
+   ],
+   "wordText": "non",
+   "phraseText": "et non audierunt",
+   "phraseOtherText": "and have not heard them",
+   "strongText": "not",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL56",
+   "node": "verse:Matt/25/33",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    39,
+    45
+   ],
+   "phrase": [
+    39,
+    63
+   ],
+   "phraseOther": [
+    46,
+    71
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "haedos",
+   "phraseText": "haedos autem a sinistris",
+   "phraseOtherText": "but the goats on the left",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BL57",
+   "node": "verse:Lev/20/20",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    115,
+    119
+   ],
+   "phrase": [
+    91,
+    119
+   ],
+   "phraseOther": [
+    129,
+    154
+   ],
+   "link": [
+    114,
+    117
+   ],
+   "strong": null,
+   "wordText": "suum",
+   "phraseText": "portabunt ambo peccatum suum",
+   "phraseOtherText": "both shall bear their sin",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null,
+   "note": "The word table links \"suum\" to \"his\" outside the phrase, so no single word is lit."
+  },
+  {
+   "id": "BL58",
+   "node": "verse:Act/8/1",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    83,
+    88
+   ],
+   "phrase": [
+    80,
+    115
+   ],
+   "phraseOther": [
+    98,
+    147
+   ],
+   "link": [
+    112,
+    115
+   ],
+   "strong": [
+    112,
+    115
+   ],
+   "wordText": "omnes",
+   "phraseText": "et omnes dispersi sunt per regiones",
+   "phraseOtherText": "and they were all dispersed through the countries",
+   "strongText": "all",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL59",
+   "node": "verse:Rom/13/6",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    13,
+    20
+   ],
+   "phrase": [
+    0,
+    31
+   ],
+   "phraseOther": [
+    0,
+    34
+   ],
+   "link": [
+    27,
+    34
+   ],
+   "strong": [
+    27,
+    34
+   ],
+   "wordText": "tributa",
+   "phraseText": "Ideo enim et tributa praestatis",
+   "phraseOtherText": "For therefore also you pay tribute",
+   "strongText": "tribute",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL60",
+   "node": "verse:Joann/9/22",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    80,
+    86
+   ],
+   "phrase": [
+    56,
+    86
+   ],
+   "phraseOther": [
+    61,
+    109
+   ],
+   "link": [
+    69,
+    73
+   ],
+   "strong": [
+    69,
+    73
+   ],
+   "wordText": "Judaei",
+   "phraseText": "jam enim conspiraverunt Judaei",
+   "phraseOtherText": "for the Jews had already agreed among themselves",
+   "strongText": "Jews",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL61",
+   "node": "verse:Matt/25/5",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    6,
+    11
+   ],
+   "phrase": [
+    0,
+    27
+   ],
+   "phraseOther": [
+    0,
+    32
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "autem",
+   "phraseText": "Moram autem faciente sponso",
+   "phraseOtherText": "And while the bridegroom tarried",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BL62",
+   "node": "verse:Joann/19/20",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    24,
+    33
+   ],
+   "phrase": [
+    0,
+    42
+   ],
+   "phraseOther": [
+    0,
+    48
+   ],
+   "link": [
+    35,
+    39
+   ],
+   "strong": [
+    35,
+    39
+   ],
+   "wordText": "Judaeorum",
+   "phraseText": "Hunc ergo titulum multi Judaeorum legerunt",
+   "phraseOtherText": "This title, therefore, many of the Jews did read",
+   "strongText": "Jews",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL63",
+   "node": "verse:Dan/2/31",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    4,
+    7
+   ],
+   "phrase": [
+    4,
+    7
+   ],
+   "phraseOther": [
+    6,
+    12
+   ],
+   "link": [
+    8,
+    12
+   ],
+   "strong": [
+    8,
+    12
+   ],
+   "wordText": "rex",
+   "phraseText": "rex",
+   "phraseOtherText": "O king",
+   "strongText": "king",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL64",
+   "node": "verse:Matt/13/45",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    41,
+    52
+   ],
+   "phrase": [
+    34,
+    80
+   ],
+   "phraseOther": [
+    37,
+    70
+   ],
+   "link": [
+    42,
+    50
+   ],
+   "strong": [
+    42,
+    50
+   ],
+   "wordText": "negotiatori",
+   "phraseText": "homini negotiatori, quaerenti bonas margaritas",
+   "phraseOtherText": "to a merchant seeking good pearls",
+   "strongText": "merchant",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL65",
+   "node": "verse:Ex/1/15",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    12,
+    15
+   ],
+   "phrase": [
+    0,
+    48
+   ],
+   "phraseOther": [
+    0,
+    58
+   ],
+   "link": [
+    8,
+    12
+   ],
+   "strong": [
+    8,
+    12
+   ],
+   "wordText": "rex",
+   "phraseText": "Dixit autem rex Aegypti obstetricibus Hebraeorum",
+   "phraseOtherText": "And the king of Egypt spoke to the midwives of the Hebrews",
+   "strongText": "king",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL66",
+   "node": "verse:1Reg/15/34",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    32,
+    36
+   ],
+   "phrase": [
+    0,
+    41
+   ],
+   "phraseOther": [
+    0,
+    45
+   ],
+   "link": [
+    36,
+    40
+   ],
+   "strong": [
+    36,
+    40
+   ],
+   "wordText": "Saul",
+   "phraseText": "Abiit autem Samuel in Ramatha : Saul vero",
+   "phraseOtherText": "And Samuel departed to Ramatha: but Saul went",
+   "strongText": "Saul",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL67",
+   "node": "verse:Eccle/2/13",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    74,
+    75
+   ],
+   "phrase": [
+    54,
+    84
+   ],
+   "phraseOther": [
+    38,
+    78
+   ],
+   "link": [
+    65,
+    69
+   ],
+   "strong": [
+    65,
+    69
+   ],
+   "wordText": "a",
+   "phraseText": "quantum differt lux a tenebris",
+   "phraseOtherText": "as much as light differeth from darkness",
+   "strongText": "from",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL68",
+   "node": "verse:Eph/6/20",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    0,
+    3
+   ],
+   "phrase": [
+    0,
+    34
+   ],
+   "phraseOther": [
+    0,
+    39
+   ],
+   "link": [
+    0,
+    3
+   ],
+   "strong": [
+    0,
+    3
+   ],
+   "wordText": "pro",
+   "phraseText": "pro quo legatione fungor in catena",
+   "phraseOtherText": "For which I am an ambassador in a chain",
+   "strongText": "For",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL69",
+   "node": "verse:Marc/6/7",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    3,
+    10
+   ],
+   "phrase": [
+    0,
+    19
+   ],
+   "phraseOther": [
+    0,
+    24
+   ],
+   "link": [
+    7,
+    13
+   ],
+   "strong": [
+    7,
+    13
+   ],
+   "wordText": "vocavit",
+   "phraseText": "Et vocavit duodecim",
+   "phraseOtherText": "And he called the twelve",
+   "strongText": "called",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL70",
+   "node": "verse:Tob/11/3",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    44,
+    49
+   ],
+   "phrase": [
+    23,
+    80
+   ],
+   "phraseOther": [
+    30,
+    89
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "gradu",
+   "phraseText": "præcedamus, et lento gradu sequantur iter nostrum familiæ",
+   "phraseOtherText": "let us go before, and let the family follow softly after us",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BL71",
+   "node": "verse:Luc/16/14",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    56,
+    58
+   ],
+   "phrase": [
+    56,
+    75
+   ],
+   "phraseOther": [
+    61,
+    81
+   ],
+   "link": [
+    61,
+    64
+   ],
+   "strong": [
+    61,
+    64
+   ],
+   "wordText": "et",
+   "phraseText": "et deridebant illum",
+   "phraseOtherText": "and they derided him",
+   "strongText": "and",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BL72",
+   "node": "verse:Ex/39/4",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    39,
+    46
+   ],
+   "phrase": [
+    36,
+    64
+   ],
+   "phraseOther": [
+    41,
+    66
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "utroque",
+   "phraseText": "in utroque latere summitatum",
+   "phraseOtherText": "in the top on either side",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BL73",
+   "node": "verse:1Joann/4/7",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    103,
+    112
+   ],
+   "phrase": [
+    100,
+    117
+   ],
+   "phraseOther": [
+    107,
+    122
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "cognoscit",
+   "phraseText": "et cognoscit Deum",
+   "phraseOtherText": "and knoweth God",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BL74",
+   "node": "verse:2Reg/2/19",
+   "line": 0,
+   "source": "latin",
+   "word": [
+    14,
+    19
+   ],
+   "phrase": [
+    0,
+    31
+   ],
+   "phraseOther": [
+    0,
+    29
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "autem",
+   "phraseText": "Persequebatur autem Asaël Abner",
+   "phraseOtherText": "And Asael pursued after Abner",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BE0",
+   "node": "verse:Luc/1/2",
+   "line": 0,
+   "source": "english",
+   "word": [
+    110,
+    114
+   ],
+   "phrase": [
+    47,
+    114
+   ],
+   "phraseOther": [
+    25,
+    82
+   ],
+   "link": [
+    74,
+    82
+   ],
+   "strong": [
+    74,
+    82
+   ],
+   "wordText": "word",
+   "phraseText": "who from the beginning were eye-witnesses and ministers of the word",
+   "phraseOtherText": "qui ab initio ipsi viderunt, et ministri fuerunt sermonis",
+   "strongText": "sermonis",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BE1",
+   "node": "verse:Joann/15/15",
+   "line": 0,
+   "source": "english",
+   "word": [
+    15,
+    19
+   ],
+   "phrase": [
+    0,
+    49
+   ],
+   "phraseOther": [
+    0,
+    45
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "call",
+   "phraseText": "I will not now call you servants: for the servant",
+   "phraseOtherText": "Jam non dicam vos servos : quia servus nescit",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BE2",
+   "node": "verse:Act/21/4",
+   "line": 0,
+   "source": "english",
+   "word": [
+    78,
+    81
+   ],
+   "phrase": [
+    53,
+    97
+   ],
+   "phraseOther": [
+    56,
+    87
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "the",
+   "phraseText": "who said to Paul through the Spirit, that he",
+   "phraseOtherText": "qui Paulo dicebant per Spiritum",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BE3",
+   "node": "verse:2Par/26/3",
+   "line": 0,
+   "source": "english",
+   "word": [
+    56,
+    58
+   ],
+   "phrase": [
+    52,
+    99
+   ],
+   "phraseOther": [
+    50,
+    100
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "he",
+   "phraseText": "and he reigned two and fifty years in Jerusalem",
+   "phraseOtherText": "et quinquaginta duobus annis regnavit in Jerusalem",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BE4",
+   "node": "verse:Ex/21/22",
+   "line": 0,
+   "source": "english",
+   "word": [
+    117,
+    120
+   ],
+   "phrase": [
+    94,
+    172
+   ],
+   "phraseOther": [
+    114,
+    166
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "for",
+   "phraseText": "he shall be answerable for so much damage as the woman's husband shall require",
+   "phraseOtherText": "subjacebit damno quantum maritus mulieris expetierit",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BE5",
+   "node": "verse:Job/6/28",
+   "line": 0,
+   "source": "english",
+   "word": [
+    30,
+    35
+   ],
+   "phrase": [
+    0,
+    45
+   ],
+   "phraseOther": [
+    0,
+    50
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "begun",
+   "phraseText": "However, finish what you have begun: give ear",
+   "phraseOtherText": "Verumtamen quod coepistis explete : praebete aurem",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BE6",
+   "node": "verse:1Reg/25/22",
+   "line": 0,
+   "source": "english",
+   "word": [
+    42,
+    46
+   ],
+   "phrase": [
+    14,
+    55
+   ],
+   "phraseOther": [
+    17,
+    46
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "foes",
+   "phraseText": "and so, and add more to the foes of David",
+   "phraseOtherText": "inimicis David, et haec addat",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BE7",
+   "node": "verse:Act/8/38",
+   "line": 0,
+   "source": "english",
+   "word": [
+    32,
+    37
+   ],
+   "phrase": [
+    0,
+    43
+   ],
+   "phraseOther": [
+    0,
+    22
+   ],
+   "link": [
+    10,
+    15
+   ],
+   "strong": [
+    10,
+    15
+   ],
+   "wordText": "stand",
+   "phraseText": "And he commanded the chariot to stand still",
+   "phraseOtherText": "Et jussit stare currum",
+   "strongText": "stare",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BE8",
+   "node": "verse:Joann/12/15",
+   "line": 0,
+   "source": "english",
+   "word": [
+    19,
+    21
+   ],
+   "phrase": [
+    10,
+    26
+   ],
+   "phraseOther": [
+    13,
+    23
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "of",
+   "phraseText": "daughter of Sion",
+   "phraseOtherText": "filia Sion",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BE9",
+   "node": "verse:Rom/1/28",
+   "line": 0,
+   "source": "english",
+   "word": [
+    104,
+    109
+   ],
+   "phrase": [
+    98,
+    116
+   ],
+   "phraseOther": [
+    89,
+    102
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "those",
+   "phraseText": "to do those things",
+   "phraseOtherText": "ut faciant ea",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BE10",
+   "node": "verse:Marc/4/1",
+   "line": 0,
+   "source": "english",
+   "word": [
+    71,
+    79
+   ],
+   "phrase": [
+    45,
+    97
+   ],
+   "phraseOther": [
+    34,
+    70
+   ],
+   "link": [
+    37,
+    47
+   ],
+   "strong": [
+    37,
+    47
+   ],
+   "wordText": "gathered",
+   "phraseText": "and a great multitude was gathered together unto him",
+   "phraseOtherText": "et congregata est ad eum turba multa",
+   "strongText": "congregata",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BE11",
+   "node": "verse:2Par/2/14",
+   "line": 0,
+   "source": "english",
+   "word": [
+    95,
+    97
+   ],
+   "phrase": [
+    71,
+    102
+   ],
+   "phraseOther": [
+    58,
+    83
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "in",
+   "phraseText": "who knoweth how to work in gold",
+   "phraseOtherText": "qui novit operari in auro",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BE12",
+   "node": "verse:Sap/18/12",
+   "line": 0,
+   "source": "english",
+   "word": [
+    126,
+    129
+   ],
+   "phrase": [
+    119,
+    169
+   ],
+   "phraseOther": [
+    129,
+    186
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "the",
+   "phraseText": "moment the noblest offspring of them was destroyed",
+   "phraseOtherText": "momento quæ erat præclarior natio illorum exterminata est",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BE13",
+   "node": "verse:Apoc/12/13",
+   "line": 0,
+   "source": "english",
+   "word": [
+    42,
+    46
+   ],
+   "phrase": [
+    25,
+    56
+   ],
+   "phraseOther": [
+    24,
+    54
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "unto",
+   "phraseText": "that he was cast unto the earth",
+   "phraseOtherText": "quod projectus esset in terram",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BE14",
+   "node": "verse:Luc/6/4",
+   "line": 0,
+   "source": "english",
+   "word": [
+    115,
+    120
+   ],
+   "phrase": [
+    115,
+    169
+   ],
+   "phraseOther": [
+    112,
+    161
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "which",
+   "phraseText": "which it is not lawful to eat but only for the priests",
+   "phraseOtherText": "quos non licet manducare nisi tantum sacerdotibus",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BE15",
+   "node": "verse:Job/9/8",
+   "line": 0,
+   "source": "english",
+   "word": [
+    64,
+    66
+   ],
+   "phrase": [
+    37,
+    74
+   ],
+   "phraseOther": [
+    27,
+    58
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "of",
+   "phraseText": "and walketh upon the waves of the sea",
+   "phraseOtherText": "et graditur super fluctus maris",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BE16",
+   "node": "verse:Lev/7/19",
+   "line": 0,
+   "source": "english",
+   "word": [
+    71,
+    76
+   ],
+   "phrase": [
+    67,
+    95
+   ],
+   "phraseOther": [
+    54,
+    73
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "shall",
+   "phraseText": "but shall be burnt with fire",
+   "phraseOtherText": "sed comburetur igni",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BE17",
+   "node": "verse:1Esdr/10/37",
+   "line": 0,
+   "source": "english",
+   "word": [
+    21,
+    24
+   ],
+   "phrase": [
+    21,
+    29
+   ],
+   "phraseOther": [
+    21,
+    28
+   ],
+   "link": [
+    21,
+    23
+   ],
+   "strong": [
+    21,
+    23
+   ],
+   "wordText": "and",
+   "phraseText": "and Jasi",
+   "phraseOtherText": "et Jasi",
+   "strongText": "et",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BE18",
+   "node": "verse:Ex/12/17",
+   "line": 0,
+   "source": "english",
+   "word": [
+    107,
+    110
+   ],
+   "phrase": [
+    91,
+    131
+   ],
+   "phraseOther": [
+    47,
+    88
+   ],
+   "link": [
+    72,
+    74
+   ],
+   "strong": [
+    72,
+    74
+   ],
+   "wordText": "out",
+   "phraseText": "forth your army out of the land of Egypt",
+   "phraseOtherText": "educam exercitum vestrum de terra Aegypti",
+   "strongText": "de",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BE19",
+   "node": "verse:Agg/1/14",
+   "line": 0,
+   "source": "english",
+   "word": [
+    0,
+    3
+   ],
+   "phrase": [
+    0,
+    47
+   ],
+   "phraseOther": [
+    0,
+    40
+   ],
+   "link": [
+    0,
+    2
+   ],
+   "strong": [
+    0,
+    2
+   ],
+   "wordText": "And",
+   "phraseText": "And the Lord stirred up the spirit of Zorobabel",
+   "phraseOtherText": "Et suscitavit Dominus spiritum Zorobabel",
+   "strongText": "Et",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BE20",
+   "node": "verse:Act/22/18",
+   "line": 0,
+   "source": "english",
+   "word": [
+    28,
+    32
+   ],
+   "phrase": [
+    28,
+    38
+   ],
+   "phraseOther": [
+    32,
+    39
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "Make",
+   "phraseText": "Make haste",
+   "phraseOtherText": "Festina",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BE21",
+   "node": "verse:Lev/9/22",
+   "line": 0,
+   "source": "english",
+   "word": [
+    67,
+    69
+   ],
+   "phrase": [
+    63,
+    89
+   ],
+   "phraseOther": [
+    45,
+    81
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "so",
+   "phraseText": "And so the victims for sin",
+   "phraseOtherText": "Sicque completis hostiis pro peccato",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BE22",
+   "node": "verse:Job/8/7",
+   "line": 0,
+   "source": "english",
+   "word": [
+    38,
+    42
+   ],
+   "phrase": [
+    0,
+    48
+   ],
+   "phraseOther": [
+    0,
+    40
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "were",
+   "phraseText": "In so much, that if thy former things were small",
+   "phraseOtherText": "in tantum ut si priora tua fuerint parva",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BE23",
+   "node": "verse:Rom/14/12",
+   "line": 0,
+   "source": "english",
+   "word": [
+    10,
+    15
+   ],
+   "phrase": [
+    0,
+    65
+   ],
+   "phraseOther": [
+    0,
+    53
+   ],
+   "link": [
+    7,
+    18
+   ],
+   "strong": [
+    7,
+    18
+   ],
+   "wordText": "every",
+   "phraseText": "Therefore every one of us shall render account for himself to God",
+   "phraseOtherText": "Itaque unusquisque nostrum pro se rationem reddet Deo",
+   "strongText": "unusquisque",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BE24",
+   "node": "verse:Act/5/4",
+   "line": 0,
+   "source": "english",
+   "word": [
+    31,
+    37
+   ],
+   "phrase": [
+    0,
+    45
+   ],
+   "phraseOther": [
+    0,
+    25
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "remain",
+   "phraseText": "Whilst it remained, did it not remain to thee",
+   "phraseOtherText": "nonne manens tibi manebat",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BE25",
+   "node": "verse:Gal/1/3",
+   "line": 0,
+   "source": "english",
+   "word": [
+    17,
+    20
+   ],
+   "phrase": [
+    17,
+    46
+   ],
+   "phraseOther": [
+    14,
+    32
+   ],
+   "link": [
+    14,
+    16
+   ],
+   "strong": [
+    14,
+    16
+   ],
+   "wordText": "and",
+   "phraseText": "and peace from God the Father",
+   "phraseOtherText": "et pax a Deo Patre",
+   "strongText": "et",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BE26",
+   "node": "verse:Ex/10/19",
+   "line": 0,
+   "source": "english",
+   "word": [
+    12,
+    13
+   ],
+   "phrase": [
+    0,
+    52
+   ],
+   "phraseOther": [
+    0,
+    51
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "a",
+   "phraseText": "And he made a very strong wind to blow from the west",
+   "phraseOtherText": "Qui flare fecit ventum ab occidente vehementissimum",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BE27",
+   "node": "verse:Lev/25/33",
+   "line": 0,
+   "source": "english",
+   "word": [
+    40,
+    44
+   ],
+   "phrase": [
+    25,
+    75
+   ],
+   "phraseOther": [
+    26,
+    60
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "they",
+   "phraseText": "in the jubilee they shall all return to the owners",
+   "phraseOtherText": "in jubilaeo revertentur ad dominos",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BE28",
+   "node": "verse:2Cor/3/2",
+   "line": 0,
+   "source": "english",
+   "word": [
+    59,
+    62
+   ],
+   "phrase": [
+    59,
+    78
+   ],
+   "phraseOther": [
+    69,
+    100
+   ],
+   "link": [
+    69,
+    71
+   ],
+   "strong": [
+    69,
+    71
+   ],
+   "wordText": "and",
+   "phraseText": "and read by all men",
+   "phraseOtherText": "et legitur ab omnibus hominibus",
+   "strongText": "et",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BE29",
+   "node": "verse:1Tim/4/2",
+   "line": 0,
+   "source": "english",
+   "word": [
+    0,
+    8
+   ],
+   "phrase": [
+    0,
+    26
+   ],
+   "phraseOther": [
+    0,
+    33
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "Speaking",
+   "phraseText": "Speaking lies in hypocrisy",
+   "phraseOtherText": "in hypocrisi loquentium mendacium",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BE30",
+   "node": "verse:Bar/5/8",
+   "line": 0,
+   "source": "english",
+   "word": [
+    25,
+    30
+   ],
+   "phrase": [
+    0,
+    76
+   ],
+   "phraseOther": [
+    0,
+    62
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "every",
+   "phraseText": "Moreover, the woods, and every sweet-smelling tree, have overshadowed Israel",
+   "phraseOtherText": "Obumbraverunt autem et silvæ, et omne lignum suavitatis Israël",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BE31",
+   "node": "verse:Luc/24/12",
+   "line": 0,
+   "source": "english",
+   "word": [
+    25,
+    27
+   ],
+   "phrase": [
+    0,
+    41
+   ],
+   "phraseOther": [
+    0,
+    43
+   ],
+   "link": [
+    30,
+    32
+   ],
+   "strong": [
+    30,
+    32
+   ],
+   "wordText": "to",
+   "phraseText": "But Peter rising up, ran to the sepulchre",
+   "phraseOtherText": "Petrus autem surgens cucurrit ad monumentum",
+   "strongText": "ad",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BE32",
+   "node": "verse:4Reg/25/3",
+   "line": 0,
+   "source": "english",
+   "word": [
+    109,
+    113
+   ],
+   "phrase": [
+    64,
+    113
+   ],
+   "phraseOther": [
+    51,
+    79
+   ],
+   "link": [
+    73,
+    79
+   ],
+   "strong": [
+    73,
+    79
+   ],
+   "wordText": "land",
+   "phraseText": "and there was no bread for the people of the land",
+   "phraseOtherText": "nec erat panis populo terrae",
+   "strongText": "terrae",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BE33",
+   "node": "verse:Lev/20/10",
+   "line": 0,
+   "source": "english",
+   "word": [
+    121,
+    130
+   ],
+   "phrase": [
+    95,
+    149
+   ],
+   "phraseOther": [
+    93,
+    136
+   ],
+   "link": [
+    128,
+    136
+   ],
+   "strong": [
+    128,
+    136
+   ],
+   "wordText": "adulterer",
+   "phraseText": "be put to death, both the adulterer and the adulteress",
+   "phraseOtherText": "sui, morte moriantur et moechus et adultera",
+   "strongText": "adultera",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BE34",
+   "node": "verse:Job/16/5",
+   "line": 0,
+   "source": "english",
+   "word": [
+    59,
+    63
+   ],
+   "phrase": [
+    37,
+    67
+   ],
+   "phraseOther": [
+    34,
+    65
+   ],
+   "link": [
+    56,
+    61
+   ],
+   "strong": [
+    56,
+    61
+   ],
+   "wordText": "over",
+   "phraseText": "and would wag my head over you",
+   "phraseOtherText": "et moverem caput meum super vos",
+   "strongText": "super",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BE35",
+   "node": "verse:Rom/1/6",
+   "line": 0,
+   "source": "english",
+   "word": [
+    19,
+    23
+   ],
+   "phrase": [
+    0,
+    50
+   ],
+   "phraseOther": [
+    0,
+    42
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "also",
+   "phraseText": "Among whom are you also the called of Jesus Christ",
+   "phraseOtherText": "in quibus estis et vos vocati Jesu Christi",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BE36",
+   "node": "verse:4Reg/22/8",
+   "line": 0,
+   "source": "english",
+   "word": [
+    154,
+    157
+   ],
+   "phrase": [
+    154,
+    168
+   ],
+   "phraseOther": [
+    118,
+    136
+   ],
+   "link": [
+    122,
+    124
+   ],
+   "strong": [
+    122,
+    124
+   ],
+   "wordText": "and",
+   "phraseText": "and he read it",
+   "phraseOtherText": "qui et legit illud",
+   "strongText": "et",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BE37",
+   "node": "verse:Luc/6/20",
+   "line": 0,
+   "source": "english",
+   "word": [
+    27,
+    29
+   ],
+   "phrase": [
+    0,
+    49
+   ],
+   "phraseOther": [
+    0,
+    42
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "on",
+   "phraseText": "And he lifting up his eyes on his disciples, said",
+   "phraseOtherText": "Et ipse elevatis oculis in discipulis suis",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BE38",
+   "node": "verse:Lev/20/24",
+   "line": 0,
+   "source": "english",
+   "word": [
+    168,
+    173
+   ],
+   "phrase": [
+    140,
+    180
+   ],
+   "phraseOther": [
+    134,
+    168
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "other",
+   "phraseText": "who have separated you from other people",
+   "phraseOtherText": "qui separavi vos a ceteris populis",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BE39",
+   "node": "verse:Dan/11/7",
+   "line": 0,
+   "source": "english",
+   "word": [
+    88,
+    93
+   ],
+   "phrase": [
+    84,
+    142
+   ],
+   "phraseOther": [
+    70,
+    111
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "shall",
+   "phraseText": "and shall enter into the province of the king of the north",
+   "phraseOtherText": "et ingredietur provinciam regis aquilonis",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BE40",
+   "node": "verse:1Reg/12/1",
+   "line": 0,
+   "source": "english",
+   "word": [
+    118,
+    122
+   ],
+   "phrase": [
+    97,
+    126
+   ],
+   "phraseOther": [
+    104,
+    132
+   ],
+   "link": [
+    117,
+    122
+   ],
+   "strong": [
+    117,
+    122
+   ],
+   "wordText": "over",
+   "phraseText": "and have made a king over you",
+   "phraseOtherText": "et constitui super vos regem",
+   "strongText": "super",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BE41",
+   "node": "verse:Job/21/8",
+   "line": 0,
+   "source": "english",
+   "word": [
+    63,
+    65
+   ],
+   "phrase": [
+    35,
+    100
+   ],
+   "phraseOther": [
+    33,
+    81
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "of",
+   "phraseText": "a multitude of kinsmen, and of children's children in their sight",
+   "phraseOtherText": "propinquorum turba et nepotum in conspectu eorum",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BE42",
+   "node": "verse:Act/27/10",
+   "line": 0,
+   "source": "english",
+   "word": [
+    75,
+    79
+   ],
+   "phrase": [
+    24,
+    86
+   ],
+   "phraseOther": [
+    19,
+    59
+   ],
+   "link": [
+    48,
+    53
+   ],
+   "strong": [
+    48,
+    53
+   ],
+   "wordText": "much",
+   "phraseText": "I see that the voyage begins to be with injury and much damage",
+   "phraseOtherText": "video quoniam cum injuria et multo damno",
+   "strongText": "multo",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BE43",
+   "node": "verse:Marc/9/36",
+   "line": 0,
+   "source": "english",
+   "word": [
+    136,
+    140
+   ],
+   "phrase": [
+    123,
+    143
+   ],
+   "phraseOther": [
+    117,
+    137
+   ],
+   "link": [
+    129,
+    134
+   ],
+   "strong": [
+    129,
+    134
+   ],
+   "wordText": "sent",
+   "phraseText": "but him that sent me",
+   "phraseOtherText": "sed eum qui misit me",
+   "strongText": "misit",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BE44",
+   "node": "verse:4Reg/14/2",
+   "line": 0,
+   "source": "english",
+   "word": [
+    117,
+    119
+   ],
+   "phrase": [
+    108,
+    155
+   ],
+   "phraseOther": [
+    105,
+    142
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "of",
+   "phraseText": "the name of his mother was Joadan, of Jerusalem",
+   "phraseOtherText": "Nomen matris ejus Joadan de Jerusalem",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BE45",
+   "node": "verse:Hebr/11/21",
+   "line": 0,
+   "source": "english",
+   "word": [
+    53,
+    55
+   ],
+   "phrase": [
+    28,
+    62
+   ],
+   "phraseOther": [
+    21,
+    55
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "of",
+   "phraseText": "blessed each of the sons of Joseph",
+   "phraseOtherText": "singulos filiorum Joseph benedixit",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BE46",
+   "node": "verse:Marc/16/2",
+   "line": 0,
+   "source": "english",
+   "word": [
+    68,
+    70
+   ],
+   "phrase": [
+    58,
+    84
+   ],
+   "phraseOther": [
+    30,
+    51
+   ],
+   "link": [
+    38,
+    40
+   ],
+   "strong": [
+    38,
+    40
+   ],
+   "wordText": "to",
+   "phraseText": "they come to the sepulchre",
+   "phraseOtherText": "veniunt ad monumentum",
+   "strongText": "ad",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BE47",
+   "node": "verse:Apoc/9/21",
+   "line": 0,
+   "source": "english",
+   "word": [
+    17,
+    24
+   ],
+   "phrase": [
+    0,
+    42
+   ],
+   "phraseOther": [
+    0,
+    46
+   ],
+   "link": [
+    15,
+    27
+   ],
+   "strong": [
+    15,
+    27
+   ],
+   "wordText": "penance",
+   "phraseText": "Neither did they penance for their murders",
+   "phraseOtherText": "et non egerunt poenitentiam ab homicidiis suis",
+   "strongText": "poenitentiam",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BE48",
+   "node": "verse:Soph/3/13",
+   "line": 0,
+   "source": "english",
+   "word": [
+    130,
+    134
+   ],
+   "phrase": [
+    115,
+    134
+   ],
+   "phraseOther": [
+    113,
+    135
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "feed",
+   "phraseText": "for they shall feed",
+   "phraseOtherText": "quoniam ipsi pascentur",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BE49",
+   "node": "verse:Act/8/28",
+   "line": 0,
+   "source": "english",
+   "word": [
+    7,
+    10
+   ],
+   "phrase": [
+    0,
+    45
+   ],
+   "phraseOther": [
+    0,
+    40
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "was",
+   "phraseText": "And he was returning, sitting in this chariot",
+   "phraseOtherText": "et revertebatur sedens super currum suum",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BE50",
+   "node": "verse:2Par/33/9",
+   "line": 0,
+   "source": "english",
+   "word": [
+    156,
+    158
+   ],
+   "phrase": [
+    131,
+    165
+   ],
+   "phraseOther": [
+    119,
+    142
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "of",
+   "phraseText": "the face of the children of Israel",
+   "phraseOtherText": "a facie filiorum Israël",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BE51",
+   "node": "verse:Bar/5/4",
+   "line": 0,
+   "source": "english",
+   "word": [
+    22,
+    27
+   ],
+   "phrase": [
+    0,
+    51
+   ],
+   "phraseOther": [
+    0,
+    53
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "named",
+   "phraseText": "For thy name shall be named to thee by God for ever",
+   "phraseOtherText": "Nominabitur enim tibi nomen tuum a Deo in sempiternum",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BE52",
+   "node": "verse:Joann/13/24",
+   "line": 0,
+   "source": "english",
+   "word": [
+    72,
+    76
+   ],
+   "phrase": [
+    58,
+    88
+   ],
+   "phraseOther": [
+    45,
+    67
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "whom",
+   "phraseText": "Who is it, of whom he speaketh",
+   "phraseOtherText": "Quis est, de quo dicit",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BE53",
+   "node": "verse:2Tim/1/13",
+   "line": 0,
+   "source": "english",
+   "word": [
+    36,
+    40
+   ],
+   "phrase": [
+    30,
+    66
+   ],
+   "phraseOther": [
+    30,
+    55
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "thou",
+   "phraseText": "which thou hast heard of me in faith",
+   "phraseOtherText": "quae a me audisti in fide",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BE54",
+   "node": "verse:Lev/7/25",
+   "line": 0,
+   "source": "english",
+   "word": [
+    99,
+    102
+   ],
+   "phrase": [
+    83,
+    116
+   ],
+   "phraseOther": [
+    65,
+    86
+   ],
+   "link": [
+    73,
+    75
+   ],
+   "strong": [
+    73,
+    75
+   ],
+   "wordText": "out",
+   "phraseText": "he shall perish out of his people",
+   "phraseOtherText": "peribit de populo suo",
+   "strongText": "de",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BE55",
+   "node": "verse:Thren/3/15",
+   "line": 0,
+   "source": "english",
+   "word": [
+    12,
+    18
+   ],
+   "phrase": [
+    0,
+    37
+   ],
+   "phraseOther": [
+    1,
+    30
+   ],
+   "link": [
+    4,
+    12
+   ],
+   "strong": [
+    4,
+    12
+   ],
+   "wordText": "filled",
+   "phraseText": "He. He hath filled me with bitterness",
+   "phraseOtherText": "He>Replevit me amaritudinibus",
+   "strongText": "Replevit",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BE56",
+   "node": "verse:2Par/9/4",
+   "line": 0,
+   "source": "english",
+   "word": [
+    156,
+    164
+   ],
+   "phrase": [
+    105,
+    164
+   ],
+   "phraseOther": [
+    84,
+    137
+   ],
+   "link": [
+    87,
+    97
+   ],
+   "strong": [
+    87,
+    97
+   ],
+   "wordText": "garments",
+   "phraseText": "and their apparel, his cup-bearers also, and their garments",
+   "phraseOtherText": "et vestimenta eorum, pincernas quoque et vestes eorum",
+   "strongText": "vestimenta",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BE57",
+   "node": "verse:2Reg/4/5",
+   "line": 0,
+   "source": "english",
+   "word": [
+    0,
+    3
+   ],
+   "phrase": [
+    0,
+    63
+   ],
+   "phraseOther": [
+    0,
+    57
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "And",
+   "phraseText": "And the sons of Remmon, the Berothite, Rechab and Baana, coming",
+   "phraseOtherText": "Venientes igitur filii Remmon Berothitae, Rechab et Baana",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BE58",
+   "node": "verse:Marc/15/41",
+   "line": 0,
+   "source": "english",
+   "word": [
+    43,
+    46
+   ],
+   "phrase": [
+    34,
+    46
+   ],
+   "phraseOther": [
+    26,
+    41
+   ],
+   "link": [
+    38,
+    41
+   ],
+   "strong": [
+    38,
+    41
+   ],
+   "wordText": "him",
+   "phraseText": "followed him",
+   "phraseOtherText": "sequebantur eum",
+   "strongText": "eum",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BE59",
+   "node": "verse:1Joann/5/6",
+   "line": 0,
+   "source": "english",
+   "word": [
+    87,
+    90
+   ],
+   "phrase": [
+    74,
+    96
+   ],
+   "phraseOther": [
+    79,
+    102
+   ],
+   "link": [
+    91,
+    93
+   ],
+   "strong": [
+    91,
+    93
+   ],
+   "wordText": "and",
+   "phraseText": "but in water and blood",
+   "phraseOtherText": "sed in aqua et sanguine",
+   "strongText": "et",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BE60",
+   "node": "verse:2Par/6/35",
+   "line": 0,
+   "source": "english",
+   "word": [
+    10,
+    14
+   ],
+   "phrase": [
+    0,
+    40
+   ],
+   "phraseOther": [
+    0,
+    33
+   ],
+   "link": [
+    0,
+    2
+   ],
+   "strong": [
+    0,
+    2
+   ],
+   "wordText": "thou",
+   "phraseText": "Then hear thou from heaven their prayers",
+   "phraseOtherText": "tu exaudies de caelo preces eorum",
+   "strongText": "tu",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BE61",
+   "node": "verse:4Reg/23/33",
+   "line": 0,
+   "source": "english",
+   "word": [
+    131,
+    134
+   ],
+   "phrase": [
+    108,
+    171
+   ],
+   "phraseOther": [
+    90,
+    140
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "the",
+   "phraseText": "and he set a fine upon the land, of a hundred talents of silver",
+   "phraseOtherText": "et imposuit mulctam terrae centum talentis argenti",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BE62",
+   "node": "verse:Ex/22/2",
+   "line": 0,
+   "source": "english",
+   "word": [
+    65,
+    67
+   ],
+   "phrase": [
+    61,
+    88
+   ],
+   "phraseOther": [
+    57,
+    90
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "be",
+   "phraseText": "and be wounded so as to die",
+   "phraseOtherText": "et accepto vulnere mortuus fuerit",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BE63",
+   "node": "verse:2Par/26/23",
+   "line": 0,
+   "source": "english",
+   "word": [
+    109,
+    114
+   ],
+   "phrase": [
+    92,
+    114
+   ],
+   "phraseOther": [
+    87,
+    109
+   ],
+   "link": [
+    101,
+    109
+   ],
+   "strong": [
+    101,
+    109
+   ],
+   "wordText": "leper",
+   "phraseText": "because he was a leper",
+   "phraseOtherText": "eo quod esset leprosus",
+   "strongText": "leprosus",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BE64",
+   "node": "verse:2Par/30/4",
+   "line": 0,
+   "source": "english",
+   "word": [
+    8,
+    13
+   ],
+   "phrase": [
+    0,
+    30
+   ],
+   "phraseOther": [
+    0,
+    21
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "thing",
+   "phraseText": "And the thing pleased the king",
+   "phraseOtherText": "Placuitque sermo regi",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BE65",
+   "node": "verse:Eccle/3/14",
+   "line": 0,
+   "source": "english",
+   "word": [
+    88,
+    91
+   ],
+   "phrase": [
+    74,
+    97
+   ],
+   "phraseOther": [
+    67,
+    99
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "any",
+   "phraseText": "we cannot add any thing",
+   "phraseOtherText": "non possumus eis quidquam addere",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BE66",
+   "node": "verse:1Tim/3/11",
+   "line": 0,
+   "source": "english",
+   "word": [
+    76,
+    82
+   ],
+   "phrase": [
+    60,
+    82
+   ],
+   "phraseOther": [
+    54,
+    72
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "things",
+   "phraseText": "faithful in all things",
+   "phraseOtherText": "fideles in omnibus",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BE67",
+   "node": "verse:Job/11/9",
+   "line": 0,
+   "source": "english",
+   "word": [
+    19,
+    21
+   ],
+   "phrase": [
+    0,
+    43
+   ],
+   "phraseOther": [
+    0,
+    26
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "is",
+   "phraseText": "The measure of him is longer than the earth",
+   "phraseOtherText": "Longior terra mensura ejus",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BE68",
+   "node": "verse:Marc/14/40",
+   "line": 0,
+   "source": "english",
+   "word": [
+    71,
+    76
+   ],
+   "phrase": [
+    51,
+    76
+   ],
+   "phraseOther": [
+    43,
+    73
+   ],
+   "link": [
+    66,
+    73
+   ],
+   "strong": [
+    66,
+    73
+   ],
+   "wordText": "heavy",
+   "phraseText": "for their eyes were heavy",
+   "phraseOtherText": "erant enim oculi eorum gravati",
+   "strongText": "gravati",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BE69",
+   "node": "verse:2Reg/17/21",
+   "line": 0,
+   "source": "english",
+   "word": [
+    178,
+    183
+   ],
+   "phrase": [
+    136,
+    195
+   ],
+   "phraseOther": [
+    133,
+    190
+   ],
+   "link": [
+    153,
+    158
+   ],
+   "strong": [
+    153,
+    158
+   ],
+   "wordText": "given",
+   "phraseText": "for this manner of counsel has Achitophel given against you",
+   "phraseOtherText": "quoniam hujuscemodi dedit consilium contra vos Achitophel",
+   "strongText": "dedit",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  },
+  {
+   "id": "BE70",
+   "node": "verse:2Cor/1/22",
+   "line": 0,
+   "source": "english",
+   "word": [
+    9,
+    13
+   ],
+   "phrase": [
+    0,
+    23
+   ],
+   "phraseOther": [
+    0,
+    19
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "hath",
+   "phraseText": "Who also hath sealed us",
+   "phraseOtherText": "qui et signavit nos",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BE71",
+   "node": "verse:Matt/21/40",
+   "line": 0,
+   "source": "english",
+   "word": [
+    57,
+    61
+   ],
+   "phrase": [
+    52,
+    87
+   ],
+   "phraseOther": [
+    33,
+    60
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "will",
+   "phraseText": "what will he do to those husbandmen",
+   "phraseOtherText": "quid faciet agricolis illis",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BE72",
+   "node": "verse:1Reg/27/6",
+   "line": 0,
+   "source": "english",
+   "word": [
+    73,
+    75
+   ],
+   "phrase": [
+    38,
+    85
+   ],
+   "phraseOther": [
+    44,
+    87
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "to",
+   "phraseText": "for which reason Siceleg belongeth to the kings",
+   "phraseOtherText": "propter quam causam facta est Siceleg regum",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BE73",
+   "node": "verse:Thren/1/11",
+   "line": 0,
+   "source": "english",
+   "word": [
+    27,
+    31
+   ],
+   "phrase": [
+    27,
+    42
+   ],
+   "phraseOther": [
+    33,
+    50
+   ],
+   "link": null,
+   "strong": null,
+   "wordText": "they",
+   "phraseText": "they seek bread",
+   "phraseOtherText": "et quaerens panem",
+   "strongText": null,
+   "phraseVerdict": "right",
+   "strongVerdict": null
+  },
+  {
+   "id": "BE74",
+   "node": "verse:4Reg/14/22",
+   "line": 0,
+   "source": "english",
+   "word": [
+    41,
+    46
+   ],
+   "phrase": [
+    41,
+    83
+   ],
+   "phraseOther": [
+    49,
+    88
+   ],
+   "link": [
+    49,
+    57
+   ],
+   "strong": [
+    49,
+    57
+   ],
+   "wordText": "after",
+   "phraseText": "after that the king slept with his fathers",
+   "phraseOtherText": "postquam dormivit rex cum patribus suis",
+   "strongText": "postquam",
+   "phraseVerdict": "right",
+   "strongVerdict": "right"
+  }
+ ]
+}

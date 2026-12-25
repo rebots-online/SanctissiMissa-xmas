@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.0.0",
+  "catalogueId": "C065",
+  "title": "Rule of St. Benedict",
+  "sourceStatus": "acquired",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "author": "Benedict of Nursia",
+    "catalogueId": "C065",
+    "rights": "Private processing only; clickable source evidence per file. No commercial release authorized.",
+    "sourceCompleteness": "Whole Rule, Prologue plus chapters 1–73 in 2026 Latin editorial transcription and separate full Leonard Doyle English Gutenberg edition. Alternative languages/editions to specified 1875 bilingual source, Latin raw TEI retained with deterministic paragraph extraction. Independent comparison and exact edition selection before release.",
+    "sourceScopeAudit": {
+      "completePrintedEditionAttested": false,
+      "exactRequestedEdition": false,
+      "independentLineByLineComparison": false,
+      "selectedWorkContentAcquired": true,
+      "sourceSetCoverageVerified": true
+    },
+    "sourceUrls": [
+      "https://creativecommons.org/licenses/by/4.0/",
+      "https://regulabenedicti.org/library/rule/v1.0/",
+      "https://www.gutenberg.org/ebooks/50040"
+    ],
+    "status": "acquired",
+    "title": "Rule of St. Benedict"
+  },
+  "sources": [
+    {
+      "source_identity": "C065:source:0:a4d782f901d480b5f688ded8ac02e203f8a993d1ace20ca987b8174f14c64d7e",
+      "sha256": "a4d782f901d480b5f688ded8ac02e203f8a993d1ace20ca987b8174f14c64d7e",
+      "byte_length": 152215,
+      "source_url": "https://github.com/GITenberg/St-Benedicts-Rule-for-Monasteries_50040/blob/70e67fea9b8779b061cf089925446a2c602e0d85/50040-0.txt"
+    },
+    {
+      "source_identity": "C065:source:1:94839ac927d9a65bc5478c6c25469a842dd8c7431f2c67a53fa8d61ee21aa307",
+      "sha256": "94839ac927d9a65bc5478c6c25469a842dd8c7431f2c67a53fa8d61ee21aa307",
+      "byte_length": 104587,
+      "source_url": "https://github.com/Regula-Benedicti-Trust/rule-of-saint-benedict/blob/688ab52dda66af9d0d919bb013e4155b1a19a7ef/edition.tei.xml"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 2,
+    "nodes": 1307,
+    "edges": 1306,
+    "text_blocks": 1304,
+    "reader_order": 1304,
+    "search": 1304,
+    "embedding_inputs": 1307,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "HAS_SECTION": 1306
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 1307,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 2301952,
+    "sha256": "2f27212164c38b222faaf9c3e55428a2058ade28dc18c1869fa898233ce9cd98",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-23T20:26:28Z",
+  "archive": {
+    "format": "zstd",
+    "bytes": 604049,
+    "sha256": "11dd10a9c8989b46048888282618436b4b423af5288efb80f36259e48ccc67de",
+    "rawSha256": "2f27212164c38b222faaf9c3e55428a2058ade28dc18c1869fa898233ce9cd98",
+    "parts": [
+      {
+        "filename": "book.sqlite.zst",
+        "bytes": 604049,
+        "sha256": "11dd10a9c8989b46048888282618436b4b423af5288efb80f36259e48ccc67de"
+      }
+    ],
+    "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length.",
+    "verifiedBy": "Local compressed/decompressed digest, SQLite quick_check, foreign_key_check and all table counts checked against manifest."
+  }
+}
