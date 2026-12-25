@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SanctissiMissa - Divine Office</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-tertiary": "#ffffff",
+            "on-error": "#ffffff",
+            "surface": "#fff8f7",
+            "soft-text-light": "#4a4034",
+            "background-light": "#f4eee0",
+            "inverse-primary": "#ffb3b3",
+            "ink-dark": "#efe6d4",
+            "ink-light": "#221c14",
+            "nav-active": "#ffffff",
+            "surface-container-highest": "#f4dddc",
+            "secondary": "#765a05",
+            "primary": "#7b0c1e",
+            "on-surface-variant": "#584141",
+            "surface-bright": "#fff8f7",
+            "faint-text-dark": "#a3977f",
+            "on-surface": "#251918",
+            "rubric-red": "#9c2733",
+            "tertiary": "#00453b",
+            "background": "#fff8f7",
+            "rubric-dark": "#e8959a",
+            "tertiary-container": "#005f51",
+            "on-secondary": "#ffffff",
+            "surface-container-lowest": "#ffffff",
+            "on-secondary-fixed": "#251a00",
+            "soft-text-dark": "#cfc3ad",
+            "tertiary-fixed": "#a5f1de",
+            "card-light": "#fcf9f1",
+            "hairline-light": "#e2d7bf",
+            "tertiary-fixed-dim": "#8ad5c3",
+            "brand-gold": "#e9c46a",
+            "liturgical-green": "#3f6b3a",
+            "outline": "#8b7170",
+            "nav-surface": "#241e17",
+            "surface-variant": "#f4dddc",
+            "surface-container-low": "#fff0ef",
+            "outline-variant": "#dfbfbe",
+            "nav-muted": "#a89b84",
+            "on-primary": "#ffffff",
+            "surface-dim": "#ebd5d4",
+            "error": "#ba1a1a",
+            "on-primary-fixed": "#400009",
+            "liturgical-violet": "#5d3a80",
+            "surface-tint": "#ab323d",
+            "gold-mark": "#d9a520",
+            "on-secondary-fixed-variant": "#5a4400",
+            "secondary-container": "#ffd87c",
+            "on-secondary-container": "#795d08",
+            "inverse-surface": "#ffedec",
+            "on-tertiary-fixed": "#00201a",
+            "liturgical-black": "#3a3530",
+            "surface-container-high": "#fae3e2",
+            "surface-container": "#ffe9e8",
+            "on-primary-container": "#ffb5b5",
+            "hairline-dark": "#3a3024",
+            "background-dark": "#17130e",
+            "on-primary-fixed-variant": "#8a1927",
+            "card-dark": "#201a13",
+            "secondary-fixed-dim": "#e7c268",
+            "liturgical-rose": "#94435b",
+            "on-tertiary-fixed-variant": "#005144",
+            "inverse-surface": "#3b2d2d",
+            "primary-fixed-dim": "#ffb3b3",
+            "on-tertiary-container": "#8bd6c4",
+            "primary-fixed": "#ffdad9",
+            "on-background": "#251918",
+            "nav-text": "#d9cdb8",
+            "primary-container": "#9c2733",
+            "on-error-container": "#93000a",
+            "liturgical-gold": "#a97e13",
+            "error-container": "#ffdad6",
+            "faint-text-light": "#6f6452",
+            "secondary-fixed": "#ffdf96"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "margin": "16px",
+            "gutter": "16px",
+            "space-xs": "4px",
+            "space-sm": "8px",
+            "space-xl": "24px",
+            "space-md": "12px",
+            "space-2xl": "32px",
+            "space-lg": "16px"
+          },
+          "fontFamily": {
+            "section-title": ["EB Garamond"],
+            "reading-english": ["EB Garamond"],
+            "reading-latin": ["EB Garamond"],
+            "screen-title": ["EB Garamond"],
+            "screen-title-mobile": ["EB Garamond"],
+            "overline": ["Inter"],
+            "label-md": ["Inter"],
+            "label-sm": ["Inter"]
+          },
+          "fontSize": {
+            "section-title": ["20px", { "lineHeight": "1.4", "fontWeight": "600" }],
+            "reading-english": ["17px", { "lineHeight": "1.5", "fontWeight": "400" }],
+            "reading-latin": ["19px", { "lineHeight": "1.5", "fontWeight": "500" }],
+            "screen-title": ["28px", { "lineHeight": "1.3", "fontWeight": "600" }],
+            "screen-title-mobile": ["22px", { "lineHeight": "1.3", "fontWeight": "600" }],
+            "overline": ["11px", { "lineHeight": "1.4", "letterSpacing": "0.08em", "fontWeight": "600" }],
+            "label-md": ["14px", { "lineHeight": "1.4", "fontWeight": "500" }],
+            "label-sm": ["13px", { "lineHeight": "1.4", "fontWeight": "500" }]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light text-ink-light font-reading-english antialiased pb-20 selection:bg-rubric-red/20">
+<!-- TopAppBar -->
+<header class="bg-card-light sticky top-0 z-40 border-b border-hairline-light flex justify-between items-center w-full px-4 h-14">
+<div class="flex items-center gap-3">
+<button aria-label="Menu" class="w-11 h-11 flex items-center justify-center text-primary hover:bg-primary/10 rounded-full transition-colors duration-150">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<span class="font-screen-title-mobile text-screen-title-mobile text-ink-light tracking-tight">SanctissiMissa</span>
+</div>
+<div class="flex items-center gap-1">
+<button aria-label="Export" class="w-11 h-11 flex items-center justify-center text-primary hover:bg-primary/10 rounded-full transition-colors duration-150">
+<span class="material-symbols-outlined">download</span>
+</button>
+<button aria-label="Share link" class="w-11 h-11 flex items-center justify-center text-primary hover:bg-primary/10 rounded-full transition-colors duration-150">
+<span class="material-symbols-outlined">link</span>
+</button>
+</div>
+</header>
+<main class="max-w-[680px] mx-auto px-4 py-6 flex flex-col gap-6">
+<!-- 1. Header Section -->
+<section class="flex flex-col gap-1">
+<span class="font-overline text-overline text-rubric-red uppercase">OFFICIUM DIVINUM</span>
+<h1 class="font-screen-title-mobile text-screen-title-mobile text-ink-light font-semibold">Third Sunday of Advent</h1>
+<p class="font-label-sm text-label-sm text-faint-text-light">Sunday 13 December 2026 · Advent · 1st class</p>
+</section>
+<!-- 2. Hours Timeline Strip -->
+<nav aria-label="Hours of the Divine Office" class="overflow-x-auto no-scrollbar -mx-4 px-4 py-1 flex gap-2 border-b border-hairline-light pb-3">
+<a class="flex flex-col px-3 py-2 rounded-lg bg-card-light border border-hairline-light min-w-[90px] text-center hover:border-rubric-red/50 transition-all" href="#">
+<span class="font-label-md text-label-md font-semibold text-ink-light">Matutinum</span>
+<span class="font-overline text-[10px] text-faint-text-light">Matins · night</span>
+</a>
+<a class="flex flex-col px-3 py-2 rounded-lg bg-card-light border border-hairline-light min-w-[90px] text-center hover:border-rubric-red/50 transition-all" href="#">
+<span class="font-label-md text-label-md font-semibold text-ink-light">Laudes</span>
+<span class="font-overline text-[10px] text-faint-text-light">Lauds · dawn</span>
+</a>
+<a class="flex flex-col px-3 py-2 rounded-lg bg-card-light border border-hairline-light min-w-[90px] text-center hover:border-rubric-red/50 transition-all" href="#">
+<span class="font-label-md text-label-md font-semibold text-ink-light">Prima</span>
+<span class="font-overline text-[10px] text-faint-text-light">Prime · first</span>
+</a>
+<a class="flex flex-col px-3 py-2 rounded-lg bg-card-light border border-hairline-light min-w-[90px] text-center hover:border-rubric-red/50 transition-all" href="#">
+<span class="font-label-md text-label-md font-semibold text-ink-light">Tertia</span>
+<span class="font-overline text-[10px] text-faint-text-light">Terce · mid</span>
+</a>
+<a class="flex flex-col px-3 py-2 rounded-lg bg-card-light border border-hairline-light min-w-[90px] text-center hover:border-rubric-red/50 transition-all" href="#">
+<span class="font-label-md text-label-md font-semibold text-ink-light">Sexta</span>
+<span class="font-overline text-[10px] text-faint-text-light">Sext · midday</span>
+</a>
+<a class="flex flex-col px-3 py-2 rounded-lg bg-card-light border border-hairline-light min-w-[90px] text-center hover:border-rubric-red/50 transition-all" href="#">
+<span class="font-label-md text-label-md font-semibold text-ink-light">Nona</span>
+<span class="font-overline text-[10px] text-faint-text-light">None · after</span>
+</a>
+<a class="flex flex-col px-3 py-2 rounded-lg bg-card-light border-2 border-rubric-red min-w-[90px] text-center shadow-sm relative" href="#">
+<span class="font-label-md text-label-md font-bold text-rubric-red">Vesperæ</span>
+<span class="font-overline text-[10px] text-soft-text-light">Vespers · eve</span>
+</a>
+<a class="flex flex-col px-3 py-2 rounded-lg bg-card-light border border-hairline-light min-w-[90px] text-center hover:border-rubric-red/50 transition-all" href="#">
+<span class="font-label-md text-label-md font-semibold text-ink-light">Completorium</span>
+<span class="font-overline text-[10px] text-faint-text-light">Compline</span>
+</a>
+</nav>
+<!-- 3. Vespers Parts Strip -->
+<nav aria-label="Vespers parts" class="overflow-x-auto no-scrollbar -mx-4 px-4 flex gap-6 items-center border-b border-hairline-light pb-2">
+<a class="font-label-md text-label-md font-semibold text-rubric-red border-b-2 border-rubric-red pb-2 whitespace-nowrap" href="#">Opening</a>
+<a class="font-label-md text-label-md text-soft-text-light hover:text-ink-light pb-2 whitespace-nowrap transition-colors" href="#">Psalms</a>
+<a class="font-label-md text-label-md text-soft-text-light hover:text-ink-light pb-2 whitespace-nowrap transition-colors" href="#">Chapter</a>
+<a class="font-label-md text-label-md text-soft-text-light hover:text-ink-light pb-2 whitespace-nowrap transition-colors" href="#">Hymn</a>
+<a class="font-label-md text-label-md text-soft-text-light hover:text-ink-light pb-2 whitespace-nowrap transition-colors" href="#">Magnificat</a>
+<a class="font-label-md text-label-md text-soft-text-light hover:text-ink-light pb-2 whitespace-nowrap transition-colors" href="#">Prayer</a>
+<a class="font-label-md text-label-md text-soft-text-light hover:text-ink-light pb-2 whitespace-nowrap transition-colors" href="#">Conclusion</a>
+</nav>
+<!-- 4. Prayer Block "Incipit" -->
+<section class="bg-card-light border border-hairline-light rounded-xl p-5 shadow-sm flex flex-col gap-4">
+<div class="flex justify-between items-baseline border-b border-hairline-light pb-2">
+<h2 class="font-section-title text-section-title text-ink-light">Incipit</h2>
+<span class="font-overline text-overline text-faint-text-light">Opening</span>
+</div>
+<div class="flex flex-col gap-4">
+<!-- Versicle -->
+<div class="grid grid-cols-1 gap-1">
+<p class="font-reading-latin text-reading-latin text-ink-light">
+<span class="text-rubric-red font-semibold select-none">℣.</span> Deus, in adjutorium meum intende.
+          </p>
+<p class="font-reading-english text-reading-english text-soft-text-light">
+            O God, come to my assistance.
+          </p>
+</div>
+<!-- Response -->
+<div class="grid grid-cols-1 gap-1">
+<p class="font-reading-latin text-reading-latin text-ink-light">
+<span class="text-rubric-red font-semibold select-none">℟.</span> Domine, ad adjuvandum me festina.
+          </p>
+<p class="font-reading-english text-reading-english text-soft-text-light">
+            O Lord, make haste to help me.
+          </p>
+</div>
+<!-- Gloria Patri -->
+<div class="grid grid-cols-1 gap-1 pt-2 border-t border-hairline-light/60">
+<p class="font-reading-latin text-reading-latin text-ink-light">
+            Gloria Patri, et Filio, et Spiritui Sancto. Sicut erat in principio, et nunc, et semper, et in sæcula sæculorum. Amen. Alleluia.
+          </p>
+<p class="font-reading-english text-reading-english text-soft-text-light">
+            Glory be to the Father, and to the Son, and to the Holy Ghost. As it was in the beginning, is now, and ever shall be, world without end. Amen. Alleluia.
+          </p>
+</div>
+</div>
+</section>
+<!-- 5. Prayer Block "Psalmus 109" -->
+<section class="bg-card-light border border-hairline-light rounded-xl p-5 shadow-sm flex flex-col gap-4">
+<div class="flex justify-between items-baseline border-b border-hairline-light pb-2">
+<h2 class="font-section-title text-section-title text-ink-light">Psalmus 109</h2>
+<span class="font-overline text-overline text-faint-text-light">First psalm, with its antiphon</span>
+</div>
+<div class="flex flex-col gap-3">
+<div class="p-3 bg-background-light/50 rounded border border-hairline-light/60">
+<p class="font-reading-latin text-reading-latin text-ink-light">
+<span class="text-rubric-red font-semibold">Ant.</span> Veniet Dominus, et non tardabit, et illuminabit abscondita tenebrarum
+          </p>
+<p class="font-reading-english text-reading-english text-soft-text-light mt-1">
+            The Lord will come, and will not tarry, and will bring to light the hidden things of darkness
+          </p>
+</div>
+</div>
+</section>
+<!-- 6. Collapsed rows -->
+<section class="flex flex-col gap-2">
+<div class="bg-card-light border border-hairline-light rounded-xl px-4 py-3.5 flex items-center justify-between shadow-sm hover:border-rubric-red/40 transition-colors cursor-pointer">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-ink-light">Capitulum</span>
+<span class="font-overline text-overline text-faint-text-light">Chapter · Philippians 4:4–5</span>
+</div>
+<span class="material-symbols-outlined text-soft-text-light">expand_more</span>
+</div>
+<div class="bg-card-light border border-hairline-light rounded-xl px-4 py-3.5 flex items-center justify-between shadow-sm hover:border-rubric-red/40 transition-colors cursor-pointer">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-ink-light">Hymnus</span>
+<span class="font-overline text-overline text-faint-text-light">Hymn · Creator alme siderum</span>
+</div>
+<span class="material-symbols-outlined text-soft-text-light">expand_more</span>
+</div>
+<div class="bg-card-light border border-hairline-light rounded-xl px-4 py-3.5 flex items-center justify-between shadow-sm hover:border-rubric-red/40 transition-colors cursor-pointer">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-ink-light">Magnificat</span>
+<span class="font-overline text-overline text-faint-text-light">Canticle of the Blessed Virgin · Luke 1:46–55</span>
+</div>
+<span class="material-symbols-outlined text-soft-text-light">expand_more</span>
+</div>
+</section>
+</main>
+<!-- 7. BottomNavBar -->
+<nav aria-label="Bottom Navigation" class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-2 h-14 bg-nav-surface border-t border-hairline-dark shadow-none">
+<a class="flex flex-col items-center justify-center text-nav-muted px-2 py-1 hover:text-nav-text transition-colors duration-150" href="#">
+<span class="material-symbols-outlined text-xl">church</span>
+<span class="font-label-sm text-[11px] leading-tight">Mass</span>
+</a>
+<a class="flex flex-col items-center justify-center text-nav-muted px-2 py-1 hover:text-nav-text transition-colors duration-150" href="#">
+<span class="material-symbols-outlined text-xl">menu_book</span>
+<span class="font-label-sm text-[11px] leading-tight">Missal</span>
+</a>
+<a class="flex flex-col items-center justify-center text-nav-active bg-primary-container/20 rounded-xl px-2 py-1 opacity-80 transition-opacity duration-150" href="#">
+<span class="material-symbols-outlined text-xl">schedule</span>
+<span class="font-label-sm text-[11px] leading-tight">Office</span>
+</a>
+<a class="flex flex-col items-center justify-center text-nav-muted px-2 py-1 hover:text-nav-text transition-colors duration-150" href="#">
+<span class="material-symbols-outlined text-xl">auto_stories</span>
+<span class="font-label-sm text-[11px] leading-tight">Scripture</span>
+</a>
+<a class="flex flex-col items-center justify-center text-nav-muted px-2 py-1 hover:text-nav-text transition-colors duration-150" href="#">
+<span class="material-symbols-outlined text-xl">more_horiz</span>
+<span class="font-label-sm text-[11px] leading-tight">More</span>
+</a>
+</nav>
+<style>
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</body></html>

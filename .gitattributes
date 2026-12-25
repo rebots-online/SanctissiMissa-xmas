@@ -1,0 +1,12 @@
+# Release binaries below 100,000,000 bytes are ordinary Git blobs.
+# Oversized files stay local and are published as GitHub Release assets.
+# Explicitly unset inherited LFS filters for release artifacts.
+dist/**/*.apk -filter -text
+dist/**/*.aab -filter -text
+dist/**/*.exe -filter -text
+dist/**/*.msi -filter -text
+dist/**/*.msix -filter -text
+dist/**/*.AppImage -filter -text
+dist/**/*.deb -filter -text
+dist/**/*.rpm -filter -text
+dist/**/*.zip -filter -text
