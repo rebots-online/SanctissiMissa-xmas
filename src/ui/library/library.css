@@ -1,0 +1,1285 @@
+/* ═══════════════════════════════════════════════════════════════════════════
+ * SanctissiMissa v3.0 — Bookstore, My Library, Mass Reference & Kokoro-82M TTS
+ * Uses ONLY SanctissiMissa semantic CSS tokens so all 16 Light/Dark/Glass
+ * themes and all 6 liturgical seasonal accents inherit seamlessly.
+ * ═══════════════════════════════════════════════════════════════════════════ */
+
+/* ── Monolingual English rendering inside shared SectionReader ─────────── */
+.monolingual-english {
+  padding: 20px 24px;
+  background: var(--pane-english-bg);
+  border-radius: 8px;
+  font-family: var(--serif);
+  font-size: 1.05rem;
+  line-height: 1.72;
+  color: var(--ink);
+  max-width: 74ch;
+}
+.monolingual-english span[data-line] {
+  display: block;
+  margin-bottom: 0.72em;
+}
+.monolingual-english span[data-line]:empty {
+  display: none;
+}
+.monolingual-english span[data-line]:last-child {
+  margin-bottom: 0;
+}
+.library-surface .reader-section > .head,
+.mass-ref-surface .reader-section > .head {
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.library-surface .reader-section > .head h3,
+.mass-ref-surface .reader-section > .head h3 {
+  flex: 1 1 auto;
+}
+
+/* ── On-device Kokoro-82M English TTS + Glowing Karaoke Word Highlight ─── */
+mark.karaoke-word.active {
+  background: rgba(212, 160, 23, 0.34);
+  color: var(--ink);
+  border-radius: 4px;
+  padding: 0 3px;
+  margin: 0 -1px;
+  box-shadow: 0 0 0 1px rgba(212, 160, 23, 0.55), 0 0 12px rgba(212, 160, 23, 0.45);
+  text-shadow: 0 0 8px rgba(212, 160, 23, 0.38);
+  transition: background 120ms ease, box-shadow 120ms ease;
+}
+
+html[data-mode='dark'] mark.karaoke-word.active {
+  background: rgba(235, 188, 62, 0.34);
+  color: #fffaf0;
+  box-shadow: 0 0 0 1px rgba(242, 200, 79, 0.65), 0 0 16px rgba(242, 200, 79, 0.52);
+  text-shadow: 0 0 10px rgba(255, 224, 128, 0.55);
+}
+
+.reader-section.tts-speaking > .head {
+  border-left: 3px solid var(--gold-bright);
+  padding-left: 10px;
+}
+
+button.tts-listen-btn {
+  margin-left: auto;
+  margin-right: 10px;
+  padding: 4px 10px;
+  border-radius: 6px;
+  border: 1px solid var(--card-border);
+  background: var(--surface-2);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-style: normal;
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 140ms ease, border-color 140ms ease, color 140ms ease;
+}
+button.tts-listen-btn:hover {
+  border-color: var(--gold);
+  background: var(--accent-soft);
+  color: var(--ink);
+}
+button.tts-listen-btn.active {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: #ffffff;
+  box-shadow: 0 0 10px rgba(212, 160, 23, 0.35);
+}
+
+/* ── Persistent Docked Kokoro-82M Mini-Player ──────────────────────────── */
+.tts-mini-player {
+  position: fixed;
+  left: 50%;
+  bottom: 14px;
+  transform: translateX(-50%);
+  width: min(740px, calc(100vw - 140px));
+  background: var(--card);
+  color: var(--ink);
+  border: 1px solid var(--gold);
+  border-radius: 12px;
+  box-shadow: 0 10px 30px var(--shadow-strong);
+  z-index: 920;
+  overflow: hidden;
+  font-family: var(--sans);
+}
+
+.tts-mini-progress {
+  height: 3px;
+  background: var(--card-border);
+  width: 100%;
+}
+.tts-mini-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--gold), var(--gold-bright));
+  transition: width 120ms linear;
+}
+
+.tts-mini-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 14px;
+  flex-wrap: wrap;
+}
+
+button.tts-mini-jump {
+  background: transparent;
+  border: none;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+  padding: 0;
+  font-style: normal;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 180px;
+  flex: 1 1 220px;
+}
+.tts-mini-badge {
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--gold);
+}
+.tts-mini-title {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+.tts-mini-meta {
+  font-size: 0.76rem;
+  color: var(--ink-faint);
+}
+
+.tts-mini-controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+button.tts-ctrl-btn {
+  padding: 6px 10px;
+  border-radius: 7px;
+  border: 1px solid var(--card-border);
+  background: var(--surface-2);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-style: normal;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+button.tts-ctrl-btn:hover {
+  border-color: var(--gold);
+  color: var(--ink);
+}
+button.tts-ctrl-btn.primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
+  min-width: 36px;
+}
+button.tts-ctrl-btn.close {
+  border-color: transparent;
+  background: transparent;
+  color: var(--ink-faint);
+  font-size: 1rem;
+  padding: 4px 8px;
+}
+
+/* ── Metered-Data Voice Gate Card & Preload Banner ─────────────────────── */
+.voice-gate-card {
+  padding: 12px 14px;
+  background: var(--surface-2);
+  border-bottom: 1px solid var(--card-border);
+}
+.voice-gate-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 4px;
+}
+.voice-gate-size {
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--gold);
+}
+.voice-gate-copy {
+  margin: 0 0 8px;
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+  line-height: 1.45;
+}
+.voice-gate-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.voice-gate-banner {
+  padding: 8px 14px;
+  background: var(--accent-soft);
+  border-bottom: 1px solid var(--card-border);
+  font-size: 0.78rem;
+  color: var(--ink);
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.voice-gate-bar {
+  height: 3px;
+  background: var(--card-border);
+  border-radius: 2px;
+  overflow: hidden;
+}
+.voice-gate-bar-fill.indeterminate {
+  width: 35%;
+  height: 100%;
+  background: var(--gold);
+  animation: voiceGateSlide 1.3s ease-in-out infinite;
+}
+@keyframes voiceGateSlide {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(350%); }
+}
+
+/* ── Shared Library, Bookstore & Mass Reference Surface Chrome ─────────── */
+.library-surface,
+.mass-ref-surface {
+  padding: 20px 24px 96px;
+  max-width: 1360px;
+  margin: 0 auto;
+  width: 100%;
+  font-family: var(--sans);
+}
+
+.lib-hero {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding-bottom: 16px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid var(--card-border);
+}
+.lib-hero h2 {
+  margin: 0 0 4px;
+  font-family: var(--serif);
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+.lib-hero p {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+  max-width: 68ch;
+}
+.lib-hero-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+button.lib-btn {
+  padding: 8px 14px;
+  border-radius: 7px;
+  border: 1px solid var(--card-border);
+  background: var(--card);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-style: normal;
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 140ms ease, background 140ms ease;
+}
+button.lib-btn:hover:not(:disabled) {
+  border-color: var(--gold);
+  color: var(--ink);
+}
+button.lib-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+button.lib-btn.primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
+}
+button.lib-btn.primary:hover:not(:disabled) {
+  color: var(--on-accent);
+}
+button.lib-btn.gold {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: #ffffff;
+}
+button.lib-btn.gold:hover:not(:disabled) {
+  color: #ffffff;
+}
+button.lib-btn.danger {
+  background: var(--rubric);
+  border-color: var(--rubric);
+  color: #ffffff;
+}
+button.lib-icon-btn {
+  border: 1px solid var(--card-border);
+  background: transparent;
+  color: var(--ink-faint);
+  border-radius: 6px;
+  width: 28px;
+  height: 28px;
+  cursor: pointer;
+  font-style: normal;
+  font-size: 1rem;
+  line-height: 1;
+}
+button.lib-icon-btn:hover {
+  color: var(--rubric);
+  border-color: var(--rubric);
+}
+
+/* ── Bookstore Filter Bar & Master-Detail Layout ───────────────────────── */
+.lib-toolbar {
+  display: grid;
+  grid-template-columns: minmax(220px, 1.4fr) minmax(170px, 1fr) minmax(170px, 1fr) auto;
+  gap: 10px;
+  margin-bottom: 18px;
+  align-items: center;
+}
+.lib-toolbar input,
+.lib-toolbar select,
+.lib-search-input {
+  width: 100%;
+  padding: 9px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--card-border);
+  background: var(--card);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 0.88rem;
+}
+.lib-ready-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.84rem;
+  color: var(--ink-soft);
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.bookstore-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(300px, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+
+.catalogue-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(235px, 1fr));
+  gap: 12px;
+}
+
+button.work-card {
+  text-align: left;
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid var(--card-border);
+  background: var(--card);
+  box-shadow: var(--card-shadow);
+  cursor: pointer;
+  font-style: normal;
+  font-family: var(--sans);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  transition: border-color 140ms ease, transform 140ms ease;
+}
+button.work-card:hover {
+  border-color: var(--gold);
+  transform: translateY(-1px);
+}
+button.work-card.selected {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px var(--accent-soft);
+}
+
+.work-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.work-code {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--ink-faint);
+  letter-spacing: 0.06em;
+}
+.work-state {
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 5px;
+  border: 1px solid var(--card-border);
+  color: var(--ink-soft);
+  background: var(--surface-2);
+}
+.work-state.free-included {
+  color: var(--accent);
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+.work-state.owned {
+  color: var(--gold);
+  border-color: var(--gold);
+}
+.work-state.buy {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: #ffffff;
+}
+
+.work-title {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 1.02rem;
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.3;
+}
+.work-author {
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+}
+.work-cat {
+  font-size: 0.75rem;
+  color: var(--ink-faint);
+  margin-top: auto;
+  padding-top: 4px;
+}
+
+/* ── Bookstore Detail Drawer Card ──────────────────────────────────────── */
+.book-detail-card {
+  position: sticky;
+  top: 16px;
+  padding: 18px;
+  border-radius: 12px;
+  border: 1px solid var(--card-border);
+  background: var(--card);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.book-detail-card h3 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 1.32rem;
+  color: var(--ink);
+}
+.book-detail-author {
+  margin: 2px 0 0;
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+}
+.provenance-box,
+.purchase-box {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid var(--card-border);
+  background: var(--surface-2);
+  font-size: 0.84rem;
+  color: var(--ink-soft);
+}
+.provenance-box h4,
+.purchase-box h4 {
+  margin: 0 0 6px;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ink-faint);
+}
+.provenance-box p,
+.purchase-box p {
+  margin: 0 0 6px;
+  line-height: 1.5;
+}
+.provenance-box p:last-child,
+.purchase-box p:last-child {
+  margin-bottom: 0;
+}
+.purchase-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+.lib-status-banner {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--gold);
+  background: var(--surface-2);
+  font-size: 0.83rem;
+  color: var(--ink);
+}
+
+/* ── Purchase Sheet Modal ──────────────────────────────────────────────── */
+.lib-modal-scrim {
+  position: fixed;
+  inset: 0;
+  background: var(--scrim);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 980;
+  padding: 16px;
+}
+.lib-modal {
+  width: min(520px, 100%);
+  background: var(--card);
+  color: var(--ink);
+  border: 1px solid var(--card-border);
+  border-radius: 12px;
+  box-shadow: 0 18px 46px var(--shadow-strong);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.lib-modal-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+.lib-modal-head h3 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 1.25rem;
+}
+.lib-modal-row {
+  padding: 12px;
+  border: 1px solid var(--card-border);
+  border-radius: 8px;
+  background: var(--surface-2);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.lib-modal-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding-top: 8px;
+  border-top: 1px solid var(--card-border);
+}
+
+/* ── My Library Shelf & Download Manager ───────────────────────────────── */
+.library-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 14px;
+  margin-bottom: 22px;
+}
+.shelf-card {
+  padding: 16px;
+  border-radius: 10px;
+  border: 1px solid var(--card-border);
+  background: var(--card);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.shelf-card h3 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 1.15rem;
+  color: var(--ink);
+}
+.shelf-meta {
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+}
+.shelf-progress {
+  height: 6px;
+  border-radius: 4px;
+  background: var(--surface-2);
+  overflow: hidden;
+  border: 1px solid var(--card-border);
+}
+.shelf-progress-fill {
+  height: 100%;
+  background: var(--accent);
+}
+.shelf-stats {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-size: 0.78rem;
+  color: var(--ink-faint);
+}
+.shelf-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: auto;
+}
+.download-manager-box {
+  padding: 16px;
+  border-radius: 10px;
+  border: 1px solid var(--card-border);
+  background: var(--surface-2);
+}
+.download-manager-box h3 {
+  margin: 0 0 8px;
+  font-size: 0.92rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ink-faint);
+}
+
+/* ── Book Reader 3-Pane Workspace ──────────────────────────────────────── */
+.book-reader-shell {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr) 290px;
+  gap: 18px;
+  align-items: start;
+}
+.book-toc-panel,
+.book-tools-rail {
+  position: sticky;
+  top: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.book-toc-panel {
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid var(--card-border);
+  background: var(--card);
+}
+.book-toc-panel h4 {
+  margin: 0 0 8px;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ink-faint);
+}
+.book-toc-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+button.book-toc-btn {
+  width: 100%;
+  text-align: left;
+  padding: 8px 10px;
+  border-radius: 7px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--ink-soft);
+  font-family: var(--sans);
+  font-style: normal;
+  font-size: 0.84rem;
+  cursor: pointer;
+}
+button.book-toc-btn:hover {
+  background: var(--surface-2);
+  color: var(--ink);
+}
+button.book-toc-btn.active {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.lib-panel {
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid var(--card-border);
+  background: var(--card);
+}
+.lib-panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+.lib-panel-head h4 {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--ink);
+}
+.lib-count {
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--gold);
+}
+.lib-panel-caption,
+.lib-empty-note {
+  margin: 0 0 8px;
+  font-size: 0.8rem;
+  color: var(--ink-faint);
+  line-height: 1.45;
+}
+.lib-error-note {
+  margin: 6px 0;
+  font-size: 0.8rem;
+  color: var(--rubric);
+}
+.lib-bookmark-form {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+.lib-bookmark-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 7px 9px;
+  border-radius: 6px;
+  border: 1px solid var(--card-border);
+  background: var(--surface-2);
+  color: var(--ink);
+  font-size: 0.82rem;
+}
+.lib-bookmark-list,
+.lib-recording-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.lib-bookmark-item,
+.lib-recording-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px;
+  border-radius: 7px;
+  border: 1px solid var(--card-border);
+  background: var(--surface-2);
+}
+.lib-link-btn {
+  background: transparent;
+  border: none;
+  padding: 0;
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  color: var(--ink);
+  font-size: 0.82rem;
+}
+.lib-link-btn span {
+  font-size: 0.74rem;
+  color: var(--ink-faint);
+}
+.lib-recording-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 0.8rem;
+}
+.lib-recording-meta span {
+  font-size: 0.72rem;
+  color: var(--ink-faint);
+}
+.lib-recording-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* ── 37-Article Mass Reference Guide ───────────────────────────────────── */
+.mass-ref-layout {
+  display: grid;
+  grid-template-columns: 310px minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+.mass-order-nav {
+  position: sticky;
+  top: 14px;
+  max-height: calc(100vh - 150px);
+  overflow-y: auto;
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid var(--card-border);
+  background: var(--card);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.mass-order-group h4 {
+  margin: 0 0 6px;
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-faint);
+}
+.mass-order-group.catechumens h4 { color: var(--line-catechumens); }
+.mass-order-group.faithful h4 { color: var(--line-faithful); }
+
+.mass-order-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+button.mass-order-btn {
+  width: 100%;
+  text-align: left;
+  padding: 7px 10px;
+  border-radius: 7px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--ink);
+  font-family: var(--sans);
+  font-style: normal;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  font-size: 0.84rem;
+}
+button.mass-order-btn:hover {
+  background: var(--surface-2);
+  color: var(--ink);
+}
+button.mass-order-btn.active {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--ink);
+  font-weight: 600;
+}
+button.mass-order-btn.active span {
+  color: var(--ink);
+}
+button.mass-order-btn small {
+  font-size: 0.74rem;
+  color: var(--ink-faint);
+  font-style: italic;
+}
+button.mass-order-btn.active small {
+  color: var(--ink-soft);
+}
+
+.reference-article-host {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.reference-article-head {
+  padding: 16px 18px;
+  border-radius: 10px;
+  border: 1px solid var(--card-border);
+  background: var(--card);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.reference-article-head h3 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 1.4rem;
+  color: var(--ink);
+}
+.reference-article-latin {
+  font-family: var(--serif);
+  font-style: italic;
+  color: var(--gold);
+  font-size: 0.96rem;
+}
+.reference-controls-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding-top: 6px;
+}
+.reference-sources-card {
+  padding: 14px 18px;
+  border-radius: 10px;
+  border: 1px solid var(--card-border);
+  background: var(--surface-2);
+}
+.reference-sources-card h4 {
+  margin: 0 0 8px;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ink-faint);
+}
+.reference-sources-card ul {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 0.84rem;
+  color: var(--ink-soft);
+  line-height: 1.55;
+}
+.reference-of-link {
+  display: inline-block;
+  margin-top: 8px;
+  font-size: 0.83rem;
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+/* ── Single 1100px responsive collapse breakpoint ──────────────────────── */
+@media (max-width: 1100px) {
+  .lib-toolbar {
+    grid-template-columns: 1fr;
+  }
+  .bookstore-layout,
+  .book-reader-shell,
+  .mass-ref-layout {
+    grid-template-columns: 1fr;
+  }
+  .book-detail-card,
+  .book-toc-panel,
+  .book-tools-rail,
+  .mass-order-nav {
+    position: static;
+    max-height: none;
+  }
+  .tts-mini-player {
+    width: calc(100vw - 24px);
+    bottom: 10px;
+  }
+}
+
+
+/* ── Signed §K / J10: Bookstore · live catalogue, no specimen data ──────── */
+.bookstore-refresh {
+  min-width: 0;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.bookstore-refresh button:focus-visible,
+.bookstore-refresh input:focus-visible,
+.bookstore-refresh select:focus-visible,
+.bookstore-refresh #book-detail:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+.bookstore-refresh button.lib-btn,
+.bookstore-refresh button.lib-icon-btn,
+.bookstore-refresh .bookstore-chip,
+.bookstore-refresh select,
+.bookstore-refresh input {
+  min-height: 44px;
+}
+.bookstore-heading, .bookstore-catalogue-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.bookstore-heading h2, .bookstore-catalogue-heading h3,
+.bookstore-prepared h3 {
+  margin: 0;
+  font-family: var(--serif);
+  font-weight: 700;
+  color: var(--ink);
+}
+.bookstore-heading h2 { font-size: clamp(1.8rem, 3vw, 2.4rem); }
+.bookstore-catalogue-heading h3, .bookstore-prepared h3 { font-size: 1.4rem; }
+.bookstore-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  gap: clamp(16px, 3vw, 36px);
+  align-items: center;
+  border-radius: 14px;
+  border: 1px solid var(--card-border);
+  background: var(--card);
+  background: linear-gradient(120deg, var(--card) 40%, var(--surface-2));
+  padding: clamp(18px, 3.2vw, 36px);
+  box-shadow: var(--card-shadow);
+}
+.bookstore-feature-copy { min-width: 0; }
+.bookstore-feature-kicker {
+  margin: 0 0 8px;
+  color: var(--rubric);
+  font: 700 0.72rem var(--sans);
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+}
+.bookstore-feature h3 {
+  font: 700 clamp(1.65rem, 3.1vw, 2.75rem)/1.12 var(--serif);
+  color: var(--ink);
+  margin: 0;
+}
+.bookstore-feature-copy > p:not(.bookstore-feature-kicker) {
+  color: var(--ink-soft);
+  font-size: 0.94rem;
+  line-height: 1.6;
+  margin: 12px 0 20px;
+  max-width: 48ch;
+}
+.bookstore-feature-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+button.lib-btn.bookstore-read-btn {
+  background: var(--rubric);
+  border-color: var(--rubric);
+  color: white;
+}
+button.lib-btn.bookstore-read-btn:hover:not(:disabled) { color: white; }
+.bookstore-hero-books {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: clamp(5px, 1vw, 14px);
+  min-width: 0;
+  padding: 6px 0 12px;
+  border-bottom: 5px solid var(--card-border);
+}
+button.bookstore-hero-book {
+  display: block;
+  flex: 1 1 0;
+  min-width: 0;
+  max-width: 150px;
+  background: transparent;
+  padding: 0;
+  border: 0;
+  cursor: pointer;
+  text-align: center;
+}
+.bookstore-cover {
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  aspect-ratio: 0.65;
+  width: 100%;
+  box-sizing: border-box;
+  min-width: 0;
+  padding: 9% 9% 9% 12%;
+  border: 1px solid var(--card-border);
+  border-radius: 3px 8px 8px 3px;
+  gap: 6%;
+  text-align: center;
+  font-family: var(--serif);
+  font-style: normal;
+  overflow: hidden;
+  box-shadow: inset 5px 0 rgba(0,0,0,0.13), 3px 4px 7px rgba(0,0,0,0.18);
+}
+.bookstore-cover.cloth {
+  background: #4d3434;
+  color: #f5e3b5;
+  border-color: #ad884c;
+}
+.bookstore-cover.cloth.cover-burgundy { background: #652a39; }
+.bookstore-cover.cloth.cover-green { background: #244c42; }
+.bookstore-cover.cloth.cover-ochre { background: #80592e; }
+.bookstore-cover.cloth:after {
+  content: '';
+  border: 1px solid #bda273;
+  position: absolute;
+  inset: 6%;
+  border-radius: 2px 5px 5px 2px;
+  pointer-events: none;
+}
+.bookstore-cover.paper { background: var(--surface-2); color: var(--ink); }
+.bookstore-cover strong, .bookstore-cover-author {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+  line-height: 1.18;
+}
+.bookstore-cover strong {
+  -webkit-line-clamp: 4;
+  font-size: 0.85rem;
+}
+.bookstore-cover-author { -webkit-line-clamp: 2; font-size: 0.65rem; }
+.bookstore-cover-code { font: 600 0.65rem var(--sans); }
+.bookstore-cover-ornament { font-size: 0.78rem; }
+.bookstore-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+}
+.bookstore-stats strong { color: var(--ink); }
+.bookstore-prepared-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: start;
+  gap: 22px;
+}
+.bookstore-prepared, .bookstore-refresh .book-detail-card { min-width: 0; }
+.bookstore-prepared-list, .bookstore-shelf-books, .bookstore-collections ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.bookstore-prepared-list { margin-top: 10px; display: grid; gap: 8px; }
+button.bookstore-edition-row {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  width: 100%;
+  padding: 10px;
+  min-height: 88px;
+  border: 1px solid var(--card-border);
+  border-radius: 9px;
+  text-align: left;
+  background: var(--card);
+  color: var(--ink);
+  cursor: pointer;
+  font: 400 0.86rem var(--sans);
+}
+.bookstore-edition-row .bookstore-cover { width: 43px; flex: 0 0 43px; }
+.bookstore-edition-row .bookstore-cover strong,
+.bookstore-edition-row .bookstore-cover-author,
+.bookstore-edition-row .bookstore-cover-code { display: none; }
+.bookstore-edition-info { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
+.bookstore-edition-info > strong { font: 700 1.04rem/1.25 var(--serif); }
+.bookstore-edition-info > span:not(.work-state) { color: var(--ink-soft); font-size: 0.76rem; }
+.bookstore-view-text { color: var(--rubric); font-weight: 700; flex-shrink: 0; }
+button.bookstore-edition-row.selected,
+button.bookstore-spine.selected {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px var(--accent);
+}
+.bookstore-refresh .book-detail-card {
+  position: static;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  scroll-margin-block: 18px;
+}
+.bookstore-refresh .work-card-top { flex-wrap: wrap; }
+.bookstore-refresh .work-state { line-height: 1.25; }
+.bookstore-catalogue { min-width: 0; border-top: 1px solid var(--card-border); padding-top: 18px; }
+.bookstore-catalogue-heading .lib-search-input { flex: 0 1 360px; min-width: 0; box-sizing: border-box; }
+.bookstore-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+  margin: 14px 0 20px;
+}
+button.bookstore-chip, .bookstore-filters select {
+  font: 500 0.8rem var(--sans);
+  background: var(--card);
+  color: var(--ink);
+  padding: 8px 13px;
+  border: 1px solid var(--card-border);
+  border-radius: 999px;
+  max-width: 100%;
+}
+button.bookstore-chip { cursor: pointer; }
+button.bookstore-chip[aria-pressed="true"] {
+  color: var(--on-accent);
+  background: var(--accent);
+  border-color: var(--accent);
+}
+.bookstore-filters select { border-radius: 8px; min-width: 0; text-overflow: ellipsis; flex: 0 1 220px; }
+.bookstore-shelves { display: grid; min-width: 0; gap: 20px; }
+.bookstore-shelf, .bookstore-collections { min-width: 0; }
+.bookstore-shelf h4, .bookstore-collections h4 {
+  margin: 0 0 10px;
+  font: 700 0.74rem var(--sans);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-soft);
+}
+.bookstore-shelf-books {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(122px, 142px);
+  gap: 12px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 5px 5px 14px;
+  scrollbar-color: var(--card-border) transparent;
+  border-bottom: 3px solid var(--card-border);
+  scroll-snap-type: x proximity;
+}
+.bookstore-shelf-books > li { min-width: 0; scroll-snap-align: start; }
+button.bookstore-spine {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 6px;
+  padding: 8px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  text-align: left;
+  font: 400 0.78rem var(--sans);
+  background: transparent;
+  color: var(--ink);
+  cursor: pointer;
+}
+.bookstore-spine .bookstore-cover { margin-bottom: 4px; }
+.bookstore-spine-title { font: 700 0.93rem/1.25 var(--serif); overflow-wrap: anywhere; }
+.bookstore-spine-author { color: var(--ink-soft); font-size: 0.72rem; overflow-wrap: anywhere; }
+.bookstore-spine .work-state { margin-top: auto; overflow-wrap: anywhere; }
+.bookstore-collections ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 10px; }
+.bookstore-collections li { background: var(--card); border: 1px solid var(--card-border); border-radius: 9px; padding: 14px; }
+.bookstore-collections li strong { font: 700 1.1rem var(--serif); }
+.bookstore-collections li p { font-size: 0.82rem; color: var(--ink-soft); line-height: 1.5; margin: 8px 0; }
+.bookstore-refresh .lib-modal { max-height: calc(100dvh - 32px); overflow-y: auto; box-sizing: border-box; }
+.bookstore-refresh .lib-modal-row, .bookstore-refresh .lib-modal-foot { flex-wrap: wrap; overflow-wrap: anywhere; }
+
+@media (max-width: 1099px) {
+  .bookstore-prepared-layout { grid-template-columns: 1fr; gap: 14px; }
+  .bookstore-prepared-list { grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); }
+}
+@media (max-width: 699px) {
+  .library-surface.bookstore-refresh { padding: 14px 12px 96px; gap: 14px; }
+  .bookstore-feature { grid-template-columns: minmax(0, 1fr); padding: 16px; }
+  .bookstore-feature h3 { font-size: 1.55rem; }
+  .bookstore-feature-actions > button { flex: 1 1 100%; }
+  .bookstore-hero-books { display: none; }
+  .bookstore-stats { column-gap: 12px; }
+  .bookstore-prepared-list { grid-template-columns: minmax(0, 1fr); }
+  .bookstore-catalogue-heading .lib-search-input { flex: 1 1 100%; }
+  .bookstore-shelf-books { grid-auto-columns: minmax(110px, 122px); gap: 8px; }
+  .bookstore-filters { gap: 6px; }
+  .bookstore-filters select { flex: 1 1 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bookstore-refresh *, .bookstore-refresh *:before, .bookstore-refresh *:after {
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+}
