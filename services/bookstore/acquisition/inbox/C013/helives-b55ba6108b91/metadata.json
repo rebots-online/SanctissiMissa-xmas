@@ -1,0 +1,44 @@
+{
+  "catalogueId": "C013",
+  "title": "Against Heresies, books I–V",
+  "author": "Irenaeus of Lyons",
+  "status": "acquired",
+  "rights": "Private processing only; exact clickable evidence linked in per-file records.",
+  "sourceUrls": [
+    "https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_I"
+  ],
+  "sourceCompleteness": "Five books I–V, closing Book V chapter XXXVI.",
+  "sourceScopeAudit": {
+    "independentlyCorroboratedHeadingCoverage": true,
+    "independentLineByLineComparison": false,
+    "facsimileFrontMatterAndIndexCoverage": null
+  },
+  "sources": [
+    {
+      "path": "services/bookstore/acquisition/inbox/C013/helives-b55ba6108b91/against-heresies.md",
+      "repositoryPath": "services/bookstore/acquisition/inbox/C013/helives-b55ba6108b91/against-heresies.md",
+      "sha256": "cb7e0eede3dd87bb45a5d856100f9f9e90a4637e30e05cc1b39ecc814fd0b272",
+      "bytes": 1601359,
+      "sourceUrl": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/ante-nicene/irenaeus/against-heresies.md",
+      "retrievedUrl": "https://raw.githubusercontent.com/baney75/helives/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/ante-nicene/irenaeus/against-heresies.md",
+      "primarySourceUrl": "https://www.ccel.org/ccel/schaff/anf01.xml",
+      "sourceGitBlobSha": "9f8e1c1412fdf6f405433f57049c0c6c23e6c102",
+      "sourceId": "b55ba6108b916653c09605efa7a2b9ef85b0ab36:library/ante-nicene/irenaeus/against-heresies.md",
+      "format": "text",
+      "title": "Against Heresies",
+      "author": "irenaeus",
+      "edition": "Ante-Nicene Fathers, Vol. 1 (1885), ed. Roberts, Donaldson and Coxe",
+      "translator": "Alexander Roberts and W. H. Rambaut",
+      "licenseClaim": "Public domain",
+      "licenseBasis": "Published 1885 in the United States; ThML edition from the Christian Classics Ethereal Library",
+      "rightsEvidenceUrl": "https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_I",
+      "rightsEvidenceMirrorUrl": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/LICENSE",
+      "ccelCommercialReusePolicy": "https://www.ccel.org/about/copyright.html",
+      "rightsStatus": "Historical text provenance and public-domain claim recorded; mirror derived from CCEL which asks permission for commercial use; independent Wikisource historical edition TOC provides alternate source route; private processing only while publication rights unresolved.",
+      "headings": 181,
+      "verified": true,
+      "role": "selected-source-for-private-graph",
+      "completeSourceArchive": true
+    }
+  ]
+}

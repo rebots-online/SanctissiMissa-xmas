@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SanctissiMissa — Local Admin PD Work Studio</title>
+  <style>
+    :root { --bg:#12151b; --panel:#1a1f28; --border:#2b3342; --ink:#f2eee6; --muted:#97a1b3; --gold:#c4a14a; --accent:#7c1f2c; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:14px/1.5 system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--ink); }
+    header { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:12px 18px; border-bottom:1px solid var(--border); background:#0f1218; }
+    header h1 { margin:0; font:600 17px Georgia,serif; letter-spacing:0.06em; color:var(--gold); }
+    .meta { font-size:12px; color:var(--muted); }
+    .grid { display:grid; grid-template-columns:300px 1fr 380px; height:calc(100vh - 53px); }
+    .pane { border-right:1px solid var(--border); display:flex; flex-direction:column; min-height:0; }
+    .pane:last-child { border-right:0; }
+    .pane-head { padding:10px 12px; border-bottom:1px solid var(--border); background:var(--panel); display:flex; flex-direction:column; gap:8px; }
+    .pane-body { flex:1; overflow:auto; padding:12px; display:flex; flex-direction:column; gap:10px; }
+    input, select, textarea, button { font:inherit; color:var(--ink); background:#11151c; border:1px solid var(--border); border-radius:6px; padding:7px 10px; }
+    textarea { resize:vertical; font-family:ui-monospace,monospace; font-size:12.5px; }
+    button { cursor:pointer; background:#232b38; font-weight:600; }
+    button.primary { background:var(--gold); color:#12151b; border-color:var(--gold); }
+    button:disabled { opacity:0.5; cursor:wait; }
+    .work-item { text-align:left; background:transparent; border:1px solid transparent; padding:8px 10px; border-radius:6px; display:flex; flex-direction:column; gap:2px; }
+    .work-item:hover { background:#1c222d; }
+    .work-item.active { background:#232b38; border-color:var(--gold); }
+    .chips { display:flex; flex-wrap:wrap; gap:4px; margin-top:3px; }
+    .chip { font-size:11px; color:var(--muted); border:1px solid var(--border); border-radius:10px; padding:0 7px; }
+    .disagree { font-size:11px; color:#e0a070; }
+    .forms { font-size:12px; color:var(--muted); display:flex; flex-direction:column; gap:2px; overflow-wrap:anywhere; }
+    .badge { font-size:11px; color:var(--gold); text-transform:uppercase; letter-spacing:0.05em; }
+    .row { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+    .chat-log { flex:1; overflow:auto; display:flex; flex-direction:column; gap:10px; }
+    .msg { padding:9px 11px; border-radius:8px; white-space:pre-wrap; font-size:13px; }
+    .msg.user { background:#242d3d; align-self:flex-end; max-width:92%; }
+    .msg.assistant { background:#181d26; border:1px solid var(--border); align-self:flex-start; max-width:96%; }
+    .status { font-size:12px; padding:8px 10px; border-radius:6px; background:#19212e; border:1px solid var(--border); color:#d9e2f0; }
+    @media (max-width: 1100px) { .grid { grid-template-columns:1fr; height:auto; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>✠ SanctissiMissa — Local Admin PD Work Studio</h1>
+    <div id="ollama-meta" class="meta">Checking Ollama…</div>
+  </header>
+
+  <div class="grid">
+    <section class="pane">
+      <div class="pane-head">
+        <strong>1. Catalogue Selector (<span id="work-count">0</span> works)</strong>
+        <input id="filter" type="search" placeholder="Filter by code, title, author…" />
+        <select id="stage-filter">
+          <option value="all">All stages</option>
+          <option value="candidate">Candidates only</option>
+          <option value="published">Reviewed published works</option>
+          <option value="hold">Publication hold</option>
+          <option value="forms">Not in every form</option>
+        </select>
+        <div id="ingestion-head" class="meta"></div>
+        <div id="receipt-head" class="meta"></div>
+      </div>
+      <div id="work-list" class="pane-body"></div>
+    </section>
+
+    <section class="pane">
+      <div class="pane-head">
+        <strong id="selected-title">2. PD Fetch, Transform &amp; Embed Ingestor</strong>
+        <div id="selected-meta" class="meta">Select a work on the left to inspect provenance &amp; ingest.</div>
+      </div>
+      <div class="pane-body">
+        <div id="forms-detail" class="forms"></div>
+        <div class="row">
+          <input id="pd-url" type="url" style="flex:1" placeholder="https://www.gutenberg.org/cache/epub/…/pg….txt" />
+          <button id="fetch-btn" type="button">Fetch PD URL</button>
+        </div>
+        <div class="row">
+          <input id="provenance" type="text" style="flex:1" placeholder="Provenance & translator/edition year (e.g. Pre-1923 PD, PG #…)" />
+          <select id="lang">
+            <option value="en">English (en)</option>
+          </select>
+        </div>
+        <textarea id="raw-text" rows="13" placeholder="Fetched or pasted public-domain text appears here (Gutenberg headers/footers are stripped automatically)…"></textarea>
+        <div class="row">
+          <label class="row" style="font-size:12.5px">
+            <input id="gen-emb" type="checkbox" /> Generate legacy Ollama embeddings (noncanonical)
+          </label>
+          <input id="embed-model" type="text" value="nomic-embed-text" style="width:180px" placeholder="Embed model" />
+          <button id="dry-btn" type="button">Preview Transform</button>
+          <button id="write-btn" type="button" class="primary">Stage Package for Review</button>
+        </div>
+        <div id="ingest-out" class="status">Ready. Staged packages require completeness and rights review before publication.</div>
+      </div>
+    </section>
+
+    <section class="pane">
+      <div class="pane-head">
+        <strong>3. Ollama Scholar &amp; Commentary Chatbot</strong>
+        <div class="row">
+          <input id="chat-model" type="text" value="qwen3:8b" style="flex:1" placeholder="Local or cloud model (e.g. qwen3:8b or deepseek-v3.1:671b-cloud)" />
+        </div>
+        <div class="row">
+          <button type="button" class="quick-btn" data-prompt="Verify the cleanest public-domain English translation and Gutenberg/Archive.org edition for this work.">Rights &amp; PD check</button>
+          <button type="button" class="quick-btn" data-prompt="Draft a brief scholarly introduction and 3 liturgical connections between this work and the 1962 Traditional Latin Mass.">Draft commentary</button>
+        </div>
+      </div>
+      <div class="pane-body">
+        <div id="chat-log" class="chat-log"></div>
+        <div class="row">
+          <input id="chat-input" type="text" style="flex:1" placeholder="Discuss editions, PD status, section structure, or commentary…" />
+          <button id="send-btn" type="button" class="primary">Send</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    const state = { works: [], ingestion: null, selected: null, messages: [], source: null, selection: 0 };
+    const LATIN_CORPUS_IDS = new Set(['C062', 'C066', 'C067', 'C068']);
+    const $ = (id) => document.getElementById(id);
+
+    async function api(path, payload) {
+      const res = await fetch(path, payload === undefined ? {} : {
+        method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(payload),
+      });
+      const result = await res.json();
+      if (result.error || !res.ok) throw new Error(result.error || `HTTP ${res.status}`);
+      return result;
+    }
+
+    async function init() {
+      const cat = await api('/api/catalogue');
+      state.works = cat.works;
+      state.ingestion = cat.ingestion;
+      $('work-count').textContent = state.works.length;
+      const t = cat.ingestion.totals;
+      $('ingestion-head').textContent = `Packages ${t.packages} of ${state.works.length}; vectors ${t.embeddings}/${t.embeddingInputs}; fully embedded ${t.fullyEmbedded}`;
+      $('receipt-head').textContent = cat.ingestion.receipt.staleWorks > 0
+        ? `Aggregate receipt ${cat.ingestion.receipt.updatedAt} is out of date for ${cat.ingestion.receipt.staleWorks} works` : '';
+      renderWorks();
+      if (state.works[0]) selectWork(state.works[0]);
+
+      const om = await fetch('/api/ollama/models').then((r) => r.json());
+      $('ollama-meta').textContent = om.ok
+        ? `Ollama model discovery (${om.host}) · ${om.models.length} model(s); inference not verified`
+        : `Ollama offline at ${om.host} (${om.error || 'start ollama serve or set OLLAMA_HOST + OLLAMA_API_KEY'})`;
+      if (om.ok) {
+        const models = om.models.filter((m) => !m.embedding);
+        $('chat-model').value = models.find((m) => m.name === om.preferredChatModel)?.name || models[0]?.name || '';
+      }
+    }
+
+    function formsOf(w) {
+      return state.ingestion?.byCatalogueId[w.catalogueId] || { source: null, package: null, snapshotCount: 0, invalidSnapshots: 0 };
+    }
+
+    function notInEveryForm(w) {
+      const { source, package: pkg } = formsOf(w);
+      if (!source || (source.status !== 'acquired' && source.status !== 'corpus')) return true;
+      if (!pkg) return true;
+      const c = pkg.counts;
+      return !c.text_blocks || !c.embedding_inputs || c.embeddings !== c.embedding_inputs;
+    }
+
+    function chipTexts(w) {
+      const { source, package: pkg } = formsOf(w);
+      const c = pkg && pkg.counts;
+      return [
+        source ? `Source: ${source.status}` : 'Source: not recorded',
+        pkg ? `Reader: ${c.text_blocks} blocks` : 'Reader: none',
+        pkg ? `Graph: ${c.nodes} nodes / ${c.edges} edges` : 'Graph: none',
+        pkg ? `Vectors: ${c.embeddings}/${c.embedding_inputs}` : 'Vectors: none',
+      ];
+    }
+
+    function disagreement(w) {
+      const { source, package: pkg } = formsOf(w);
+      return source && pkg && source.status !== pkg.sourceStatus
+        ? `Records disagree: register ${source.status}, package ${pkg.sourceStatus}` : '';
+    }
+
+    function renderFormsDetail(w) {
+      const { source, package: pkg, snapshotCount, invalidSnapshots } = formsOf(w);
+      const lines = [];
+      if (LATIN_CORPUS_IDS.has(w.catalogueId)) lines.push('Latin corpus work: ingested by the per-work pipeline (L.33), not by this transform.');
+      lines.push(chipTexts(w).join(' · '));
+      const d = disagreement(w);
+      if (d) lines.push(d);
+      if (source) {
+        lines.push(`Source completeness: ${source.sourceCompleteness}`);
+        lines.push(`Rights: ${source.rights}`);
+        lines.push(`Source files: ${source.fileCount} · ${source.totalBytes.toLocaleString()} bytes`);
+      }
+      lines.push(`Snapshots: ${snapshotCount} · invalid: ${invalidSnapshots}` + (pkg ? ` · latest ${pkg.updatedAt}` : ''));
+      if (pkg) {
+        lines.push(`SQLite: ${pkg.sqlite.sha256} · quick check ${pkg.sqlite.quickCheck} · foreign keys ${pkg.sqlite.foreignKeyCheck}`);
+        lines.push(`Embedding policy: ${pkg.embedding.policy}`);
+      }
+      lines.push('Recorded counts only. Completeness is established by digest-bound full-text review, not by these numbers.');
+      const box = $('forms-detail');
+      box.textContent = '';
+      for (const line of lines) {
+        const div = document.createElement('div');
+        div.textContent = line;
+        box.appendChild(div);
+      }
+    }
+
+    function transformBlocked() {
+      return Boolean(state.selected && LATIN_CORPUS_IDS.has(state.selected.catalogueId));
+    }
+
+    function renderWorks() {
+      const q = $('filter').value.trim().toLowerCase();
+      const stage = $('stage-filter').value;
+      const list = $('work-list');
+      list.innerHTML = '';
+      for (const w of state.works) {
+        const isPub = w.status.startsWith('published');
+        if (stage === 'candidate' && (isPub || w.publishedEdition)) continue;
+        if (stage === 'published' && !isPub) continue;
+        if (stage === 'hold' && !w.status.includes('PUBLICATION HOLD')) continue;
+        if (stage === 'forms' && !notInEveryForm(w)) continue;
+        if (q && !`${w.catalogueId} ${w.title} ${w.author} ${w.category}`.toLowerCase().includes(q)) continue;
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'work-item' + (state.selected?.id === w.id ? ' active' : '');
+        const badge = document.createElement('span');
+        badge.className = 'badge';
+        badge.textContent = `${w.catalogueId} · ${w.status}`;
+        const title = document.createElement('strong'); title.textContent = w.title;
+        const author = document.createElement('span'); author.className = 'meta'; author.textContent = w.author;
+        const chips = document.createElement('span'); chips.className = 'chips';
+        for (const text of chipTexts(w)) {
+          const chip = document.createElement('span'); chip.className = 'chip'; chip.textContent = text;
+          chips.appendChild(chip);
+        }
+        btn.append(badge, title, author, chips);
+        const d = disagreement(w);
+        if (d) { const dis = document.createElement('span'); dis.className = 'disagree'; dis.textContent = d; btn.appendChild(dis); }
+        btn.onclick = () => selectWork(w);
+        list.appendChild(btn);
+      }
+    }
+
+    function selectWork(w) {
+      state.selected = w;
+      state.selection++;
+      state.source = null;
+      $('raw-text').value = '';
+      $('ingest-out').textContent = 'Ready. Staged packages require completeness and rights review.';
+      state.messages = [];
+      $('selected-title').textContent = `[${w.catalogueId}] ${w.title}`;
+      $('selected-meta').textContent = `${w.author} · ${w.category} · ${w.sourceNotes || 'Candidate'}` +
+        (w.publishedEdition ? ` · Recorded: ${w.recordedStatus} · Byte integrity: ${w.packageIntegrity} · Completeness: ${w.completeness}` : '');
+      $('pd-url').value = (w.sourceUrls && w.sourceUrls[0]) || '';
+      $('provenance').value = w.sourceNotes || '';
+      $('chat-log').innerHTML = '';
+      renderFormsDetail(w);
+      $('fetch-btn').disabled = $('dry-btn').disabled = $('write-btn').disabled = transformBlocked();
+      renderWorks();
+    }
+
+    function currentSourceText() {
+      // HTML textarea normalizes CRLF; use exact acquired text while its displayed value is unchanged.
+      return state.source ? state.source.text : $('raw-text').value;
+    }
+
+    async function runIngest(dryRun) {
+      if (!state.selected) return;
+      const selection = state.selection;
+      $('ingest-out').textContent = dryRun ? 'Running transform preview…' : 'Transforming & staging immutable package…';
+      $('dry-btn').disabled = $('write-btn').disabled = true;
+      try {
+        const res = await api('/api/ingest', {
+          workId: state.selected.id, rawText: currentSourceText(),
+          source: state.source && { sha256: state.source.sha256, sourceUrl: state.source.sourceUrl, resolvedUrl: state.source.url },
+          provenance: $('provenance').value, language: $('lang').value,
+          generateEmbeddings: $('gen-emb').checked, embedModel: $('embed-model').value.trim(), dryRun,
+        });
+        if (selection !== state.selection) return;
+        $('ingest-out').textContent = `${dryRun ? 'Preview' : 'Staged'}: ${res.editionId} · ${res.sectionsCount} sections, ${res.blocksCount} blocks, ${res.byteLength} bytes, sha256=${res.sha256}${res.embeddingsCount ? ` · ${res.embeddingsCount} noncanonical embeddings` : ''} · ${res.reviewStatus}`;
+      } catch (err) {
+        if (selection === state.selection) $('ingest-out').textContent = `Error: ${err.message}`;
+      } finally {
+        $('dry-btn').disabled = $('write-btn').disabled = transformBlocked();
+      }
+    }
+
+    async function sendChat(overridePrompt) {
+      if ($('send-btn').disabled) return;
+      const prompt = (overridePrompt ?? $('chat-input').value).trim();
+      if (!prompt) return;
+      const model = $('chat-model').value.trim();
+      if (!model) { $('ollama-meta').textContent = 'Choose an installed chat model.'; return; }
+      const selection = state.selection;
+      if (!overridePrompt) $('chat-input').value = '';
+      const history = [...state.messages.filter((m) => m.role !== 'error'), { role: 'user', content: prompt }];
+      state.messages = history;
+      renderChat();
+      $('send-btn').disabled = true;
+      try {
+        const res = await api('/api/chat', {
+          workId: state.selected?.id, model, excerpt: currentSourceText().slice(0, 3000), messages: history,
+        });
+        if (selection !== state.selection) return;
+        if (!res.content?.trim()) throw new Error('Ollama returned no answer');
+        state.messages.push({ role: 'assistant', content: res.content });
+      } catch (err) {
+        if (selection === state.selection) {
+          // Failed exchanges are displayed but excluded from subsequent model history.
+          state.messages = [...history.slice(0, -1), { role: 'error', content: `Failed: ${prompt}\n${err.message}` }];
+        }
+      } finally {
+        $('send-btn').disabled = false;
+        renderChat();
+      }
+    }
+
+    function renderChat() {
+      const log = $('chat-log');
+      log.innerHTML = '';
+      for (const m of state.messages) {
+        const div = document.createElement('div');
+        div.className = `msg ${m.role}`;
+        div.textContent = m.content;
+        log.appendChild(div);
+      }
+      log.scrollTop = log.scrollHeight;
+    }
+
+    $('filter').oninput = renderWorks;
+    $('stage-filter').onchange = renderWorks;
+    $('raw-text').oninput = () => { state.source = null; };
+    $('pd-url').oninput = () => { state.source = null; };
+    $('fetch-btn').onclick = async () => {
+      const url = $('pd-url').value.trim();
+      if (!url) return;
+      const selection = state.selection;
+      $('ingest-out').textContent = 'Fetching public-domain full text…';
+      $('fetch-btn').disabled = true;
+      try {
+        const res = await api('/api/fetch-pd', { url });
+        if (selection !== state.selection || url !== $('pd-url').value.trim()) return;
+        state.source = res;
+        $('raw-text').value = res.text;
+        $('ingest-out').textContent = `Fetched ${res.byteLength.toLocaleString()} bytes. Requested: ${res.sourceUrl} · Resolved: ${res.url} · SHA-256: ${res.sha256} · Completeness unreviewed; not publishable`;
+      } catch (err) {
+        if (selection === state.selection) $('ingest-out').textContent = `Fetch error: ${err.message}`;
+      } finally { $('fetch-btn').disabled = transformBlocked(); }
+    };
+    $('dry-btn').onclick = () => runIngest(true);
+    $('write-btn').onclick = () => runIngest(false);
+    $('send-btn').onclick = () => sendChat();
+    $('chat-input').onkeydown = (e) => { if (e.key === 'Enter') sendChat(); };
+    document.querySelectorAll('.quick-btn').forEach((b) => {
+      b.onclick = () => sendChat(b.dataset.prompt);
+    });
+    init().catch((err) => { $('ollama-meta').textContent = `Studio initialization failed: ${err.message}`; });
+  </script>
+</body>
+</html>

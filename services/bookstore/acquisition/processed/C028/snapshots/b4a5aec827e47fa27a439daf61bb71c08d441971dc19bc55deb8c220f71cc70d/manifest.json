@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.0.0",
+  "catalogueId": "C028",
+  "title": "On Prayer and the Contemplative Life",
+  "sourceStatus": "acquired",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "author": "Thomas Aquinas; Hugh Pope, translator",
+    "catalogueId": "C028",
+    "rights": "No complete rights clearance recorded; internal acquisition only, publication hold.",
+    "rightsEvidence": [
+      {
+        "checkedDate": "2026-12-23",
+        "evidenceUrl": "https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/blob/05d0029395cee697416d1634d2d9a8c2adeb44d1/services/bookstore/acquisition/inbox/C028/pg-22295/metadata.yaml",
+        "licencePolicyUrl": "https://www.gutenberg.org/policy/license.html",
+        "metadataBlobSha": "faf0f4a36657ee6a3a1a950a113a994f2f57baeb",
+        "originalCatalogueUrl": "https://www.gutenberg.org/ebooks/22295",
+        "scope": "Source assertion only; US public domain, not territorial clearance or publication approval",
+        "sourceId": "22295",
+        "sourceSha256": "36a5acd34f70dce1000a8f9c756da88cb55c987dbcbc4ab3839807852afca18e",
+        "statement": "Public domain in the USA."
+      }
+    ],
+    "sourceCompleteness": "exact acquisition batch source(s) verified; edition completeness and publication rights not yet verified",
+    "sourceUrls": [
+      "https://www.gutenberg.org/ebooks/22295"
+    ],
+    "status": "acquired",
+    "title": "On Prayer and the Contemplative Life"
+  },
+  "sources": [
+    {
+      "source_identity": "C028:source:0:36a5acd34f70dce1000a8f9c756da88cb55c987dbcbc4ab3839807852afca18e",
+      "sha256": "36a5acd34f70dce1000a8f9c756da88cb55c987dbcbc4ab3839807852afca18e",
+      "byte_length": 451177,
+      "source_url": "https://github.com/GITenberg/On-Prayer-and-The-Contemplative-Life_22295/blob/master/22295.txt"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 1,
+    "nodes": 1756,
+    "edges": 1755,
+    "text_blocks": 1754,
+    "reader_order": 1754,
+    "search": 1754,
+    "embedding_inputs": 1769,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "HAS_SECTION": 1755
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 1769,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 3571712,
+    "sha256": "b4a5aec827e47fa27a439daf61bb71c08d441971dc19bc55deb8c220f71cc70d",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-23T20:19:33Z",
+  "archive": {
+    "format": "zstd",
+    "bytes": 645627,
+    "sha256": "f2e5aab41e3f97a8b62df38ccfb7a576d0f1cc47146a78d62ae3b9926a8cdd53",
+    "rawSha256": "b4a5aec827e47fa27a439daf61bb71c08d441971dc19bc55deb8c220f71cc70d",
+    "parts": [
+      {
+        "filename": "book.sqlite.zst",
+        "bytes": 645627,
+        "sha256": "f2e5aab41e3f97a8b62df38ccfb7a576d0f1cc47146a78d62ae3b9926a8cdd53"
+      }
+    ],
+    "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length.",
+    "verifiedBy": "Local compressed/decompressed digest, SQLite quick_check, foreign_key_check and all table counts checked against manifest."
+  }
+}

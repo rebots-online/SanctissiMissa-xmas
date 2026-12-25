@@ -1,0 +1,737 @@
+{
+  "schemaVersion": 1,
+  "works": [
+    {
+      "catalogueId": "C033",
+      "title": "Treatise on the Love of God",
+      "author": "Francis de Sales",
+      "status": "acquired",
+      "rights": "CCEL source internally acquired; source metadata explicitly says Public Domain; publication rights not adjudicated; CCEL terms recorded.",
+      "sourceUrls": [
+        "https://www.ccel.org/ccel/desales/love.html"
+      ],
+      "sources": [
+        {
+          "path": "inbox/C033/2026-12-23/selected.txt",
+          "repositoryPath": "services/bookstore/acquisition/inbox/C033/2026-12-23/selected.txt",
+          "sha256": "79d74fc31586f1360892c0b5f4da62354e2e66c5c09f76e350210b9c6d691acf",
+          "bytes": 1531233,
+          "sourceUrl": "https://www.ccel.org/ccel/desales/love/cache/love.txt",
+          "retrievedUrl": "https://www.ccel.org/ccel/desales/love/cache/love.txt",
+          "format": "text",
+          "rightsStatus": "CCEL source internally acquired; source metadata explicitly says Public Domain; publication rights not adjudicated; CCEL terms recorded.",
+          "rightsEvidence": [
+            "https://www.ccel.org/ccel/desales/love/cache/love.txt",
+            "https://www.ccel.org/about/copyright.html"
+          ],
+          "sourceGitBlobSha": null,
+          "notes": "Whole source download; no deliberate excerpts. CCEL full text includes source apparatus where present; printed-page completeness not independently certified."
+        }
+      ],
+      "sourceCompleteness": "Whole source download; no deliberate excerpts. CCEL full text includes source apparatus where present; printed-page completeness not independently certified.",
+      "rightsEvidence": [
+        "https://www.ccel.org/ccel/desales/love/cache/love.txt",
+        "https://www.ccel.org/about/copyright.html"
+      ],
+      "archivedSources": []
+    },
+    {
+      "catalogueId": "C034",
+      "title": "Interior Castle / The Mansions",
+      "author": "Teresa of Ávila; Benedictines of Stanbrook; Benedict Zimmerman revision",
+      "status": "acquired",
+      "rights": "CCEL source internally acquired; source metadata explicitly says Public Domain; publication rights not adjudicated; CCEL terms recorded.",
+      "sourceUrls": [
+        "https://sacred-texts.com/chr/tic/tic00.htm"
+      ],
+      "sources": [
+        {
+          "path": "inbox/C034/2026-12-23/selected.txt",
+          "repositoryPath": "services/bookstore/acquisition/inbox/C034/2026-12-23/selected.txt",
+          "sha256": "7313d5ea4c70c51c69572a04fad72e7ac6fdd824f45bbf50c36f1183d2bed958",
+          "bytes": 549208,
+          "sourceUrl": "https://www.ccel.org/ccel/teresa/castle2/cache/castle2.txt",
+          "retrievedUrl": "https://www.ccel.org/ccel/teresa/castle2/cache/castle2.txt",
+          "format": "text",
+          "rightsStatus": "CCEL source internally acquired; source metadata explicitly says Public Domain; publication rights not adjudicated; CCEL terms recorded.",
+          "rightsEvidence": [
+            "https://www.ccel.org/ccel/teresa/castle2/cache/castle2.txt",
+            "https://www.ccel.org/about/copyright.html"
+          ],
+          "sourceGitBlobSha": null,
+          "notes": "Whole source download; no deliberate excerpts. CCEL full text includes source apparatus where present; printed-page completeness not independently certified."
+        }
+      ],
+      "sourceCompleteness": "Whole source download; no deliberate excerpts. CCEL full text includes source apparatus where present; printed-page completeness not independently certified.",
+      "rightsEvidence": [
+        "https://www.ccel.org/ccel/teresa/castle2/cache/castle2.txt",
+        "https://www.ccel.org/about/copyright.html"
+      ],
+      "archivedSources": []
+    },
+    {
+      "catalogueId": "C035",
+      "title": "Way of Perfection",
+      "author": "Teresa of Ávila",
+      "status": "acquired",
+      "rights": "Upstream explicit CC BY 4.0 including commercial use, with attribution to Andrew McAlorum and disclosure of changes; source identifies historical edition as public domain. Independent printed-page proofreading outstanding.",
+      "sourceUrls": [
+        "https://ccel.org/ccel/teresa/way/way"
+      ],
+      "sources": [
+        {
+          "path": "inbox/C035/2026-12-23/selected.txt",
+          "repositoryPath": "services/bookstore/acquisition/inbox/C035/2026-12-23/selected.txt",
+          "sha256": "9fe760ae13bde00b105e3c982cff55dab04280ee97325d3445732cf57780f0c4",
+          "bytes": 376206,
+          "sourceUrl": "https://github.com/ajmc/teresa-way-of-perfection/blob/main/book.txt",
+          "retrievedUrl": "https://github.com/ajmc/teresa-way-of-perfection/blob/main/book.txt",
+          "format": "text",
+          "rightsStatus": "Upstream explicit CC BY 4.0 including commercial use, with attribution to Andrew McAlorum and disclosure of changes; source identifies historical edition as public domain. Independent printed-page proofreading outstanding.",
+          "rightsEvidence": [
+            "https://github.com/ajmc/teresa-way-of-perfection/blob/main/README.md#licence",
+            "https://github.com/ajmc/teresa-way-of-perfection/blob/main/LICENSE"
+          ],
+          "sourceGitBlobSha": "074a14c08d9038fb11845eecd396d5d417f5a84c",
+          "notes": "1911 Stanbrook, all 42 chapters; corrected OCR"
+        }
+      ],
+      "sourceCompleteness": "1911 Stanbrook, all 42 chapters; corrected OCR",
+      "rightsEvidence": [
+        "https://github.com/ajmc/teresa-way-of-perfection/blob/main/README.md#licence",
+        "https://github.com/ajmc/teresa-way-of-perfection/blob/main/LICENSE"
+      ],
+      "archivedSources": [
+        {
+          "path": "inbox/C035/2026-12-23/alternate-original.txt",
+          "repositoryPath": "services/bookstore/acquisition/inbox/C035/2026-12-23/alternate-original.txt",
+          "sha256": "9782c50f5c9530a96f199229cbd8e427bdd45e4de50d7496e1ca61a15ed60c99",
+          "bytes": 470303,
+          "sourceUrl": "https://www.ccel.org/ccel/teresa/way/cache/way.txt",
+          "retrievedUrl": "https://www.ccel.org/ccel/teresa/way/cache/way.txt",
+          "format": "text",
+          "rightsStatus": "Alternative source archived only; not used for this selected edition. Rights review outstanding.",
+          "rightsEvidence": [],
+          "sourceGitBlobSha": null,
+          "notes": null
+        }
+      ]
+    },
+    {
+      "catalogueId": "C037",
+      "title": "Ascent of Mount Carmel",
+      "author": "John of the Cross",
+      "status": "acquired",
+      "rights": "Upstream explicit CC BY 4.0 including commercial use, with attribution to Andrew McAlorum and disclosure of changes; source identifies historical edition as public domain. Independent printed-page proofreading outstanding.",
+      "sourceUrls": [
+        "https://ccel.org/ccel/john_cross/ascent/ascent"
+      ],
+      "sources": [
+        {
+          "path": "inbox/C037/2026-12-23/selected.txt",
+          "repositoryPath": "services/bookstore/acquisition/inbox/C037/2026-12-23/selected.txt",
+          "sha256": "9d8d89d0bf40ab16c12b570aeb6699460d0623461cf2d07791e7e716bd562ca8",
+          "bytes": 582903,
+          "sourceUrl": "https://github.com/ajmc/john-of-the-cross-ascent/blob/main/book.txt",
+          "retrievedUrl": "https://github.com/ajmc/john-of-the-cross-ascent/blob/main/book.txt",
+          "format": "text",
+          "rightsStatus": "Upstream explicit CC BY 4.0 including commercial use, with attribution to Andrew McAlorum and disclosure of changes; source identifies historical edition as public domain. Independent printed-page proofreading outstanding.",
+          "rightsEvidence": [
+            "https://github.com/ajmc/john-of-the-cross-ascent/blob/main/README.md#licence",
+            "https://github.com/ajmc/john-of-the-cross-ascent/blob/main/LICENSE"
+          ],
+          "sourceGitBlobSha": "3484ac9a28d02033a0c4dcff465fa7e1fa768b92",
+          "notes": "1906 Lewis–Zimmerman, three books; corrected OCR"
+        }
+      ],
+      "sourceCompleteness": "1906 Lewis–Zimmerman, three books; corrected OCR",
+      "rightsEvidence": [
+        "https://github.com/ajmc/john-of-the-cross-ascent/blob/main/README.md#licence",
+        "https://github.com/ajmc/john-of-the-cross-ascent/blob/main/LICENSE"
+      ],
+      "archivedSources": [
+        {
+          "path": "inbox/C037/2026-12-23/alternate-original.txt",
+          "repositoryPath": "services/bookstore/acquisition/inbox/C037/2026-12-23/alternate-original.txt",
+          "sha256": "53d38cb402cf9f6f8836f95d9ab85cbb39012bd13bc38aecd483bf404649dd7d",
+          "bytes": 1021836,
+          "sourceUrl": "https://www.ccel.org/ccel/john_cross/ascent/cache/ascent.txt",
+          "retrievedUrl": "https://www.ccel.org/ccel/john_cross/ascent/cache/ascent.txt",
+          "format": "text",
+          "rightsStatus": "Alternative source archived only; not used for this selected edition. Rights review outstanding.",
+          "rightsEvidence": [],
+          "sourceGitBlobSha": null,
+          "notes": null
+        }
+      ]
+    },
+    {
+      "catalogueId": "C038",
+      "title": "Dark Night of the Soul",
+      "author": "John of the Cross",
+      "status": "acquired",
+      "rights": "Upstream explicit CC BY 4.0 including commercial use, with attribution to Andrew McAlorum and disclosure of changes; source identifies historical edition as public domain. Independent printed-page proofreading outstanding.",
+      "sourceUrls": [
+        "https://ccel.org/ccel/john_cross/dark_night/dark_night"
+      ],
+      "sources": [
+        {
+          "path": "inbox/C038/2026-12-23/selected.txt",
+          "repositoryPath": "services/bookstore/acquisition/inbox/C038/2026-12-23/selected.txt",
+          "sha256": "3f4015ab361d58ec72d52248c29f06f1fd0a55426b57f6b5eaf04c0d280f1850",
+          "bytes": 261764,
+          "sourceUrl": "https://github.com/ajmc/john-of-the-cross-dark-night/blob/main/book.txt",
+          "retrievedUrl": "https://github.com/ajmc/john-of-the-cross-dark-night/blob/main/book.txt",
+          "format": "text",
+          "rightsStatus": "Upstream explicit CC BY 4.0 including commercial use, with attribution to Andrew McAlorum and disclosure of changes; source identifies historical edition as public domain. Independent printed-page proofreading outstanding.",
+          "rightsEvidence": [
+            "https://github.com/ajmc/john-of-the-cross-dark-night/blob/main/README.md#licence",
+            "https://github.com/ajmc/john-of-the-cross-dark-night/blob/main/LICENSE"
+          ],
+          "sourceGitBlobSha": "6057589cd9bbb0d7f26a2284eab654fca606e7ce",
+          "notes": "1916 Lewis–Zimmerman, two books; corrected OCR"
+        }
+      ],
+      "sourceCompleteness": "1916 Lewis–Zimmerman, two books; corrected OCR",
+      "rightsEvidence": [
+        "https://github.com/ajmc/john-of-the-cross-dark-night/blob/main/README.md#licence",
+        "https://github.com/ajmc/john-of-the-cross-dark-night/blob/main/LICENSE"
+      ],
+      "archivedSources": [
+        {
+          "path": "inbox/C038/2026-12-23/alternate-original.txt",
+          "repositoryPath": "services/bookstore/acquisition/inbox/C038/2026-12-23/alternate-original.txt",
+          "sha256": "c76fca7a241fb60a7ae731e45e78140f203b23fdb5b1c9f3d4a1b84c7616cc98",
+          "bytes": 370984,
+          "sourceUrl": "https://www.ccel.org/ccel/john_cross/dark_night/cache/dark_night.txt",
+          "retrievedUrl": "https://www.ccel.org/ccel/john_cross/dark_night/cache/dark_night.txt",
+          "format": "text",
+          "rightsStatus": "Alternative source archived only; not used for this selected edition. Rights review outstanding.",
+          "rightsEvidence": [],
+          "sourceGitBlobSha": null,
+          "notes": null
+        }
+      ]
+    },
+    {
+      "catalogueId": "C039",
+      "title": "Spiritual Canticle",
+      "author": "John of the Cross",
+      "status": "acquired",
+      "rights": "CCEL source internally acquired; publication rights not adjudicated; CCEL terms recorded.",
+      "sourceUrls": [
+        "https://ccel.org/ccel/john_cross/canticle/canticle"
+      ],
+      "sources": [
+        {
+          "path": "inbox/C039/2026-12-23/selected.txt",
+          "repositoryPath": "services/bookstore/acquisition/inbox/C039/2026-12-23/selected.txt",
+          "sha256": "cd5875963ee72ca17c183f0541b35bf33346391c8f6919450315d773ffcf59d9",
+          "bytes": 468759,
+          "sourceUrl": "https://www.ccel.org/ccel/john_cross/canticle/cache/canticle.txt",
+          "retrievedUrl": "https://www.ccel.org/ccel/john_cross/canticle/cache/canticle.txt",
+          "format": "text",
+          "rightsStatus": "CCEL source internally acquired; publication rights not adjudicated; CCEL terms recorded.",
+          "rightsEvidence": [
+            "https://www.ccel.org/ccel/john_cross/canticle/cache/canticle.txt",
+            "https://www.ccel.org/about/copyright.html"
+          ],
+          "sourceGitBlobSha": null,
+          "notes": "Whole source download; no deliberate excerpts. CCEL full text includes source apparatus where present; printed-page completeness not independently certified."
+        }
+      ],
+      "sourceCompleteness": "Whole source download; no deliberate excerpts. CCEL full text includes source apparatus where present; printed-page completeness not independently certified.",
+      "rightsEvidence": [
+        "https://www.ccel.org/ccel/john_cross/canticle/cache/canticle.txt",
+        "https://www.ccel.org/about/copyright.html"
+      ],
+      "archivedSources": []
+    },
+    {
+      "catalogueId": "C040",
+      "title": "Dialogue",
+      "author": "Catherine of Siena",
+      "status": "acquired",
+      "rights": "CCEL source internally acquired; publication rights not adjudicated; CCEL terms recorded.",
+      "sourceUrls": [
+        "https://www.ccel.org/ccel/catherine/dialog.html"
+      ],
+      "sources": [
+        {
+          "path": "inbox/C040/2026-12-23/selected.txt",
+          "repositoryPath": "services/bookstore/acquisition/inbox/C040/2026-12-23/selected.txt",
+          "sha256": "79c7374b4ba14986017f343d1401e9fbff269f54e2f306f3d94922019a662546",
+          "bytes": 525742,
+          "sourceUrl": "https://www.ccel.org/ccel/catherine/dialog/cache/dialog.txt",
+          "retrievedUrl": "https://www.ccel.org/ccel/catherine/dialog/cache/dialog.txt",
+          "format": "text",
+          "rightsStatus": "CCEL source internally acquired; publication rights not adjudicated; CCEL terms recorded.",
+          "rightsEvidence": [
+            "https://www.ccel.org/ccel/catherine/dialog/cache/dialog.txt",
+            "https://www.ccel.org/about/copyright.html"
+          ],
+          "sourceGitBlobSha": null,
+          "notes": "Whole source download; no deliberate excerpts. CCEL full text includes source apparatus where present; printed-page completeness not independently certified."
+        }
+      ],
+      "sourceCompleteness": "Whole source download; no deliberate excerpts. CCEL full text includes source apparatus where present; printed-page completeness not independently certified.",
+      "rightsEvidence": [
+        "https://www.ccel.org/ccel/catherine/dialog/cache/dialog.txt",
+        "https://www.ccel.org/about/copyright.html"
+      ],
+      "archivedSources": []
+    },
+    {
+      "catalogueId": "C041",
+      "title": "Spiritual Exercises",
+      "author": "Ignatius of Loyola",
+      "status": "acquired",
+      "rights": "CCEL source internally acquired; publication rights not adjudicated; CCEL terms recorded.",
+      "sourceUrls": [
+        "https://www.ccel.org/ccel/ignatius/exercises.html"
+      ],
+      "sources": [
+        {
+          "path": "inbox/C041/2026-12-23/selected.txt",
+          "repositoryPath": "services/bookstore/acquisition/inbox/C041/2026-12-23/selected.txt",
+          "sha256": "a2914792b4234cd61e5aaf2ea774aa652d226ebeb4caea347a36c2ddf7d6ffcb",
+          "bytes": 206871,
+          "sourceUrl": "https://www.ccel.org/ccel/ignatius/exercises/cache/exercises.txt",
+          "retrievedUrl": "https://www.ccel.org/ccel/ignatius/exercises/cache/exercises.txt",
+          "format": "text",
+          "rightsStatus": "CCEL source internally acquired; publication rights not adjudicated; CCEL terms recorded.",
+          "rightsEvidence": [
+            "https://www.ccel.org/ccel/ignatius/exercises/cache/exercises.txt",
+            "https://www.ccel.org/about/copyright.html"
+          ],
+          "sourceGitBlobSha": null,
+          "notes": "Whole source download; no deliberate excerpts. CCEL full text includes source apparatus where present; printed-page completeness not independently certified."
+        }
+      ],
+      "sourceCompleteness": "Whole source download; no deliberate excerpts. CCEL full text includes source apparatus where present; printed-page completeness not independently certified.",
+      "rightsEvidence": [
+        "https://www.ccel.org/ccel/ignatius/exercises/cache/exercises.txt",
+        "https://www.ccel.org/about/copyright.html"
+      ],
+      "archivedSources": []
+    },
+    {
+      "catalogueId": "C042",
+      "title": "Spiritual Combat, with supplement and Path of Paradise",
+      "author": "Lorenzo Scupoli",
+      "status": "acquired",
+      "rights": "Historical 1875 edition source; territory and redistribution review pending; internal only.",
+      "sourceUrls": [
+        "https://en.wikisource.org/wiki/The_Spiritual_Combat",
+        "https://en.wikisource.org/wiki/Index:Spiritualcombat.djvu"
+      ],
+      "sources": [
+        {
+          "path": "inbox/C042/2026-12-23/selected.txt",
+          "repositoryPath": "services/bookstore/acquisition/inbox/C042/2026-12-23/selected.txt",
+          "sha256": "ed62a2efaf122f0d6b594a51dc75fb517ccde12d816777886c0c969540b4d985",
+          "bytes": 402348,
+          "sourceUrl": "https://archive.org/download/spiritualcombat00scupgoog/spiritualcombat00scupgoog_djvu.txt",
+          "retrievedUrl": "https://archive.org/download/spiritualcombat00scupgoog/spiritualcombat00scupgoog_djvu.txt",
+          "format": "text",
+          "rightsStatus": "Historical 1875 edition source; territory and redistribution review pending; internal only.",
+          "rightsEvidence": [
+            "https://archive.org/details/spiritualcombat00scupgoog",
+            "https://en.wikisource.org/wiki/File:Spiritualcombat.djvu"
+          ],
+          "sourceGitBlobSha": null,
+          "notes": "1875 Rivingtons scan OCR; title and contents identify Spiritual Combat (66 chapters), Supplement (38 chapters), Path of Paradise and appendices. Whole retrieved OCR; errors and possible scan omissions not independently corrected."
+        }
+      ],
+      "sourceCompleteness": "1875 Rivingtons scan OCR; title and contents identify Spiritual Combat (66 chapters), Supplement (38 chapters), Path of Paradise and appendices. Whole retrieved OCR; errors and possible scan omissions not independently corrected.",
+      "rightsEvidence": [
+        "https://archive.org/details/spiritualcombat00scupgoog",
+        "https://en.wikisource.org/wiki/File:Spiritualcombat.djvu"
+      ],
+      "archivedSources": []
+    },
+    {
+      "catalogueId": "C043",
+      "title": "Practice of the Presence of God",
+      "author": "Brother Lawrence",
+      "status": "acquired",
+      "rights": "Gutenberg US public-domain source; attribution conditions and territory review pending.",
+      "sourceUrls": [
+        "https://www.ccel.org/ccel/lawrence/practice.html"
+      ],
+      "sources": [
+        {
+          "path": "inbox/C043/2026-12-23/selected.txt",
+          "repositoryPath": "services/bookstore/acquisition/inbox/C043/2026-12-23/selected.txt",
+          "sha256": "d7d66981e6360e0ad150b08afdfea743ebc9dd88b78b9a44344a0889ab8e7b3d",
+          "bytes": 80391,
+          "sourceUrl": "https://www.gutenberg.org/cache/epub/5657/pg5657.txt",
+          "retrievedUrl": "https://www.gutenberg.org/cache/epub/5657/pg5657.txt",
+          "format": "text",
+          "rightsStatus": "Gutenberg US public-domain source; attribution conditions and territory review pending.",
+          "rightsEvidence": [
+            "https://www.gutenberg.org/ebooks/5657",
+            "https://www.gutenberg.org/policy/license.html"
+          ],
+          "sourceGitBlobSha": null,
+          "notes": "Whole source download; no deliberate excerpts. CCEL full text includes source apparatus where present; printed-page completeness not independently certified."
+        }
+      ],
+      "sourceCompleteness": "Whole source download; no deliberate excerpts. CCEL full text includes source apparatus where present; printed-page completeness not independently certified.",
+      "rightsEvidence": [
+        "https://www.gutenberg.org/ebooks/5657",
+        "https://www.gutenberg.org/policy/license.html"
+      ],
+      "archivedSources": []
+    },
+    {
+      "catalogueId": "C044",
+      "title": "On Loving God",
+      "author": "Bernard of Clairvaux",
+      "status": "acquired",
+      "rights": "CCEL source internally acquired; publication rights not adjudicated; CCEL terms recorded.",
+      "sourceUrls": [
+        "https://www.ccel.org/ccel/bernard/loving_god.html"
+      ],
+      "sources": [
+        {
+          "path": "inbox/C044/2026-12-23/selected.txt",
+          "repositoryPath": "services/bookstore/acquisition/inbox/C044/2026-12-23/selected.txt",
+          "sha256": "fd38d4894ec850aae15ae72e4ba986908791506071eee5efb9a42a3832465783",
+          "bytes": 93068,
+          "sourceUrl": "https://www.ccel.org/ccel/bernard/loving_god/cache/loving_god.txt",
+          "retrievedUrl": "https://www.ccel.org/ccel/bernard/loving_god/cache/loving_god.txt",
+          "format": "text",
+          "rightsStatus": "CCEL source internally acquired; publication rights not adjudicated; CCEL terms recorded.",
+          "rightsEvidence": [
+            "https://www.ccel.org/ccel/bernard/loving_god/cache/loving_god.txt",
+            "https://www.ccel.org/about/copyright.html"
+          ],
+          "sourceGitBlobSha": null,
+          "notes": "Whole source download; no deliberate excerpts. CCEL full text includes source apparatus where present; printed-page completeness not independently certified."
+        }
+      ],
+      "sourceCompleteness": "Whole source download; no deliberate excerpts. CCEL full text includes source apparatus where present; printed-page completeness not independently certified.",
+      "rightsEvidence": [
+        "https://www.ccel.org/ccel/bernard/loving_god/cache/loving_god.txt",
+        "https://www.ccel.org/about/copyright.html"
+      ],
+      "archivedSources": []
+    },
+    {
+      "catalogueId": "C045",
+      "title": "Friendship of Christ",
+      "author": "Robert Hugh Benson",
+      "status": "acquired",
+      "rights": "Internal only; rights not adjudicated, source archive and links retained; not a publication decision.",
+      "sourceUrls": [
+        "https://archives.nd.edu/episodes/visitors/rhb/fc01.htm"
+      ],
+      "sources": [
+        {
+          "path": "inbox/C045/2026-12-23/selected-complete.txt",
+          "repositoryPath": "services/bookstore/acquisition/inbox/C045/2026-12-23/selected-complete.txt",
+          "sha256": "1504795609d0bf5cea4d128d2427715e3834cf7ecc2e802a6a019f8d921d4757",
+          "bytes": 170962,
+          "sourceUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc.htm",
+          "retrievedUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc.htm",
+          "format": "text",
+          "rightsStatus": "Internal only; rights not adjudicated, source archive and links retained; not a publication decision.",
+          "rightsEvidence": [
+            "https://archives.nd.edu/episodes/visitors/rhb/fc.htm",
+            "https://openlibrary.org/works/OL50094W/The_friendship_of_Christ"
+          ],
+          "sourceGitBlobSha": null,
+          "notes": "Complete transcribed 1912 ND title page, preface, contents, manuscript poem, all 13 chapters including visible HTML text tails and footnotes; all 14 original HTML pages retained."
+        }
+      ],
+      "sourceCompleteness": "1912 edition, complete chapter I–XIII based on Notre Dame index; source HTML preserved, markup and navigation removed, title/preface/contents and footnotes retained.",
+      "rightsEvidence": [
+        "https://archives.nd.edu/episodes/visitors/rhb/fc.htm",
+        "https://openlibrary.org/works/OL50094W/The_friendship_of_Christ"
+      ],
+      "archivedSources": [
+        {
+          "path": "inbox/C045/2026-12-23/fc.htm",
+          "repositoryPath": "services/bookstore/acquisition/inbox/C045/2026-12-23/fc.htm",
+          "sha256": "1e6f2db832fd943fc8f61da6f07e51feb463a3a6eb28a5fa691105439073f038",
+          "bytes": 4050,
+          "sourceUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc.htm",
+          "retrievedUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc.htm",
+          "format": "html",
+          "rightsStatus": "Internal only; rights not adjudicated, source archive and links retained; not a publication decision.",
+          "rightsEvidence": [],
+          "sourceGitBlobSha": null,
+          "notes": null
+        },
+        {
+          "path": "inbox/C045/2026-12-23/fc01.htm",
+          "repositoryPath": "services/bookstore/acquisition/inbox/C045/2026-12-23/fc01.htm",
+          "sha256": "fa0dd34aa561735bcfc7ec81d1c3a8cd2b414abde1c9b0b17e47d9eba7b826ee",
+          "bytes": 17387,
+          "sourceUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc01.htm",
+          "retrievedUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc01.htm",
+          "format": "html",
+          "rightsStatus": "Internal only; rights not adjudicated, source archive and links retained; not a publication decision.",
+          "rightsEvidence": [],
+          "sourceGitBlobSha": null,
+          "notes": null
+        },
+        {
+          "path": "inbox/C045/2026-12-23/fc02.htm",
+          "repositoryPath": "services/bookstore/acquisition/inbox/C045/2026-12-23/fc02.htm",
+          "sha256": "e1ab39da9800cc1eff52a2e1b5fa9133e34dfef5980e046dc2d0bd21942737ea",
+          "bytes": 11915,
+          "sourceUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc02.htm",
+          "retrievedUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc02.htm",
+          "format": "html",
+          "rightsStatus": "Internal only; rights not adjudicated, source archive and links retained; not a publication decision.",
+          "rightsEvidence": [],
+          "sourceGitBlobSha": null,
+          "notes": null
+        },
+        {
+          "path": "inbox/C045/2026-12-23/fc03.htm",
+          "repositoryPath": "services/bookstore/acquisition/inbox/C045/2026-12-23/fc03.htm",
+          "sha256": "2bb1dd27d14cc7c064aa6adb0d026ac790add3c02f082258b72969e2273e91e8",
+          "bytes": 16897,
+          "sourceUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc03.htm",
+          "retrievedUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc03.htm",
+          "format": "html",
+          "rightsStatus": "Internal only; rights not adjudicated, source archive and links retained; not a publication decision.",
+          "rightsEvidence": [],
+          "sourceGitBlobSha": null,
+          "notes": null
+        },
+        {
+          "path": "inbox/C045/2026-12-23/fc04.htm",
+          "repositoryPath": "services/bookstore/acquisition/inbox/C045/2026-12-23/fc04.htm",
+          "sha256": "89617495d8ba809602ac33d89eaed1040933b9e04b55ce0693d99994b58856ef",
+          "bytes": 15603,
+          "sourceUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc04.htm",
+          "retrievedUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc04.htm",
+          "format": "html",
+          "rightsStatus": "Internal only; rights not adjudicated, source archive and links retained; not a publication decision.",
+          "rightsEvidence": [],
+          "sourceGitBlobSha": null,
+          "notes": null
+        },
+        {
+          "path": "inbox/C045/2026-12-23/fc05.htm",
+          "repositoryPath": "services/bookstore/acquisition/inbox/C045/2026-12-23/fc05.htm",
+          "sha256": "4d8a3a2c200b22f357e4c18db331d72ac56d4b2392defda571a707400d2f72bf",
+          "bytes": 16127,
+          "sourceUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc05.htm",
+          "retrievedUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc05.htm",
+          "format": "html",
+          "rightsStatus": "Internal only; rights not adjudicated, source archive and links retained; not a publication decision.",
+          "rightsEvidence": [],
+          "sourceGitBlobSha": null,
+          "notes": null
+        },
+        {
+          "path": "inbox/C045/2026-12-23/fc06.htm",
+          "repositoryPath": "services/bookstore/acquisition/inbox/C045/2026-12-23/fc06.htm",
+          "sha256": "7ed032ea7d3feb10e06825b4daa1838a5d2ac2f742535d23a5422b9b801a1258",
+          "bytes": 17454,
+          "sourceUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc06.htm",
+          "retrievedUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc06.htm",
+          "format": "html",
+          "rightsStatus": "Internal only; rights not adjudicated, source archive and links retained; not a publication decision.",
+          "rightsEvidence": [],
+          "sourceGitBlobSha": null,
+          "notes": null
+        },
+        {
+          "path": "inbox/C045/2026-12-23/fc07.htm",
+          "repositoryPath": "services/bookstore/acquisition/inbox/C045/2026-12-23/fc07.htm",
+          "sha256": "4e6bf4224fc8fcf16335a9fa5903167cd60d029842b4f45e7ffa33561912b95c",
+          "bytes": 15558,
+          "sourceUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc07.htm",
+          "retrievedUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc07.htm",
+          "format": "html",
+          "rightsStatus": "Internal only; rights not adjudicated, source archive and links retained; not a publication decision.",
+          "rightsEvidence": [],
+          "sourceGitBlobSha": null,
+          "notes": null
+        },
+        {
+          "path": "inbox/C045/2026-12-23/fc08.htm",
+          "repositoryPath": "services/bookstore/acquisition/inbox/C045/2026-12-23/fc08.htm",
+          "sha256": "57e6785eeeb9d5dc0650c82653de3fdb6773441a69254ee2619f68230f09db49",
+          "bytes": 14892,
+          "sourceUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc08.htm",
+          "retrievedUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc08.htm",
+          "format": "html",
+          "rightsStatus": "Internal only; rights not adjudicated, source archive and links retained; not a publication decision.",
+          "rightsEvidence": [],
+          "sourceGitBlobSha": null,
+          "notes": null
+        },
+        {
+          "path": "inbox/C045/2026-12-23/fc09.htm",
+          "repositoryPath": "services/bookstore/acquisition/inbox/C045/2026-12-23/fc09.htm",
+          "sha256": "f0cb92a230a91688d1ecd29335e992c31eed89a06cd4553e6d98ce84e41ac25d",
+          "bytes": 12529,
+          "sourceUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc09.htm",
+          "retrievedUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc09.htm",
+          "format": "html",
+          "rightsStatus": "Internal only; rights not adjudicated, source archive and links retained; not a publication decision.",
+          "rightsEvidence": [],
+          "sourceGitBlobSha": null,
+          "notes": null
+        },
+        {
+          "path": "inbox/C045/2026-12-23/fc10.htm",
+          "repositoryPath": "services/bookstore/acquisition/inbox/C045/2026-12-23/fc10.htm",
+          "sha256": "85ff69985d347012d9b9794837aca532799cf95ef3846c8acea359d276ed7949",
+          "bytes": 13044,
+          "sourceUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc10.htm",
+          "retrievedUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc10.htm",
+          "format": "html",
+          "rightsStatus": "Internal only; rights not adjudicated, source archive and links retained; not a publication decision.",
+          "rightsEvidence": [],
+          "sourceGitBlobSha": null,
+          "notes": null
+        },
+        {
+          "path": "inbox/C045/2026-12-23/fc11.htm",
+          "repositoryPath": "services/bookstore/acquisition/inbox/C045/2026-12-23/fc11.htm",
+          "sha256": "3377c465fa64698b0eac9cfef36054f97bec92e3187563cb5b96e6547c4b2875",
+          "bytes": 12421,
+          "sourceUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc11.htm",
+          "retrievedUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc11.htm",
+          "format": "html",
+          "rightsStatus": "Internal only; rights not adjudicated, source archive and links retained; not a publication decision.",
+          "rightsEvidence": [],
+          "sourceGitBlobSha": null,
+          "notes": null
+        },
+        {
+          "path": "inbox/C045/2026-12-23/fc12.htm",
+          "repositoryPath": "services/bookstore/acquisition/inbox/C045/2026-12-23/fc12.htm",
+          "sha256": "db39b6dfe65df298118a64834ed4c367b8cee3cccbadfb15f8e614cab249dc60",
+          "bytes": 14515,
+          "sourceUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc12.htm",
+          "retrievedUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc12.htm",
+          "format": "html",
+          "rightsStatus": "Internal only; rights not adjudicated, source archive and links retained; not a publication decision.",
+          "rightsEvidence": [],
+          "sourceGitBlobSha": null,
+          "notes": null
+        },
+        {
+          "path": "inbox/C045/2026-12-23/fc19.htm",
+          "repositoryPath": "services/bookstore/acquisition/inbox/C045/2026-12-23/fc19.htm",
+          "sha256": "0466e5c8ac4b4a91601be4555a35bb5fc15273f58cea2bec115293e959ba6006",
+          "bytes": 19742,
+          "sourceUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc19.htm",
+          "retrievedUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc19.htm",
+          "format": "html",
+          "rightsStatus": "Internal only; rights not adjudicated, source archive and links retained; not a publication decision.",
+          "rightsEvidence": [],
+          "sourceGitBlobSha": null,
+          "notes": null
+        },
+        {
+          "path": "inbox/C045/2026-12-23/selected.txt",
+          "repositoryPath": "services/bookstore/acquisition/inbox/C045/2026-12-23/selected.txt",
+          "sha256": "1047dc29070769ffc5cf3feae32f0f36ab97505459a5c4f943b9076b7712fc3d",
+          "bytes": 170780,
+          "sourceUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc.htm",
+          "retrievedUrl": "https://archives.nd.edu/episodes/visitors/rhb/fc.htm",
+          "format": "text",
+          "rightsStatus": "Internal only; rights not adjudicated, source archive and links retained; not a publication decision.",
+          "rightsEvidence": [
+            "https://archives.nd.edu/episodes/visitors/rhb/fc.htm",
+            "https://openlibrary.org/works/OL50094W/The_friendship_of_Christ"
+          ],
+          "sourceGitBlobSha": null,
+          "notes": "Earlier transformation retained, superseded due missing non-inline HTML text tails in front matter; not selected."
+        }
+      ]
+    },
+    {
+      "catalogueId": "C049",
+      "title": "Lives of the Saints, with reflections for every day",
+      "author": "Alban Butler; historical abridgment/editors",
+      "status": "acquired",
+      "rights": "Upstream explicit CC BY 4.0 including commercial use, with attribution to Andrew McAlorum and disclosure of changes; source identifies historical edition as public domain. Independent printed-page proofreading outstanding.",
+      "sourceUrls": [
+        "https://archive.org/details/livesofsaintswith00butl"
+      ],
+      "sources": [
+        {
+          "path": "inbox/C049/2026-12-23/selected.txt",
+          "repositoryPath": "services/bookstore/acquisition/inbox/C049/2026-12-23/selected.txt",
+          "sha256": "f67b2819ccb98c2582a0fe66cb68e41429f7530a2d0068d681f5e4f089fc805f",
+          "bytes": 756053,
+          "sourceUrl": "https://github.com/ajmc/butler-lives-of-the-saints-1894/blob/main/lives.txt",
+          "retrievedUrl": "https://github.com/ajmc/butler-lives-of-the-saints-1894/blob/main/lives.txt",
+          "format": "text",
+          "rightsStatus": "Upstream explicit CC BY 4.0 including commercial use, with attribution to Andrew McAlorum and disclosure of changes; source identifies historical edition as public domain. Independent printed-page proofreading outstanding.",
+          "rightsEvidence": [
+            "https://github.com/ajmc/butler-lives-of-the-saints-1894/blob/main/README.md#licence",
+            "https://github.com/ajmc/butler-lives-of-the-saints-1894/blob/main/LICENSE"
+          ],
+          "sourceGitBlobSha": "d239dbf39b08f300e2dcbcfcea4ee56186415e12",
+          "notes": "1894 Benziger, 400 lives with reflections across 365 distinct dates; corrected OCR"
+        }
+      ],
+      "sourceCompleteness": "1894 Benziger, 400 lives with reflections across 365 distinct dates; corrected OCR",
+      "rightsEvidence": [
+        "https://github.com/ajmc/butler-lives-of-the-saints-1894/blob/main/README.md#licence",
+        "https://github.com/ajmc/butler-lives-of-the-saints-1894/blob/main/LICENSE"
+      ],
+      "archivedSources": [
+        {
+          "path": "inbox/C049/2026-12-23/alternate-original.txt",
+          "repositoryPath": "services/bookstore/acquisition/inbox/C049/2026-12-23/alternate-original.txt",
+          "sha256": "feed80cde237689450b601870ef82a993e3133e8a7ec6c3dbe745b2aabb34929",
+          "bytes": 1003726,
+          "sourceUrl": "https://archive.org/download/livesofsaintswith00butl/livesofsaintswith00butl_djvu.txt",
+          "retrievedUrl": "https://archive.org/download/livesofsaintswith00butl/livesofsaintswith00butl_djvu.txt",
+          "format": "text",
+          "rightsStatus": "Alternative source archived only; not used for this selected edition. Rights review outstanding.",
+          "rightsEvidence": [],
+          "sourceGitBlobSha": null,
+          "notes": null
+        }
+      ]
+    },
+    {
+      "catalogueId": "C050",
+      "title": "Little Flowers of St. Francis",
+      "author": "Traditional Franciscan collection, associated with Ugolino",
+      "status": "acquired",
+      "rights": "CCEL source internally acquired; source metadata explicitly says Public Domain; publication rights not adjudicated; CCEL terms recorded.",
+      "sourceUrls": [
+        "https://www.ccel.org/ccel/ugolino/flowers.html"
+      ],
+      "sources": [
+        {
+          "path": "inbox/C050/2026-12-23/selected.txt",
+          "repositoryPath": "services/bookstore/acquisition/inbox/C050/2026-12-23/selected.txt",
+          "sha256": "19f468ddc6d2ebc2f6ceab91262cb0d4dd9690f6d606b72ee66349155469acf0",
+          "bytes": 472221,
+          "sourceUrl": "https://www.ccel.org/ccel/ugolino/flowers/cache/flowers.txt",
+          "retrievedUrl": "https://www.ccel.org/ccel/ugolino/flowers/cache/flowers.txt",
+          "format": "text",
+          "rightsStatus": "CCEL source internally acquired; source metadata explicitly says Public Domain; publication rights not adjudicated; CCEL terms recorded.",
+          "rightsEvidence": [
+            "https://www.ccel.org/ccel/ugolino/flowers/cache/flowers.txt",
+            "https://www.ccel.org/about/copyright.html"
+          ],
+          "sourceGitBlobSha": null,
+          "notes": "Whole source download; no deliberate excerpts. CCEL full text includes source apparatus where present; printed-page completeness not independently certified."
+        }
+      ],
+      "sourceCompleteness": "Whole source download; no deliberate excerpts. CCEL full text includes source apparatus where present; printed-page completeness not independently certified.",
+      "rightsEvidence": [
+        "https://www.ccel.org/ccel/ugolino/flowers/cache/flowers.txt",
+        "https://www.ccel.org/about/copyright.html"
+      ],
+      "archivedSources": []
+    }
+  ]
+}
