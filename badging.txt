@@ -1,0 +1,2 @@
+package: name='mba.robin.helloword' versionCode='3000032' versionName='3.32.69172' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+native-code: 'arm64-v8a' 'armeabi-v7a' 'x86' 'x86_64'
