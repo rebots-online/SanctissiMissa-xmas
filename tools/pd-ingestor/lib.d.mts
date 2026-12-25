@@ -1,0 +1,80 @@
+export const ALLOWED_PD_HOSTS: Set<string>;
+export function canonicalJson(value: unknown): string;
+export function sha256Hex(bytes: Uint8Array | Buffer): string;
+export function assertSafePublicDomainUrl(rawUrl: string): string;
+export function stripPublicDomainBoilerplate(rawText: string): string;
+
+export interface AdminCatalogueWork {
+  id: string;
+  catalogueId: string;
+  title: string;
+  author: string;
+  category: string;
+  sourceNotes: string;
+  sourceUrls: string[];
+  publication: string;
+  editionId: string | null;
+  status: string;
+}
+
+export interface TransformedPackage {
+  editionId: string;
+  content: {
+    schemaVersion: 1;
+    editionId: string;
+    workId: string;
+    catalogueId: string;
+    title: string;
+    author: string;
+    version: string;
+    language: 'en' | 'la-en';
+    provenance: string;
+    rightsSummary: string;
+    sections: Array<{
+      id: string;
+      title: string;
+      blocks: Array<{ id: string; text: string }>;
+    }>;
+  };
+  canonicalBytes: Buffer;
+  sha256: string;
+  byteLength: number;
+}
+
+export function transformTextToEdition(
+  work: AdminCatalogueWork,
+  rawText: string,
+  opts?: {
+    editionId?: string;
+    version?: string;
+    language?: 'en' | 'la-en';
+    provenance?: string;
+    rightsSummary?: string;
+    maxBlocksPerSection?: number;
+  },
+): TransformedPackage;
+
+export function loadAdminCatalogue(repoRoot: string): AdminCatalogueWork[];
+export function writeIngestedPackage(
+  repoRoot: string,
+  pkg: TransformedPackage,
+  embeddings?: { vectors: unknown[] } | null,
+): { packagePath: string; embeddingsPath: string | null; sha256: string; byteLength: number };
+
+export class OllamaClient {
+  readonly host: string;
+  readonly apiKey: string | null;
+  constructor(opts?: { host?: string; apiKey?: string; fetchImpl?: typeof fetch });
+  listModels(): Promise<Array<{ name: string; size: number; modifiedAt: string | null }>>;
+  chat(opts: {
+    model: string;
+    messages: Array<{ role: string; content: string }>;
+    temperature?: number;
+  }): Promise<{ model: string; content: string; doneReason: string | null }>;
+  embed(opts: {
+    model: string;
+    inputs: string | string[];
+  }): Promise<{ model: string; embeddings: number[][] }>;
+}
+
+export function buildCuratorSystemPrompt(work: AdminCatalogueWork | null): string;

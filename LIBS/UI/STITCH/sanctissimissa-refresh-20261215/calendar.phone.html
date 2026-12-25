@@ -1,0 +1,417 @@
+<html class="dark"><head>
+<meta charset="utf-8"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "hairline-dark": "#3a3024",
+            "nav-active": "#ffffff",
+            "surface": "#fff8f7",
+            "background-light": "#f4eee0",
+            "primary-container": "#9c2733",
+            "primary-fixed-dim": "#ffb3b3",
+            "surface-container-lowest": "#ffffff",
+            "soft-text-dark": "#cfc3ad",
+            "surface-container-low": "#fff0ef",
+            "primary": "#7b0c1e",
+            "faint-text-dark": "#a3977f",
+            "secondary-fixed-dim": "#e7c268",
+            "primary-fixed": "#ffdad9",
+            "tertiary": "#00453b",
+            "surface-variant": "#f4dddc",
+            "nav-surface": "#241e17",
+            "on-surface-variant": "#584141",
+            "rubric-red": "#9c2733",
+            "on-tertiary": "#ffffff",
+            "faint-text-light": "#6f6452",
+            "on-tertiary-fixed": "#00201a",
+            "nav-muted": "#a89b84",
+            "ink-light": "#221c14",
+            "on-error-container": "#93000a",
+            "outline-variant": "#dfbfbe",
+            "gold-mark": "#d9a520",
+            "secondary-fixed": "#ffdf96",
+            "liturgical-rose": "#94435b",
+            "liturgical-violet": "#5d3a80",
+            "on-primary-fixed-variant": "#8a1927",
+            "brand-gold": "#e9c46a",
+            "inverse-primary": "#ffb3b3",
+            "on-secondary": "#ffffff",
+            "hairline-light": "#e2d7bf",
+            "on-secondary-container": "#795d08",
+            "liturgical-gold": "#a97e13",
+            "secondary-container": "#ffd87c",
+            "tertiary-container": "#005f51",
+            "on-primary-fixed": "#400009",
+            "rubric-dark": "#e8959a",
+            "tertiary-fixed": "#a5f1de",
+            "background": "#fff8f7",
+            "surface-dim": "#ebd5d4",
+            "on-secondary-fixed": "#251a00",
+            "background-dark": "#17130e",
+            "liturgical-black": "#3a3530",
+            "surface-container-high": "#fae3e2",
+            "on-surface": "#251918",
+            "on-primary-container": "#ffb5b5",
+            "on-tertiary-fixed-variant": "#005144",
+            "outline": "#8b7170",
+            "card-dark": "#201a13",
+            "card-light": "#fcf9f1",
+            "surface-container-highest": "#f4dddc",
+            "on-secondary-fixed-variant": "#5a4400",
+            "liturgical-green": "#3f6b3a",
+            "soft-text-light": "#4a4034",
+            "inverse-surface": "#3b2d2d",
+            "ink-dark": "#efe6d4",
+            "inverse-on-surface": "#ffedec",
+            "secondary": "#765a05",
+            "error": "#ba1a1a",
+            "error-container": "#ffdad6",
+            "on-tertiary-container": "#8bd6c4",
+            "surface-bright": "#fff8f7",
+            "surface-container": "#ffe9e8",
+            "surface-tint": "#ab323d",
+            "on-primary": "#ffffff",
+            "tertiary-fixed-dim": "#8ad5c3",
+            "on-background": "#251918",
+            "on-error": "#ffffff",
+            "nav-text": "#d9cdb8"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-2xl": "32px",
+            "gutter": "16px",
+            "space-sm": "8px",
+            "margin": "16px",
+            "space-lg": "16px",
+            "space-md": "12px",
+            "space-xl": "24px",
+            "space-xs": "4px"
+          },
+          "fontFamily": {
+            "screen-title-mobile": ["EB Garamond"],
+            "section-title": ["EB Garamond"],
+            "screen-title": ["EB Garamond"],
+            "label-md": ["Inter"],
+            "overline": ["Inter"],
+            "reading-english": ["EB Garamond"],
+            "reading-latin": ["EB Garamond"],
+            "label-sm": ["Inter"]
+          },
+          "fontSize": {
+            "screen-title-mobile": ["22px", { "lineHeight": "1.3", "fontWeight": "600" }],
+            "section-title": ["20px", { "lineHeight": "1.4", "fontWeight": "600" }],
+            "screen-title": ["28px", { "lineHeight": "1.3", "fontWeight": "600" }],
+            "label-md": ["14px", { "lineHeight": "1.4", "fontWeight": "500" }],
+            "overline": ["11px", { "lineHeight": "1.4", "letterSpacing": "0.08em", "fontWeight": "600" }],
+            "reading-english": ["17px", { "lineHeight": "1.5", "fontWeight": "400" }],
+            "reading-latin": ["19px", { "lineHeight": "1.5", "fontWeight": "500" }],
+            "label-sm": ["13px", { "lineHeight": "1.4", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light text-ink-light font-reading-english antialiased pb-24 selection:bg-primary selection:text-white">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-card-dark text-primary dark:text-inverse-primary border-b border-hairline-light dark:border-hairline-dark sticky top-0 z-40">
+<div class="flex justify-between items-center w-full px-gutter py-space-md max-w-[390px] mx-auto">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[24px]">calendar_month</span>
+<span class="font-semibold text-screen-title-mobile">Perpetual Calendar</span>
+</div>
+<button class="w-[44px] h-[44px] flex items-center justify-center hover:bg-surface-container dark:hover:bg-surface-variant rounded-lg transition-all duration-200">
+<span class="material-symbols-outlined text-[22px]">search</span>
+</button>
+</div>
+</header>
+<!-- Main Container (390px phone layout) -->
+<main class="w-[390px] mx-auto px-gutter py-space-xl flex flex-col gap-space-xl">
+<!-- 1. Header Section -->
+<section class="flex flex-col gap-space-xs">
+<div class="font-overline text-[11px] uppercase tracking-[0.08em] text-faint-text-light">
+        PERPETUAL CALENDAR · 1962
+      </div>
+<div class="flex justify-between items-center">
+<h1 class="font-screen-title-mobile text-[26px] font-semibold text-primary">
+          December 2026
+        </h1>
+<div class="flex items-center gap-space-xs">
+<button aria-label="Previous year" class="w-[44px] h-[44px] flex items-center justify-center hover:bg-surface-container rounded-lg text-ink-light">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'wght' 400;">keyboard_double_arrow_left</span>
+</button>
+<button aria-label="Previous month" class="w-[44px] h-[44px] flex items-center justify-center hover:bg-surface-container rounded-lg text-ink-light">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'wght' 400;">chevron_left</span>
+</button>
+<button class="px-space-sm h-[32px] bg-primary-container text-white font-label-sm rounded-lg flex items-center justify-center shadow-none">
+            Today
+          </button>
+<button aria-label="Next month" class="w-[44px] h-[44px] flex items-center justify-center hover:bg-surface-container rounded-lg text-ink-light">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'wght' 400;">chevron_right</span>
+</button>
+<button aria-label="Next year" class="w-[44px] h-[44px] flex items-center justify-center hover:bg-surface-container rounded-lg text-ink-light">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'wght' 400;">keyboard_double_arrow_right</span>
+</button>
+</div>
+</div>
+</section>
+<!-- 2. Month Grid -->
+<section class="bg-card-light border border-hairline-light rounded-xl p-space-md shadow-none">
+<!-- Weekday Header Row -->
+<div class="grid grid-cols-7 gap-1 mb-space-sm text-center font-label-sm font-medium text-faint-text-light">
+<div>Sun</div>
+<div>Mon</div>
+<div>Tue</div>
+<div>Wed</div>
+<div>Thu</div>
+<div>Fri</div>
+<div>Sat</div>
+</div>
+<!-- Days Grid (7 columns, 5 weeks) -->
+<div class="grid grid-cols-7 gap-1">
+<!-- Week 1 -->
+<div class="aspect-square flex flex-col items-center justify-center text-faint-text-light opacity-40 text-sm">29</div>
+<div class="aspect-square flex flex-col items-center justify-center text-faint-text-light opacity-40 text-sm">30</div>
+<div class="aspect-square flex flex-col items-center justify-center rounded-lg bg-surface-container-low hover:bg-surface-container relative">
+<span class="text-sm font-medium">1</span>
+<span class="absolute bottom-1 w-1.5 h-1.5 rounded-full bg-rubric-red"></span>
+</div>
+<div class="aspect-square flex flex-col items-center justify-center rounded-lg bg-surface-container-low hover:bg-surface-container relative">
+<span class="text-sm font-medium">2</span>
+<span class="absolute bottom-1 w-1.5 h-1.5 rounded-full bg-white border border-outline-variant"></span>
+</div>
+<div class="aspect-square flex flex-col items-center justify-center rounded-lg bg-surface-container-low hover:bg-surface-container relative">
+<span class="text-sm font-medium">3</span>
+<span class="absolute bottom-1 w-1.5 h-1.5 rounded-full bg-white border border-outline-variant"></span>
+</div>
+<div class="aspect-square flex flex-col items-center justify-center rounded-lg bg-surface-container-low hover:bg-surface-container relative">
+<span class="text-sm font-medium">4</span>
+<span class="absolute bottom-1 w-1.5 h-1.5 rounded-full bg-liturgical-violet"></span>
+</div>
+<div class="aspect-square flex flex-col items-center justify-center rounded-lg bg-surface-container-low hover:bg-surface-container relative">
+<span class="text-sm font-medium">5</span>
+<span class="absolute bottom-1 w-1.5 h-1.5 rounded-full bg-liturgical-violet"></span>
+</div>
+<!-- Week 2 -->
+<div class="aspect-square flex flex-col items-center justify-center rounded-lg bg-surface-container-low hover:bg-surface-container relative">
+<span class="text-sm font-medium">6</span>
+<span class="absolute bottom-1 w-1.5 h-1.5 rounded-full bg-liturgical-violet"></span>
+</div>
+<div class="aspect-square flex flex-col items-center justify-center rounded-lg bg-surface-container-low hover:bg-surface-container relative">
+<span class="text-sm font-medium">7</span>
+<span class="absolute bottom-1 w-1.5 h-1.5 rounded-full bg-white border border-outline-variant"></span>
+</div>
+<div class="aspect-square flex flex-col items-center justify-center rounded-lg bg-surface-container-low hover:bg-surface-container relative">
+<span class="text-sm font-medium">8</span>
+<span class="absolute bottom-1 w-1.5 h-1.5 rounded-full bg-white border border-outline-variant"></span>
+</div>
+<div class="aspect-square flex flex-col items-center justify-center rounded-lg bg-surface-container-low hover:bg-surface-container relative">
+<span class="text-sm font-medium">9</span>
+<span class="absolute bottom-1 w-1.5 h-1.5 rounded-full bg-liturgical-violet"></span>
+</div>
+<div class="aspect-square flex flex-col items-center justify-center rounded-lg bg-surface-container-low hover:bg-surface-container relative">
+<span class="text-sm font-medium">10</span>
+<span class="absolute bottom-1 w-1.5 h-1.5 rounded-full bg-liturgical-violet"></span>
+</div>
+<div class="aspect-square flex flex-col items-center justify-center rounded-lg bg-surface-container-low hover:bg-surface-container relative">
+<span class="text-sm font-medium">11</span>
+<span class="absolute bottom-1 w-1.5 h-1.5 rounded-full bg-white border border-outline-variant"></span>
+</div>
+<div class="aspect-square flex flex-col items-center justify-center rounded-lg bg-surface-container-low hover:bg-surface-container relative">
+<span class="text-sm font-medium">12</span>
+<span class="absolute bottom-1 w-1.5 h-1.5 rounded-full bg-liturgical-violet"></span>
+</div>
+<!-- Week 3 (Includes Gaudete Sunday 13) -->
+<div class="aspect-square flex flex-col items-center justify-center rounded-lg bg-surface-variant border border-liturgical-rose relative shadow-sm">
+<span class="text-sm font-semibold text-primary">13</span>
+<span class="absolute bottom-1 w-1.5 h-1.5 rounded-full bg-liturgical-rose"></span>
+</div>
+<div class="aspect-square flex flex-col items-center justify-center rounded-lg bg-surface-container-low hover:bg-surface-container relative">
+<span class="text-sm font-medium">14</span>
+<span class="absolute bottom-1 w-1.5 h-1.5 rounded-full bg-liturgical-violet"></span>
+</div>
+<div class="aspect-square flex flex-col items-center justify-center rounded-lg bg-surface-container-low hover:bg-surface-container relative">
+<span class="text-sm font-medium">15</span>
+<span class="absolute bottom-1 w-1.5 h-1.5 rounded-full bg-liturgical-violet"></span>
+</div>
+<div class="aspect-square flex flex-col items-center justify-center rounded-lg bg-surface-container-low hover:bg-surface-container relative">
+<span class="text-sm font-medium">16</span>
+<span class="absolute bottom-1 w-1.5 h-1.5 rounded-full bg-liturgical-violet"></span>
+</div>
+<div class="aspect-square flex flex-col items-center justify-center rounded-lg bg-surface-container-low hover:bg-surface-container relative">
+<span class="text-sm font-medium">17</span>
+<span class="absolute bottom-1 w-1.5 h-1.5 rounded-full bg-liturgical-violet"></span>
+</div>
+<div class="aspect-square flex flex-col items-center justify-center rounded-lg bg-surface-container-low hover:bg-surface-container relative">
+<span class="text-sm font-medium">18</span>
+<span class="absolute bottom-1 w-1.5 h-1.5 rounded-full bg-liturgical-violet"></span>
+</div>
+<div class="aspect-square flex flex-col items-center justify-center rounded-lg bg-surface-container-low hover:bg-surface-container relative">
+<span class="text-sm font-medium">19</span>
+<span class="absolute bottom-1 w-1.5 h-1.5 rounded-full bg-liturgical-violet"></span>
+</div>
+<!-- Week 4 -->
+<div class="aspect-square flex flex-col items-center justify-center rounded-lg bg-surface-container-low hover:bg-surface-container relative">
+<span class="text-sm font-medium">20</span>
+<span class="absolute bottom-1 w-1.5 h-1.5 rounded-full bg-liturgical-violet"></span>
+</div>
+<div class="aspect-square flex flex-col items-center justify-center rounded-lg bg-surface-container-low hover:bg-surface-container relative">
+<span class="text-sm font-medium">21</span>
+<span class="absolute bottom-1 w-1.5 h-1.5 rounded-full bg-rubric-red"></span>
+</div>
+<div class="aspect-square flex flex-col items-center justify-center rounded-lg bg-surface-container-low hover:bg-surface-container relative">
+<span class="text-sm font-medium">22</span>
+<span class="absolute bottom-1 w-1.5 h-1.5 rounded-full bg-liturgical-violet"></span>
+</div>
+<div class="aspect-square flex flex-col items-center justify-center rounded-lg bg-surface-container-low hover:bg-surface-container relative">
+<span class="text-sm font-medium">23</span>
+<span class="absolute bottom-1 w-1.5 h-1.5 rounded-full bg-liturgical-violet"></span>
+</div>
+<div class="aspect-square flex flex-col items-center justify-center rounded-lg bg-surface-container-low hover:bg-surface-container relative">
+<span class="text-sm font-medium">24</span>
+<span class="absolute bottom-1 w-1.5 h-1.5 rounded-full bg-liturgical-violet"></span>
+</div>
+<div class="aspect-square flex flex-col items-center justify-center rounded-lg bg-surface-container-low hover:bg-surface-container relative">
+<span class="text-sm font-medium">25</span>
+<span class="absolute bottom-1 w-1.5 h-1.5 rounded-full bg-white border border-outline-variant"></span>
+</div>
+<div class="aspect-square flex flex-col items-center justify-center rounded-lg bg-surface-container-low hover:bg-surface-container relative">
+<span class="text-sm font-medium">26</span>
+<span class="absolute bottom-1 w-1.5 h-1.5 rounded-full bg-rubric-red"></span>
+</div>
+<!-- Week 5 -->
+<div class="aspect-square flex flex-col items-center justify-center rounded-lg bg-surface-container-low hover:bg-surface-container relative">
+<span class="text-sm font-medium">27</span>
+<span class="absolute bottom-1 w-1.5 h-1.5 rounded-full bg-white border border-outline-variant"></span>
+</div>
+<div class="aspect-square flex flex-col items-center justify-center rounded-lg bg-surface-container-low hover:bg-surface-container relative">
+<span class="text-sm font-medium">28</span>
+<span class="absolute bottom-1 w-1.5 h-1.5 rounded-full bg-rubric-red"></span>
+</div>
+<div class="aspect-square flex flex-col items-center justify-center rounded-lg bg-surface-container-low hover:bg-surface-container relative">
+<span class="text-sm font-medium">29</span>
+<span class="absolute bottom-1 w-1.5 h-1.5 rounded-full bg-white border border-outline-variant"></span>
+</div>
+<div class="aspect-square flex flex-col items-center justify-center rounded-lg bg-surface-container-low hover:bg-surface-container relative">
+<span class="text-sm font-medium">30</span>
+<span class="absolute bottom-1 w-1.5 h-1.5 rounded-full bg-white border border-outline-variant"></span>
+</div>
+<div class="aspect-square flex flex-col items-center justify-center rounded-lg bg-surface-container-low hover:bg-surface-container relative">
+<span class="text-sm font-medium">31</span>
+<span class="absolute bottom-1 w-1.5 h-1.5 rounded-full bg-white border border-outline-variant"></span>
+</div>
+<div class="aspect-square flex flex-col items-center justify-center text-faint-text-light opacity-40 text-sm">1</div>
+<div class="aspect-square flex flex-col items-center justify-center text-faint-text-light opacity-40 text-sm">2</div>
+</div>
+</section>
+<!-- 3. Legend -->
+<section class="flex justify-between items-center px-space-xs font-label-sm text-faint-text-light">
+<div class="flex items-center gap-space-xs">
+<span class="w-2.5 h-2.5 rounded-full bg-liturgical-violet inline-block"></span>
+<span>Violet</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="w-2.5 h-2.5 rounded-full bg-liturgical-rose inline-block"></span>
+<span>Rose</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="w-2.5 h-2.5 rounded-full bg-white border border-outline-variant inline-block"></span>
+<span>White</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="w-2.5 h-2.5 rounded-full bg-rubric-red inline-block"></span>
+<span>Red</span>
+</div>
+</section>
+<!-- 4. Selected Day Detail Card -->
+<section class="bg-card-light border border-hairline-light rounded-xl p-space-lg border-t-[3px] border-t-liturgical-rose flex flex-col gap-space-md shadow-none">
+<div class="font-overline text-[11px] uppercase tracking-[0.08em] text-faint-text-light">
+        Sunday 13 December 2026
+      </div>
+<div class="flex flex-col gap-space-xs">
+<h2 class="font-section-title text-[20px] font-bold text-primary">
+          Third Sunday of Advent
+        </h2>
+<p class="font-reading-english italic text-[15px] text-soft-text-light">
+          Dominica Gaudete
+        </p>
+</div>
+<!-- Key-Value Rows -->
+<div class="flex flex-col gap-space-xs pt-space-xs border-t border-hairline-light font-label-md">
+<div class="flex justify-between py-1">
+<span class="text-faint-text-light">Rank</span>
+<span class="font-medium text-ink-light">1st class</span>
+</div>
+<div class="flex justify-between py-1">
+<span class="text-faint-text-light">Season</span>
+<span class="font-medium text-ink-light">Advent</span>
+</div>
+<div class="flex justify-between py-1">
+<span class="text-faint-text-light">Colour</span>
+<span class="font-medium text-ink-light">Rose</span>
+</div>
+<div class="flex justify-between py-1">
+<span class="text-faint-text-light">Station</span>
+<span class="font-medium text-ink-light">St Peter’s</span>
+</div>
+</div>
+<!-- Actions Stack -->
+<div class="flex flex-col gap-space-sm pt-space-xs">
+<button class="w-full h-[44px] bg-primary-container text-white font-label-md rounded-lg flex items-center justify-center font-medium shadow-none hover:opacity-90 transition-all">
+          Read this Mass
+        </button>
+<button class="w-full h-[44px] bg-surface-container border border-hairline-light text-ink-light font-label-md rounded-lg flex items-center justify-center font-medium hover:bg-surface-variant transition-all">
+          Pray the Office
+        </button>
+<button class="w-full h-[44px] bg-surface-container border border-hairline-light text-ink-light font-label-md rounded-lg flex items-center justify-center font-medium hover:bg-surface-variant transition-all">
+          Plan a homily
+        </button>
+</div>
+</section>
+</main>
+<!-- 5. Bottom Tab Bar -->
+<nav aria-label="Bottom Navigation" class="fixed bottom-0 left-0 w-full h-[56px] bg-nav-surface text-nav-text z-50 flex justify-around items-center px-gutter">
+<!-- Mass -->
+<a class="flex flex-col items-center justify-center text-nav-muted hover:text-nav-active py-1 px-3" href="#">
+<span class="material-symbols-outlined text-[20px]">church</span>
+<span class="font-label-sm text-[11px] mt-0.5">Mass</span>
+</a>
+<!-- Missal -->
+<a class="flex flex-col items-center justify-center text-nav-muted hover:text-nav-active py-1 px-3" href="#">
+<span class="material-symbols-outlined text-[20px]">menu_book</span>
+<span class="font-label-sm text-[11px] mt-0.5">Missal</span>
+</a>
+<!-- Office -->
+<a class="flex flex-col items-center justify-center text-nav-muted hover:text-nav-active py-1 px-3" href="#">
+<span class="material-symbols-outlined text-[20px]">book</span>
+<span class="font-label-sm text-[11px] mt-0.5">Office</span>
+</a>
+<!-- Scripture -->
+<a class="flex flex-col items-center justify-center text-nav-muted hover:text-nav-active py-1 px-3" href="#">
+<span class="material-symbols-outlined text-[20px]">auto_stories</span>
+<span class="font-label-sm text-[11px] mt-0.5">Scripture</span>
+</a>
+<!-- More (Active) -->
+<a class="flex flex-col items-center justify-center text-nav-active font-semibold py-1 px-3" href="#">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">more_horiz</span>
+<span class="font-label-sm text-[11px] mt-0.5">More</span>
+</a>
+</nav>
+</body></html>
