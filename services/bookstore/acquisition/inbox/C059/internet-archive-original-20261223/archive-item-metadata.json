@@ -1,0 +1,7440 @@
+{"alternate_locations":{"servers":[{"server":"dn790002.ca.archive.org","dir":"/0/items/TheHolySacrificeOfTheMass1902"}],"workable":[{"server":"dn790002.ca.archive.org","dir":"/0/items/TheHolySacrificeOfTheMass1902"}]},"created":1798057994,"d1":"ia600706.us.archive.org","d2":"ia800706.us.archive.org","dir":"/9/items/TheHolySacrificeOfTheMass1902","files":[{"name":"TheHolySacrificeOfTheMass1902.epub","source":"derivative","original":"TheHolySacrificeOfTheMass1902_abbyy.gz","mtime":"1703903319","size":"1599878122","md5":"eca306cfa1a13f2c25539d43b6dc143a","crc32":"766e97f6","sha1":"1353c63b688917bbd1f5283af8400120aea49351","format":"EPUB"},{"name":"TheHolySacrificeOfTheMass1902.pdf","source":"original","mtime":"1497578533","size":"23817362","md5":"604f58d3b8f3a71dd08e5cb271ce0e1d","crc32":"a836ab0e","sha1":"44c0ee071070a61e60df27d3cb1e5fcc17f10b95","format":"Text PDF"},{"name":"TheHolySacrificeOfTheMass1902_abbyy.gz","source":"derivative","format":"Abbyy GZ","original":"TheHolySacrificeOfTheMass1902_jp2.zip","mtime":"1497603730","size":"40232508","md5":"be6ba3a9bba04837af93a9e0eaf0dccb","crc32":"d111ab79","sha1":"4f47fd1a5f18750397d8af12b4706ea0def5e9ca"},{"name":"TheHolySacrificeOfTheMass1902_archive.torrent","source":"metadata","btih":"805c2845d9b202b106045adc721cce337881e6e8","mtime":"1772518295","size":"36692","md5":"118b3046f517f9b65a81d3962d31af65","crc32":"50eb93a3","sha1":"b1f20f96ae373e4d54b1b8a639aec570bba4ac29","format":"Archive BitTorrent"},{"name":"TheHolySacrificeOfTheMass1902_chocr.html.gz","source":"derivative","ocr_module_version":"0.0.13","ocr_converted":"abbyy-to-hocr 1.1.7","format":"chOCR","original":"TheHolySacrificeOfTheMass1902_abbyy.gz","mtime":"1635703455","size":"34718381","md5":"bbfe66e8458fbe5b2204f9eddcf944be","crc32":"62ed2a7f","sha1":"7331b784981c41c1ea5bf4bd0813ac1a9da2d36c"},{"name":"TheHolySacrificeOfTheMass1902_dc.xml","source":"original","format":"Dublin Core","mtime":"1497578580","size":"1247","md5":"b2ba04c560d969fc77758ac4ac4bcf74","crc32":"e0f1dc48","sha1":"90df57d146a8dea1200997fd5d9bf1f4465b044c"},{"name":"TheHolySacrificeOfTheMass1902_djvu.txt","source":"derivative","format":"DjVuTXT","original":"TheHolySacrificeOfTheMass1902_djvu.xml","mtime":"1635704223","size":"3010783","md5":"230d1354f3f0180471851dbc41a89ee0","crc32":"a0de1021","sha1":"18c86145ff01d45e1adc1f8eac7a4c13ddd2d49e"},{"name":"TheHolySacrificeOfTheMass1902_djvu.xml","source":"derivative","format":"Djvu XML","original":"TheHolySacrificeOfTheMass1902_hocr.html","mtime":"1635703921","size":"34565378","md5":"2f3e3df347b70b9b2d2591bb7ab04395","crc32":"174027b3","sha1":"23cd45aae8e0a8c04878c553ab21b00e605e6420"},{"name":"TheHolySacrificeOfTheMass1902_files.xml","source":"original","format":"Metadata","md5":"d125453d967b26f448bf15bde44b96a0","summation":"md5"},{"name":"TheHolySacrificeOfTheMass1902_hocr.html","source":"derivative","hocr_char_to_word_module_version":"1.0.0","hocr_char_to_word_hocr_version":"1.1.2","ocr_module_version":"0.0.13","ocr_converted":"abbyy-to-hocr 1.1.7","format":"hOCR","original":"TheHolySacrificeOfTheMass1902_chocr.html.gz","mtime":"1635703760","size":"64829970","md5":"5af84686e474f73e1b00e2b2456e7dc7","crc32":"b68927e1","sha1":"e137c34f275c12eb41bff6437fa12517f788cb65"},{"name":"TheHolySacrificeOfTheMass1902_hocr_pageindex.json.gz","source":"derivative","hocr_pageindex_module_version":"1.0.0","hocr_pageindex_hocr_version":"1.1.0","format":"OCR Page Index","original":"TheHolySacrificeOfTheMass1902_hocr.html","mtime":"1635704056","size":"9929","md5":"1db534a25d83c1e06c44fe0a2f0f0918","crc32":"51a92886","sha1":"9af66ffde4d832ec5a31ee97049521447412aca1"},{"name":"TheHolySacrificeOfTheMass1902_hocr_searchtext.txt.gz","source":"derivative","hocr_fts_text_module_version":"1.1.0","hocr_fts_text_hocr_version":"1.1.0","word_conf_0_10":"13280","word_conf_11_20":"13241","word_conf_21_30":"21302","word_conf_31_40":"32643","word_conf_41_50":"46844","word_conf_51_60":"71676","word_conf_61_70":"68648","word_conf_71_80":"57473","word_conf_81_90":"38444","word_conf_91_100":"88322","format":"OCR Search Text","original":"TheHolySacrificeOfTheMass1902_hocr.html","mtime":"1635704182","size":"1011342","md5":"a7ff4c4cb4336e0907fa8f32bae1987b","crc32":"75304fc9","sha1":"031dd3781f18e65a9621bca9bfdcf0a80ff4e96d"},{"name":"TheHolySacrificeOfTheMass1902_jp2.zip","source":"derivative","format":"Single Page Processed JP2 ZIP","original":"TheHolySacrificeOfTheMass1902.pdf","mtime":"1497582980","size":"1411110260","md5":"db50d4cf44fb481bbb623084f5ce5259","crc32":"f10d5c94","sha1":"038f8107ee9f359af7595dba6acfcacd722864d6","filecount":"786"},{"name":"TheHolySacrificeOfTheMass1902_marc.xml","source":"original","format":"MARC","mtime":"1497578579","size":"6085","md5":"e7f3672acd77666163b35e9dfb6f5c3b","crc32":"56f6d908","sha1":"13eeca3eba449c0680a41732d170bcef41c832a4"},{"name":"TheHolySacrificeOfTheMass1902_meta.mrc","source":"original","format":"MARC Binary","mtime":"1497578579","size":"2122","md5":"fac0dbce6658c0fd8268abc9a980d82b","crc32":"ed9d5ced","sha1":"26705d97421b1be64c84b36df99f035eeca513ce"},{"name":"TheHolySacrificeOfTheMass1902_meta.sqlite","source":"original","mtime":"1497578553","size":"11264","md5":"adf07f10e8a7f6d3090754c08754fbde","crc32":"c489ba3c","sha1":"1777125bca9a8a798da1e53d34a19e14111c8af1","format":"Metadata"},{"name":"TheHolySacrificeOfTheMass1902_meta.xml","source":"original","mtime":"1772518294","size":"2272","format":"Metadata","md5":"dfb156450f46e9afb50f5f82fd5ecfeb","crc32":"c362e7ff","sha1":"e9aafe5a6079367260f99d7cba353a5110123498"},{"name":"TheHolySacrificeOfTheMass1902_page_numbers.json","source":"derivative","format":"Page Numbers JSON","original":"TheHolySacrificeOfTheMass1902_djvu.xml","mtime":"1635706854","size":"163043","md5":"c56c4fea05929cd0f70f86407b2450a5","crc32":"61f039bf","sha1":"c10f57a4d2535a971e3d3469a11e01b6fc1dde31"},{"name":"TheHolySacrificeOfTheMass1902_scandata.xml","source":"derivative","format":"Scandata","original":"TheHolySacrificeOfTheMass1902_djvu.xml","mtime":"1635706854","size":"262889","md5":"24d89cbf9aea708c03330a2c8fd997ce","crc32":"7b476911","sha1":"39495b4a21ba3b86844d6b45a7c8a2ea19405846"},{"name":"__ia_thumb.jpg","source":"original","mtime":"1703903341","size":"5918","md5":"78364c65934d6b8e2bfc2f89db403eec","crc32":"13ed0697","sha1":"4c24b526c2ee81751e5e44163c676b56657e83a5","format":"Item Tile","rotation":"0"}],"files_count":20,"item_last_updated":1772518295,"item_size":3213675567,"metadata":{"identifier":"TheHolySacrificeOfTheMass1902","mediatype":"texts","collection":["catholictexts","folkscanomy_religion","folkscanomy"],"creator":"Gihr, Nikolaus, 1839-1924","date":"1902","description":["The Holy Sacrifice Of The Mass: Dogmatically, Liturgically, And Ascetically Explained 1902","Includes bibliographical references (pages 7-12)","Electronic reproduction","Master and use copy. Digital master created according to Benchmark for Faithful Digital Reproductions of Monographs and Serials, Version 1. Digital Library Federation, December 2002","digitized","Print version record"],"language":"eng","licenseurl":"http://creativecommons.org/publicdomain/mark/1.0/","oclc-id":"680459210","openlibrary":"OL26325098M","scanner":"Internet Archive HTML5 Uploader 1.6.3","subject":["Mass","Lord's Supper"],"title":"The holy sacrifice of the mass : dogmatically, liturgically, and ascetically explained","publicdate":"2017-06-16 02:02:14","uploader":"jillytmd@gmail.com","addeddate":"2017-06-16 02:02:14","publisher":"St. Louis, Mo. : B. Herder","identifier-access":"http://archive.org/details/TheHolySacrificeOfTheMass1902","identifier-ark":"ark:/13960/t0dv72d9b","imagecount":"786","ppi":"600","ocr":"ABBYY FineReader 11.0","repub_state":"4","backup_location":"ia906406_24","openlibrary_edition":"OL26325098M","openlibrary_work":"OL9419788W","foldoutcount":"0","ocr_module_version":"0.0.13","ocr_converted":"abbyy-to-hocr 1.1.7","page_number_confidence":"98.47","collection_added":["additional_collections","folkscanomy_religion","folkscanomy"]},"page_numbers":{
+    "identifier": "/var/tmp/autoclean/derive/theholysacrificeofthemass1902/theholysacrificeofthemass1902",
+    "confidence": 98.47133757961784,
+    "pages": [
+        {
+            "pageNumber": "",
+            "leafNum": 1,
+            "confidence": 0,
+            "ocr_value": []
+        },
+        {
+            "pageNumber": "",
+            "leafNum": 2,
+            "confidence": 0,
+            "ocr_value": []
+        },
+        {
+            "pageNumber": "",
+            "leafNum": 3,
+            "confidence": 0,
+            "ocr_value": []
+        },
+        {
+            "pageNumber": "1",
+            "leafNum": 4,
+            "confidence": 0,
+            "ocr_value": [
+                "1902",
+                "17"
+            ]
+        },
+        {
+            "pageNumber": "2",
+            "leafNum": 5,
+            "confidence": 0,
+            "ocr_value": [
+                "1902",
+                "17"
+            ]
+        },
+        {
+            "pageNumber": "3",
+            "leafNum": 6,
+            "confidence": 0,
+            "ocr_value": [
+                "5110"
+            ]
+        },
+        {
+            "pageNumber": "4",
+            "leafNum": 7,
+            "confidence": 0,
+            "ocr_value": []
+        },
+        {
+            "pageNumber": "5",
+            "leafNum": 8,
+            "confidence": 0,
+            "ocr_value": [
+                "I"
+            ]
+        },
+        {
+            "pageNumber": "6",
+            "leafNum": 9,
+            "confidence": 100,
+            "ocr_value": [
+                "6",
+                "1897"
+            ]
+        },
+        {
+            "pageNumber": "7",
+            "leafNum": 10,
+            "confidence": 100,
+            "ocr_value": [
+                "1846"
+            ]
+        },
+        {
+            "pageNumber": "8",
+            "leafNum": 11,
+            "confidence": 100,
+            "ocr_value": [
+                "8",
+                "1863"
+            ]
+        },
+        {
+            "pageNumber": "9",
+            "leafNum": 12,
+            "confidence": 100,
+            "ocr_value": [
+                "9",
+                "1876"
+            ]
+        },
+        {
+            "pageNumber": "10",
+            "leafNum": 13,
+            "confidence": 100,
+            "ocr_value": [
+                "10"
+            ]
+        },
+        {
+            "pageNumber": "11",
+            "leafNum": 14,
+            "confidence": 100,
+            "ocr_value": [
+                "11",
+                "1876"
+            ]
+        },
+        {
+            "pageNumber": "12",
+            "leafNum": 15,
+            "confidence": 100,
+            "ocr_value": [
+                "12",
+                "1869"
+            ]
+        },
+        {
+            "pageNumber": "13",
+            "leafNum": 16,
+            "confidence": 100,
+            "ocr_value": [
+                "5",
+                "13"
+            ]
+        },
+        {
+            "pageNumber": "14",
+            "leafNum": 17,
+            "confidence": 100,
+            "ocr_value": [
+                "14",
+                "207"
+            ]
+        },
+        {
+            "pageNumber": "15",
+            "leafNum": 18,
+            "confidence": 100,
+            "ocr_value": [
+                "15",
+                "46",
+                "504"
+            ]
+        },
+        {
+            "pageNumber": "16",
+            "leafNum": 19,
+            "confidence": 100,
+            "ocr_value": [
+                "16",
+                "773"
+            ]
+        },
+        {
+            "pageNumber": "17",
+            "leafNum": 20,
+            "confidence": 100,
+            "ocr_value": [
+                "1",
+                "17"
+            ]
+        },
+        {
+            "pageNumber": "18",
+            "leafNum": 21,
+            "confidence": 100,
+            "ocr_value": [
+                "18",
+                "6"
+            ]
+        },
+        {
+            "pageNumber": "19",
+            "leafNum": 22,
+            "confidence": 100,
+            "ocr_value": [
+                "1",
+                "19",
+                "32"
+            ]
+        },
+        {
+            "pageNumber": "20",
+            "leafNum": 23,
+            "confidence": 100,
+            "ocr_value": [
+                "20",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "21",
+            "leafNum": 24,
+            "confidence": 100,
+            "ocr_value": [
+                "1",
+                "21",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "22",
+            "leafNum": 25,
+            "confidence": 100,
+            "ocr_value": [
+                "22"
+            ]
+        },
+        {
+            "pageNumber": "23",
+            "leafNum": 26,
+            "confidence": 100,
+            "ocr_value": [
+                "2",
+                "23",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "24",
+            "leafNum": 27,
+            "confidence": 100,
+            "ocr_value": [
+                "24",
+                "3"
+            ]
+        },
+        {
+            "pageNumber": "25",
+            "leafNum": 28,
+            "confidence": 100,
+            "ocr_value": [
+                "1",
+                "25"
+            ]
+        },
+        {
+            "pageNumber": "26",
+            "leafNum": 29,
+            "confidence": 100,
+            "ocr_value": [
+                "26",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "27",
+            "leafNum": 30,
+            "confidence": 100,
+            "ocr_value": [
+                "27",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "28",
+            "leafNum": 31,
+            "confidence": 100,
+            "ocr_value": [
+                "28",
+                "6"
+            ]
+        },
+        {
+            "pageNumber": "29",
+            "leafNum": 32,
+            "confidence": 100,
+            "ocr_value": [
+                "29",
+                "3"
+            ]
+        },
+        {
+            "pageNumber": "30",
+            "leafNum": 33,
+            "confidence": 100,
+            "ocr_value": [
+                "30",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "31",
+            "leafNum": 34,
+            "confidence": 100,
+            "ocr_value": [
+                "2",
+                "31",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "32",
+            "leafNum": 35,
+            "confidence": 100,
+            "ocr_value": [
+                "32",
+                "6"
+            ]
+        },
+        {
+            "pageNumber": "33",
+            "leafNum": 36,
+            "confidence": 100,
+            "ocr_value": [
+                "33",
+                "14"
+            ]
+        },
+        {
+            "pageNumber": "34",
+            "leafNum": 37,
+            "confidence": 100,
+            "ocr_value": [
+                "7",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "35",
+            "leafNum": 38,
+            "confidence": 100,
+            "ocr_value": [
+                "4",
+                "35",
+                "168"
+            ]
+        },
+        {
+            "pageNumber": "36",
+            "leafNum": 39,
+            "confidence": 100,
+            "ocr_value": [
+                "36",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "37",
+            "leafNum": 40,
+            "confidence": 100,
+            "ocr_value": [
+                "4",
+                "37",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "38",
+            "leafNum": 41,
+            "confidence": 100,
+            "ocr_value": [
+                "38",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "39",
+            "leafNum": 42,
+            "confidence": 100,
+            "ocr_value": [
+                "6",
+                "39",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "40",
+            "leafNum": 43,
+            "confidence": 100,
+            "ocr_value": [
+                "40",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "41",
+            "leafNum": 44,
+            "confidence": 100,
+            "ocr_value": [
+                "5",
+                "41",
+                "4",
+                "18"
+            ]
+        },
+        {
+            "pageNumber": "42",
+            "leafNum": 45,
+            "confidence": 100,
+            "ocr_value": [
+                "7",
+                "17"
+            ]
+        },
+        {
+            "pageNumber": "43",
+            "leafNum": 46,
+            "confidence": 100,
+            "ocr_value": [
+                "6",
+                "43",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "44",
+            "leafNum": 47,
+            "confidence": 100,
+            "ocr_value": [
+                "44",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "45",
+            "leafNum": 48,
+            "confidence": 100,
+            "ocr_value": [
+                "6",
+                "46",
+                "29"
+            ]
+        },
+        {
+            "pageNumber": "46",
+            "leafNum": 49,
+            "confidence": 100,
+            "ocr_value": [
+                "46",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "47",
+            "leafNum": 50,
+            "confidence": 100,
+            "ocr_value": [
+                "7",
+                "47",
+                "119"
+            ]
+        },
+        {
+            "pageNumber": "48",
+            "leafNum": 51,
+            "confidence": 100,
+            "ocr_value": [
+                "48",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "49",
+            "leafNum": 52,
+            "confidence": 100,
+            "ocr_value": [
+                "7",
+                "49",
+                "12"
+            ]
+        },
+        {
+            "pageNumber": "50",
+            "leafNum": 53,
+            "confidence": 100,
+            "ocr_value": [
+                "50",
+                "7",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "51",
+            "leafNum": 54,
+            "confidence": 100,
+            "ocr_value": [
+                "7",
+                "51",
+                "9"
+            ]
+        },
+        {
+            "pageNumber": "52",
+            "leafNum": 55,
+            "confidence": 100,
+            "ocr_value": [
+                "52",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "53",
+            "leafNum": 56,
+            "confidence": 100,
+            "ocr_value": [
+                "7",
+                "53",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "54",
+            "leafNum": 57,
+            "confidence": 100,
+            "ocr_value": [
+                "54"
+            ]
+        },
+        {
+            "pageNumber": "55",
+            "leafNum": 58,
+            "confidence": 100,
+            "ocr_value": [
+                "7",
+                "55",
+                "419"
+            ]
+        },
+        {
+            "pageNumber": "56",
+            "leafNum": 59,
+            "confidence": 100,
+            "ocr_value": [
+                "I",
+                "24"
+            ]
+        },
+        {
+            "pageNumber": "57",
+            "leafNum": 60,
+            "confidence": 100,
+            "ocr_value": [
+                "7",
+                "57",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "58",
+            "leafNum": 61,
+            "confidence": 100,
+            "ocr_value": [
+                "58",
+                "16"
+            ]
+        },
+        {
+            "pageNumber": "59",
+            "leafNum": 62,
+            "confidence": 100,
+            "ocr_value": [
+                "8",
+                "59",
+                "1",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "60",
+            "leafNum": 63,
+            "confidence": 100,
+            "ocr_value": [
+                "60",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "61",
+            "leafNum": 64,
+            "confidence": 100,
+            "ocr_value": [
+                "8",
+                "61",
+                "17"
+            ]
+        },
+        {
+            "pageNumber": "62",
+            "leafNum": 65,
+            "confidence": 100,
+            "ocr_value": [
+                "62",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "63",
+            "leafNum": 66,
+            "confidence": 100,
+            "ocr_value": [
+                "8",
+                "63",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "64",
+            "leafNum": 67,
+            "confidence": 100,
+            "ocr_value": [
+                "64",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "65",
+            "leafNum": 68,
+            "confidence": 100,
+            "ocr_value": [
+                "8",
+                "65",
+                "3"
+            ]
+        },
+        {
+            "pageNumber": "66",
+            "leafNum": 69,
+            "confidence": 100,
+            "ocr_value": [
+                "66",
+                "1",
+                "188"
+            ]
+        },
+        {
+            "pageNumber": "67",
+            "leafNum": 70,
+            "confidence": 100,
+            "ocr_value": [
+                "9",
+                "67",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "68",
+            "leafNum": 71,
+            "confidence": 100,
+            "ocr_value": [
+                "68",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "69",
+            "leafNum": 72,
+            "confidence": 100,
+            "ocr_value": [
+                "9",
+                "69",
+                "5",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "70",
+            "leafNum": 73,
+            "confidence": 100,
+            "ocr_value": [
+                "70",
+                "12"
+            ]
+        },
+        {
+            "pageNumber": "71",
+            "leafNum": 74,
+            "confidence": 100,
+            "ocr_value": [
+                "9",
+                "71",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "72",
+            "leafNum": 75,
+            "confidence": 100,
+            "ocr_value": [
+                "72",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "73",
+            "leafNum": 76,
+            "confidence": 100,
+            "ocr_value": [
+                "1",
+                "73",
+                "7"
+            ]
+        },
+        {
+            "pageNumber": "74",
+            "leafNum": 77,
+            "confidence": 100,
+            "ocr_value": [
+                "74",
+                "30"
+            ]
+        },
+        {
+            "pageNumber": "75",
+            "leafNum": 78,
+            "confidence": 100,
+            "ocr_value": [
+                "10",
+                "75"
+            ]
+        },
+        {
+            "pageNumber": "76",
+            "leafNum": 79,
+            "confidence": 100,
+            "ocr_value": [
+                "76",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "77",
+            "leafNum": 80,
+            "confidence": 100,
+            "ocr_value": [
+                "10",
+                "77",
+                "25"
+            ]
+        },
+        {
+            "pageNumber": "78",
+            "leafNum": 81,
+            "confidence": 100,
+            "ocr_value": [
+                "78",
+                "83",
+                "81"
+            ]
+        },
+        {
+            "pageNumber": "79",
+            "leafNum": 82,
+            "confidence": 100,
+            "ocr_value": [
+                "11",
+                "79",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "80",
+            "leafNum": 83,
+            "confidence": 100,
+            "ocr_value": [
+                "80",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "81",
+            "leafNum": 84,
+            "confidence": 100,
+            "ocr_value": [
+                "11",
+                "81",
+                "10"
+            ]
+        },
+        {
+            "pageNumber": "82",
+            "leafNum": 85,
+            "confidence": 100,
+            "ocr_value": [
+                "82",
+                "9"
+            ]
+        },
+        {
+            "pageNumber": "83",
+            "leafNum": 86,
+            "confidence": 100,
+            "ocr_value": [
+                "11",
+                "83",
+                "7"
+            ]
+        },
+        {
+            "pageNumber": "84",
+            "leafNum": 87,
+            "confidence": 100,
+            "ocr_value": [
+                "I",
+                "493"
+            ]
+        },
+        {
+            "pageNumber": "85",
+            "leafNum": 88,
+            "confidence": 100,
+            "ocr_value": [
+                "12",
+                "85"
+            ]
+        },
+        {
+            "pageNumber": "86",
+            "leafNum": 89,
+            "confidence": 100,
+            "ocr_value": [
+                "86",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "87",
+            "leafNum": 90,
+            "confidence": 100,
+            "ocr_value": [
+                "12",
+                "87",
+                "406"
+            ]
+        },
+        {
+            "pageNumber": "88",
+            "leafNum": 91,
+            "confidence": 100,
+            "ocr_value": [
+                "88",
+                "9"
+            ]
+        },
+        {
+            "pageNumber": "89",
+            "leafNum": 92,
+            "confidence": 100,
+            "ocr_value": [
+                "12",
+                "89",
+                "30"
+            ]
+        },
+        {
+            "pageNumber": "90",
+            "leafNum": 93,
+            "confidence": 100,
+            "ocr_value": [
+                "90",
+                "21"
+            ]
+        },
+        {
+            "pageNumber": "91",
+            "leafNum": 94,
+            "confidence": 100,
+            "ocr_value": [
+                "12",
+                "91",
+                "27"
+            ]
+        },
+        {
+            "pageNumber": "92",
+            "leafNum": 95,
+            "confidence": 100,
+            "ocr_value": [
+                "92",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "93",
+            "leafNum": 96,
+            "confidence": 100,
+            "ocr_value": [
+                "93",
+                "11"
+            ]
+        },
+        {
+            "pageNumber": "94",
+            "leafNum": 97,
+            "confidence": 100,
+            "ocr_value": [
+                "94",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "95",
+            "leafNum": 98,
+            "confidence": 100,
+            "ocr_value": [
+                "95",
+                "12",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "96",
+            "leafNum": 99,
+            "confidence": 100,
+            "ocr_value": [
+                "96",
+                "15"
+            ]
+        },
+        {
+            "pageNumber": "97",
+            "leafNum": 100,
+            "confidence": 100,
+            "ocr_value": [
+                "97",
+                "6"
+            ]
+        },
+        {
+            "pageNumber": "98",
+            "leafNum": 101,
+            "confidence": 100,
+            "ocr_value": [
+                "98",
+                "16"
+            ]
+        },
+        {
+            "pageNumber": "99",
+            "leafNum": 102,
+            "confidence": 100,
+            "ocr_value": [
+                "99",
+                "3"
+            ]
+        },
+        {
+            "pageNumber": "100",
+            "leafNum": 103,
+            "confidence": 100,
+            "ocr_value": [
+                "100",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "101",
+            "leafNum": 104,
+            "confidence": 100,
+            "ocr_value": [
+                "14",
+                "101"
+            ]
+        },
+        {
+            "pageNumber": "102",
+            "leafNum": 105,
+            "confidence": 100,
+            "ocr_value": [
+                "102",
+                "18"
+            ]
+        },
+        {
+            "pageNumber": "103",
+            "leafNum": 106,
+            "confidence": 100,
+            "ocr_value": [
+                "103",
+                "1872"
+            ]
+        },
+        {
+            "pageNumber": "104",
+            "leafNum": 107,
+            "confidence": 100,
+            "ocr_value": [
+                "104",
+                "449"
+            ]
+        },
+        {
+            "pageNumber": "105",
+            "leafNum": 108,
+            "confidence": 100,
+            "ocr_value": [
+                "14",
+                "105",
+                "95"
+            ]
+        },
+        {
+            "pageNumber": "106",
+            "leafNum": 109,
+            "confidence": 100,
+            "ocr_value": [
+                "106",
+                "24",
+                "17"
+            ]
+        },
+        {
+            "pageNumber": "107",
+            "leafNum": 110,
+            "confidence": 100,
+            "ocr_value": [
+                "14",
+                "107",
+                "28"
+            ]
+        },
+        {
+            "pageNumber": "108",
+            "leafNum": 111,
+            "confidence": 100,
+            "ocr_value": [
+                "108",
+                "20"
+            ]
+        },
+        {
+            "pageNumber": "109",
+            "leafNum": 112,
+            "confidence": 100,
+            "ocr_value": [
+                "109",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "110",
+            "leafNum": 113,
+            "confidence": 100,
+            "ocr_value": [
+                "1",
+                "152"
+            ]
+        },
+        {
+            "pageNumber": "111",
+            "leafNum": 114,
+            "confidence": 100,
+            "ocr_value": [
+                "14",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "112",
+            "leafNum": 115,
+            "confidence": 100,
+            "ocr_value": [
+                "112",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "113",
+            "leafNum": 116,
+            "confidence": 100,
+            "ocr_value": [
+                "14",
+                "113",
+                "82",
+                "81"
+            ]
+        },
+        {
+            "pageNumber": "114",
+            "leafNum": 117,
+            "confidence": 100,
+            "ocr_value": [
+                "114",
+                "19"
+            ]
+        },
+        {
+            "pageNumber": "115",
+            "leafNum": 118,
+            "confidence": 100,
+            "ocr_value": [
+                "15",
+                "115",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "116",
+            "leafNum": 119,
+            "confidence": 100,
+            "ocr_value": [
+                "116",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "117",
+            "leafNum": 120,
+            "confidence": 100,
+            "ocr_value": [
+                "16",
+                "117",
+                "25"
+            ]
+        },
+        {
+            "pageNumber": "118",
+            "leafNum": 121,
+            "confidence": 100,
+            "ocr_value": [
+                "118",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "119",
+            "leafNum": 122,
+            "confidence": 100,
+            "ocr_value": [
+                "16",
+                "119",
+                "3"
+            ]
+        },
+        {
+            "pageNumber": "120",
+            "leafNum": 123,
+            "confidence": 100,
+            "ocr_value": [
+                "120",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "121",
+            "leafNum": 124,
+            "confidence": 100,
+            "ocr_value": [
+                "15",
+                "121",
+                "72"
+            ]
+        },
+        {
+            "pageNumber": "122",
+            "leafNum": 125,
+            "confidence": 100,
+            "ocr_value": [
+                "122",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "123",
+            "leafNum": 126,
+            "confidence": 100,
+            "ocr_value": [
+                "15",
+                "123",
+                "620"
+            ]
+        },
+        {
+            "pageNumber": "124",
+            "leafNum": 127,
+            "confidence": 100,
+            "ocr_value": [
+                "124",
+                "44",
+                "656"
+            ]
+        },
+        {
+            "pageNumber": "125",
+            "leafNum": 128,
+            "confidence": 100,
+            "ocr_value": [
+                "16",
+                "125",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "126",
+            "leafNum": 129,
+            "confidence": 100,
+            "ocr_value": [
+                "126",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "127",
+            "leafNum": 130,
+            "confidence": 100,
+            "ocr_value": [
+                "16",
+                "127",
+                "68"
+            ]
+        },
+        {
+            "pageNumber": "128",
+            "leafNum": 131,
+            "confidence": 100,
+            "ocr_value": [
+                "128",
+                "3"
+            ]
+        },
+        {
+            "pageNumber": "129",
+            "leafNum": 132,
+            "confidence": 100,
+            "ocr_value": [
+                "16",
+                "129",
+                "7"
+            ]
+        },
+        {
+            "pageNumber": "130",
+            "leafNum": 133,
+            "confidence": 100,
+            "ocr_value": [
+                "130",
+                "2",
+                "62"
+            ]
+        },
+        {
+            "pageNumber": "131",
+            "leafNum": 134,
+            "confidence": 100,
+            "ocr_value": [
+                "16",
+                "131",
+                "20"
+            ]
+        },
+        {
+            "pageNumber": "132",
+            "leafNum": 135,
+            "confidence": 100,
+            "ocr_value": [
+                "132",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "133",
+            "leafNum": 136,
+            "confidence": 100,
+            "ocr_value": [
+                "16",
+                "133",
+                "493"
+            ]
+        },
+        {
+            "pageNumber": "134",
+            "leafNum": 137,
+            "confidence": 100,
+            "ocr_value": [
+                "I",
+                "1",
+                "339"
+            ]
+        },
+        {
+            "pageNumber": "135",
+            "leafNum": 138,
+            "confidence": 100,
+            "ocr_value": [
+                "17",
+                "135",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "136",
+            "leafNum": 139,
+            "confidence": 100,
+            "ocr_value": [
+                "L",
+                "10"
+            ]
+        },
+        {
+            "pageNumber": "137",
+            "leafNum": 140,
+            "confidence": 100,
+            "ocr_value": [
+                "17",
+                "137",
+                "2",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "138",
+            "leafNum": 141,
+            "confidence": 100,
+            "ocr_value": [
+                "138",
+                "9"
+            ]
+        },
+        {
+            "pageNumber": "139",
+            "leafNum": 142,
+            "confidence": 100,
+            "ocr_value": [
+                "17",
+                "139",
+                "119"
+            ]
+        },
+        {
+            "pageNumber": "140",
+            "leafNum": 143,
+            "confidence": 100,
+            "ocr_value": [
+                "140",
+                "264"
+            ]
+        },
+        {
+            "pageNumber": "141",
+            "leafNum": 144,
+            "confidence": 100,
+            "ocr_value": [
+                "17",
+                "141",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "142",
+            "leafNum": 145,
+            "confidence": 100,
+            "ocr_value": [
+                "142",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "143",
+            "leafNum": 146,
+            "confidence": 100,
+            "ocr_value": [
+                "17",
+                "143",
+                "3"
+            ]
+        },
+        {
+            "pageNumber": "144",
+            "leafNum": 147,
+            "confidence": 100,
+            "ocr_value": [
+                "144",
+                "16"
+            ]
+        },
+        {
+            "pageNumber": "145",
+            "leafNum": 148,
+            "confidence": 100,
+            "ocr_value": [
+                "17",
+                "145",
+                "5",
+                "9"
+            ]
+        },
+        {
+            "pageNumber": "146",
+            "leafNum": 149,
+            "confidence": 100,
+            "ocr_value": [
+                "146",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "147",
+            "leafNum": 150,
+            "confidence": 100,
+            "ocr_value": [
+                "17",
+                "147",
+                "347",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "148",
+            "leafNum": 151,
+            "confidence": 100,
+            "ocr_value": [
+                "148",
+                "i"
+            ]
+        },
+        {
+            "pageNumber": "149",
+            "leafNum": 152,
+            "confidence": 100,
+            "ocr_value": [
+                "18",
+                "149",
+                "31"
+            ]
+        },
+        {
+            "pageNumber": "150",
+            "leafNum": 153,
+            "confidence": 100,
+            "ocr_value": [
+                "150",
+                "1",
+                "487"
+            ]
+        },
+        {
+            "pageNumber": "151",
+            "leafNum": 154,
+            "confidence": 100,
+            "ocr_value": [
+                "18",
+                "151",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "152",
+            "leafNum": 155,
+            "confidence": 100,
+            "ocr_value": [
+                "152",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "153",
+            "leafNum": 156,
+            "confidence": 100,
+            "ocr_value": [
+                "19",
+                "153"
+            ]
+        },
+        {
+            "pageNumber": "154",
+            "leafNum": 157,
+            "confidence": 100,
+            "ocr_value": [
+                "154",
+                "20"
+            ]
+        },
+        {
+            "pageNumber": "155",
+            "leafNum": 158,
+            "confidence": 100,
+            "ocr_value": [
+                "19",
+                "155",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "156",
+            "leafNum": 159,
+            "confidence": 100,
+            "ocr_value": [
+                "L",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "157",
+            "leafNum": 160,
+            "confidence": 100,
+            "ocr_value": [
+                "20",
+                "157",
+                "3"
+            ]
+        },
+        {
+            "pageNumber": "158",
+            "leafNum": 161,
+            "confidence": 100,
+            "ocr_value": [
+                "158",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "159",
+            "leafNum": 162,
+            "confidence": 100,
+            "ocr_value": [
+                "20",
+                "159",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "160",
+            "leafNum": 163,
+            "confidence": 100,
+            "ocr_value": [
+                "160",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "161",
+            "leafNum": 164,
+            "confidence": 100,
+            "ocr_value": [
+                "20",
+                "161",
+                "6"
+            ]
+        },
+        {
+            "pageNumber": "162",
+            "leafNum": 165,
+            "confidence": 100,
+            "ocr_value": [
+                "162",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "163",
+            "leafNum": 166,
+            "confidence": 100,
+            "ocr_value": [
+                "20",
+                "163",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "164",
+            "leafNum": 167,
+            "confidence": 100,
+            "ocr_value": [
+                "164",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "165",
+            "leafNum": 168,
+            "confidence": 100,
+            "ocr_value": [
+                "20",
+                "165",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "166",
+            "leafNum": 169,
+            "confidence": 100,
+            "ocr_value": [
+                "166",
+                "16",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "167",
+            "leafNum": 170,
+            "confidence": 100,
+            "ocr_value": [
+                "167",
+                "12"
+            ]
+        },
+        {
+            "pageNumber": "168",
+            "leafNum": 171,
+            "confidence": 100,
+            "ocr_value": [
+                "168",
+                "i"
+            ]
+        },
+        {
+            "pageNumber": "169",
+            "leafNum": 172,
+            "confidence": 100,
+            "ocr_value": [
+                "21",
+                "169",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "170",
+            "leafNum": 173,
+            "confidence": 100,
+            "ocr_value": [
+                "170",
+                "20"
+            ]
+        },
+        {
+            "pageNumber": "171",
+            "leafNum": 174,
+            "confidence": 100,
+            "ocr_value": [
+                "21",
+                "171",
+                "6"
+            ]
+        },
+        {
+            "pageNumber": "172",
+            "leafNum": 175,
+            "confidence": 100,
+            "ocr_value": [
+                "172",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "173",
+            "leafNum": 176,
+            "confidence": 100,
+            "ocr_value": [
+                "21",
+                "173",
+                "6"
+            ]
+        },
+        {
+            "pageNumber": "174",
+            "leafNum": 177,
+            "confidence": 100,
+            "ocr_value": [
+                "174",
+                "1",
+                "86"
+            ]
+        },
+        {
+            "pageNumber": "175",
+            "leafNum": 178,
+            "confidence": 100,
+            "ocr_value": [
+                "175",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "176",
+            "leafNum": 179,
+            "confidence": 100,
+            "ocr_value": [
+                "176",
+                "5"
+            ]
+        },
+        {
+            "pageNumber": "177",
+            "leafNum": 180,
+            "confidence": 100,
+            "ocr_value": [
+                "177",
+                "27"
+            ]
+        },
+        {
+            "pageNumber": "178",
+            "leafNum": 181,
+            "confidence": 100,
+            "ocr_value": [
+                "178",
+                "112"
+            ]
+        },
+        {
+            "pageNumber": "179",
+            "leafNum": 182,
+            "confidence": 100,
+            "ocr_value": [
+                "22",
+                "179",
+                "19"
+            ]
+        },
+        {
+            "pageNumber": "180",
+            "leafNum": 183,
+            "confidence": 100,
+            "ocr_value": [
+                "180",
+                "7"
+            ]
+        },
+        {
+            "pageNumber": "181",
+            "leafNum": 184,
+            "confidence": 100,
+            "ocr_value": [
+                "22",
+                "181",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "182",
+            "leafNum": 185,
+            "confidence": 100,
+            "ocr_value": [
+                "182",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "183",
+            "leafNum": 186,
+            "confidence": 100,
+            "ocr_value": [
+                "183",
+                "1794",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "184",
+            "leafNum": 187,
+            "confidence": 100,
+            "ocr_value": [
+                "184",
+                "1887"
+            ]
+        },
+        {
+            "pageNumber": "185",
+            "leafNum": 188,
+            "confidence": 100,
+            "ocr_value": [
+                "22",
+                "185",
+                "26"
+            ]
+        },
+        {
+            "pageNumber": "186",
+            "leafNum": 189,
+            "confidence": 100,
+            "ocr_value": [
+                "186",
+                "6"
+            ]
+        },
+        {
+            "pageNumber": "187",
+            "leafNum": 190,
+            "confidence": 100,
+            "ocr_value": [
+                "22",
+                "187"
+            ]
+        },
+        {
+            "pageNumber": "188",
+            "leafNum": 191,
+            "confidence": 100,
+            "ocr_value": [
+                "188",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "189",
+            "leafNum": 192,
+            "confidence": 100,
+            "ocr_value": [
+                "189",
+                "ii"
+            ]
+        },
+        {
+            "pageNumber": "190",
+            "leafNum": 193,
+            "confidence": 100,
+            "ocr_value": [
+                "190",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "191",
+            "leafNum": 194,
+            "confidence": 100,
+            "ocr_value": [
+                "191",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "192",
+            "leafNum": 195,
+            "confidence": 100,
+            "ocr_value": [
+                "192",
+                "3"
+            ]
+        },
+        {
+            "pageNumber": "193",
+            "leafNum": 196,
+            "confidence": 100,
+            "ocr_value": [
+                "28",
+                "193",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "194",
+            "leafNum": 197,
+            "confidence": 100,
+            "ocr_value": [
+                "194",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "195",
+            "leafNum": 198,
+            "confidence": 100,
+            "ocr_value": [
+                "195",
+                "11"
+            ]
+        },
+        {
+            "pageNumber": "196",
+            "leafNum": 199,
+            "confidence": 100,
+            "ocr_value": [
+                "196",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "197",
+            "leafNum": 200,
+            "confidence": 100,
+            "ocr_value": [
+                "28",
+                "197",
+                "16"
+            ]
+        },
+        {
+            "pageNumber": "198",
+            "leafNum": 201,
+            "confidence": 100,
+            "ocr_value": [
+                "198",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "199",
+            "leafNum": 202,
+            "confidence": 100,
+            "ocr_value": [
+                "23",
+                "199",
+                "813"
+            ]
+        },
+        {
+            "pageNumber": "200",
+            "leafNum": 203,
+            "confidence": 100,
+            "ocr_value": [
+                "200",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "201",
+            "leafNum": 204,
+            "confidence": 100,
+            "ocr_value": [
+                "23",
+                "201",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "202",
+            "leafNum": 205,
+            "confidence": 100,
+            "ocr_value": [
+                "202",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "203",
+            "leafNum": 206,
+            "confidence": 100,
+            "ocr_value": [
+                "203",
+                "19"
+            ]
+        },
+        {
+            "pageNumber": "204",
+            "leafNum": 207,
+            "confidence": 100,
+            "ocr_value": [
+                "204",
+                "C",
+                "108"
+            ]
+        },
+        {
+            "pageNumber": "205",
+            "leafNum": 208,
+            "confidence": 100,
+            "ocr_value": [
+                "23",
+                "205",
+                "1837",
+                "7"
+            ]
+        },
+        {
+            "pageNumber": "206",
+            "leafNum": 209,
+            "confidence": 100,
+            "ocr_value": [
+                "206",
+                "3"
+            ]
+        },
+        {
+            "pageNumber": "207",
+            "leafNum": 210,
+            "confidence": 100,
+            "ocr_value": [
+                "207",
+                "817"
+            ]
+        },
+        {
+            "pageNumber": "208",
+            "leafNum": 211,
+            "confidence": 100,
+            "ocr_value": [
+                "208",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "209",
+            "leafNum": 212,
+            "confidence": 100,
+            "ocr_value": [
+                "84",
+                "37"
+            ]
+        },
+        {
+            "pageNumber": "210",
+            "leafNum": 213,
+            "confidence": 100,
+            "ocr_value": [
+                "210",
+                "86"
+            ]
+        },
+        {
+            "pageNumber": "211",
+            "leafNum": 214,
+            "confidence": 100,
+            "ocr_value": [
+                "24",
+                "211",
+                "18"
+            ]
+        },
+        {
+            "pageNumber": "212",
+            "leafNum": 215,
+            "confidence": 100,
+            "ocr_value": [
+                "212",
+                "66"
+            ]
+        },
+        {
+            "pageNumber": "213",
+            "leafNum": 216,
+            "confidence": 100,
+            "ocr_value": [
+                "24",
+                "213"
+            ]
+        },
+        {
+            "pageNumber": "214",
+            "leafNum": 217,
+            "confidence": 100,
+            "ocr_value": [
+                "214",
+                "51"
+            ]
+        },
+        {
+            "pageNumber": "215",
+            "leafNum": 218,
+            "confidence": 100,
+            "ocr_value": [
+                "215",
+                "355"
+            ]
+        },
+        {
+            "pageNumber": "216",
+            "leafNum": 219,
+            "confidence": 100,
+            "ocr_value": [
+                "216",
+                "1876"
+            ]
+        },
+        {
+            "pageNumber": "217",
+            "leafNum": 220,
+            "confidence": 100,
+            "ocr_value": [
+                "24",
+                "217",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "218",
+            "leafNum": 221,
+            "confidence": 100,
+            "ocr_value": [
+                "218",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "219",
+            "leafNum": 222,
+            "confidence": 100,
+            "ocr_value": [
+                "219",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "220",
+            "leafNum": 223,
+            "confidence": 100,
+            "ocr_value": [
+                "220",
+                "898"
+            ]
+        },
+        {
+            "pageNumber": "221",
+            "leafNum": 224,
+            "confidence": 100,
+            "ocr_value": [
+                "24",
+                "221",
+                "1",
+                "m"
+            ]
+        },
+        {
+            "pageNumber": "222",
+            "leafNum": 225,
+            "confidence": 100,
+            "ocr_value": [
+                "222",
+                "11"
+            ]
+        },
+        {
+            "pageNumber": "223",
+            "leafNum": 226,
+            "confidence": 100,
+            "ocr_value": [
+                "4",
+                "223",
+                "31"
+            ]
+        },
+        {
+            "pageNumber": "224",
+            "leafNum": 227,
+            "confidence": 100,
+            "ocr_value": [
+                "224",
+                "207"
+            ]
+        },
+        {
+            "pageNumber": "225",
+            "leafNum": 228,
+            "confidence": 100,
+            "ocr_value": [
+                "225",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "226",
+            "leafNum": 229,
+            "confidence": 100,
+            "ocr_value": [
+                "226",
+                "31"
+            ]
+        },
+        {
+            "pageNumber": "227",
+            "leafNum": 230,
+            "confidence": 100,
+            "ocr_value": [
+                "24",
+                "227"
+            ]
+        },
+        {
+            "pageNumber": "228",
+            "leafNum": 231,
+            "confidence": 100,
+            "ocr_value": [
+                "228",
+                "39"
+            ]
+        },
+        {
+            "pageNumber": "229",
+            "leafNum": 232,
+            "confidence": 100,
+            "ocr_value": [
+                "25",
+                "229"
+            ]
+        },
+        {
+            "pageNumber": "230",
+            "leafNum": 233,
+            "confidence": 100,
+            "ocr_value": [
+                "230",
+                "13"
+            ]
+        },
+        {
+            "pageNumber": "231",
+            "leafNum": 234,
+            "confidence": 100,
+            "ocr_value": [
+                "25",
+                "231",
+                "23"
+            ]
+        },
+        {
+            "pageNumber": "232",
+            "leafNum": 235,
+            "confidence": 100,
+            "ocr_value": [
+                "232",
+                "658"
+            ]
+        },
+        {
+            "pageNumber": "233",
+            "leafNum": 236,
+            "confidence": 100,
+            "ocr_value": [
+                "25",
+                "233"
+            ]
+        },
+        {
+            "pageNumber": "234",
+            "leafNum": 237,
+            "confidence": 100,
+            "ocr_value": [
+                "234",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "235",
+            "leafNum": 238,
+            "confidence": 100,
+            "ocr_value": [
+                "25",
+                "236",
+                "478"
+            ]
+        },
+        {
+            "pageNumber": "236",
+            "leafNum": 239,
+            "confidence": 100,
+            "ocr_value": [
+                "236",
+                "3"
+            ]
+        },
+        {
+            "pageNumber": "237",
+            "leafNum": 240,
+            "confidence": 100,
+            "ocr_value": [
+                "26",
+                "237",
+                "140"
+            ]
+        },
+        {
+            "pageNumber": "238",
+            "leafNum": 241,
+            "confidence": 100,
+            "ocr_value": [
+                "238",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "239",
+            "leafNum": 242,
+            "confidence": 100,
+            "ocr_value": [
+                "26",
+                "239",
+                "31"
+            ]
+        },
+        {
+            "pageNumber": "240",
+            "leafNum": 243,
+            "confidence": 100,
+            "ocr_value": [
+                "II",
+                "12"
+            ]
+        },
+        {
+            "pageNumber": "241",
+            "leafNum": 244,
+            "confidence": 100,
+            "ocr_value": [
+                "26",
+                "241",
+                "2",
+                "1876"
+            ]
+        },
+        {
+            "pageNumber": "242",
+            "leafNum": 245,
+            "confidence": 100,
+            "ocr_value": [
+                "242",
+                "13"
+            ]
+        },
+        {
+            "pageNumber": "243",
+            "leafNum": 246,
+            "confidence": 100,
+            "ocr_value": [
+                "26",
+                "243",
+                "1837",
+                "1867",
+                "13"
+            ]
+        },
+        {
+            "pageNumber": "244",
+            "leafNum": 247,
+            "confidence": 100,
+            "ocr_value": [
+                "244",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "245",
+            "leafNum": 248,
+            "confidence": 100,
+            "ocr_value": [
+                "26",
+                "245"
+            ]
+        },
+        {
+            "pageNumber": "246",
+            "leafNum": 249,
+            "confidence": 100,
+            "ocr_value": [
+                "246",
+                "16",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "247",
+            "leafNum": 250,
+            "confidence": 100,
+            "ocr_value": [
+                "247"
+            ]
+        },
+        {
+            "pageNumber": "248",
+            "leafNum": 251,
+            "confidence": 100,
+            "ocr_value": [
+                "248",
+                "6"
+            ]
+        },
+        {
+            "pageNumber": "249",
+            "leafNum": 252,
+            "confidence": 100,
+            "ocr_value": [
+                "27",
+                "249",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "250",
+            "leafNum": 253,
+            "confidence": 100,
+            "ocr_value": [
+                "250",
+                "132"
+            ]
+        },
+        {
+            "pageNumber": "251",
+            "leafNum": 254,
+            "confidence": 100,
+            "ocr_value": [
+                "27",
+                "251",
+                "12"
+            ]
+        },
+        {
+            "pageNumber": "252",
+            "leafNum": 255,
+            "confidence": 100,
+            "ocr_value": [
+                "252",
+                "8",
+                "20"
+            ]
+        },
+        {
+            "pageNumber": "253",
+            "leafNum": 256,
+            "confidence": 100,
+            "ocr_value": [
+                "27",
+                "253",
+                "17",
+                "1659"
+            ]
+        },
+        {
+            "pageNumber": "254",
+            "leafNum": 257,
+            "confidence": 100,
+            "ocr_value": [
+                "254",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "255",
+            "leafNum": 258,
+            "confidence": 100,
+            "ocr_value": [
+                "27",
+                "255",
+                "2",
+                "148",
+                "111"
+            ]
+        },
+        {
+            "pageNumber": "256",
+            "leafNum": 259,
+            "confidence": 100,
+            "ocr_value": [
+                "256",
+                "19"
+            ]
+        },
+        {
+            "pageNumber": "257",
+            "leafNum": 260,
+            "confidence": 100,
+            "ocr_value": [
+                "28",
+                "257",
+                "25"
+            ]
+        },
+        {
+            "pageNumber": "258",
+            "leafNum": 261,
+            "confidence": 100,
+            "ocr_value": [
+                "258",
+                "6"
+            ]
+        },
+        {
+            "pageNumber": "259",
+            "leafNum": 262,
+            "confidence": 100,
+            "ocr_value": [
+                "28",
+                "259",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "260",
+            "leafNum": 263,
+            "confidence": 100,
+            "ocr_value": [
+                "260",
+                "11",
+                "18"
+            ]
+        },
+        {
+            "pageNumber": "261",
+            "leafNum": 264,
+            "confidence": 100,
+            "ocr_value": [
+                "28",
+                "261",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "262",
+            "leafNum": 265,
+            "confidence": 100,
+            "ocr_value": [
+                "262",
+                "6"
+            ]
+        },
+        {
+            "pageNumber": "263",
+            "leafNum": 266,
+            "confidence": 100,
+            "ocr_value": [
+                "28",
+                "263"
+            ]
+        },
+        {
+            "pageNumber": "264",
+            "leafNum": 267,
+            "confidence": 100,
+            "ocr_value": [
+                "264",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "265",
+            "leafNum": 268,
+            "confidence": 100,
+            "ocr_value": [
+                "28",
+                "265",
+                "10"
+            ]
+        },
+        {
+            "pageNumber": "266",
+            "leafNum": 269,
+            "confidence": 100,
+            "ocr_value": [
+                "266",
+                "6"
+            ]
+        },
+        {
+            "pageNumber": "267",
+            "leafNum": 270,
+            "confidence": 100,
+            "ocr_value": [
+                "29",
+                "267",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "268",
+            "leafNum": 271,
+            "confidence": 100,
+            "ocr_value": [
+                "268",
+                "95"
+            ]
+        },
+        {
+            "pageNumber": "269",
+            "leafNum": 272,
+            "confidence": 100,
+            "ocr_value": [
+                "29",
+                "269",
+                "23",
+                "1682"
+            ]
+        },
+        {
+            "pageNumber": "270",
+            "leafNum": 273,
+            "confidence": 100,
+            "ocr_value": [
+                "270",
+                "9"
+            ]
+        },
+        {
+            "pageNumber": "271",
+            "leafNum": 274,
+            "confidence": 100,
+            "ocr_value": [
+                "29",
+                "271",
+                "3"
+            ]
+        },
+        {
+            "pageNumber": "272",
+            "leafNum": 275,
+            "confidence": 100,
+            "ocr_value": [
+                "272",
+                "3"
+            ]
+        },
+        {
+            "pageNumber": "273",
+            "leafNum": 276,
+            "confidence": 100,
+            "ocr_value": [
+                "29",
+                "273",
+                "17",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "274",
+            "leafNum": 277,
+            "confidence": 100,
+            "ocr_value": [
+                "274",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "275",
+            "leafNum": 278,
+            "confidence": 100,
+            "ocr_value": [
+                "29",
+                "275",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "276",
+            "leafNum": 279,
+            "confidence": 100,
+            "ocr_value": [
+                "276",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "277",
+            "leafNum": 280,
+            "confidence": 100,
+            "ocr_value": [
+                "29",
+                "277",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "278",
+            "leafNum": 281,
+            "confidence": 100,
+            "ocr_value": [
+                "278",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "279",
+            "leafNum": 282,
+            "confidence": 100,
+            "ocr_value": [
+                "279",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "280",
+            "leafNum": 283,
+            "confidence": 100,
+            "ocr_value": [
+                "280",
+                "16"
+            ]
+        },
+        {
+            "pageNumber": "281",
+            "leafNum": 284,
+            "confidence": 100,
+            "ocr_value": [
+                "29",
+                "281",
+                "3"
+            ]
+        },
+        {
+            "pageNumber": "282",
+            "leafNum": 285,
+            "confidence": 100,
+            "ocr_value": [
+                "282",
+                "167"
+            ]
+        },
+        {
+            "pageNumber": "283",
+            "leafNum": 286,
+            "confidence": 100,
+            "ocr_value": [
+                "29",
+                "283",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "284",
+            "leafNum": 287,
+            "confidence": 100,
+            "ocr_value": [
+                "284",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "285",
+            "leafNum": 288,
+            "confidence": 100,
+            "ocr_value": [
+                "29",
+                "285",
+                "13"
+            ]
+        },
+        {
+            "pageNumber": "286",
+            "leafNum": 289,
+            "confidence": 100,
+            "ocr_value": [
+                "286",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "287",
+            "leafNum": 290,
+            "confidence": 100,
+            "ocr_value": [
+                "29",
+                "287",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "288",
+            "leafNum": 291,
+            "confidence": 100,
+            "ocr_value": [
+                "288",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "289",
+            "leafNum": 292,
+            "confidence": 100,
+            "ocr_value": [
+                "29",
+                "289",
+                "10",
+                "11"
+            ]
+        },
+        {
+            "pageNumber": "290",
+            "leafNum": 293,
+            "confidence": 100,
+            "ocr_value": [
+                "290",
+                "I"
+            ]
+        },
+        {
+            "pageNumber": "291",
+            "leafNum": 294,
+            "confidence": 100,
+            "ocr_value": [
+                "29",
+                "291",
+                "4",
+                "7"
+            ]
+        },
+        {
+            "pageNumber": "292",
+            "leafNum": 295,
+            "confidence": 100,
+            "ocr_value": [
+                "292",
+                "21",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "293",
+            "leafNum": 296,
+            "confidence": 100,
+            "ocr_value": [
+                "29",
+                "293",
+                "4",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "294",
+            "leafNum": 297,
+            "confidence": 100,
+            "ocr_value": [
+                "294",
+                "83"
+            ]
+        },
+        {
+            "pageNumber": "295",
+            "leafNum": 298,
+            "confidence": 100,
+            "ocr_value": [
+                "29",
+                "295",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "296",
+            "leafNum": 299,
+            "confidence": 100,
+            "ocr_value": [
+                "296"
+            ]
+        },
+        {
+            "pageNumber": "297",
+            "leafNum": 300,
+            "confidence": 100,
+            "ocr_value": [
+                "297",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "298",
+            "leafNum": 301,
+            "confidence": 100,
+            "ocr_value": [
+                "II",
+                "28"
+            ]
+        },
+        {
+            "pageNumber": "299",
+            "leafNum": 302,
+            "confidence": 100,
+            "ocr_value": [
+                "299",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "300",
+            "leafNum": 303,
+            "confidence": 100,
+            "ocr_value": [
+                "800",
+                "81"
+            ]
+        },
+        {
+            "pageNumber": "301",
+            "leafNum": 304,
+            "confidence": 100,
+            "ocr_value": [
+                "30",
+                "301",
+                "196"
+            ]
+        },
+        {
+            "pageNumber": "302",
+            "leafNum": 305,
+            "confidence": 100,
+            "ocr_value": [
+                "302",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "303",
+            "leafNum": 306,
+            "confidence": 100,
+            "ocr_value": [
+                "30",
+                "303",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "304",
+            "leafNum": 307,
+            "confidence": 100,
+            "ocr_value": [
+                "304",
+                "84"
+            ]
+        },
+        {
+            "pageNumber": "305",
+            "leafNum": 308,
+            "confidence": 100,
+            "ocr_value": [
+                "22"
+            ]
+        },
+        {
+            "pageNumber": "306",
+            "leafNum": 309,
+            "confidence": 100,
+            "ocr_value": [
+                "306",
+                "9"
+            ]
+        },
+        {
+            "pageNumber": "307",
+            "leafNum": 310,
+            "confidence": 100,
+            "ocr_value": [
+                "307",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "308",
+            "leafNum": 311,
+            "confidence": 100,
+            "ocr_value": [
+                "308",
+                "76"
+            ]
+        },
+        {
+            "pageNumber": "309",
+            "leafNum": 312,
+            "confidence": 100,
+            "ocr_value": [
+                "309",
+                "63"
+            ]
+        },
+        {
+            "pageNumber": "310",
+            "leafNum": 313,
+            "confidence": 100,
+            "ocr_value": [
+                "810",
+                "20",
+                "19"
+            ]
+        },
+        {
+            "pageNumber": "311",
+            "leafNum": 314,
+            "confidence": 100,
+            "ocr_value": [
+                "311",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "312",
+            "leafNum": 315,
+            "confidence": 100,
+            "ocr_value": [
+                "312",
+                "18"
+            ]
+        },
+        {
+            "pageNumber": "313",
+            "leafNum": 316,
+            "confidence": 100,
+            "ocr_value": [
+                "31",
+                "313",
+                "10"
+            ]
+        },
+        {
+            "pageNumber": "314",
+            "leafNum": 317,
+            "confidence": 100,
+            "ocr_value": [
+                "314",
+                "40"
+            ]
+        },
+        {
+            "pageNumber": "315",
+            "leafNum": 318,
+            "confidence": 100,
+            "ocr_value": [
+                "31",
+                "315",
+                "7"
+            ]
+        },
+        {
+            "pageNumber": "316",
+            "leafNum": 319,
+            "confidence": 100,
+            "ocr_value": [
+                "II",
+                "1",
+                "3"
+            ]
+        },
+        {
+            "pageNumber": "317",
+            "leafNum": 320,
+            "confidence": 100,
+            "ocr_value": [
+                "31",
+                "317",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "318",
+            "leafNum": 321,
+            "confidence": 100,
+            "ocr_value": [
+                "318"
+            ]
+        },
+        {
+            "pageNumber": "319",
+            "leafNum": 322,
+            "confidence": 100,
+            "ocr_value": [
+                "82",
+                "9",
+                "12",
+                "10"
+            ]
+        },
+        {
+            "pageNumber": "320",
+            "leafNum": 323,
+            "confidence": 100,
+            "ocr_value": [
+                "320",
+                "6"
+            ]
+        },
+        {
+            "pageNumber": "321",
+            "leafNum": 324,
+            "confidence": 100,
+            "ocr_value": [
+                "82",
+                "321"
+            ]
+        },
+        {
+            "pageNumber": "322",
+            "leafNum": 325,
+            "confidence": 100,
+            "ocr_value": [
+                "322",
+                "21"
+            ]
+        },
+        {
+            "pageNumber": "323",
+            "leafNum": 326,
+            "confidence": 100,
+            "ocr_value": [
+                "82",
+                "323",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "324",
+            "leafNum": 327,
+            "confidence": 100,
+            "ocr_value": [
+                "324",
+                "166"
+            ]
+        },
+        {
+            "pageNumber": "325",
+            "leafNum": 328,
+            "confidence": 100,
+            "ocr_value": [
+                "32",
+                "325"
+            ]
+        },
+        {
+            "pageNumber": "326",
+            "leafNum": 329,
+            "confidence": 100,
+            "ocr_value": [
+                "326",
+                "3"
+            ]
+        },
+        {
+            "pageNumber": "327",
+            "leafNum": 330,
+            "confidence": 100,
+            "ocr_value": [
+                "82",
+                "327",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "328",
+            "leafNum": 331,
+            "confidence": 100,
+            "ocr_value": [
+                "328",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "329",
+            "leafNum": 332,
+            "confidence": 100,
+            "ocr_value": [
+                "33",
+                "329",
+                "131"
+            ]
+        },
+        {
+            "pageNumber": "330",
+            "leafNum": 333,
+            "confidence": 100,
+            "ocr_value": [
+                "330"
+            ]
+        },
+        {
+            "pageNumber": "331",
+            "leafNum": 334,
+            "confidence": 100,
+            "ocr_value": [
+                "33",
+                "331",
+                "3",
+                "1872"
+            ]
+        },
+        {
+            "pageNumber": "332",
+            "leafNum": 335,
+            "confidence": 100,
+            "ocr_value": [
+                "332"
+            ]
+        },
+        {
+            "pageNumber": "333",
+            "leafNum": 336,
+            "confidence": 100,
+            "ocr_value": [
+                "333",
+                "V"
+            ]
+        },
+        {
+            "pageNumber": "334",
+            "leafNum": 337,
+            "confidence": 100,
+            "ocr_value": [
+                "334",
+                "1877",
+                "72"
+            ]
+        },
+        {
+            "pageNumber": "335",
+            "leafNum": 338,
+            "confidence": 100,
+            "ocr_value": [
+                "335",
+                "359"
+            ]
+        },
+        {
+            "pageNumber": "336",
+            "leafNum": 339,
+            "confidence": 100,
+            "ocr_value": [
+                "336",
+                "21"
+            ]
+        },
+        {
+            "pageNumber": "337",
+            "leafNum": 340,
+            "confidence": 100,
+            "ocr_value": []
+        },
+        {
+            "pageNumber": "338",
+            "leafNum": 341,
+            "confidence": 100,
+            "ocr_value": [
+                "338",
+                "28"
+            ]
+        },
+        {
+            "pageNumber": "339",
+            "leafNum": 342,
+            "confidence": 100,
+            "ocr_value": [
+                "33",
+                "339",
+                "6"
+            ]
+        },
+        {
+            "pageNumber": "340",
+            "leafNum": 343,
+            "confidence": 100,
+            "ocr_value": [
+                "340",
+                "3"
+            ]
+        },
+        {
+            "pageNumber": "341",
+            "leafNum": 344,
+            "confidence": 100,
+            "ocr_value": [
+                "33",
+                "341",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "342",
+            "leafNum": 345,
+            "confidence": 100,
+            "ocr_value": [
+                "342",
+                "21"
+            ]
+        },
+        {
+            "pageNumber": "343",
+            "leafNum": 346,
+            "confidence": 100,
+            "ocr_value": [
+                "343",
+                "5"
+            ]
+        },
+        {
+            "pageNumber": "344",
+            "leafNum": 347,
+            "confidence": 100,
+            "ocr_value": [
+                "344",
+                "17"
+            ]
+        },
+        {
+            "pageNumber": "345",
+            "leafNum": 348,
+            "confidence": 100,
+            "ocr_value": [
+                "345",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "346",
+            "leafNum": 349,
+            "confidence": 100,
+            "ocr_value": [
+                "346",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "347",
+            "leafNum": 350,
+            "confidence": 100,
+            "ocr_value": [
+                "347",
+                "4",
+                "i"
+            ]
+        },
+        {
+            "pageNumber": "348",
+            "leafNum": 351,
+            "confidence": 100,
+            "ocr_value": [
+                "348",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "349",
+            "leafNum": 352,
+            "confidence": 100,
+            "ocr_value": [
+                "84",
+                "349",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "350",
+            "leafNum": 353,
+            "confidence": 100,
+            "ocr_value": [
+                "II",
+                "62"
+            ]
+        },
+        {
+            "pageNumber": "351",
+            "leafNum": 354,
+            "confidence": 100,
+            "ocr_value": [
+                "84",
+                "351",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "352",
+            "leafNum": 355,
+            "confidence": 100,
+            "ocr_value": [
+                "362",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "353",
+            "leafNum": 356,
+            "confidence": 100,
+            "ocr_value": [
+                "353",
+                "12"
+            ]
+        },
+        {
+            "pageNumber": "354",
+            "leafNum": 357,
+            "confidence": 100,
+            "ocr_value": [
+                "354",
+                "13"
+            ]
+        },
+        {
+            "pageNumber": "355",
+            "leafNum": 358,
+            "confidence": 100,
+            "ocr_value": [
+                "84",
+                "355",
+                "1",
+                "59"
+            ]
+        },
+        {
+            "pageNumber": "356",
+            "leafNum": 359,
+            "confidence": 100,
+            "ocr_value": [
+                "356",
+                "863"
+            ]
+        },
+        {
+            "pageNumber": "357",
+            "leafNum": 360,
+            "confidence": 100,
+            "ocr_value": [
+                "84",
+                "357",
+                "5"
+            ]
+        },
+        {
+            "pageNumber": "358",
+            "leafNum": 361,
+            "confidence": 100,
+            "ocr_value": [
+                "358",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "359",
+            "leafNum": 362,
+            "confidence": 100,
+            "ocr_value": [
+                "84",
+                "359",
+                "3"
+            ]
+        },
+        {
+            "pageNumber": "360",
+            "leafNum": 363,
+            "confidence": 100,
+            "ocr_value": [
+                "360",
+                "10"
+            ]
+        },
+        {
+            "pageNumber": "361",
+            "leafNum": 364,
+            "confidence": 100,
+            "ocr_value": [
+                "34",
+                "361",
+                "48",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "362",
+            "leafNum": 365,
+            "confidence": 100,
+            "ocr_value": [
+                "362",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "363",
+            "leafNum": 366,
+            "confidence": 100,
+            "ocr_value": [
+                "34",
+                "363",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "364",
+            "leafNum": 367,
+            "confidence": 100,
+            "ocr_value": [
+                "864",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "365",
+            "leafNum": 368,
+            "confidence": 100,
+            "ocr_value": [
+                "84",
+                "365",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "366",
+            "leafNum": 369,
+            "confidence": 100,
+            "ocr_value": [
+                "366",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "367",
+            "leafNum": 370,
+            "confidence": 100,
+            "ocr_value": [
+                "84",
+                "367",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "368",
+            "leafNum": 371,
+            "confidence": 100,
+            "ocr_value": [
+                "368",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "369",
+            "leafNum": 372,
+            "confidence": 100,
+            "ocr_value": [
+                "84",
+                "369",
+                "15"
+            ]
+        },
+        {
+            "pageNumber": "370",
+            "leafNum": 373,
+            "confidence": 100,
+            "ocr_value": [
+                "370",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "371",
+            "leafNum": 374,
+            "confidence": 100,
+            "ocr_value": [
+                "35",
+                "371"
+            ]
+        },
+        {
+            "pageNumber": "372",
+            "leafNum": 375,
+            "confidence": 100,
+            "ocr_value": [
+                "372",
+                "I"
+            ]
+        },
+        {
+            "pageNumber": "373",
+            "leafNum": 376,
+            "confidence": 100,
+            "ocr_value": [
+                "373",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "374",
+            "leafNum": 377,
+            "confidence": 100,
+            "ocr_value": [
+                "374",
+                "2",
+                "11"
+            ]
+        },
+        {
+            "pageNumber": "375",
+            "leafNum": 378,
+            "confidence": 100,
+            "ocr_value": [
+                "35",
+                "375",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "376",
+            "leafNum": 379,
+            "confidence": 100,
+            "ocr_value": [
+                "376",
+                "22"
+            ]
+        },
+        {
+            "pageNumber": "377",
+            "leafNum": 380,
+            "confidence": 100,
+            "ocr_value": [
+                "35",
+                "377",
+                "5"
+            ]
+        },
+        {
+            "pageNumber": "378",
+            "leafNum": 381,
+            "confidence": 100,
+            "ocr_value": [
+                "378",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "379",
+            "leafNum": 382,
+            "confidence": 100,
+            "ocr_value": [
+                "36",
+                "379",
+                "14"
+            ]
+        },
+        {
+            "pageNumber": "380",
+            "leafNum": 383,
+            "confidence": 100,
+            "ocr_value": [
+                "380",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "381",
+            "leafNum": 384,
+            "confidence": 100,
+            "ocr_value": [
+                "86",
+                "381",
+                "6"
+            ]
+        },
+        {
+            "pageNumber": "382",
+            "leafNum": 385,
+            "confidence": 100,
+            "ocr_value": [
+                "382",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "383",
+            "leafNum": 386,
+            "confidence": 100,
+            "ocr_value": [
+                "86",
+                "383",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "384",
+            "leafNum": 387,
+            "confidence": 100,
+            "ocr_value": [
+                "384",
+                "3"
+            ]
+        },
+        {
+            "pageNumber": "385",
+            "leafNum": 388,
+            "confidence": 100,
+            "ocr_value": [
+                "36",
+                "385",
+                "13"
+            ]
+        },
+        {
+            "pageNumber": "386",
+            "leafNum": 389,
+            "confidence": 100,
+            "ocr_value": [
+                "386"
+            ]
+        },
+        {
+            "pageNumber": "387",
+            "leafNum": 390,
+            "confidence": 100,
+            "ocr_value": [
+                "86",
+                "387"
+            ]
+        },
+        {
+            "pageNumber": "388",
+            "leafNum": 391,
+            "confidence": 100,
+            "ocr_value": [
+                "888",
+                "91",
+                "449"
+            ]
+        },
+        {
+            "pageNumber": "389",
+            "leafNum": 392,
+            "confidence": 100,
+            "ocr_value": [
+                "87",
+                "389",
+                "529"
+            ]
+        },
+        {
+            "pageNumber": "390",
+            "leafNum": 393,
+            "confidence": 100,
+            "ocr_value": [
+                "890",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "391",
+            "leafNum": 394,
+            "confidence": 100,
+            "ocr_value": [
+                "87",
+                "391",
+                "6"
+            ]
+        },
+        {
+            "pageNumber": "392",
+            "leafNum": 395,
+            "confidence": 100,
+            "ocr_value": [
+                "1",
+                "27"
+            ]
+        },
+        {
+            "pageNumber": "393",
+            "leafNum": 396,
+            "confidence": 100,
+            "ocr_value": [
+                "38",
+                "393",
+                "47",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "394",
+            "leafNum": 397,
+            "confidence": 100,
+            "ocr_value": [
+                "394",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "395",
+            "leafNum": 398,
+            "confidence": 100,
+            "ocr_value": [
+                "88",
+                "395",
+                "1146"
+            ]
+        },
+        {
+            "pageNumber": "396",
+            "leafNum": 399,
+            "confidence": 100,
+            "ocr_value": [
+                "396",
+                "20"
+            ]
+        },
+        {
+            "pageNumber": "397",
+            "leafNum": 400,
+            "confidence": 100,
+            "ocr_value": [
+                "88",
+                "397",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "398",
+            "leafNum": 401,
+            "confidence": 100,
+            "ocr_value": [
+                "398",
+                "10"
+            ]
+        },
+        {
+            "pageNumber": "399",
+            "leafNum": 402,
+            "confidence": 100,
+            "ocr_value": [
+                "88",
+                "399",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "400",
+            "leafNum": 403,
+            "confidence": 100,
+            "ocr_value": [
+                "400",
+                "8",
+                "742"
+            ]
+        },
+        {
+            "pageNumber": "401",
+            "leafNum": 404,
+            "confidence": 100,
+            "ocr_value": [
+                "88",
+                "401",
+                "8",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "402",
+            "leafNum": 405,
+            "confidence": 100,
+            "ocr_value": [
+                "402",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "403",
+            "leafNum": 406,
+            "confidence": 100,
+            "ocr_value": [
+                "88",
+                "403",
+                "13"
+            ]
+        },
+        {
+            "pageNumber": "404",
+            "leafNum": 407,
+            "confidence": 100,
+            "ocr_value": [
+                "404",
+                "3",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "405",
+            "leafNum": 408,
+            "confidence": 100,
+            "ocr_value": [
+                "88",
+                "405",
+                "5"
+            ]
+        },
+        {
+            "pageNumber": "406",
+            "leafNum": 409,
+            "confidence": 100,
+            "ocr_value": [
+                "406",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "407",
+            "leafNum": 410,
+            "confidence": 100,
+            "ocr_value": [
+                "39",
+                "407",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "408",
+            "leafNum": 411,
+            "confidence": 100,
+            "ocr_value": [
+                "408",
+                "2",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "409",
+            "leafNum": 412,
+            "confidence": 100,
+            "ocr_value": [
+                "89",
+                "409",
+                "27",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "410",
+            "leafNum": 413,
+            "confidence": 100,
+            "ocr_value": [
+                "410"
+            ]
+        },
+        {
+            "pageNumber": "411",
+            "leafNum": 414,
+            "confidence": 100,
+            "ocr_value": [
+                "39",
+                "411",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "412",
+            "leafNum": 415,
+            "confidence": 100,
+            "ocr_value": [
+                "412",
+                "6"
+            ]
+        },
+        {
+            "pageNumber": "413",
+            "leafNum": 416,
+            "confidence": 100,
+            "ocr_value": [
+                "39",
+                "413",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "414",
+            "leafNum": 417,
+            "confidence": 100,
+            "ocr_value": [
+                "414",
+                "9",
+                "6"
+            ]
+        },
+        {
+            "pageNumber": "415",
+            "leafNum": 418,
+            "confidence": 100,
+            "ocr_value": [
+                "39",
+                "415",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "416",
+            "leafNum": 419,
+            "confidence": 100,
+            "ocr_value": [
+                "416",
+                "16"
+            ]
+        },
+        {
+            "pageNumber": "417",
+            "leafNum": 420,
+            "confidence": 100,
+            "ocr_value": [
+                "39",
+                "417",
+                "14"
+            ]
+        },
+        {
+            "pageNumber": "418",
+            "leafNum": 421,
+            "confidence": 100,
+            "ocr_value": [
+                "418",
+                "3"
+            ]
+        },
+        {
+            "pageNumber": "419",
+            "leafNum": 422,
+            "confidence": 100,
+            "ocr_value": [
+                "89",
+                "419",
+                "6"
+            ]
+        },
+        {
+            "pageNumber": "420",
+            "leafNum": 423,
+            "confidence": 100,
+            "ocr_value": [
+                "420",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "421",
+            "leafNum": 424,
+            "confidence": 100,
+            "ocr_value": [
+                "89",
+                "421",
+                "29"
+            ]
+        },
+        {
+            "pageNumber": "422",
+            "leafNum": 425,
+            "confidence": 100,
+            "ocr_value": [
+                "422",
+                "20"
+            ]
+        },
+        {
+            "pageNumber": "423",
+            "leafNum": 426,
+            "confidence": 100,
+            "ocr_value": [
+                "39",
+                "423",
+                "16"
+            ]
+        },
+        {
+            "pageNumber": "424",
+            "leafNum": 427,
+            "confidence": 100,
+            "ocr_value": [
+                "424",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "425",
+            "leafNum": 428,
+            "confidence": 100,
+            "ocr_value": [
+                "39",
+                "425",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "426",
+            "leafNum": 429,
+            "confidence": 100,
+            "ocr_value": [
+                "426",
+                "106",
+                "107"
+            ]
+        },
+        {
+            "pageNumber": "427",
+            "leafNum": 430,
+            "confidence": 100,
+            "ocr_value": [
+                "39",
+                "427",
+                "5"
+            ]
+        },
+        {
+            "pageNumber": "428",
+            "leafNum": 431,
+            "confidence": 100,
+            "ocr_value": [
+                "II",
+                "847"
+            ]
+        },
+        {
+            "pageNumber": "429",
+            "leafNum": 432,
+            "confidence": 100,
+            "ocr_value": [
+                "429",
+                "30"
+            ]
+        },
+        {
+            "pageNumber": "430",
+            "leafNum": 433,
+            "confidence": 100,
+            "ocr_value": [
+                "430",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "431",
+            "leafNum": 434,
+            "confidence": 100,
+            "ocr_value": [
+                "39",
+                "431",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "432",
+            "leafNum": 435,
+            "confidence": 100,
+            "ocr_value": [
+                "432"
+            ]
+        },
+        {
+            "pageNumber": "433",
+            "leafNum": 436,
+            "confidence": 100,
+            "ocr_value": [
+                "89",
+                "433",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "434",
+            "leafNum": 437,
+            "confidence": 100,
+            "ocr_value": [
+                "434",
+                "80"
+            ]
+        },
+        {
+            "pageNumber": "435",
+            "leafNum": 438,
+            "confidence": 100,
+            "ocr_value": [
+                "435",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "436",
+            "leafNum": 439,
+            "confidence": 100,
+            "ocr_value": [
+                "436",
+                "67"
+            ]
+        },
+        {
+            "pageNumber": "437",
+            "leafNum": 440,
+            "confidence": 100,
+            "ocr_value": [
+                "437",
+                "6"
+            ]
+        },
+        {
+            "pageNumber": "438",
+            "leafNum": 441,
+            "confidence": 100,
+            "ocr_value": [
+                "438",
+                "5"
+            ]
+        },
+        {
+            "pageNumber": "439",
+            "leafNum": 442,
+            "confidence": 100,
+            "ocr_value": [
+                "40",
+                "439",
+                "2",
+                "764"
+            ]
+        },
+        {
+            "pageNumber": "440",
+            "leafNum": 443,
+            "confidence": 100,
+            "ocr_value": [
+                "440"
+            ]
+        },
+        {
+            "pageNumber": "441",
+            "leafNum": 444,
+            "confidence": 100,
+            "ocr_value": [
+                "40",
+                "441",
+                "8",
+                "47",
+                "46"
+            ]
+        },
+        {
+            "pageNumber": "442",
+            "leafNum": 445,
+            "confidence": 100,
+            "ocr_value": [
+                "442",
+                "3"
+            ]
+        },
+        {
+            "pageNumber": "443",
+            "leafNum": 446,
+            "confidence": 100,
+            "ocr_value": [
+                "41",
+                "443",
+                "6"
+            ]
+        },
+        {
+            "pageNumber": "444",
+            "leafNum": 447,
+            "confidence": 100,
+            "ocr_value": [
+                "444",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "445",
+            "leafNum": 448,
+            "confidence": 100,
+            "ocr_value": [
+                "41",
+                "445",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "446",
+            "leafNum": 449,
+            "confidence": 100,
+            "ocr_value": [
+                "446",
+                "18"
+            ]
+        },
+        {
+            "pageNumber": "447",
+            "leafNum": 450,
+            "confidence": 100,
+            "ocr_value": [
+                "41",
+                "447",
+                "33"
+            ]
+        },
+        {
+            "pageNumber": "448",
+            "leafNum": 451,
+            "confidence": 100,
+            "ocr_value": [
+                "448",
+                "21"
+            ]
+        },
+        {
+            "pageNumber": "449",
+            "leafNum": 452,
+            "confidence": 100,
+            "ocr_value": [
+                "41",
+                "449"
+            ]
+        },
+        {
+            "pageNumber": "450",
+            "leafNum": 453,
+            "confidence": 100,
+            "ocr_value": [
+                "450"
+            ]
+        },
+        {
+            "pageNumber": "451",
+            "leafNum": 454,
+            "confidence": 100,
+            "ocr_value": [
+                "41",
+                "461",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "452",
+            "leafNum": 455,
+            "confidence": 100,
+            "ocr_value": [
+                "452",
+                "112"
+            ]
+        },
+        {
+            "pageNumber": "453",
+            "leafNum": 456,
+            "confidence": 100,
+            "ocr_value": [
+                "41",
+                "453"
+            ]
+        },
+        {
+            "pageNumber": "454",
+            "leafNum": 457,
+            "confidence": 100,
+            "ocr_value": [
+                "464",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "455",
+            "leafNum": 458,
+            "confidence": 100,
+            "ocr_value": [
+                "41",
+                "455",
+                "2",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "456",
+            "leafNum": 459,
+            "confidence": 100,
+            "ocr_value": [
+                "456",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "457",
+            "leafNum": 460,
+            "confidence": 100,
+            "ocr_value": [
+                "41",
+                "457",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "458",
+            "leafNum": 461,
+            "confidence": 100,
+            "ocr_value": [
+                "458",
+                "10",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "459",
+            "leafNum": 462,
+            "confidence": 100,
+            "ocr_value": [
+                "41",
+                "459",
+                "27"
+            ]
+        },
+        {
+            "pageNumber": "460",
+            "leafNum": 463,
+            "confidence": 100,
+            "ocr_value": [
+                "460",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "461",
+            "leafNum": 464,
+            "confidence": 100,
+            "ocr_value": [
+                "461",
+                "88",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "462",
+            "leafNum": 465,
+            "confidence": 100,
+            "ocr_value": [
+                "462",
+                "8",
+                "43",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "463",
+            "leafNum": 466,
+            "confidence": 100,
+            "ocr_value": [
+                "41",
+                "463",
+                "1274"
+            ]
+        },
+        {
+            "pageNumber": "464",
+            "leafNum": 467,
+            "confidence": 100,
+            "ocr_value": [
+                "464",
+                "1887"
+            ]
+        },
+        {
+            "pageNumber": "465",
+            "leafNum": 468,
+            "confidence": 100,
+            "ocr_value": [
+                "41",
+                "465",
+                "4",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "466",
+            "leafNum": 469,
+            "confidence": 100,
+            "ocr_value": [
+                "466",
+                "888"
+            ]
+        },
+        {
+            "pageNumber": "467",
+            "leafNum": 470,
+            "confidence": 100,
+            "ocr_value": [
+                "41",
+                "467",
+                "8",
+                "6"
+            ]
+        },
+        {
+            "pageNumber": "468",
+            "leafNum": 471,
+            "confidence": 100,
+            "ocr_value": [
+                "468",
+                "6"
+            ]
+        },
+        {
+            "pageNumber": "469",
+            "leafNum": 472,
+            "confidence": 100,
+            "ocr_value": [
+                "42",
+                "469",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "470",
+            "leafNum": 473,
+            "confidence": 100,
+            "ocr_value": [
+                "470",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "471",
+            "leafNum": 474,
+            "confidence": 100,
+            "ocr_value": [
+                "42",
+                "471",
+                "1",
+                "117"
+            ]
+        },
+        {
+            "pageNumber": "472",
+            "leafNum": 475,
+            "confidence": 100,
+            "ocr_value": [
+                "472",
+                "5"
+            ]
+        },
+        {
+            "pageNumber": "473",
+            "leafNum": 476,
+            "confidence": 100,
+            "ocr_value": [
+                "42",
+                "473",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "474",
+            "leafNum": 477,
+            "confidence": 100,
+            "ocr_value": [
+                "474",
+                "2",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "475",
+            "leafNum": 478,
+            "confidence": 100,
+            "ocr_value": [
+                "42",
+                "475",
+                "4",
+                "1215"
+            ]
+        },
+        {
+            "pageNumber": "476",
+            "leafNum": 479,
+            "confidence": 100,
+            "ocr_value": []
+        },
+        {
+            "pageNumber": "477",
+            "leafNum": 480,
+            "confidence": 100,
+            "ocr_value": [
+                "42",
+                "477",
+                "13",
+                "40"
+            ]
+        },
+        {
+            "pageNumber": "478",
+            "leafNum": 481,
+            "confidence": 100,
+            "ocr_value": [
+                "478"
+            ]
+        },
+        {
+            "pageNumber": "479",
+            "leafNum": 482,
+            "confidence": 100,
+            "ocr_value": [
+                "42",
+                "47",
+                "7"
+            ]
+        },
+        {
+            "pageNumber": "480",
+            "leafNum": 483,
+            "confidence": 100,
+            "ocr_value": [
+                "480",
+                "8",
+                "27"
+            ]
+        },
+        {
+            "pageNumber": "481",
+            "leafNum": 484,
+            "confidence": 100,
+            "ocr_value": [
+                "42",
+                "481",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "482",
+            "leafNum": 485,
+            "confidence": 100,
+            "ocr_value": [
+                "482",
+                "118"
+            ]
+        },
+        {
+            "pageNumber": "483",
+            "leafNum": 486,
+            "confidence": 100,
+            "ocr_value": [
+                "48",
+                "483",
+                "19"
+            ]
+        },
+        {
+            "pageNumber": "484",
+            "leafNum": 487,
+            "confidence": 100,
+            "ocr_value": [
+                "484",
+                "1893"
+            ]
+        },
+        {
+            "pageNumber": "485",
+            "leafNum": 488,
+            "confidence": 100,
+            "ocr_value": [
+                "48",
+                "485",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "486",
+            "leafNum": 489,
+            "confidence": 100,
+            "ocr_value": [
+                "486",
+                "28",
+                "11"
+            ]
+        },
+        {
+            "pageNumber": "487",
+            "leafNum": 490,
+            "confidence": 100,
+            "ocr_value": [
+                "48",
+                "4",
+                "51",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "488",
+            "leafNum": 491,
+            "confidence": 100,
+            "ocr_value": [
+                "II",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "489",
+            "leafNum": 492,
+            "confidence": 100,
+            "ocr_value": [
+                "489",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "490",
+            "leafNum": 493,
+            "confidence": 100,
+            "ocr_value": [
+                "490",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "491",
+            "leafNum": 494,
+            "confidence": 100,
+            "ocr_value": [
+                "48",
+                "491",
+                "12"
+            ]
+        },
+        {
+            "pageNumber": "492",
+            "leafNum": 495,
+            "confidence": 100,
+            "ocr_value": [
+                "492"
+            ]
+        },
+        {
+            "pageNumber": "493",
+            "leafNum": 496,
+            "confidence": 100,
+            "ocr_value": [
+                "493",
+                "43"
+            ]
+        },
+        {
+            "pageNumber": "494",
+            "leafNum": 497,
+            "confidence": 100,
+            "ocr_value": [
+                "494",
+                "296"
+            ]
+        },
+        {
+            "pageNumber": "495",
+            "leafNum": 498,
+            "confidence": 100,
+            "ocr_value": [
+                "44",
+                "495",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "496",
+            "leafNum": 499,
+            "confidence": 100,
+            "ocr_value": [
+                "496",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "497",
+            "leafNum": 500,
+            "confidence": 100,
+            "ocr_value": [
+                "45",
+                "497"
+            ]
+        },
+        {
+            "pageNumber": "498",
+            "leafNum": 501,
+            "confidence": 100,
+            "ocr_value": [
+                "498",
+                "41"
+            ]
+        },
+        {
+            "pageNumber": "499",
+            "leafNum": 502,
+            "confidence": 100,
+            "ocr_value": [
+                "46",
+                "499",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "500",
+            "leafNum": 503,
+            "confidence": 100,
+            "ocr_value": [
+                "500",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "501",
+            "leafNum": 504,
+            "confidence": 100,
+            "ocr_value": [
+                "45",
+                "501",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "502",
+            "leafNum": 505,
+            "confidence": 100,
+            "ocr_value": [
+                "602",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "503",
+            "leafNum": 506,
+            "confidence": 100,
+            "ocr_value": [
+                "46",
+                "503",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "504",
+            "leafNum": 507,
+            "confidence": 100,
+            "ocr_value": [
+                "504",
+                "11"
+            ]
+        },
+        {
+            "pageNumber": "505",
+            "leafNum": 508,
+            "confidence": 100,
+            "ocr_value": [
+                "46",
+                "505",
+                "3"
+            ]
+        },
+        {
+            "pageNumber": "506",
+            "leafNum": 509,
+            "confidence": 100,
+            "ocr_value": [
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "507",
+            "leafNum": 510,
+            "confidence": 100,
+            "ocr_value": [
+                "46",
+                "607",
+                "1674"
+            ]
+        },
+        {
+            "pageNumber": "508",
+            "leafNum": 511,
+            "confidence": 100,
+            "ocr_value": [
+                "608",
+                "30"
+            ]
+        },
+        {
+            "pageNumber": "509",
+            "leafNum": 512,
+            "confidence": 100,
+            "ocr_value": [
+                "46",
+                "509",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "510",
+            "leafNum": 513,
+            "confidence": 100,
+            "ocr_value": [
+                "510",
+                "15"
+            ]
+        },
+        {
+            "pageNumber": "511",
+            "leafNum": 514,
+            "confidence": 100,
+            "ocr_value": [
+                "46",
+                "511",
+                "16"
+            ]
+        },
+        {
+            "pageNumber": "512",
+            "leafNum": 515,
+            "confidence": 100,
+            "ocr_value": [
+                "512",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "513",
+            "leafNum": 516,
+            "confidence": 100,
+            "ocr_value": [
+                "46",
+                "513"
+            ]
+        },
+        {
+            "pageNumber": "514",
+            "leafNum": 517,
+            "confidence": 100,
+            "ocr_value": [
+                "514",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "515",
+            "leafNum": 518,
+            "confidence": 100,
+            "ocr_value": [
+                "47",
+                "515",
+                "6"
+            ]
+        },
+        {
+            "pageNumber": "516",
+            "leafNum": 519,
+            "confidence": 100,
+            "ocr_value": [
+                "516",
+                "16"
+            ]
+        },
+        {
+            "pageNumber": "517",
+            "leafNum": 520,
+            "confidence": 100,
+            "ocr_value": [
+                "47",
+                "517",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "518",
+            "leafNum": 521,
+            "confidence": 100,
+            "ocr_value": [
+                "518",
+                "1113"
+            ]
+        },
+        {
+            "pageNumber": "519",
+            "leafNum": 522,
+            "confidence": 100,
+            "ocr_value": [
+                "47",
+                "519",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "520",
+            "leafNum": 523,
+            "confidence": 100,
+            "ocr_value": [
+                "520",
+                "528"
+            ]
+        },
+        {
+            "pageNumber": "521",
+            "leafNum": 524,
+            "confidence": 100,
+            "ocr_value": [
+                "48",
+                "521",
+                "14"
+            ]
+        },
+        {
+            "pageNumber": "522",
+            "leafNum": 525,
+            "confidence": 100,
+            "ocr_value": [
+                "522",
+                "3"
+            ]
+        },
+        {
+            "pageNumber": "523",
+            "leafNum": 526,
+            "confidence": 100,
+            "ocr_value": [
+                "48",
+                "523",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "524",
+            "leafNum": 527,
+            "confidence": 100,
+            "ocr_value": [
+                "524",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "525",
+            "leafNum": 528,
+            "confidence": 100,
+            "ocr_value": [
+                "48",
+                "525",
+                "607"
+            ]
+        },
+        {
+            "pageNumber": "526",
+            "leafNum": 529,
+            "confidence": 100,
+            "ocr_value": [
+                "526",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "527",
+            "leafNum": 530,
+            "confidence": 100,
+            "ocr_value": [
+                "49",
+                "527",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "528",
+            "leafNum": 531,
+            "confidence": 100,
+            "ocr_value": [
+                "528",
+                "48"
+            ]
+        },
+        {
+            "pageNumber": "529",
+            "leafNum": 532,
+            "confidence": 100,
+            "ocr_value": [
+                "49",
+                "529",
+                "3"
+            ]
+        },
+        {
+            "pageNumber": "530",
+            "leafNum": 533,
+            "confidence": 100,
+            "ocr_value": [
+                "530",
+                "113"
+            ]
+        },
+        {
+            "pageNumber": "531",
+            "leafNum": 534,
+            "confidence": 100,
+            "ocr_value": [
+                "60",
+                "531",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "532",
+            "leafNum": 535,
+            "confidence": 100,
+            "ocr_value": [
+                "532",
+                "10"
+            ]
+        },
+        {
+            "pageNumber": "533",
+            "leafNum": 536,
+            "confidence": 100,
+            "ocr_value": [
+                "60",
+                "533",
+                "8",
+                "19",
+                "7"
+            ]
+        },
+        {
+            "pageNumber": "534",
+            "leafNum": 537,
+            "confidence": 100,
+            "ocr_value": [
+                "534",
+                "3"
+            ]
+        },
+        {
+            "pageNumber": "535",
+            "leafNum": 538,
+            "confidence": 100,
+            "ocr_value": [
+                "61",
+                "535",
+                "25"
+            ]
+        },
+        {
+            "pageNumber": "536",
+            "leafNum": 539,
+            "confidence": 100,
+            "ocr_value": [
+                "536",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "537",
+            "leafNum": 540,
+            "confidence": 100,
+            "ocr_value": [
+                "61",
+                "537",
+                "15"
+            ]
+        },
+        {
+            "pageNumber": "538",
+            "leafNum": 541,
+            "confidence": 100,
+            "ocr_value": [
+                "538",
+                "140"
+            ]
+        },
+        {
+            "pageNumber": "539",
+            "leafNum": 542,
+            "confidence": 100,
+            "ocr_value": [
+                "51",
+                "539",
+                "3"
+            ]
+        },
+        {
+            "pageNumber": "540",
+            "leafNum": 543,
+            "confidence": 100,
+            "ocr_value": [
+                "540",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "541",
+            "leafNum": 544,
+            "confidence": 100,
+            "ocr_value": [
+                "52",
+                "541",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "542",
+            "leafNum": 545,
+            "confidence": 100,
+            "ocr_value": [
+                "642",
+                "25"
+            ]
+        },
+        {
+            "pageNumber": "543",
+            "leafNum": 546,
+            "confidence": 100,
+            "ocr_value": [
+                "62",
+                "25"
+            ]
+        },
+        {
+            "pageNumber": "544",
+            "leafNum": 547,
+            "confidence": 100,
+            "ocr_value": [
+                "544",
+                "11"
+            ]
+        },
+        {
+            "pageNumber": "545",
+            "leafNum": 548,
+            "confidence": 100,
+            "ocr_value": [
+                "58",
+                "645",
+                "26"
+            ]
+        },
+        {
+            "pageNumber": "546",
+            "leafNum": 549,
+            "confidence": 100,
+            "ocr_value": [
+                "546",
+                "121"
+            ]
+        },
+        {
+            "pageNumber": "547",
+            "leafNum": 550,
+            "confidence": 100,
+            "ocr_value": [
+                "54",
+                "547",
+                "18"
+            ]
+        },
+        {
+            "pageNumber": "548",
+            "leafNum": 551,
+            "confidence": 100,
+            "ocr_value": [
+                "548",
+                "7"
+            ]
+        },
+        {
+            "pageNumber": "549",
+            "leafNum": 552,
+            "confidence": 100,
+            "ocr_value": [
+                "54",
+                "549",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "550",
+            "leafNum": 553,
+            "confidence": 100,
+            "ocr_value": [
+                "550",
+                "14"
+            ]
+        },
+        {
+            "pageNumber": "551",
+            "leafNum": 554,
+            "confidence": 100,
+            "ocr_value": [
+                "64",
+                "551",
+                "6"
+            ]
+        },
+        {
+            "pageNumber": "552",
+            "leafNum": 555,
+            "confidence": 100,
+            "ocr_value": [
+                "562",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "553",
+            "leafNum": 556,
+            "confidence": 100,
+            "ocr_value": [
+                "55",
+                "553",
+                "8",
+                "346",
+                "343"
+            ]
+        },
+        {
+            "pageNumber": "554",
+            "leafNum": 557,
+            "confidence": 100,
+            "ocr_value": [
+                "554",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "555",
+            "leafNum": 558,
+            "confidence": 100,
+            "ocr_value": [
+                "55",
+                "555",
+                "1",
+                "i"
+            ]
+        },
+        {
+            "pageNumber": "556",
+            "leafNum": 559,
+            "confidence": 100,
+            "ocr_value": [
+                "556",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "557",
+            "leafNum": 560,
+            "confidence": 100,
+            "ocr_value": [
+                "66",
+                "557",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "558",
+            "leafNum": 561,
+            "confidence": 100,
+            "ocr_value": [
+                "558",
+                "38",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "559",
+            "leafNum": 562,
+            "confidence": 100,
+            "ocr_value": [
+                "55",
+                "559",
+                "12"
+            ]
+        },
+        {
+            "pageNumber": "560",
+            "leafNum": 563,
+            "confidence": 100,
+            "ocr_value": [
+                "660",
+                "6"
+            ]
+        },
+        {
+            "pageNumber": "561",
+            "leafNum": 564,
+            "confidence": 100,
+            "ocr_value": [
+                "66",
+                "561",
+                "10"
+            ]
+        },
+        {
+            "pageNumber": "562",
+            "leafNum": 565,
+            "confidence": 100,
+            "ocr_value": [
+                "562",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "563",
+            "leafNum": 566,
+            "confidence": 100,
+            "ocr_value": [
+                "66",
+                "563",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "564",
+            "leafNum": 567,
+            "confidence": 100,
+            "ocr_value": [
+                "564",
+                "5"
+            ]
+        },
+        {
+            "pageNumber": "565",
+            "leafNum": 568,
+            "confidence": 100,
+            "ocr_value": [
+                "66",
+                "565"
+            ]
+        },
+        {
+            "pageNumber": "566",
+            "leafNum": 569,
+            "confidence": 100,
+            "ocr_value": [
+                "566",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "567",
+            "leafNum": 570,
+            "confidence": 100,
+            "ocr_value": [
+                "66",
+                "667",
+                "16"
+            ]
+        },
+        {
+            "pageNumber": "568",
+            "leafNum": 571,
+            "confidence": 100,
+            "ocr_value": [
+                "668",
+                "3"
+            ]
+        },
+        {
+            "pageNumber": "569",
+            "leafNum": 572,
+            "confidence": 100,
+            "ocr_value": [
+                "55",
+                "569",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "570",
+            "leafNum": 573,
+            "confidence": 100,
+            "ocr_value": [
+                "570",
+                "3"
+            ]
+        },
+        {
+            "pageNumber": "571",
+            "leafNum": 574,
+            "confidence": 100,
+            "ocr_value": [
+                "55",
+                "571",
+                "7",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "572",
+            "leafNum": 575,
+            "confidence": 100,
+            "ocr_value": [
+                "572",
+                "4",
+                "110"
+            ]
+        },
+        {
+            "pageNumber": "573",
+            "leafNum": 576,
+            "confidence": 100,
+            "ocr_value": [
+                "55",
+                "573",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "574",
+            "leafNum": 577,
+            "confidence": 100,
+            "ocr_value": [
+                "574",
+                "8",
+                "40"
+            ]
+        },
+        {
+            "pageNumber": "575",
+            "leafNum": 578,
+            "confidence": 100,
+            "ocr_value": [
+                "55",
+                "1769",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "576",
+            "leafNum": 579,
+            "confidence": 100,
+            "ocr_value": [
+                "576",
+                "18"
+            ]
+        },
+        {
+            "pageNumber": "577",
+            "leafNum": 580,
+            "confidence": 100,
+            "ocr_value": [
+                "55",
+                "577",
+                "19",
+                "17"
+            ]
+        },
+        {
+            "pageNumber": "578",
+            "leafNum": 581,
+            "confidence": 100,
+            "ocr_value": [
+                "678",
+                "5"
+            ]
+        },
+        {
+            "pageNumber": "579",
+            "leafNum": 582,
+            "confidence": 100,
+            "ocr_value": [
+                "66",
+                "579",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "580",
+            "leafNum": 583,
+            "confidence": 100,
+            "ocr_value": [
+                "580",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "581",
+            "leafNum": 584,
+            "confidence": 100,
+            "ocr_value": [
+                "66",
+                "581"
+            ]
+        },
+        {
+            "pageNumber": "582",
+            "leafNum": 585,
+            "confidence": 100,
+            "ocr_value": [
+                "582",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "583",
+            "leafNum": 586,
+            "confidence": 100,
+            "ocr_value": [
+                "56",
+                "583",
+                "8",
+                "20"
+            ]
+        },
+        {
+            "pageNumber": "584",
+            "leafNum": 587,
+            "confidence": 100,
+            "ocr_value": [
+                "584",
+                "14"
+            ]
+        },
+        {
+            "pageNumber": "585",
+            "leafNum": 588,
+            "confidence": 100,
+            "ocr_value": [
+                "56",
+                "586",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "586",
+            "leafNum": 589,
+            "confidence": 100,
+            "ocr_value": [
+                "586",
+                "10"
+            ]
+        },
+        {
+            "pageNumber": "587",
+            "leafNum": 590,
+            "confidence": 100,
+            "ocr_value": [
+                "57",
+                "687"
+            ]
+        },
+        {
+            "pageNumber": "588",
+            "leafNum": 591,
+            "confidence": 100,
+            "ocr_value": [
+                "588",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "589",
+            "leafNum": 592,
+            "confidence": 100,
+            "ocr_value": [
+                "57",
+                "589",
+                "8",
+                "19",
+                "18"
+            ]
+        },
+        {
+            "pageNumber": "590",
+            "leafNum": 593,
+            "confidence": 100,
+            "ocr_value": [
+                "590",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "591",
+            "leafNum": 594,
+            "confidence": 100,
+            "ocr_value": [
+                "57",
+                "591",
+                "44"
+            ]
+        },
+        {
+            "pageNumber": "592",
+            "leafNum": 595,
+            "confidence": 100,
+            "ocr_value": [
+                "592",
+                "18"
+            ]
+        },
+        {
+            "pageNumber": "593",
+            "leafNum": 596,
+            "confidence": 100,
+            "ocr_value": [
+                "67",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "594",
+            "leafNum": 597,
+            "confidence": 100,
+            "ocr_value": [
+                "594",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "595",
+            "leafNum": 598,
+            "confidence": 100,
+            "ocr_value": [
+                "67",
+                "595",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "596",
+            "leafNum": 599,
+            "confidence": 100,
+            "ocr_value": [
+                "596",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "597",
+            "leafNum": 600,
+            "confidence": 100,
+            "ocr_value": [
+                "57",
+                "597",
+                "19"
+            ]
+        },
+        {
+            "pageNumber": "598",
+            "leafNum": 601,
+            "confidence": 100,
+            "ocr_value": [
+                "598",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "599",
+            "leafNum": 602,
+            "confidence": 100,
+            "ocr_value": [
+                "67",
+                "599",
+                "20"
+            ]
+        },
+        {
+            "pageNumber": "600",
+            "leafNum": 603,
+            "confidence": 100,
+            "ocr_value": [
+                "300",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "601",
+            "leafNum": 604,
+            "confidence": 100,
+            "ocr_value": [
+                "67",
+                "601",
+                "m",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "602",
+            "leafNum": 605,
+            "confidence": 100,
+            "ocr_value": [
+                "602",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "603",
+            "leafNum": 606,
+            "confidence": 100,
+            "ocr_value": [
+                "67",
+                "603",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "604",
+            "leafNum": 607,
+            "confidence": 100,
+            "ocr_value": [
+                "604",
+                "16"
+            ]
+        },
+        {
+            "pageNumber": "605",
+            "leafNum": 608,
+            "confidence": 100,
+            "ocr_value": [
+                "67",
+                "606",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "606",
+            "leafNum": 609,
+            "confidence": 100,
+            "ocr_value": [
+                "606",
+                "29"
+            ]
+        },
+        {
+            "pageNumber": "607",
+            "leafNum": 610,
+            "confidence": 100,
+            "ocr_value": [
+                "57",
+                "1",
+                "21"
+            ]
+        },
+        {
+            "pageNumber": "608",
+            "leafNum": 611,
+            "confidence": 100,
+            "ocr_value": [
+                "608",
+                "I"
+            ]
+        },
+        {
+            "pageNumber": "609",
+            "leafNum": 612,
+            "confidence": 100,
+            "ocr_value": [
+                "67",
+                "609",
+                "20"
+            ]
+        },
+        {
+            "pageNumber": "610",
+            "leafNum": 613,
+            "confidence": 100,
+            "ocr_value": [
+                "610"
+            ]
+        },
+        {
+            "pageNumber": "611",
+            "leafNum": 614,
+            "confidence": 100,
+            "ocr_value": [
+                "57",
+                "611",
+                "43"
+            ]
+        },
+        {
+            "pageNumber": "612",
+            "leafNum": 615,
+            "confidence": 100,
+            "ocr_value": [
+                "612",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "613",
+            "leafNum": 616,
+            "confidence": 100,
+            "ocr_value": [
+                "57",
+                "613",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "614",
+            "leafNum": 617,
+            "confidence": 100,
+            "ocr_value": [
+                "614",
+                "26"
+            ]
+        },
+        {
+            "pageNumber": "615",
+            "leafNum": 618,
+            "confidence": 100,
+            "ocr_value": [
+                "57",
+                "615",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "616",
+            "leafNum": 619,
+            "confidence": 100,
+            "ocr_value": [
+                "616",
+                "88",
+                "97"
+            ]
+        },
+        {
+            "pageNumber": "617",
+            "leafNum": 620,
+            "confidence": 100,
+            "ocr_value": [
+                "57",
+                "617",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "618",
+            "leafNum": 621,
+            "confidence": 100,
+            "ocr_value": [
+                "618",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "619",
+            "leafNum": 622,
+            "confidence": 100,
+            "ocr_value": [
+                "67",
+                "619",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "620",
+            "leafNum": 623,
+            "confidence": 100,
+            "ocr_value": [
+                "620",
+                "362"
+            ]
+        },
+        {
+            "pageNumber": "621",
+            "leafNum": 624,
+            "confidence": 100,
+            "ocr_value": [
+                "68",
+                "621",
+                "88"
+            ]
+        },
+        {
+            "pageNumber": "622",
+            "leafNum": 625,
+            "confidence": 100,
+            "ocr_value": [
+                "622",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "623",
+            "leafNum": 626,
+            "confidence": 100,
+            "ocr_value": [
+                "68",
+                "628",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "624",
+            "leafNum": 627,
+            "confidence": 100,
+            "ocr_value": [
+                "624",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "625",
+            "leafNum": 628,
+            "confidence": 100,
+            "ocr_value": [
+                "68",
+                "625",
+                "2",
+                "23",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "626",
+            "leafNum": 629,
+            "confidence": 100,
+            "ocr_value": [
+                "626",
+                "2",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "627",
+            "leafNum": 630,
+            "confidence": 100,
+            "ocr_value": [
+                "69",
+                "627",
+                "16",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "628",
+            "leafNum": 631,
+            "confidence": 100,
+            "ocr_value": [
+                "628",
+                "8",
+                "31"
+            ]
+        },
+        {
+            "pageNumber": "629",
+            "leafNum": 632,
+            "confidence": 100,
+            "ocr_value": [
+                "59",
+                "629",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "630",
+            "leafNum": 633,
+            "confidence": 100,
+            "ocr_value": [
+                "630",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "631",
+            "leafNum": 634,
+            "confidence": 100,
+            "ocr_value": [
+                "60",
+                "631",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "632",
+            "leafNum": 635,
+            "confidence": 100,
+            "ocr_value": [
+                "8",
+                "6"
+            ]
+        },
+        {
+            "pageNumber": "633",
+            "leafNum": 636,
+            "confidence": 100,
+            "ocr_value": [
+                "60",
+                "633",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "634",
+            "leafNum": 637,
+            "confidence": 100,
+            "ocr_value": [
+                "634",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "635",
+            "leafNum": 638,
+            "confidence": 100,
+            "ocr_value": [
+                "60",
+                "635",
+                "238"
+            ]
+        },
+        {
+            "pageNumber": "636",
+            "leafNum": 639,
+            "confidence": 100,
+            "ocr_value": [
+                "636",
+                "29",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "637",
+            "leafNum": 640,
+            "confidence": 100,
+            "ocr_value": [
+                "60",
+                "637",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "638",
+            "leafNum": 641,
+            "confidence": 100,
+            "ocr_value": [
+                "638",
+                "3"
+            ]
+        },
+        {
+            "pageNumber": "639",
+            "leafNum": 642,
+            "confidence": 100,
+            "ocr_value": [
+                "60",
+                "5"
+            ]
+        },
+        {
+            "pageNumber": "640",
+            "leafNum": 643,
+            "confidence": 100,
+            "ocr_value": [
+                "640",
+                "28"
+            ]
+        },
+        {
+            "pageNumber": "641",
+            "leafNum": 644,
+            "confidence": 100,
+            "ocr_value": [
+                "60",
+                "641",
+                "21",
+                "29"
+            ]
+        },
+        {
+            "pageNumber": "642",
+            "leafNum": 645,
+            "confidence": 100,
+            "ocr_value": [
+                "642"
+            ]
+        },
+        {
+            "pageNumber": "643",
+            "leafNum": 646,
+            "confidence": 100,
+            "ocr_value": [
+                "60",
+                "643",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "644",
+            "leafNum": 647,
+            "confidence": 100,
+            "ocr_value": [
+                "644",
+                "8",
+                "18"
+            ]
+        },
+        {
+            "pageNumber": "645",
+            "leafNum": 648,
+            "confidence": 100,
+            "ocr_value": [
+                "60",
+                "645",
+                "32"
+            ]
+        },
+        {
+            "pageNumber": "646",
+            "leafNum": 649,
+            "confidence": 100,
+            "ocr_value": [
+                "646",
+                "61"
+            ]
+        },
+        {
+            "pageNumber": "647",
+            "leafNum": 650,
+            "confidence": 100,
+            "ocr_value": [
+                "61",
+                "647"
+            ]
+        },
+        {
+            "pageNumber": "648",
+            "leafNum": 651,
+            "confidence": 100,
+            "ocr_value": [
+                "648",
+                "15"
+            ]
+        },
+        {
+            "pageNumber": "649",
+            "leafNum": 652,
+            "confidence": 100,
+            "ocr_value": [
+                "61",
+                "649",
+                "12"
+            ]
+        },
+        {
+            "pageNumber": "650",
+            "leafNum": 653,
+            "confidence": 100,
+            "ocr_value": [
+                "650",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "651",
+            "leafNum": 654,
+            "confidence": 100,
+            "ocr_value": [
+                "61",
+                "651",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "652",
+            "leafNum": 655,
+            "confidence": 100,
+            "ocr_value": [
+                "662",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "653",
+            "leafNum": 656,
+            "confidence": 100,
+            "ocr_value": [
+                "61",
+                "653",
+                "706"
+            ]
+        },
+        {
+            "pageNumber": "654",
+            "leafNum": 657,
+            "confidence": 100,
+            "ocr_value": [
+                "654",
+                "32"
+            ]
+        },
+        {
+            "pageNumber": "655",
+            "leafNum": 658,
+            "confidence": 100,
+            "ocr_value": [
+                "61",
+                "655",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "656",
+            "leafNum": 659,
+            "confidence": 100,
+            "ocr_value": [
+                "656",
+                "24"
+            ]
+        },
+        {
+            "pageNumber": "657",
+            "leafNum": 660,
+            "confidence": 100,
+            "ocr_value": [
+                "61",
+                "657",
+                "104",
+                "103"
+            ]
+        },
+        {
+            "pageNumber": "658",
+            "leafNum": 661,
+            "confidence": 100,
+            "ocr_value": [
+                "658",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "659",
+            "leafNum": 662,
+            "confidence": 100,
+            "ocr_value": [
+                "61",
+                "659",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "660",
+            "leafNum": 663,
+            "confidence": 100,
+            "ocr_value": [
+                "660",
+                "IV"
+            ]
+        },
+        {
+            "pageNumber": "661",
+            "leafNum": 664,
+            "confidence": 100,
+            "ocr_value": [
+                "61",
+                "661",
+                "3"
+            ]
+        },
+        {
+            "pageNumber": "662",
+            "leafNum": 665,
+            "confidence": 100,
+            "ocr_value": [
+                "662",
+                "22"
+            ]
+        },
+        {
+            "pageNumber": "663",
+            "leafNum": 666,
+            "confidence": 100,
+            "ocr_value": [
+                "61",
+                "663",
+                "84"
+            ]
+        },
+        {
+            "pageNumber": "664",
+            "leafNum": 667,
+            "confidence": 100,
+            "ocr_value": [
+                "98"
+            ]
+        },
+        {
+            "pageNumber": "665",
+            "leafNum": 668,
+            "confidence": 100,
+            "ocr_value": [
+                "61",
+                "665",
+                "7"
+            ]
+        },
+        {
+            "pageNumber": "666",
+            "leafNum": 669,
+            "confidence": 100,
+            "ocr_value": [
+                "666",
+                "10",
+                "16",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "667",
+            "leafNum": 670,
+            "confidence": 100,
+            "ocr_value": [
+                "62",
+                "667",
+                "i"
+            ]
+        },
+        {
+            "pageNumber": "668",
+            "leafNum": 671,
+            "confidence": 100,
+            "ocr_value": [
+                "668",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "669",
+            "leafNum": 672,
+            "confidence": 100,
+            "ocr_value": [
+                "62",
+                "669",
+                "5"
+            ]
+        },
+        {
+            "pageNumber": "670",
+            "leafNum": 673,
+            "confidence": 100,
+            "ocr_value": [
+                "670",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "671",
+            "leafNum": 674,
+            "confidence": 100,
+            "ocr_value": [
+                "62",
+                "671",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "672",
+            "leafNum": 675,
+            "confidence": 100,
+            "ocr_value": [
+                "672",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "673",
+            "leafNum": 676,
+            "confidence": 100,
+            "ocr_value": [
+                "62",
+                "673",
+                "22"
+            ]
+        },
+        {
+            "pageNumber": "674",
+            "leafNum": 677,
+            "confidence": 100,
+            "ocr_value": [
+                "674",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "675",
+            "leafNum": 678,
+            "confidence": 100,
+            "ocr_value": [
+                "63",
+                "675",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "676",
+            "leafNum": 679,
+            "confidence": 100,
+            "ocr_value": [
+                "676",
+                "24",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "677",
+            "leafNum": 680,
+            "confidence": 100,
+            "ocr_value": [
+                "63",
+                "677",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "678",
+            "leafNum": 681,
+            "confidence": 100,
+            "ocr_value": [
+                "678",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "679",
+            "leafNum": 682,
+            "confidence": 100,
+            "ocr_value": [
+                "68",
+                "679",
+                "8",
+                "71"
+            ]
+        },
+        {
+            "pageNumber": "680",
+            "leafNum": 683,
+            "confidence": 100,
+            "ocr_value": [
+                "680",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "681",
+            "leafNum": 684,
+            "confidence": 100,
+            "ocr_value": [
+                "63",
+                "681",
+                "1",
+                "99"
+            ]
+        },
+        {
+            "pageNumber": "682",
+            "leafNum": 685,
+            "confidence": 100,
+            "ocr_value": [
+                "682",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "683",
+            "leafNum": 686,
+            "confidence": 100,
+            "ocr_value": [
+                "68",
+                "683",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "684",
+            "leafNum": 687,
+            "confidence": 100,
+            "ocr_value": [
+                "684",
+                "70"
+            ]
+        },
+        {
+            "pageNumber": "685",
+            "leafNum": 688,
+            "confidence": 100,
+            "ocr_value": [
+                "68",
+                "685",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "686",
+            "leafNum": 689,
+            "confidence": 100,
+            "ocr_value": [
+                "686",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "687",
+            "leafNum": 690,
+            "confidence": 100,
+            "ocr_value": [
+                "63",
+                "687",
+                "19"
+            ]
+        },
+        {
+            "pageNumber": "688",
+            "leafNum": 691,
+            "confidence": 100,
+            "ocr_value": [
+                "688",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "689",
+            "leafNum": 692,
+            "confidence": 100,
+            "ocr_value": [
+                "64",
+                "9"
+            ]
+        },
+        {
+            "pageNumber": "690",
+            "leafNum": 693,
+            "confidence": 100,
+            "ocr_value": [
+                "690",
+                "3"
+            ]
+        },
+        {
+            "pageNumber": "691",
+            "leafNum": 694,
+            "confidence": 100,
+            "ocr_value": [
+                "64",
+                "691",
+                "848"
+            ]
+        },
+        {
+            "pageNumber": "692",
+            "leafNum": 695,
+            "confidence": 100,
+            "ocr_value": [
+                "692",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "693",
+            "leafNum": 696,
+            "confidence": 100,
+            "ocr_value": [
+                "64",
+                "693",
+                "87"
+            ]
+        },
+        {
+            "pageNumber": "694",
+            "leafNum": 697,
+            "confidence": 100,
+            "ocr_value": [
+                "694",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "695",
+            "leafNum": 698,
+            "confidence": 100,
+            "ocr_value": [
+                "65",
+                "695",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "696",
+            "leafNum": 699,
+            "confidence": 100,
+            "ocr_value": [
+                "696",
+                "23"
+            ]
+        },
+        {
+            "pageNumber": "697",
+            "leafNum": 700,
+            "confidence": 100,
+            "ocr_value": [
+                "66",
+                "697",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "698",
+            "leafNum": 701,
+            "confidence": 100,
+            "ocr_value": [
+                "698",
+                "37"
+            ]
+        },
+        {
+            "pageNumber": "699",
+            "leafNum": 702,
+            "confidence": 100,
+            "ocr_value": [
+                "66",
+                "699",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "700",
+            "leafNum": 703,
+            "confidence": 100,
+            "ocr_value": [
+                "700",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "701",
+            "leafNum": 704,
+            "confidence": 100,
+            "ocr_value": [
+                "66",
+                "701",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "702",
+            "leafNum": 705,
+            "confidence": 100,
+            "ocr_value": [
+                "702",
+                "6",
+                "4",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "703",
+            "leafNum": 706,
+            "confidence": 100,
+            "ocr_value": [
+                "67",
+                "703",
+                "692",
+                "39"
+            ]
+        },
+        {
+            "pageNumber": "704",
+            "leafNum": 707,
+            "confidence": 100,
+            "ocr_value": [
+                "704",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "705",
+            "leafNum": 708,
+            "confidence": 100,
+            "ocr_value": [
+                "67",
+                "705",
+                "23"
+            ]
+        },
+        {
+            "pageNumber": "706",
+            "leafNum": 709,
+            "confidence": 100,
+            "ocr_value": [
+                "706",
+                "6",
+                "7",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "707",
+            "leafNum": 710,
+            "confidence": 100,
+            "ocr_value": [
+                "67",
+                "707",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "708",
+            "leafNum": 711,
+            "confidence": 100,
+            "ocr_value": [
+                "708",
+                "6"
+            ]
+        },
+        {
+            "pageNumber": "709",
+            "leafNum": 712,
+            "confidence": 100,
+            "ocr_value": [
+                "67",
+                "709",
+                "18"
+            ]
+        },
+        {
+            "pageNumber": "710",
+            "leafNum": 713,
+            "confidence": 100,
+            "ocr_value": [
+                "710",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "711",
+            "leafNum": 714,
+            "confidence": 100,
+            "ocr_value": [
+                "67",
+                "711",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "712",
+            "leafNum": 715,
+            "confidence": 100,
+            "ocr_value": [
+                "712",
+                "7",
+                "3"
+            ]
+        },
+        {
+            "pageNumber": "713",
+            "leafNum": 716,
+            "confidence": 100,
+            "ocr_value": [
+                "713",
+                "17"
+            ]
+        },
+        {
+            "pageNumber": "714",
+            "leafNum": 717,
+            "confidence": 100,
+            "ocr_value": [
+                "714",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "715",
+            "leafNum": 718,
+            "confidence": 100,
+            "ocr_value": [
+                "68",
+                "715",
+                "88"
+            ]
+        },
+        {
+            "pageNumber": "716",
+            "leafNum": 719,
+            "confidence": 100,
+            "ocr_value": [
+                "716",
+                "202"
+            ]
+        },
+        {
+            "pageNumber": "717",
+            "leafNum": 720,
+            "confidence": 100,
+            "ocr_value": [
+                "68",
+                "717",
+                "8",
+                "197",
+                "196"
+            ]
+        },
+        {
+            "pageNumber": "718",
+            "leafNum": 721,
+            "confidence": 100,
+            "ocr_value": [
+                "718",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "719",
+            "leafNum": 722,
+            "confidence": 100,
+            "ocr_value": [
+                "68",
+                "719",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "720",
+            "leafNum": 723,
+            "confidence": 100,
+            "ocr_value": [
+                "720",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "721",
+            "leafNum": 724,
+            "confidence": 100,
+            "ocr_value": [
+                "68",
+                "721",
+                "8",
+                "2"
+            ]
+        },
+        {
+            "pageNumber": "722",
+            "leafNum": 725,
+            "confidence": 100,
+            "ocr_value": [
+                "722",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "723",
+            "leafNum": 726,
+            "confidence": 100,
+            "ocr_value": [
+                "68",
+                "723",
+                "18"
+            ]
+        },
+        {
+            "pageNumber": "724",
+            "leafNum": 727,
+            "confidence": 100,
+            "ocr_value": [
+                "724",
+                "1868"
+            ]
+        },
+        {
+            "pageNumber": "725",
+            "leafNum": 728,
+            "confidence": 100,
+            "ocr_value": [
+                "69",
+                "725",
+                "1643"
+            ]
+        },
+        {
+            "pageNumber": "726",
+            "leafNum": 729,
+            "confidence": 100,
+            "ocr_value": [
+                "726",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "727",
+            "leafNum": 730,
+            "confidence": 100,
+            "ocr_value": [
+                "69",
+                "727",
+                "6"
+            ]
+        },
+        {
+            "pageNumber": "728",
+            "leafNum": 731,
+            "confidence": 100,
+            "ocr_value": [
+                "728",
+                "3"
+            ]
+        },
+        {
+            "pageNumber": "729",
+            "leafNum": 732,
+            "confidence": 100,
+            "ocr_value": [
+                "69",
+                "729",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "730",
+            "leafNum": 733,
+            "confidence": 100,
+            "ocr_value": [
+                "730",
+                "m"
+            ]
+        },
+        {
+            "pageNumber": "731",
+            "leafNum": 734,
+            "confidence": 100,
+            "ocr_value": [
+                "69",
+                "731",
+                "16"
+            ]
+        },
+        {
+            "pageNumber": "732",
+            "leafNum": 735,
+            "confidence": 100,
+            "ocr_value": [
+                "732",
+                "7"
+            ]
+        },
+        {
+            "pageNumber": "733",
+            "leafNum": 736,
+            "confidence": 100,
+            "ocr_value": [
+                "i",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "734",
+            "leafNum": 737,
+            "confidence": 100,
+            "ocr_value": [
+                "734",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "735",
+            "leafNum": 738,
+            "confidence": 100,
+            "ocr_value": [
+                "70",
+                "735",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "736",
+            "leafNum": 739,
+            "confidence": 100,
+            "ocr_value": [
+                "736",
+                "9"
+            ]
+        },
+        {
+            "pageNumber": "737",
+            "leafNum": 740,
+            "confidence": 100,
+            "ocr_value": [
+                "70",
+                "737",
+                "88"
+            ]
+        },
+        {
+            "pageNumber": "738",
+            "leafNum": 741,
+            "confidence": 100,
+            "ocr_value": [
+                "738",
+                "63"
+            ]
+        },
+        {
+            "pageNumber": "739",
+            "leafNum": 742,
+            "confidence": 100,
+            "ocr_value": [
+                "70",
+                "739",
+                "63"
+            ]
+        },
+        {
+            "pageNumber": "740",
+            "leafNum": 743,
+            "confidence": 100,
+            "ocr_value": [
+                "740",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "741",
+            "leafNum": 744,
+            "confidence": 100,
+            "ocr_value": [
+                "70",
+                "741",
+                "1",
+                "16"
+            ]
+        },
+        {
+            "pageNumber": "742",
+            "leafNum": 745,
+            "confidence": 100,
+            "ocr_value": [
+                "742",
+                "16"
+            ]
+        },
+        {
+            "pageNumber": "743",
+            "leafNum": 746,
+            "confidence": 100,
+            "ocr_value": [
+                "70",
+                "743",
+                "12"
+            ]
+        },
+        {
+            "pageNumber": "744",
+            "leafNum": 747,
+            "confidence": 100,
+            "ocr_value": [
+                "744"
+            ]
+        },
+        {
+            "pageNumber": "745",
+            "leafNum": 748,
+            "confidence": 100,
+            "ocr_value": [
+                "70",
+                "745",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "746",
+            "leafNum": 749,
+            "confidence": 100,
+            "ocr_value": [
+                "746",
+                "57"
+            ]
+        },
+        {
+            "pageNumber": "747",
+            "leafNum": 750,
+            "confidence": 100,
+            "ocr_value": [
+                "70",
+                "747",
+                "6"
+            ]
+        },
+        {
+            "pageNumber": "748",
+            "leafNum": 751,
+            "confidence": 100,
+            "ocr_value": [
+                "748",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "749",
+            "leafNum": 752,
+            "confidence": 100,
+            "ocr_value": [
+                "71",
+                "749",
+                "3"
+            ]
+        },
+        {
+            "pageNumber": "750",
+            "leafNum": 753,
+            "confidence": 100,
+            "ocr_value": [
+                "750",
+                "26",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "751",
+            "leafNum": 754,
+            "confidence": 100,
+            "ocr_value": [
+                "71",
+                "751",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "752",
+            "leafNum": 755,
+            "confidence": 100,
+            "ocr_value": [
+                "752",
+                "77"
+            ]
+        },
+        {
+            "pageNumber": "753",
+            "leafNum": 756,
+            "confidence": 100,
+            "ocr_value": [
+                "71",
+                "753",
+                "19",
+                "8",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "754",
+            "leafNum": 757,
+            "confidence": 100,
+            "ocr_value": [
+                "754",
+                "11"
+            ]
+        },
+        {
+            "pageNumber": "755",
+            "leafNum": 758,
+            "confidence": 100,
+            "ocr_value": [
+                "71",
+                "755",
+                "113"
+            ]
+        },
+        {
+            "pageNumber": "756",
+            "leafNum": 759,
+            "confidence": 100,
+            "ocr_value": [
+                "756",
+                "49"
+            ]
+        },
+        {
+            "pageNumber": "757",
+            "leafNum": 760,
+            "confidence": 100,
+            "ocr_value": [
+                "71",
+                "757",
+                "31"
+            ]
+        },
+        {
+            "pageNumber": "758",
+            "leafNum": 761,
+            "confidence": 100,
+            "ocr_value": [
+                "758",
+                "13"
+            ]
+        },
+        {
+            "pageNumber": "759",
+            "leafNum": 762,
+            "confidence": 100,
+            "ocr_value": [
+                "72",
+                "759",
+                "46"
+            ]
+        },
+        {
+            "pageNumber": "760",
+            "leafNum": 763,
+            "confidence": 100,
+            "ocr_value": [
+                "760",
+                "84"
+            ]
+        },
+        {
+            "pageNumber": "761",
+            "leafNum": 764,
+            "confidence": 100,
+            "ocr_value": [
+                "72",
+                "761",
+                "5"
+            ]
+        },
+        {
+            "pageNumber": "762",
+            "leafNum": 765,
+            "confidence": 100,
+            "ocr_value": [
+                "762",
+                "4"
+            ]
+        },
+        {
+            "pageNumber": "763",
+            "leafNum": 766,
+            "confidence": 100,
+            "ocr_value": [
+                "72",
+                "763",
+                "3",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "764",
+            "leafNum": 767,
+            "confidence": 100,
+            "ocr_value": [
+                "764",
+                "7",
+                "1"
+            ]
+        },
+        {
+            "pageNumber": "765",
+            "leafNum": 768,
+            "confidence": 100,
+            "ocr_value": [
+                "72",
+                "765",
+                "60"
+            ]
+        },
+        {
+            "pageNumber": "766",
+            "leafNum": 769,
+            "confidence": 100,
+            "ocr_value": [
+                "766",
+                "8"
+            ]
+        },
+        {
+            "pageNumber": "767",
+            "leafNum": 770,
+            "confidence": 100,
+            "ocr_value": [
+                "72",
+                "11"
+            ]
+        },
+        {
+            "pageNumber": "768",
+            "leafNum": 771,
+            "confidence": 100,
+            "ocr_value": [
+                "768",
+                "I"
+            ]
+        },
+        {
+            "pageNumber": "769",
+            "leafNum": 772,
+            "confidence": 100,
+            "ocr_value": [
+                "72",
+                "769",
+                "25"
+            ]
+        },
+        {
+            "pageNumber": "770",
+            "leafNum": 773,
+            "confidence": 100,
+            "ocr_value": []
+        },
+        {
+            "pageNumber": "771",
+            "leafNum": 774,
+            "confidence": 100,
+            "ocr_value": [
+                "78",
+                "771",
+                "85"
+            ]
+        },
+        {
+            "pageNumber": "772",
+            "leafNum": 775,
+            "confidence": 100,
+            "ocr_value": [
+                "772",
+                "14"
+            ]
+        },
+        {
+            "pageNumber": "773",
+            "leafNum": 776,
+            "confidence": 100,
+            "ocr_value": [
+                "659",
+                "425",
+                "773"
+            ]
+        },
+        {
+            "pageNumber": "774",
+            "leafNum": 777,
+            "confidence": 100,
+            "ocr_value": [
+                "774",
+                "297",
+                "460",
+                "302"
+            ]
+        },
+        {
+            "pageNumber": "775",
+            "leafNum": 778,
+            "confidence": 100,
+            "ocr_value": [
+                "775",
+                "269",
+                "614",
+                "612"
+            ]
+        },
+        {
+            "pageNumber": "776",
+            "leafNum": 779,
+            "confidence": 100,
+            "ocr_value": [
+                "776",
+                "687",
+                "288"
+            ]
+        },
+        {
+            "pageNumber": "777",
+            "leafNum": 780,
+            "confidence": 100,
+            "ocr_value": [
+                "777",
+                "m",
+                "I"
+            ]
+        },
+        {
+            "pageNumber": "778",
+            "leafNum": 781,
+            "confidence": 100,
+            "ocr_value": [
+                "778",
+                "248",
+                "294"
+            ]
+        },
+        {
+            "pageNumber": "779",
+            "leafNum": 782,
+            "confidence": 0,
+            "ocr_value": []
+        },
+        {
+            "pageNumber": "780",
+            "leafNum": 783,
+            "confidence": 0,
+            "ocr_value": []
+        },
+        {
+            "pageNumber": "781",
+            "leafNum": 784,
+            "confidence": 0,
+            "ocr_value": []
+        },
+        {
+            "pageNumber": "782",
+            "leafNum": 785,
+            "confidence": 0,
+            "ocr_value": []
+        }
+    ]
+},"server":"ia800706.us.archive.org","uniq":692656189,"workable_servers":["ia800706.us.archive.org","ia600706.us.archive.org"]}

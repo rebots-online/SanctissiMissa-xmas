@@ -1,0 +1,34 @@
+{
+  "catalogueId": "C063",
+  "title": "Roman Martyrology",
+  "author": "Catholic Church; 1897 Baltimore edition",
+  "status": "acquired",
+  "rights": "1897 Baltimore historical edition; bibliographic and public-domain evidence retained; publication clearance pending.",
+  "sourceUrls": [
+    "https://sanctissimissa.online/#reading-list",
+    "https://archive.org/download/romanmartyrology00cath/romanmartyrology00cath_djvu.txt"
+  ],
+  "sources": [
+    {
+      "path": "inbox/C063/2026-12-23/selected.txt",
+      "repositoryPath": "services/bookstore/acquisition/inbox/C063/2026-12-23/selected.txt",
+      "sha256": "5d2bfac2a4ea919aa9f5c873e1e1be9343c79d9033d28420fa2470dd27081771",
+      "bytes": 789119,
+      "sourceUrl": "https://archive.org/download/romanmartyrology00cath/romanmartyrology00cath_djvu.txt",
+      "retrievedUrl": "https://archive.org/download/romanmartyrology00cath/romanmartyrology00cath_djvu.txt",
+      "format": "text",
+      "rightsStatus": "1897 Baltimore historical edition; bibliographic and public-domain evidence retained; publication clearance pending.",
+      "rightsEvidence": [
+        "https://archive.org/details/romanmartyrology00cath",
+        "https://commons.wikimedia.org/wiki/File:The_Roman_martyrology_(IA_romanmartyrology00cath).pdf"
+      ],
+      "notes": "Complete downloaded OCR of 1897 English Baltimore edition, title page, introduction, calendar through December, and alphabetical index ending with Zoticus/Zozimus; 497 scan pages identified in archive. The 1897 edition itself omits introductory material and rubrics of the Latin original as stated by cataloguer; no excerpt substitution. OCR proofreading pending."
+    }
+  ],
+  "sourceCompleteness": "Complete downloaded OCR of 1897 English Baltimore edition, title page, introduction, calendar through December, and alphabetical index ending with Zoticus/Zozimus; 497 scan pages identified in archive. The 1897 edition itself omits introductory material and rubrics of the Latin original as stated by cataloguer; no excerpt substitution. OCR proofreading pending.",
+  "archivedSources": [],
+  "rightsEvidence": [
+    "https://archive.org/details/romanmartyrology00cath",
+    "https://commons.wikimedia.org/wiki/File:The_Roman_martyrology_(IA_romanmartyrology00cath).pdf"
+  ]
+}

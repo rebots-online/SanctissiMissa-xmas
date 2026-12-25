@@ -1,0 +1,1101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SanctissiMissa — Local Admin PD Work Studio</title>
+  <style>
+    :root { --bg:#12151b; --panel:#1a1f28; --border:#2b3342; --ink:#f2eee6; --muted:#97a1b3; --gold:#c4a14a; --accent:#7c1f2c; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:14px/1.5 system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--ink); }
+    header { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:12px 18px; border-bottom:1px solid var(--border); background:#0f1218; }
+    header h1 { margin:0; font:600 17px Georgia,serif; letter-spacing:0.06em; color:var(--gold); }
+    .meta { font-size:12px; color:var(--muted); }
+    .grid { display:grid; grid-template-columns:300px 1fr 380px; height:calc(100vh - 53px); }
+    .pane { border-right:1px solid var(--border); display:flex; flex-direction:column; min-height:0; }
+    .pane:last-child { border-right:0; }
+    .pane-head { padding:10px 12px; border-bottom:1px solid var(--border); background:var(--panel); display:flex; flex-direction:column; gap:8px; }
+    .pane-body { flex:1; overflow:auto; padding:12px; display:flex; flex-direction:column; gap:10px; }
+    input, select, textarea, button { font:inherit; color:var(--ink); background:#11151c; border:1px solid var(--border); border-radius:6px; padding:7px 10px; }
+    textarea { resize:vertical; font-family:ui-monospace,monospace; font-size:12.5px; }
+    button { cursor:pointer; background:#232b38; font-weight:600; }
+    button.primary { background:var(--gold); color:#12151b; border-color:var(--gold); }
+    button:disabled { opacity:0.5; cursor:wait; }
+    .work-item { text-align:left; background:transparent; border:1px solid transparent; padding:8px 10px; border-radius:6px; display:flex; flex-direction:column; gap:2px; }
+    .work-item:hover { background:#1c222d; }
+    .work-item.active { background:#232b38; border-color:var(--gold); }
+    .chips { display:flex; flex-wrap:wrap; gap:4px; margin-top:3px; }
+    .chip { font-size:11px; color:var(--muted); border:1px solid var(--border); border-radius:10px; padding:0 7px; }
+    .disagree { font-size:11px; color:#e0a070; }
+    .forms { font-size:12px; color:var(--muted); display:flex; flex-direction:column; gap:2px; overflow-wrap:anywhere; }
+    .badge { font-size:11px; color:var(--gold); text-transform:uppercase; letter-spacing:0.05em; }
+    .row { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+    .chat-log { flex:1; overflow:auto; display:flex; flex-direction:column; gap:10px; }
+    .msg { padding:9px 11px; border-radius:8px; white-space:pre-wrap; font-size:13px; }
+    .msg.user { background:#242d3d; align-self:flex-end; max-width:92%; }
+    .msg.assistant { background:#181d26; border:1px solid var(--border); align-self:flex-start; max-width:96%; }
+    .status { font-size:12px; padding:8px 10px; border-radius:6px; background:#19212e; border:1px solid var(--border); color:#d9e2f0; }
+    .acq { font-size:12.5px; display:flex; flex-direction:column; gap:4px; border:1px solid var(--border); border-radius:6px; padding:8px 10px; }
+    .acq label { display:flex; gap:6px; align-items:baseline; overflow-wrap:anywhere; }
+    .acq .not-used { color:#e0a070; }
+    .held { color:#e0a070; font-weight:600; }
+    .addr { font-size:12px; color:var(--muted); display:flex; flex-direction:column; gap:3px; overflow-wrap:anywhere; }
+    .addr a { color:#9db7e8; }
+    .identity { display:grid; grid-template-columns:1fr 1fr; gap:10px; font-size:12.5px; border:1px solid var(--border); border-radius:6px; padding:8px 10px; }
+    .identity h4 { margin:0 0 4px; font-size:12px; color:var(--gold); text-transform:uppercase; letter-spacing:0.05em; }
+    .identity div div { overflow-wrap:anywhere; }
+    .warn { font-size:12.5px; color:#e0a070; }
+    @media (max-width: 1100px) { .grid { grid-template-columns:1fr; height:auto; } }
+    /* Books register (L.53.9, L.53.10) */
+    [hidden] { display:none !important; }
+    .views { display:flex; gap:6px; margin-right:auto; }
+    .views button[aria-pressed="true"] { border-color:var(--gold); color:var(--gold); }
+    #tracker { --line:#465064; --step:#5fae76; --stop:#e0616f; --wb:#2c2717; --repo:#18242d; --repo-ink:#8fb7d3; --warn:#3a2e12; --warn-ink:#f0cf85; height:calc(100vh - 57px); display:flex; flex-direction:column; }
+    #tracker :focus-visible { outline:2px solid var(--gold); outline-offset:1px; }
+    #tracker button.small { padding:1px 8px; font-size:12px; }
+    #tracker a { color:var(--repo-ink); overflow-wrap:anywhere; }
+    .tk-bar { display:flex; flex-wrap:wrap; gap:8px; align-items:end; padding:10px 18px; }
+    .tk-bar label { display:flex; flex-direction:column; gap:2px; font-size:12px; color:var(--muted); }
+    .tk-bar label.tick { flex-direction:row; align-items:center; gap:6px; color:var(--ink); padding-bottom:8px; }
+    .tk-bar select { max-width:210px; }
+    .tk-push { flex:1; }
+    #tk-counters, #tk-say { padding:0 18px 8px; font-size:13px; }
+    #tk-counters { padding-top:10px; font-variant-numeric:tabular-nums; }
+    #tk-say:empty { display:none; }
+    .tk-wrap { flex:1; min-height:0; overflow:auto; margin:0 18px 18px; border:1px solid var(--border); border-radius:8px; background:var(--panel); }
+    #tk-table { border-collapse:separate; border-spacing:0; width:max-content; min-width:100%; }
+    #tk-table th, #tk-table td { padding:7px 10px; border-bottom:1px solid var(--border); text-align:left; vertical-align:top; max-width:250px; }
+    #tk-table thead th { position:sticky; top:0; z-index:2; background:var(--panel); white-space:nowrap; }
+    #tk-table tr.band th { height:28px; padding-block:4px; font-size:12px; font-weight:500; }
+    #tk-table tr.band + tr th { top:28px; }
+    #tk-table th button { all:unset; cursor:pointer; }
+    #tk-table th button:focus-visible { outline:2px solid var(--gold); }
+    #tracker .wb { background:var(--wb); color:var(--gold); }
+    #tracker .repo { background:var(--repo); color:var(--repo-ink); }
+    #tk-table .first { position:sticky; left:0; z-index:1; min-width:210px; background:var(--panel); border-right:1px solid var(--border); }
+    #tk-table thead .first { z-index:3; }
+    #tk-table .first small { display:block; color:var(--muted); }
+    #tk-table .first button { all:unset; cursor:pointer; font-weight:600; }
+    #tk-table .first button:focus-visible { outline:2px solid var(--gold); }
+    #tk-table tbody tr { cursor:pointer; }
+    #tk-table tbody tr:hover td, #tk-table tr.open td { background:#232b38; }
+    #tk-table td select { max-width:230px; padding:4px 6px; }
+    .tk-note { margin-top:4px; padding:4px 7px; border-radius:6px; font-size:12px; background:var(--warn); color:var(--warn-ink); }
+    .tk-strip, .tk-names { display:flex; width:384px; margin:0; padding:0; list-style:none; }
+    .tk-strip li, .tk-names span { width:64px; text-align:center; font-size:12px; }
+    .tk-strip li { position:relative; height:27px; }
+    .tk-strip li + li::before { content:""; position:absolute; top:12px; right:calc(50% + 15px); width:calc(100% - 30px); height:3px; border-radius:2px; background:var(--line); }
+    .tk-strip li.joined::before { background:var(--step); }
+    .tk-strip svg { width:27px; height:27px; border-radius:50%; overflow:visible; }
+    .tk-turn { transform-origin:13.5px 13.5px; animation:tk-turn 1.1s linear infinite; }
+    @keyframes tk-turn { to { transform:rotate(360deg); } }
+    @media (prefers-reduced-motion:reduce) { .tk-turn { animation-duration:6s; } }
+    .tk-words { min-height:18px; font-size:12px; color:var(--muted); font-variant-numeric:tabular-nums; }
+    .tk-words.stopped { color:var(--stop); font-weight:600; }
+    #tk-table .wide { max-width:none; }
+    #tk-table .run button { min-width:78px; }
+    #tracker.steps #tk-table .first { width:100%; }
+    #tk-detail { position:fixed; inset:0 0 0 auto; width:min(620px,100%); z-index:10; overflow:auto; padding:16px 18px 40px; background:var(--panel); border-left:1px solid var(--border); box-shadow:0 6px 28px rgba(0,0,0,.6); }
+    #tk-detail h2 { margin:0 80px 2px 0; font:600 18px Georgia,serif; }
+    #tk-detail h3 { margin:18px 0 8px; padding:4px 8px; border-radius:5px; font-size:13px; }
+    #tk-detail .close { position:absolute; top:12px; right:14px; }
+    .tk-field { display:block; margin:8px 0; }
+    .tk-field > span { display:block; font-size:12px; color:var(--muted); }
+    .tk-field input, .tk-field textarea, .tk-field select { width:100%; }
+    .tk-field textarea { font:inherit; }
+    .tk-card { border:1px solid var(--border); border-radius:8px; padding:8px 10px; margin:8px 0; }
+    #tk-detail dl { display:grid; grid-template-columns:130px 1fr; gap:4px 10px; margin:6px 0; }
+    #tk-detail dt { color:var(--muted); } #tk-detail dd { margin:0; overflow-wrap:anywhere; }
+    #tk-import { width:min(820px,calc(100vw - 24px)); max-height:85vh; color:var(--ink); background:var(--panel); border:1px solid var(--border); border-radius:10px; }
+    #tk-import::backdrop { background:rgba(0,0,0,.55); }
+    #tk-import label { display:flex; gap:8px; align-items:flex-start; padding:6px 0; border-bottom:1px solid var(--border); overflow-wrap:anywhere; }
+    @media (max-width:640px) {
+      header { flex-wrap:wrap; }
+      #tracker { height:auto; }
+      .tk-bar, #tk-counters, #tk-say { padding-inline:12px; } .tk-wrap { margin:0 8px 12px; }
+      #tracker.steps thead { display:none; }
+      #tracker.steps #tk-table, #tracker.steps tbody { display:block; min-width:0; width:100%; }
+      #tracker.steps tbody tr { display:grid; grid-template-columns:1fr auto; padding:8px 10px; border-bottom:1px solid var(--border); }
+      #tracker.steps #tk-table td { border:0; padding:2px 0; background:none; }
+      #tracker.steps #tk-table .first { position:static; min-width:0; width:auto; }
+      #tracker.steps .strip { grid-area:2 / 1 / 3 / 3; }
+      #tracker.steps .tk-strip { width:100%; } #tracker.steps .tk-strip li { flex:1; width:auto; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>✠ SanctissiMissa — Local Admin PD Work Studio</h1>
+    <nav class="views" aria-label="View">
+      <button id="view-works" type="button">Works</button>
+      <button id="view-tracker" type="button">Tracker</button>
+    </nav>
+    <div id="ollama-meta" class="meta">Checking Ollama…</div>
+  </header>
+
+  <div class="grid">
+    <section class="pane">
+      <div class="pane-head">
+        <strong>1. Catalogue Selector (<span id="work-count">0</span> works)</strong>
+        <input id="filter" type="search" placeholder="Filter by code, title, author…" />
+        <select id="stage-filter">
+          <option value="all">All stages</option>
+          <option value="candidate">Candidates only</option>
+          <option value="published">Reviewed published works</option>
+          <option value="hold">Publication hold</option>
+          <option value="forms">Not in every form</option>
+        </select>
+        <div id="ingestion-head" class="meta"></div>
+        <div id="receipt-head" class="meta"></div>
+      </div>
+      <div id="work-list" class="pane-body"></div>
+    </section>
+
+    <section class="pane">
+      <div class="pane-head">
+        <strong id="selected-title">2. PD Fetch, Transform &amp; Embed Ingestor</strong>
+        <div id="selected-meta" class="meta">Select a work on the left to inspect provenance &amp; ingest.</div>
+      </div>
+      <div class="pane-body">
+        <div id="forms-detail" class="forms"></div>
+        <div id="acquired" class="acq"></div>
+        <div class="row">
+          <input id="pd-url" type="url" style="flex:1" placeholder="https://www.gutenberg.org/cache/epub/…/pg….txt" />
+          <button id="fetch-btn" type="button">Fetch PD URL</button>
+        </div>
+        <div id="addresses" class="addr"></div>
+        <div class="row">
+          <input id="provenance" type="text" style="flex:1" placeholder="Provenance & translator/edition year (e.g. Pre-1923 PD, PG #…)" />
+          <select id="lang">
+            <option value="en">English (en)</option>
+          </select>
+        </div>
+        <textarea id="raw-text" rows="13" placeholder="Loaded, fetched or pasted public-domain text appears here (Gutenberg headers/footers are stripped automatically)…"></textarea>
+        <label class="row" style="font-size:12.5px">Upload a .txt or .md file <input id="upload" type="file" accept=".txt,.md,text/plain" /></label>
+        <div id="identity-title" style="font-weight:600" hidden>Is this the right text?</div>
+        <div id="identity" class="identity" hidden></div>
+        <div id="warnings"></div>
+        <label class="row" style="font-size:12.5px"><input id="confirm-identity" type="checkbox" /> I compared this text with the catalogue entry</label>
+        <label id="ack-row" class="row" style="font-size:12.5px" hidden><input id="ack-warnings" type="checkbox" /> I read the warnings and this text is still the one to stage</label>
+        <div class="row">
+          <label class="row" style="font-size:12.5px">
+            <input id="gen-emb" type="checkbox" /> Generate legacy Ollama embeddings (noncanonical)
+          </label>
+          <input id="embed-model" type="text" value="nomic-embed-text" style="width:180px" placeholder="Embed model" />
+          <button id="dry-btn" type="button">Preview Transform</button>
+          <button id="write-btn" type="button" class="primary">Stage Package for Review</button>
+        </div>
+        <div id="ingest-out" class="status">Ready. Staged packages require completeness and rights review before publication.</div>
+      </div>
+    </section>
+
+    <section class="pane">
+      <div class="pane-head">
+        <strong>3. Ollama Scholar &amp; Commentary Chatbot</strong>
+        <div class="row">
+          <input id="chat-model" type="text" value="qwen3:8b" style="flex:1" placeholder="Local or cloud model (e.g. qwen3:8b or deepseek-v3.1:671b-cloud)" />
+        </div>
+        <div class="row">
+          <button type="button" class="quick-btn" data-prompt="Verify the cleanest public-domain English translation and Gutenberg/Archive.org edition for this work.">Rights &amp; PD check</button>
+          <button type="button" class="quick-btn" data-prompt="Draft a brief scholarly introduction and 3 liturgical connections between this work and the 1962 Traditional Latin Mass.">Draft commentary</button>
+        </div>
+      </div>
+      <div class="pane-body">
+        <div id="chat-log" class="chat-log"></div>
+        <div class="row">
+          <input id="chat-input" type="text" style="flex:1" placeholder="Discuss editions, PD status, section structure, or commentary…" />
+          <button id="send-btn" type="button" class="primary">Send</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <section id="tracker" hidden aria-label="Books register">
+    <div id="tk-counters" data-all></div>
+    <div class="tk-bar">
+      <label>Search <input id="tk-q" type="search" placeholder="ID, title or author" /></label>
+      <label data-all>Rights status <select id="tk-rights"></select></label>
+      <label data-all>Content status <select id="tk-content"></select></label>
+      <label data-all>Next action <select id="tk-next"></select></label>
+      <label data-all>Category <select id="tk-category"></select></label>
+      <label data-all class="tick"><input id="tk-behind" type="checkbox" /> Only rows behind the repository</label>
+      <span class="tk-push"></span>
+      <a data-all id="tk-help" href="/api/tracker/export.xlsx" title="Opens the workbook: see its sheet “Rights &amp; workflow”">What the codes and steps mean</a>
+      <button data-all id="tk-export" type="button" class="primary">Export workbook</button>
+      <button data-all id="tk-import-btn" type="button">Import workbook</button>
+      <button id="tk-columns" type="button"></button>
+      <input id="tk-file" type="file" accept=".xlsx" hidden />
+    </div>
+    <div id="tk-say" role="status"></div>
+    <div class="tk-wrap"><table id="tk-table"><thead></thead><tbody></tbody></table></div>
+    <aside id="tk-detail" hidden aria-label="Book details"></aside>
+    <dialog id="tk-import" aria-label="Import workbook"></dialog>
+  </section>
+
+  <script>
+    const state = { works: [], ingestion: null, selected: null, messages: [], source: null, selection: 0,
+      acquired: null, loaded: null, warnings: [], workHold: null };
+    const STAGE_LIMIT = 12582912;
+    const NOT_USED = {
+      unverified: 'Not used: marked unverified in the register', 'not-text': 'Not used: not a text file',
+      'missing-file': 'Not used: file missing', 'hash-mismatch': 'Not used: does not match its recorded checksum',
+      'holds-unreadable': 'Not used: hold record unreadable',
+    };
+    const WARNING_LABELS = {
+      'front-matter': 'Front matter', 'copyright-notice': 'Copyright notice dated 1931 or later', 'licence-text': 'Licence text',
+      'link-list': 'List of links', 'scanner-notice': 'Scanner notice', 'site-navigation': 'Website navigation',
+      'starts-mid-sentence': 'Starts mid-sentence',
+    };
+    const LATIN_CORPUS_IDS = new Set(['C062', 'C066', 'C067', 'C068']);
+    const $ = (id) => document.getElementById(id);
+
+    async function api(path, payload) {
+      const res = await fetch(path, payload === undefined ? {} : {
+        method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(payload),
+      });
+      const result = await res.json();
+      if (result.error || !res.ok) throw new Error(result.error || `HTTP ${res.status}`);
+      return result;
+    }
+
+    async function init() {
+      const cat = await api('/api/catalogue');
+      state.works = cat.works;
+      state.ingestion = cat.ingestion;
+      $('work-count').textContent = state.works.length;
+      const t = cat.ingestion.totals;
+      $('ingestion-head').textContent = `Packages ${t.packages} of ${state.works.length}; vectors ${t.embeddings}/${t.embeddingInputs}; fully embedded ${t.fullyEmbedded}`;
+      $('receipt-head').textContent = cat.ingestion.receipt.staleWorks > 0
+        ? `Aggregate receipt ${cat.ingestion.receipt.updatedAt} is out of date for ${cat.ingestion.receipt.staleWorks} works` : '';
+      renderWorks();
+      if (state.works[0]) selectWork(state.works[0]);
+
+      const om = await fetch('/api/ollama/models').then((r) => r.json());
+      $('ollama-meta').textContent = om.ok
+        ? `Ollama model discovery (${om.host}) · ${om.models.length} model(s); inference not verified`
+        : `Ollama offline at ${om.host} (${om.error || 'start ollama serve or set OLLAMA_HOST + OLLAMA_API_KEY'})`;
+      if (om.ok) {
+        const models = om.models.filter((m) => !m.embedding);
+        $('chat-model').value = models.find((m) => m.name === om.preferredChatModel)?.name || models[0]?.name || '';
+      }
+    }
+
+    function formsOf(w) {
+      return state.ingestion?.byCatalogueId[w.catalogueId] || { source: null, package: null, snapshotCount: 0, invalidSnapshots: 0, held: null };
+    }
+
+    function notInEveryForm(w) {
+      const { source, package: pkg } = formsOf(w);
+      if (!source || (source.status !== 'acquired' && source.status !== 'corpus')) return true;
+      if (!pkg) return true;
+      const c = pkg.counts;
+      return !c.text_blocks || !c.embedding_inputs || c.embeddings !== c.embedding_inputs;
+    }
+
+    function chipTexts(w) {
+      const { source, package: pkg, held } = formsOf(w);
+      if (held) return [`Held: ${held}`];
+      const c = pkg && pkg.counts;
+      return [
+        source ? `Source: ${source.status}` : 'Source: not recorded',
+        pkg ? `Reader: ${c.text_blocks} blocks` : 'Reader: none',
+        pkg ? `Graph: ${c.nodes} nodes / ${c.edges} edges` : 'Graph: none',
+        pkg ? `Vectors: ${c.embeddings}/${c.embedding_inputs}` : 'Vectors: none',
+      ];
+    }
+
+    function disagreement(w) {
+      const { source, package: pkg } = formsOf(w);
+      return source && pkg && source.status !== pkg.sourceStatus
+        ? `Records disagree: register ${source.status}, package ${pkg.sourceStatus}` : '';
+    }
+
+    function renderFormsDetail(w) {
+      const { source, package: pkg, snapshotCount, invalidSnapshots } = formsOf(w);
+      const lines = [];
+      if (LATIN_CORPUS_IDS.has(w.catalogueId)) lines.push('Latin corpus work: ingested by the per-work pipeline (L.33), not by this transform.');
+      lines.push(chipTexts(w).join(' · '));
+      const d = disagreement(w);
+      if (d) lines.push(d);
+      if (source) {
+        lines.push(`Source completeness: ${source.sourceCompleteness}`);
+        lines.push(`Rights: ${source.rights}`);
+        lines.push(`Source files: ${source.fileCount} · ${source.totalBytes.toLocaleString()} bytes`);
+      }
+      lines.push(`Snapshots: ${snapshotCount} · invalid: ${invalidSnapshots}` + (pkg ? ` · latest ${pkg.updatedAt}` : ''));
+      if (pkg) {
+        lines.push(`SQLite: ${pkg.sqlite.sha256} · quick check ${pkg.sqlite.quickCheck} · foreign keys ${pkg.sqlite.foreignKeyCheck}`);
+        lines.push(`Embedding policy: ${pkg.embedding.policy}`);
+      }
+      lines.push('Recorded counts only. Completeness is established by digest-bound full-text review, not by these numbers.');
+      const box = $('forms-detail');
+      box.textContent = '';
+      for (const line of lines) {
+        const div = document.createElement('div');
+        div.textContent = line;
+        box.appendChild(div);
+      }
+    }
+
+    function transformBlocked() {
+      return Boolean(state.selected && (LATIN_CORPUS_IDS.has(state.selected.catalogueId) || state.workHold));
+    }
+
+    function line(parent, text, className) {
+      const div = document.createElement('div');
+      if (className) div.className = className;
+      div.textContent = text;
+      parent.appendChild(div);
+      return div;
+    }
+
+    function tickedPaths() {
+      return [...document.querySelectorAll('#acquired input[type=checkbox]')].filter((c) => c.checked).map((c) => c.value);
+    }
+
+    // Stage needs the identity checkbox and, when warnings exist, the warnings checkbox (L.48 points 6, 7).
+    function updateControls() {
+      const blocked = transformBlocked();
+      const held = Boolean(state.workHold);
+      $('fetch-btn').disabled = $('dry-btn').disabled = blocked;
+      $('pd-url').disabled = $('raw-text').disabled = $('upload').disabled = held;
+      $('raw-text').readOnly = Boolean(state.loaded);
+      const loadBtn = $('load-acquired');
+      if (loadBtn) loadBtn.disabled = held || tickedPaths().length === 0;
+      $('ack-row').hidden = state.warnings.length === 0;
+      $('confirm-identity').disabled = $('ack-warnings').disabled = blocked;
+      $('write-btn').disabled = blocked || !$('confirm-identity').checked ||
+        (state.warnings.length > 0 && !$('ack-warnings').checked);
+    }
+
+    function textChanged() {
+      $('confirm-identity').checked = false;
+      $('ack-warnings').checked = false;
+      updateControls();
+    }
+
+    function clearIdentity() {
+      state.warnings = [];
+      $('identity').hidden = $('identity-title').hidden = true;
+      $('identity').textContent = '';
+      $('warnings').textContent = '';
+      textChanged();
+    }
+
+    function showIdentity(identity, warnings) {
+      const w = state.selected;
+      const { source } = formsOf(w);
+      const box = $('identity');
+      box.textContent = '';
+      const left = document.createElement('div');
+      const right = document.createElement('div');
+      const h1 = document.createElement('h4'); h1.textContent = 'Catalogue says'; left.appendChild(h1);
+      line(left, w.title); line(left, w.author);
+      line(left, `Rights: ${source ? source.rights : 'not recorded'}`);
+      line(left, `Source completeness: ${source ? source.sourceCompleteness : 'not recorded'}`);
+      const h2 = document.createElement('h4'); h2.textContent = 'The text says'; right.appendChild(h2);
+      for (const l of identity.firstLines) line(right, l);
+      line(right, `${identity.words.toLocaleString()} words in ${identity.parts.length} file(s)`);
+      line(right, `Language: ${identity.language}`);
+      if (identity.parts.length > 1) identity.parts.forEach((p, i) => line(right, `${i + 1}. ${p.words.toLocaleString()} words: ${p.firstLine}`));
+      box.append(left, right);
+      box.hidden = $('identity-title').hidden = false;
+      state.warnings = warnings || [];
+      const wbox = $('warnings');
+      wbox.textContent = '';
+      for (const x of state.warnings) {
+        line(wbox, `Warning: ${WARNING_LABELS[x.kind] || x.kind} — ${x.count} line(s), first at line ${x.firstLine}`, 'warn');
+      }
+      updateControls();
+    }
+
+    function renderAcquired() {
+      const a = state.acquired;
+      const box = $('acquired');
+      box.textContent = '';
+      if (!a) return;
+      if (a.files.length === 0) line(box, 'Nothing acquired for this work.');
+      else {
+        const usable = a.files.filter((f) => f.eligible).length;
+        const head = document.createElement('strong');
+        head.textContent = `Acquired files (${usable} of ${a.files.length} usable)`;
+        box.appendChild(head);
+        const tooBig = a.eligibleBytes > STAGE_LIMIT;
+        if (tooBig) line(box, `These files total ${a.eligibleBytes} bytes, more than the Studio stages at once (${STAGE_LIMIT}). The whole work is built by the per-work pipeline; tick single volumes to inspect them here.`);
+        for (const f of a.files) {
+          const label = document.createElement('label');
+          const cb = document.createElement('input');
+          cb.type = 'checkbox'; cb.value = f.repositoryPath || '';
+          cb.checked = f.eligible && !tooBig; cb.disabled = !f.eligible || Boolean(a.workHold);
+          cb.onchange = updateControls;
+          const name = document.createElement('span');
+          const path = f.repositoryPath || '';
+          name.textContent = `${path.includes('/inbox/') ? path.split('/inbox/')[1] : path.split('/acquisition/').pop()} · ${f.bytes.toLocaleString()} bytes`;
+          label.append(cb, name);
+          if (!f.eligible) {
+            const why = document.createElement('span');
+            why.className = 'not-used';
+            why.textContent = f.reason === 'held' ? `Not used: held — ${f.holdReason}` : NOT_USED[f.reason];
+            label.appendChild(why);
+          }
+          box.appendChild(label);
+        }
+      }
+      if (a.workHold) line(box, `Held: ${a.workHold}`, 'held');
+      else if (a.files.length > 0) {
+        const btn = document.createElement('button');
+        btn.type = 'button'; btn.id = 'load-acquired'; btn.textContent = 'Load acquired text';
+        btn.onclick = loadAcquired;
+        box.appendChild(btn);
+      }
+      const addr = $('addresses');
+      addr.textContent = '';
+      const rh = document.createElement('strong'); rh.textContent = 'Recorded addresses'; addr.appendChild(rh);
+      if (a.recordedAddresses.length === 0) line(addr, 'None.');
+      for (const r of a.recordedAddresses) {
+        const row = line(addr, r.usable ? `${r.url} ` : `${r.url} (recorded for reference; the Studio does not fetch from ${r.host})`);
+        if (r.usable) {
+          const use = document.createElement('button');
+          use.type = 'button'; use.textContent = 'Use this address'; use.disabled = Boolean(a.workHold);
+          use.onclick = () => { $('pd-url').value = r.url; state.source = null; };
+          row.appendChild(use);
+        }
+      }
+      const ch = document.createElement('strong'); ch.textContent = 'Catalogue leads (pages to read, not download addresses)'; addr.appendChild(ch);
+      for (const u of state.selected.sourceUrls || []) {
+        const row = document.createElement('div');
+        if (/^https?:\/\//.test(u)) {
+          const link = document.createElement('a');
+          link.href = u; link.target = '_blank'; link.rel = 'noopener noreferrer'; link.textContent = u;
+          row.appendChild(link);
+        } else row.textContent = u;
+        addr.appendChild(row);
+      }
+      updateControls();
+    }
+
+    async function loadAcquired() {
+      const selection = state.selection;
+      const repositoryPaths = tickedPaths();
+      $('ingest-out').textContent = 'Loading acquired files…';
+      try {
+        const res = await api('/api/load-acquired', { catalogueId: state.selected.catalogueId, repositoryPaths });
+        if (selection !== state.selection) return;
+        state.source = null;
+        state.loaded = { repositoryPaths };
+        $('raw-text').value = res.text;
+        $('confirm-identity').checked = $('ack-warnings').checked = false;
+        showIdentity(res.identity, res.warnings);
+        $('ingest-out').textContent = `Loaded ${res.files.length} acquired file(s): ${res.byteLength.toLocaleString()} bytes, ${res.words.toLocaleString()} words · SHA-256: ${res.sha256} · Completeness unreviewed; not publishable`;
+      } catch (err) {
+        if (selection === state.selection) $('ingest-out').textContent = `Load error: ${err.message}`;
+      }
+    }
+
+    function renderWorks() {
+      const q = $('filter').value.trim().toLowerCase();
+      const stage = $('stage-filter').value;
+      const list = $('work-list');
+      list.innerHTML = '';
+      for (const w of state.works) {
+        const isPub = w.status.startsWith('published');
+        if (stage === 'candidate' && (isPub || w.publishedEdition)) continue;
+        if (stage === 'published' && !isPub) continue;
+        if (stage === 'hold' && !w.status.includes('PUBLICATION HOLD')) continue;
+        if (stage === 'forms' && !notInEveryForm(w)) continue;
+        if (q && !`${w.catalogueId} ${w.title} ${w.author} ${w.category}`.toLowerCase().includes(q)) continue;
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'work-item' + (state.selected?.id === w.id ? ' active' : '');
+        const badge = document.createElement('span');
+        badge.className = 'badge';
+        badge.textContent = `${w.catalogueId} · ${w.status}`;
+        const title = document.createElement('strong'); title.textContent = w.title;
+        const author = document.createElement('span'); author.className = 'meta'; author.textContent = w.author;
+        const chips = document.createElement('span'); chips.className = 'chips';
+        for (const text of chipTexts(w)) {
+          const chip = document.createElement('span'); chip.className = 'chip'; chip.textContent = text;
+          chips.appendChild(chip);
+        }
+        btn.append(badge, title, author, chips);
+        const d = disagreement(w);
+        if (d) { const dis = document.createElement('span'); dis.className = 'disagree'; dis.textContent = d; btn.appendChild(dis); }
+        btn.onclick = () => selectWork(w);
+        list.appendChild(btn);
+      }
+    }
+
+    function selectWork(w) {
+      state.selected = w;
+      state.selection++;
+      state.source = null;
+      $('raw-text').value = '';
+      $('ingest-out').textContent = 'Ready. Staged packages require completeness and rights review.';
+      state.messages = [];
+      $('selected-title').textContent = `[${w.catalogueId}] ${w.title}`;
+      $('selected-meta').textContent = `${w.author} · ${w.category} · ${w.sourceNotes || 'Candidate'}` +
+        (w.publishedEdition ? ` · Recorded: ${w.recordedStatus} · Byte integrity: ${w.packageIntegrity} · Completeness: ${w.completeness}` : '');
+      // L.48 point 5: the address box is never filled automatically.
+      $('pd-url').value = '';
+      $('provenance').value = w.sourceNotes || '';
+      $('chat-log').innerHTML = '';
+      state.acquired = null; state.loaded = null; state.workHold = null;
+      $('acquired').textContent = 'Reading acquired files…';
+      $('addresses').textContent = '';
+      $('upload').value = '';
+      clearIdentity();
+      renderFormsDetail(w);
+      renderWorks();
+      const selection = state.selection;
+      api(`/api/acquired?catalogueId=${encodeURIComponent(w.catalogueId)}`).then((a) => {
+        if (selection !== state.selection) return;
+        state.acquired = a; state.workHold = a.workHold;
+        renderAcquired();
+      }).catch((err) => {
+        if (selection === state.selection) $('acquired').textContent = `Acquired files could not be read: ${err.message}`;
+      });
+    }
+
+    function currentSourceText() {
+      // HTML textarea normalizes CRLF; use exact acquired text while its displayed value is unchanged.
+      return state.source ? state.source.text : $('raw-text').value;
+    }
+
+    async function runIngest(dryRun) {
+      if (!state.selected) return;
+      const selection = state.selection;
+      $('ingest-out').textContent = dryRun ? 'Running transform preview…' : 'Transforming & staging immutable package…';
+      $('dry-btn').disabled = $('write-btn').disabled = true;
+      try {
+        const res = await api('/api/ingest', {
+          workId: state.selected.id,
+          ...(state.loaded ? { acquired: { repositoryPaths: state.loaded.repositoryPaths } } : { rawText: currentSourceText() }),
+          identityConfirmed: $('confirm-identity').checked, warningsAcknowledged: $('ack-warnings').checked,
+          source: state.source && { sha256: state.source.sha256, sourceUrl: state.source.sourceUrl, resolvedUrl: state.source.url },
+          provenance: $('provenance').value, language: $('lang').value,
+          generateEmbeddings: $('gen-emb').checked, embedModel: $('embed-model').value.trim(), dryRun,
+        });
+        if (selection !== state.selection) return;
+        if (dryRun && res.identity) showIdentity(res.identity, res.warnings);
+        $('ingest-out').textContent = `${dryRun ? 'Preview' : 'Staged'}: ${res.editionId} · ${res.sectionsCount} sections, ${res.blocksCount} blocks, ${res.byteLength} bytes, sha256=${res.sha256}${res.embeddingsCount ? ` · ${res.embeddingsCount} noncanonical embeddings` : ''} · ${res.reviewStatus}${res.trackerNote ? ` · ${res.trackerNote}` : ''}`;
+      } catch (err) {
+        if (selection === state.selection) $('ingest-out').textContent = `Error: ${err.message}`;
+      } finally {
+        updateControls();
+      }
+    }
+
+    async function sendChat(overridePrompt) {
+      if ($('send-btn').disabled) return;
+      const prompt = (overridePrompt ?? $('chat-input').value).trim();
+      if (!prompt) return;
+      const model = $('chat-model').value.trim();
+      if (!model) { $('ollama-meta').textContent = 'Choose an installed chat model.'; return; }
+      const selection = state.selection;
+      if (!overridePrompt) $('chat-input').value = '';
+      const history = [...state.messages.filter((m) => m.role !== 'error'), { role: 'user', content: prompt }];
+      state.messages = history;
+      renderChat();
+      $('send-btn').disabled = true;
+      try {
+        const res = await api('/api/chat', {
+          workId: state.selected?.id, model, excerpt: currentSourceText().slice(0, 3000), messages: history,
+        });
+        if (selection !== state.selection) return;
+        if (!res.content?.trim()) throw new Error('Ollama returned no answer');
+        state.messages.push({ role: 'assistant', content: res.content });
+      } catch (err) {
+        if (selection === state.selection) {
+          // Failed exchanges are displayed but excluded from subsequent model history.
+          state.messages = [...history.slice(0, -1), { role: 'error', content: `Failed: ${prompt}\n${err.message}` }];
+        }
+      } finally {
+        $('send-btn').disabled = false;
+        renderChat();
+      }
+    }
+
+    function renderChat() {
+      const log = $('chat-log');
+      log.innerHTML = '';
+      for (const m of state.messages) {
+        const div = document.createElement('div');
+        div.className = `msg ${m.role}`;
+        div.textContent = m.content;
+        log.appendChild(div);
+      }
+      log.scrollTop = log.scrollHeight;
+    }
+
+    $('filter').oninput = renderWorks;
+    $('stage-filter').onchange = renderWorks;
+    $('raw-text').oninput = () => { state.source = null; clearIdentity(); };
+    $('confirm-identity').onchange = updateControls;
+    $('ack-warnings').onchange = updateControls;
+    $('upload').onchange = async () => {
+      const file = $('upload').files[0];
+      if (!file) return;
+      const selection = state.selection;
+      const text = await file.text();
+      if (selection !== state.selection) return;
+      state.source = null; state.loaded = null;
+      $('raw-text').value = text;
+      clearIdentity();
+      $('ingest-out').textContent = `Uploaded ${file.name}: ${file.size.toLocaleString()} bytes. Press Preview Transform to see what the text is.`;
+    };
+    $('pd-url').oninput = () => { state.source = null; };
+    $('fetch-btn').onclick = async () => {
+      const url = $('pd-url').value.trim();
+      if (!url) return;
+      const selection = state.selection;
+      $('ingest-out').textContent = 'Fetching public-domain full text…';
+      $('fetch-btn').disabled = true;
+      try {
+        const res = await api('/api/fetch-pd', { url, catalogueId: state.selected.catalogueId });
+        if (selection !== state.selection || url !== $('pd-url').value.trim()) return;
+        state.source = res;
+        state.loaded = null;
+        $('raw-text').value = res.text;
+        $('confirm-identity').checked = $('ack-warnings').checked = false;
+        showIdentity(res.identity, res.warnings);
+        $('ingest-out').textContent = `Fetched ${res.byteLength.toLocaleString()} bytes. Requested: ${res.sourceUrl} · Resolved: ${res.url} · SHA-256: ${res.sha256} · Completeness unreviewed; not publishable${res.trackerNote ? ` · ${res.trackerNote}` : ''}`;
+      } catch (err) {
+        if (selection === state.selection) $('ingest-out').textContent = `Fetch error: ${err.message}`;
+      } finally { updateControls(); }
+    };
+    $('dry-btn').onclick = () => runIngest(true);
+    $('write-btn').onclick = () => runIngest(false);
+    $('send-btn').onclick = () => sendChat();
+    $('chat-input').onkeydown = (e) => { if (e.key === 'Enter') sendChat(); };
+    document.querySelectorAll('.quick-btn').forEach((b) => {
+      b.onclick = () => sendChat(b.dataset.prompt);
+    });
+    init().catch((err) => { $('ollama-meta').textContent = `Studio initialization failed: ${err.message}`; });
+  </script>
+  <script>
+    // Books register (L.53.9, L.53.10). Data is only ever set as text, never as markup.
+    (() => {
+      const NEXT = ['Complete text / rights review', 'Record rights evidence / territories', 'Archive source', 'Record live index',
+        'Verify shared-host delivery', 'Woo listing / operator approval', 'Ready for release review'];
+      const LISTS = {
+        rightsStatus: ['Review required', 'Existing selection reviewed; full edition pending', 'Cleared', 'Not cleared'],
+        contentStatus: ['Not prepared', 'Source acquired', 'Preparing', 'Partial selections', 'Complete pending QA', 'Complete verified'],
+        downloadVerification: ['Not verified', 'Verified', 'Failed'],
+        publicationDecision: ['Hold', 'Approved'],
+      };
+      const LABELS = {
+        description: 'Description', licensingRationale: 'Licensing / PD rationale (preliminary)', rightsStatus: 'Rights status',
+        rightsDocumentationUrl: 'Rights documentation URL', clearedTerritories: 'Cleared territories', editionNotes: 'Our edition notes',
+        contentStatus: 'Content status', evernoteArchiveUrl: 'Evernote archive URL', zightArchiveUrl: 'Zight archive URL',
+        otherArchiveUrl: 'Other archive URL', liveIndexReference: 'Live DB / index reference', sharedHostDownloadUrl: 'Shared-host download URL',
+        downloadVerification: 'Download verification', publicationDecision: 'Operator publication decision', wooCommerceListingId: 'WooCommerce listing ID',
+        acquiredFileOrArchiveUrl: 'Acquired file / archive URL', licenceEvidenceUrl: 'Source licence / evidence URL', verificationDate: 'Verification date',
+        textCompleteness: 'Text completeness', liveDelivery: 'Live delivery', replacementFullEditionUrl: 'Replacement full edition URL',
+        sharedHostFileUrl: 'Shared-host file URL', archiveChecksumUrl: 'Archive checksum/evidence URL',
+      };
+      const LONG = new Set(['description', 'licensingRationale', 'editionNotes']);
+      const STEPS = ['Row', 'Fetched', 'Built', 'Embedded', 'Staged', 'Yours'];
+      const COLUMNS = [
+        { key: 'nextAction', label: 'Next action', order: (w) => NEXT.indexOf(w.nextAction) },
+        { key: 'rightsStatus', label: 'Rights status', stored: true },
+        { key: 'contentStatus', label: 'Content status', stored: true },
+        { key: 'publicationDecision', label: 'Decision', stored: true },
+        { key: 'source', label: 'Source' },
+        { key: 'fetched', label: 'Fetched' },
+        { key: 'rightsOnRecord', label: 'Rights on record' },
+        { key: 'held', label: 'Held' },
+        { key: 'reviewed', label: 'Reviewed' },
+        { key: 'database', label: 'Database', order: (w) => parseInt(w.live.database, 10) || 0 },
+        { key: 'embeddings', label: 'Embeddings', order: (w) => parseInt(w.live.embeddings.replace('All ', ''), 10) || 0 },
+        { key: 'store', label: 'Store' },
+        { key: 'downloadVerification', label: 'Download check', stored: true },
+      ];
+      const KEEP = 'tracker-all-columns';
+      const view = { data: null, all: false, sort: 'id', dir: 1, open: null, timer: null, loading: null };
+      const troubles = new Map(); // field address -> { message, current, mine }
+      const root = $('tracker');
+
+      function h(tag, attrs, ...kids) {
+        const el = document.createElement(tag);
+        for (const [k, v] of Object.entries(attrs || {})) {
+          if (v === false || v == null) continue;
+          if (k.startsWith('on')) el.addEventListener(k.slice(2), v);
+          else el.setAttribute(k, v === true ? '' : v);
+        }
+        el.append(...kids.flat(Infinity).filter((kid) => kid != null && kid !== false));
+        return el;
+      }
+      const link = (url, text) => (/^https?:\/\//.test(url || '') ? h('a', { href: url, target: '_blank', rel: 'noopener noreferrer' }, text || url) : url || '');
+      const say = (text) => { $('tk-say').textContent = text; };
+      const day = (stamp) => (stamp || '').replace('T', ' ').replace(/:\d\dZ$/, ' UTC');
+      const plural = (n, word) => `${n} ${word}${n === 1 ? '' : 's'}`;
+      const workOf = (id) => view.data.works.find((w) => w.catalogueId === id);
+
+      async function call(path, body) {
+        const res = await fetch(path, body === undefined ? {} : { method: 'POST', body: body instanceof Blob ? body : JSON.stringify(body) });
+        const answer = await res.json();
+        if (!res.ok) throw Object.assign(new Error(answer.error || `HTTP ${res.status}`), { status: res.status, current: answer.current });
+        return answer;
+      }
+
+      // ---- one stored field, wherever it is shown ----
+      const address = (f) => [f.id, f.scope, f.number ?? '', f.name].join('|');
+      function valueOf(f) {
+        const { record } = workOf(f.id);
+        const entries = f.scope === 'sources' ? record.sources[f.number] || {} : record[f.scope];
+        return entries[f.name]?.value ?? '';
+      }
+      async function save(f, was, value) {
+        const key = address(f);
+        try {
+          await call('/api/tracker/edit', { catalogueId: f.id, scope: f.scope, sourceNumber: f.number, field: f.name, was, value });
+          troubles.delete(key);
+        } catch (err) {
+          troubles.set(key, err.status === 409
+            ? { message: `Changed to "${err.current?.value ?? ''}" at ${day(err.current?.at)} while you were editing.`, current: err.current?.value ?? '', mine: value }
+            : { message: err.message, mine: value });
+        }
+        await load();
+      }
+      function troubleNote(f) {
+        const trouble = troubles.get(address(f));
+        if (!trouble) return null;
+        const settle = (e, act) => { e.preventDefault(); e.stopPropagation(); act(); };
+        return h('div', { class: 'tk-note', role: 'alert' }, trouble.message, ' ', trouble.current === undefined ? null : [
+          h('button', { type: 'button', class: 'small', onclick: (e) => settle(e, () => { troubles.delete(address(f)); update(); }) }, 'Keep theirs'), ' ',
+          h('button', { type: 'button', class: 'small', onclick: (e) => settle(e, () => save(f, trouble.current, trouble.mine)) }, 'Use mine')]);
+      }
+      function control(f, label) {
+        const shown = valueOf(f);
+        const list = LISTS[f.name];
+        const attrs = {
+          'data-address': address(f), 'aria-label': label,
+          onclick: (e) => e.stopPropagation(),
+          onchange: (e) => save(f, shown, e.target.value),
+        };
+        const el = list
+          ? h('select', attrs, (list.includes(shown) ? list : [shown, ...list]).map((v) => h('option', { value: v }, v || '(empty)')))
+          : LONG.has(f.name) ? h('textarea', { ...attrs, rows: 3, maxlength: 2000 })
+            : h('input', { ...attrs, type: f.name === 'verificationDate' ? 'date' : 'text', maxlength: 2000 });
+        el.value = troubles.get(address(f))?.current === undefined ? troubles.get(address(f))?.mine ?? shown : shown;
+        return el;
+      }
+
+      // ---- the six drawn steps ----
+      const SVG = 'http://www.w3.org/2000/svg';
+      function draw(tag, attrs, ...kids) {
+        const el = document.createElementNS(SVG, tag);
+        for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, v);
+        el.append(...kids);
+        return el;
+      }
+      function markIcon(step) {
+        const circle = (attrs) => draw('circle', { cx: 13.5, cy: 13.5, r: 11.5, fill: 'none', 'stroke-width': 3, ...attrs });
+        const line = (d, stroke) => draw('path', { d, stroke, fill: 'none', 'stroke-width': 2.6, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' });
+        const round = 2 * Math.PI * 11.5;
+        const ring = (colour, part) => circle({ stroke: colour, 'stroke-dasharray': `${part * round} ${round}`, transform: 'rotate(-90 13.5 13.5)' });
+        const hollow = circle({ stroke: 'var(--line)' });
+        const disc = (colour) => circle({ r: 13, fill: colour, stroke: 'none' });
+        const part = step.total ? step.done / step.total : 0;
+        let shapes = [hollow];
+        if (step.state === 'done') shapes = [disc('var(--step)'), line('M8 14l4 4 7.5-8.5', 'var(--panel)')];
+        else if (step.state === 'stopped') shapes = [disc('var(--stop)'), line('M13.5 7.5v7', 'var(--panel)'), line('M13.5 19.2v.1', 'var(--panel)')];
+        else if (step.state === 'not needed') shapes = [line('M9 13.5h9', 'var(--muted)')];
+        else if (step.state === 'running') shapes.push(step.total ? ring('var(--step)', part) : draw('g', { class: 'tk-turn' }, ring('var(--step)', 0.28)));
+        else if (step.step === 'yours') {
+          if (part) shapes.push(ring('var(--gold)', part));
+          shapes.push(circle({ cy: 10.4, r: 2.6, fill: 'var(--gold)', stroke: 'none' }), draw('path', { d: 'M8.6 18.4c.6-3 2.4-4.3 4.9-4.3s4.3 1.3 4.9 4.3z', fill: 'var(--gold)' }));
+        }
+        return draw('svg', { viewBox: '0 0 27 27', 'aria-hidden': 'true' }, ...shapes);
+      }
+      function markName(step, i) {
+        const count = step.total && step.state !== 'done' ? `, ${step.done} of ${step.total}` : '';
+        return `${STEPS[i]}: ${step.state}${count}${step.reason ? `, ${step.reason}` : ''}`;
+      }
+      function strip(w) {
+        const passed = (s) => s.state === 'done' || s.state === 'not needed';
+        const stopped = w.steps.find((s) => s.state === 'stopped');
+        const running = w.steps.find((s) => s.state === 'running');
+        const words = stopped ? stopped.reason : running?.total ? `${running.done.toLocaleString()} / ${running.total.toLocaleString()}` : '';
+        return [
+          h('ol', { class: 'tk-strip', 'aria-label': `Steps for ${w.catalogue.title}` }, w.steps.map((s, i) => h('li',
+            { class: i && passed(w.steps[i - 1]) && passed(s) ? 'joined' : null, tabindex: 0, title: markName(s, i), 'aria-label': markName(s, i) }, markIcon(s)))),
+          h('div', { class: `tk-words${stopped ? ' stopped' : ''}` }, words),
+        ];
+      }
+      function runButton(w) {
+        const state = w.record.studio.run?.state;
+        const press = (route) => async (e) => {
+          e.stopPropagation();
+          const button = e.currentTarget;
+          button.disabled = true;
+          try { await call(route, { catalogueId: w.catalogueId }); say(''); } catch (err) { say(err.message); }
+          await load();
+          button.disabled = false; // still on the page only when nothing changed
+        };
+        const active = w.steps.some((s) => s.state === 'running') && state === 'running';
+        if (active) return h('button', { type: 'button', 'aria-label': `Stop ${w.catalogue.title}`, onclick: press('/api/tracker/stop') }, 'Stop');
+        if (state === 'queued') return h('button', { type: 'button', 'aria-label': `Queued: take ${w.catalogue.title} out of the queue`, onclick: press('/api/tracker/stop') }, 'Queued');
+        if (w.steps.slice(1, 5).every((s) => s.state === 'done' || s.state === 'not needed')) return null;
+        return h('button', { type: 'button', class: 'primary', 'aria-label': `Run ${w.catalogue.title}`, onclick: press('/api/tracker/run') }, 'Run');
+      }
+
+      // ---- the table: cells are replaced only when their content changed and nobody is in them ----
+      function cellsOf(w) {
+        const cells = [
+          { cls: 'first', sig: [w.catalogueId, w.catalogue.title], make: () => [h('small', {}, w.catalogueId), h('button', { type: 'button', onclick: (e) => { e.stopPropagation(); openDetail(w.catalogueId); } }, w.catalogue.title)] },
+          { cls: 'wide strip', sig: w.steps, make: () => strip(w) },
+          { cls: 'run', sig: [w.steps.map((s) => s.state), w.record.studio.run?.state], make: () => runButton(w) },
+        ];
+        if (!view.all) return cells;
+        for (const c of COLUMNS) {
+          if (c.stored) {
+            const f = { id: w.catalogueId, scope: 'operator', name: c.key };
+            const behind = c.key === 'contentStatus' ? w.behind : null;
+            cells.push({
+              sig: [valueOf(f), troubles.get(address(f)), behind],
+              make: () => [control(f, `${LABELS[c.key]}, ${w.catalogue.title}`), troubleNote(f), behind && h('div', { class: 'tk-note' }, behind.message, ' ',
+                h('button', { type: 'button', class: 'small', onclick: (e) => { e.stopPropagation(); save(f, valueOf(f), behind.value); } }, `Set to ${behind.value}`))],
+            });
+          } else {
+            const now = c.key === 'embeddings' && w.working;
+            const text = c.key === 'nextAction' ? w.nextAction
+              : now ? now.phase + (now.total ? `: ${now.done} of ${now.total}` : '') : w.live[c.key];
+            cells.push({ sig: text, make: () => text });
+          }
+        }
+        return cells;
+      }
+      function fillRow(tr, w) {
+        const cells = cellsOf(w);
+        while (tr.cells.length > cells.length) tr.lastElementChild.remove();
+        cells.forEach((cell, i) => {
+          const td = tr.cells[i] || tr.appendChild(h('td', { class: cell.cls }));
+          const sig = JSON.stringify(cell.sig ?? null);
+          if (td.sig === sig) return;
+          const inside = td.contains(document.activeElement) ? document.activeElement : null;
+          if (inside?.matches('select') && !troubles.has(inside.dataset.address)) {
+            if (inside.value !== inside.shown) return; // being edited
+          }
+          const place = inside ? [...td.querySelectorAll('button,select,li')].indexOf(inside) : -1;
+          td.sig = sig;
+          td.replaceChildren(...[cell.make()].flat(Infinity).filter(Boolean));
+          if (inside) [...td.querySelectorAll('button,select,li')][Math.max(0, place)]?.focus();
+        });
+        tr.className = view.open === w.catalogueId ? 'open' : '';
+      }
+      function visible() {
+        const q = $('tk-q').value.trim().toLowerCase();
+        const picked = { rightsStatus: $('tk-rights').value, contentStatus: $('tk-content').value };
+        const stored = (w, name) => w.record.operator[name]?.value ?? '';
+        const rows = view.data.works.filter((w) => `${w.catalogueId} ${w.catalogue.title} ${w.catalogue.author}`.toLowerCase().includes(q)
+          && Object.entries(picked).every(([name, value]) => !value || stored(w, name) === value)
+          && (!$('tk-next').value || w.nextAction === $('tk-next').value)
+          && (!$('tk-category').value || w.catalogue.category === $('tk-category').value)
+          && (!$('tk-behind').checked || w.behind));
+        const column = COLUMNS.find((c) => c.key === view.sort);
+        const rank = (w) => (!column ? w.catalogueId : column.order ? column.order(w)
+          : column.stored ? LISTS[column.key].indexOf(stored(w, column.key)) : w.live[column.key]);
+        return rows.map((w) => [rank(w), w]).sort(([a, x], [b, y]) =>
+          (a < b ? -1 : a > b ? 1 : x.catalogueId < y.catalogueId ? -1 : 1) * view.dir).map(([, w]) => w);
+      }
+      function renderHead() {
+        const names = h('th', { class: 'wide', scope: 'col' }, h('div', { class: 'tk-names' }, STEPS.map((n) => h('span', {}, n))));
+        const heading = (key, label, cls) => h('th', { class: cls, scope: 'col', 'aria-sort': view.sort === key ? (view.dir > 0 ? 'ascending' : 'descending') : null },
+          h('button', { type: 'button', onclick: () => { view.dir = view.sort === key ? -view.dir : 1; view.sort = key; render(); } },
+            label + (view.sort === key ? (view.dir > 0 ? ' ▲' : ' ▼') : '')));
+        const rows = [h('tr', {}, heading('id', 'ID and title', 'first'), names, h('th', { 'aria-label': 'Run' }), view.all ? COLUMNS.map((c) => heading(c.key, c.label)) : null)];
+        if (view.all) {
+          rows.unshift(h('tr', { class: 'band' }, h('th', { class: 'first' }), h('th', { colspan: 2 }),
+            h('th', { class: 'wb', colspan: 4 }, 'From the workbook (you edit these)'),
+            h('th', { class: 'repo', colspan: 8 }, 'From the repository (worked out now)'), h('th', { class: 'wb' }, 'From the workbook')));
+        }
+        $('tk-table').tHead.replaceChildren(...rows);
+      }
+      function renderCounters() {
+        const { counters: c, works } = view.data;
+        const behind = works.filter((w) => w.behind).length;
+        $('tk-counters').textContent = `Works ${c.works} · Existing selections ${c.existingSelections} · Complete verified ${c.completeVerified} · Publication approved ${c.publicationApproved}`
+          + (behind ? ` · Behind the repository ${behind}` : '');
+      }
+      /** Everything again: after a filter, a sort or a change of view. */
+      function render() {
+        root.classList.toggle('steps', !view.all);
+        root.querySelectorAll('[data-all]').forEach((el) => { el.hidden = !view.all; });
+        $('tk-columns').textContent = view.all ? 'Show steps only' : 'Show all columns';
+        renderHead();
+        const rows = visible().map((w) => {
+          const tr = h('tr', { 'data-id': w.catalogueId, onclick: () => openDetail(w.catalogueId) });
+          fillRow(tr, w);
+          return tr;
+        });
+        $('tk-table').tBodies[0].replaceChildren(...(rows.length ? rows : [h('tr', {}, h('td', { colspan: 16 }, 'No book matches these filters.'))]));
+        renderCounters();
+      }
+      /** New data in the rows that are already there, so that nothing jumps while someone reads or types. */
+      function update() {
+        for (const tr of $('tk-table').tBodies[0].rows) if (tr.dataset.id) fillRow(tr, workOf(tr.dataset.id));
+        renderCounters();
+        if (view.open) updateDetail();
+      }
+
+      // ---- detail panel ----
+      function fieldBox(f) {
+        const box = h('label', { class: 'tk-field' });
+        box.refresh = () => {
+          const sig = JSON.stringify([valueOf(f), troubles.get(address(f)) ?? null]);
+          const typing = box.contains(document.activeElement) && document.activeElement.matches('input,textarea,select') && !troubles.has(address(f));
+          if (box.sig === sig || typing) return;
+          box.sig = sig;
+          box.replaceChildren(...[h('span', {}, LABELS[f.name]), control(f, LABELS[f.name]), troubleNote(f)].filter(Boolean));
+        };
+        box.refresh();
+        return box;
+      }
+      function facts(w) {
+        const { live, record, studio } = w;
+        const run = record.pipeline.lastRun;
+        const { lastFetch: got, lastStage: staged } = studio;
+        const host = (url) => { try { return new URL(url).host; } catch { return url; } };
+        const rows = [
+          ['Source', live.source], ['Links', w.catalogue.sourceUrls.map((u) => h('div', {}, link(u)))], ['Source notes', w.catalogue.sourceNotes],
+          ['Fetched', live.fetched], ['Rights on record', live.rightsOnRecord], ['Held', live.held], ['Reviewed', live.reviewed],
+          ['Database', live.database], ['Embeddings', live.embeddings], ['Store', live.store],
+          ['Evidence', live.rightsEvidence.map((e) => h('div', {}, `${e.statement ?? ''}${e.checkedDate ? ` (checked ${e.checkedDate})` : ''} `, link(e.evidenceUrl, 'open')))],
+          ['Stopped', record.studio.run?.state === 'stopped' && [record.studio.run.reason, record.studio.run.detail].filter(Boolean).join(': ')],
+          ['Last pipeline run', run && `${run.phase} ${day(run.finishedAt)}: ${run.outcome}${run.error ? ` (${run.error})` : ''}, on ${run.host}`],
+          ['Last fetch', got && (got.outcome === 'fetched' ? `Fetched in the Studio ${day(got.at)}: ${got.bytes.toLocaleString()} bytes from ${host(got.resolvedUrl)}` : `Studio fetch failed ${day(got.at)}: ${got.error}`)],
+          ['Last staging', staged && (staged.outcome === 'staged' ? `Staged in the Studio ${day(staged.at)}: edition ${staged.editionId}, ${plural(staged.sections, 'section')}, ${plural(staged.blocks, 'passage')}` : `Studio staging failed ${day(staged.at)}: ${staged.error}`)],
+        ];
+        return h('dl', {}, rows.filter(([, v]) => v && v.length !== 0).map(([k, v]) => [h('dt', {}, k), h('dd', {}, v)]));
+      }
+      function openDetail(id) {
+        view.open = id;
+        const w = workOf(id);
+        const box = (scope, name, number) => fieldBox({ id, scope, name, number });
+        $('tk-detail').replaceChildren(
+          h('button', { type: 'button', class: 'close', onclick: closeDetail }, 'Close'),
+          h('h2', {}, w.catalogue.title),
+          h('div', { class: 'meta' }, `${id} · ${w.catalogue.author} · ${w.catalogue.category}`),
+          h('p', {}, 'Next action: ', h('strong', { id: 'tk-now' }, w.nextAction)),
+          h('button', { type: 'button', onclick: () => { selectWork(state.works.find((x) => x.catalogueId === id)); location.hash = '#works'; } }, 'Open in Works'),
+          h('h3', { class: 'wb' }, 'From the workbook (you edit these)'),
+          ...['description', 'licensingRationale', 'rightsStatus', 'rightsDocumentationUrl', 'clearedTerritories', 'editionNotes', 'contentStatus',
+            'evernoteArchiveUrl', 'zightArchiveUrl', 'otherArchiveUrl', 'liveIndexReference', 'sharedHostDownloadUrl', 'downloadVerification',
+            'publicationDecision', 'wooCommerceListingId'].map((name) => box('operator', name)),
+          h('h3', { class: 'wb' }, 'Source rows'),
+          ...w.sourceRows.map((r) => h('div', { class: 'tk-card' }, h('strong', {}, `${r.number}. ${r.description || r.role}`), h('div', {}, link(r.url)),
+            ['acquiredFileOrArchiveUrl', 'licenceEvidenceUrl', 'verificationDate'].map((name) => box('sources', name, r.number)))),
+          ...(w.catalogue.editionId ? [h('h3', { class: 'wb' }, `Store edition ${w.catalogue.editionId}`),
+            ...['textCompleteness', 'liveDelivery', 'replacementFullEditionUrl', 'sharedHostFileUrl', 'archiveChecksumUrl'].map((name) => box('package', name))] : []),
+          h('h3', { class: 'repo' }, 'From the repository (worked out now)'),
+          h('div', { id: 'tk-facts' }, facts(w)),
+        );
+        $('tk-detail').hidden = false;
+        $('tk-detail').scrollTop = 0;
+        $('tk-detail').querySelector('.close').focus();
+        update();
+      }
+      function updateDetail() {
+        const w = workOf(view.open);
+        $('tk-detail').querySelectorAll('.tk-field').forEach((box) => box.refresh());
+        $('tk-now').textContent = w.nextAction;
+        const sig = JSON.stringify([w.live, w.record.pipeline.lastRun, w.studio, w.record.studio.run]);
+        if ($('tk-facts').sig !== sig) { $('tk-facts').sig = sig; $('tk-facts').replaceChildren(facts(w)); }
+      }
+      function closeDetail() {
+        const id = view.open;
+        view.open = null;
+        $('tk-detail').hidden = true;
+        update();
+        root.querySelector(`tr[data-id="${id}"] .first button`)?.focus();
+      }
+
+      // ---- workbook ----
+      async function importWorkbook(file) {
+        let preview;
+        try { preview = await call('/api/tracker/import/preview', file); } catch (err) { say(err.message); return; }
+        const boxes = preview.differences.map((d) => {
+          const tick = h('input', { type: 'checkbox' });
+          const where = d.sourceNumber ? ` (source ${d.sourceNumber})` : '';
+          return { d, tick, row: h('label', {}, tick, `${d.catalogueId} ${LABELS[d.field]}${where}: tracker "${d.tracker}" → workbook "${d.workbook}"`) };
+        });
+        const apply = async () => {
+          try {
+            const { applied, conflicts } = await call('/api/tracker/import/apply', { differences: boxes.filter((b) => b.tick.checked).map((b) => b.d) });
+            say(`Took ${plural(applied, 'cell')} from the workbook.${conflicts.length ? ` ${plural(conflicts.length, 'cell')} changed in the meantime and stayed as they are.` : ''}`);
+          } catch (err) { say(err.message); }
+          dialog.close();
+          await load();
+        };
+        const dialog = $('tk-import');
+        dialog.replaceChildren(
+          h('h2', {}, boxes.length ? `${plural(boxes.length, 'difference')}. Tick the ones to take.` : 'No difference: the workbook and the tracker hold the same values.'),
+          ...boxes.map((b) => b.row),
+          h('p', { class: 'row' }, boxes.length ? [h('button', { type: 'button', onclick: () => boxes.forEach((b) => { b.tick.checked = true; }) }, 'Tick all'),
+            h('button', { type: 'button', class: 'primary', onclick: apply }, 'Apply ticked')] : null,
+          h('button', { type: 'button', onclick: () => dialog.close() }, 'Close')),
+          ...(preview.ignored.length ? [h('h3', {}, 'Left as they are'), ...preview.ignored.map((i) => h('div', { class: 'meta' }, `${i.cell}: ${i.reason}`))] : []),
+        );
+        dialog.showModal();
+      }
+
+      // ---- loading and refreshing ----
+      const running = () => view.data?.works.some((w) => ['running', 'queued'].includes(w.record.studio.run?.state));
+      async function load() {
+        clearTimeout(view.timer);
+        const mine = view.loading = Symbol('load');
+        try {
+          const data = await call('/api/tracker');
+          if (view.loading !== mine) return; // a newer load is on its way
+          const first = !view.data;
+          view.data = data;
+          if (first) {
+            const options = (id, values) => $(id).replaceChildren(h('option', { value: '' }, 'All'), ...values.map((v) => h('option', { value: v }, v)));
+            options('tk-rights', LISTS.rightsStatus);
+            options('tk-content', LISTS.contentStatus);
+            options('tk-next', NEXT);
+            options('tk-category', [...new Set(data.works.map((w) => w.catalogue.category))].sort());
+            render();
+          } else update();
+        } catch (err) { say(`The tracker could not be read: ${err.message}`); }
+        schedule();
+      }
+      function schedule() {
+        clearTimeout(view.timer);
+        if (!root.hidden && !document.hidden) view.timer = setTimeout(load, running() ? 2000 : 15000);
+      }
+      function show() {
+        const tracker = location.hash === '#tracker';
+        root.hidden = !tracker;
+        document.querySelector('.grid').hidden = tracker;
+        $('view-works').setAttribute('aria-pressed', String(!tracker));
+        $('view-tracker').setAttribute('aria-pressed', String(tracker));
+        if (tracker) load(); else clearTimeout(view.timer);
+      }
+
+      try { view.all = localStorage.getItem(KEEP) === 'yes'; } catch { /* private window: steps only */ }
+      for (const id of ['tk-q', 'tk-rights', 'tk-content', 'tk-next', 'tk-category', 'tk-behind']) $(id).addEventListener('input', render);
+      $('tk-columns').onclick = () => {
+        view.all = !view.all;
+        try { localStorage.setItem(KEEP, view.all ? 'yes' : 'no'); } catch { /* not remembered */ }
+        if (!view.all) {
+          for (const id of ['tk-rights', 'tk-content', 'tk-next', 'tk-category']) $(id).value = '';
+          $('tk-behind').checked = false;
+          view.sort = 'id'; view.dir = 1;
+        }
+        render();
+      };
+      $('tk-export').onclick = () => { location.href = '/api/tracker/export.xlsx'; };
+      $('tk-import-btn').onclick = () => $('tk-file').click();
+      $('tk-file').onchange = () => { const [file] = $('tk-file').files; $('tk-file').value = ''; if (file) importWorkbook(file); };
+      $('view-works').onclick = () => { location.hash = '#works'; };
+      $('view-tracker').onclick = () => { location.hash = '#tracker'; };
+      addEventListener('hashchange', show);
+      document.addEventListener('visibilitychange', () => { if (!document.hidden && !root.hidden) load(); else clearTimeout(view.timer); });
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && view.open && !$('tk-import').open) closeDetail(); });
+      show();
+    })();
+  </script>
+</body>
+</html>

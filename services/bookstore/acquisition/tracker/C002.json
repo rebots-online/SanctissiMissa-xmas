@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "catalogueId": "C002",
+  "revision": 1,
+  "operator": {
+    "description": {
+      "value": "Historical Catholic Bible commentary drawing heavily on the Fathers.",
+      "at": "2026-12-20T00:00:00Z",
+      "by": "workbook-import"
+    },
+    "licensingRationale": {
+      "value": "Research lead only. Exact edition, complete source, translation or commercial-use basis is unresolved. Obtain cleared historical source or permission. Existing package provenance: 1859 public-domain Douay-Haydock Catholic Bible Commentary (curated liturgical study selections bundled offline).",
+      "at": "2026-12-20T00:00:00Z",
+      "by": "workbook-import"
+    },
+    "rightsStatus": {
+      "value": "Existing selection reviewed; full edition pending",
+      "at": "2026-12-20T00:00:00Z",
+      "by": "workbook-import"
+    },
+    "editionNotes": {
+      "value": "1859 public-domain Douay-Haydock Catholic Bible Commentary (curated liturgical study selections bundled offline). Current package: 5 sections, 11 text blocks, 6,172 bytes. Included free selections.",
+      "at": "2026-12-20T00:00:00Z",
+      "by": "workbook-import"
+    },
+    "contentStatus": {
+      "value": "Partial selections",
+      "at": "2026-12-20T00:00:00Z",
+      "by": "workbook-import"
+    },
+    "downloadVerification": {
+      "value": "Not verified",
+      "at": "2026-12-20T00:00:00Z",
+      "by": "workbook-import"
+    },
+    "publicationDecision": {
+      "value": "Hold",
+      "at": "2026-12-20T00:00:00Z",
+      "by": "workbook-import"
+    }
+  },
+  "sources": {},
+  "package": {
+    "textCompleteness": {
+      "value": "Partial selections",
+      "at": "2026-12-20T00:00:00Z",
+      "by": "workbook-import"
+    },
+    "liveDelivery": {
+      "value": "Not verified",
+      "at": "2026-12-20T00:00:00Z",
+      "by": "workbook-import"
+    }
+  },
+  "pipeline": {
+    "claim": null,
+    "lastRun": null,
+    "progress": null
+  },
+  "studio": {
+    "working": null,
+    "lastFetch": null,
+    "lastStage": null
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "catalogueId": "C034",
+  "title": "Interior Castle / The Mansions",
+  "author": "Teresa of Ávila; Benedictines of Stanbrook; Benedict Zimmerman revision",
+  "status": "acquired",
+  "rights": "CCEL source internally acquired; source metadata explicitly says Public Domain; publication rights not adjudicated; CCEL terms recorded.",
+  "sourceUrls": [
+    "https://sacred-texts.com/chr/tic/tic00.htm"
+  ],
+  "sources": [
+    {
+      "path": "inbox/C034/2026-12-23/selected.txt",
+      "repositoryPath": "services/bookstore/acquisition/inbox/C034/2026-12-23/selected.txt",
+      "sha256": "7313d5ea4c70c51c69572a04fad72e7ac6fdd824f45bbf50c36f1183d2bed958",
+      "bytes": 549208,
+      "sourceUrl": "https://www.ccel.org/ccel/teresa/castle2/cache/castle2.txt",
+      "retrievedUrl": "https://www.ccel.org/ccel/teresa/castle2/cache/castle2.txt",
+      "format": "text",
+      "rightsStatus": "CCEL source internally acquired; source metadata explicitly says Public Domain; publication rights not adjudicated; CCEL terms recorded.",
+      "rightsEvidence": [
+        "https://www.ccel.org/ccel/teresa/castle2/cache/castle2.txt",
+        "https://www.ccel.org/about/copyright.html"
+      ],
+      "sourceGitBlobSha": null,
+      "notes": "Whole source download; no deliberate excerpts. CCEL full text includes source apparatus where present; printed-page completeness not independently certified."
+    }
+  ],
+  "sourceCompleteness": "Whole source download; no deliberate excerpts. CCEL full text includes source apparatus where present; printed-page completeness not independently certified.",
+  "rightsEvidence": [
+    "https://www.ccel.org/ccel/teresa/castle2/cache/castle2.txt",
+    "https://www.ccel.org/about/copyright.html"
+  ],
+  "archivedSources": []
+}

@@ -1,0 +1,216 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.1.0",
+  "catalogueId": "C014",
+  "title": "Select Works and Letters",
+  "sourceStatus": "acquired",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "acquisitionBatch": "services/bookstore/acquisition/inbox/batch-2026-12-23-anf-npnf.json",
+    "author": "Athanasius of Alexandria; NPNF editors/translators",
+    "catalogueId": "C014",
+    "rights": "No complete rights clearance recorded; internal acquisition only, publication hold. Private processing only; exact clickable evidence linked in per-file records.",
+    "sourceCompleteness": "All 19 Athanasius work files plus the associated Eusebius letter and the historical Robertson prolegomena: substantive works matched to independently published volume table of contents; printed front matter and indexes not represented by mirror not certified.",
+    "sourceScopeAudit": {
+      "facsimileFrontMatterAndIndexCoverage": false,
+      "independentLineByLineComparison": false,
+      "independentlyCorroboratedHeadingCoverage": true
+    },
+    "sourceUrls": [
+      "https://www.ccel.org/ccel/schaff/npnf204.html",
+      "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_IV"
+    ],
+    "status": "acquired",
+    "title": "Select Works and Letters"
+  },
+  "sources": [
+    {
+      "source_identity": "C014:source:0:def430ec6000ff20a106930e8a0308b32cebfa18702de9d56a313b051ad44507",
+      "sha256": "def430ec6000ff20a106930e8a0308b32cebfa18702de9d56a313b051ad44507",
+      "byte_length": 534265,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/nicene/archibald-robertson/prolegomena-to-athanasius.md"
+    },
+    {
+      "source_identity": "C014:source:1:4b1478f50159479bb40a0ee4844aa8d2f4cda251a8f3cf434be6fb51ac967ac0",
+      "sha256": "4b1478f50159479bb40a0ee4844aa8d2f4cda251a8f3cf434be6fb51ac967ac0",
+      "byte_length": 164432,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/nicene/athanasius/against-the-heathen.md"
+    },
+    {
+      "source_identity": "C014:source:2:70327088ee369dcfcb7004ac42c6f9ecb1903f8c44a900564c3afef1ef01bd3f",
+      "sha256": "70327088ee369dcfcb7004ac42c6f9ecb1903f8c44a900564c3afef1ef01bd3f",
+      "byte_length": 209403,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/nicene/athanasius/on-the-incarnation.md"
+    },
+    {
+      "source_identity": "C014:source:3:0c5306c950ed3be27dee28a455f8f5a9f18fc2e5cee6413de9920263aed0e450",
+      "sha256": "0c5306c950ed3be27dee28a455f8f5a9f18fc2e5cee6413de9920263aed0e450",
+      "byte_length": 25769,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/nicene/athanasius/deposition-of-arius.md"
+    },
+    {
+      "source_identity": "C014:source:4:2d29df48dc60c19bb3cc4783e88512e15a03169f66d642bccfb3b943b73ab958",
+      "sha256": "2d29df48dc60c19bb3cc4783e88512e15a03169f66d642bccfb3b943b73ab958",
+      "byte_length": 51836,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/nicene/eusebius-of-caesarea/letter-to-his-church-on-the-council-of-nicaea.md"
+    },
+    {
+      "source_identity": "C014:source:5:1722ab9ee16e7dbe0a4c57575db8c4838600e57a5bfb14637de82d056909d0fc",
+      "sha256": "1722ab9ee16e7dbe0a4c57575db8c4838600e57a5bfb14637de82d056909d0fc",
+      "byte_length": 14998,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/nicene/athanasius/statement-of-faith.md"
+    },
+    {
+      "source_identity": "C014:source:6:9ee8e67786357a8e5a6dfaa35a417d2c019e28e9527c5a42bcdeb0bf2905b52b",
+      "sha256": "9ee8e67786357a8e5a6dfaa35a417d2c019e28e9527c5a42bcdeb0bf2905b52b",
+      "byte_length": 21121,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/nicene/athanasius/on-luke-10-22.md"
+    },
+    {
+      "source_identity": "C014:source:7:b15d15a886651db00dad3e783267e73b618dbda52928ba9670cffe39857dd8d4",
+      "sha256": "b15d15a886651db00dad3e783267e73b618dbda52928ba9670cffe39857dd8d4",
+      "byte_length": 33172,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/nicene/athanasius/encyclical-letter.md"
+    },
+    {
+      "source_identity": "C014:source:8:6606a9d02b7ca783350ed31924443943975a3275ca86247592877c866eea6a1c",
+      "sha256": "6606a9d02b7ca783350ed31924443943975a3275ca86247592877c866eea6a1c",
+      "byte_length": 305577,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/nicene/athanasius/defence-against-the-arians.md"
+    },
+    {
+      "source_identity": "C014:source:9:890ee538be2cb1fea27509c87d85647ece38ccadea6df59c8bcabd3a3922f5d1",
+      "sha256": "890ee538be2cb1fea27509c87d85647ece38ccadea6df59c8bcabd3a3922f5d1",
+      "byte_length": 183995,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/nicene/athanasius/defence-of-the-nicene-definition.md"
+    },
+    {
+      "source_identity": "C014:source:10:6db0c9d5602dd9fef991452b41b23f271948e487139ceb427dbf3afa8da592b5",
+      "sha256": "6db0c9d5602dd9fef991452b41b23f271948e487139ceb427dbf3afa8da592b5",
+      "byte_length": 74190,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/nicene/athanasius/defence-of-dionysius.md"
+    },
+    {
+      "source_identity": "C014:source:11:0b04dfbe1b7cff26950b2974b0bfccccc2bdc3e9ab85ded362882f69ca7937dc",
+      "sha256": "0b04dfbe1b7cff26950b2974b0bfccccc2bdc3e9ab85ded362882f69ca7937dc",
+      "byte_length": 195069,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/nicene/athanasius/life-of-antony.md"
+    },
+    {
+      "source_identity": "C014:source:12:9c88ae5b5b4578c9728b9cb804633f2e0acf14db6d6b85b3efc5ebb101f8e32e",
+      "sha256": "9c88ae5b5b4578c9728b9cb804633f2e0acf14db6d6b85b3efc5ebb101f8e32e",
+      "byte_length": 78659,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/nicene/athanasius/circular-to-the-bishops-of-egypt-and-libya.md"
+    },
+    {
+      "source_identity": "C014:source:13:80fe2fbcc9ff0e5b381ad1da3a321b5d10e52a1060e00f95456626c5117aa968",
+      "sha256": "80fe2fbcc9ff0e5b381ad1da3a321b5d10e52a1060e00f95456626c5117aa968",
+      "byte_length": 100123,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/nicene/athanasius/apology-to-the-emperor-constantius.md"
+    },
+    {
+      "source_identity": "C014:source:14:e144b2cce889f315199fcee0856dac77966b6d9922f218fc0f70b69f282b3add",
+      "sha256": "e144b2cce889f315199fcee0856dac77966b6d9922f218fc0f70b69f282b3add",
+      "byte_length": 68384,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/nicene/athanasius/defence-of-his-flight.md"
+    },
+    {
+      "source_identity": "C014:source:15:dab62443fa37fea2bb9cef74315d5ccf7df80f8b7a72f4667903985cca0a3f87",
+      "sha256": "dab62443fa37fea2bb9cef74315d5ccf7df80f8b7a72f4667903985cca0a3f87",
+      "byte_length": 213307,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/nicene/athanasius/arian-history.md"
+    },
+    {
+      "source_identity": "C014:source:16:34e44730d2191c5d21ac0b0f3989970b50c48336b95354a7f241fa3610c95d80",
+      "sha256": "34e44730d2191c5d21ac0b0f3989970b50c48336b95354a7f241fa3610c95d80",
+      "byte_length": 1061286,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/nicene/athanasius/against-the-arians.md"
+    },
+    {
+      "source_identity": "C014:source:17:b0ae43f3cc0f9ceade382a8681650b61cf595d4e69070b8274ca64aac76cfd49",
+      "sha256": "b0ae43f3cc0f9ceade382a8681650b61cf595d4e69070b8274ca64aac76cfd49",
+      "byte_length": 229177,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/nicene/athanasius/on-the-councils-of-ariminum-and-seleucia.md"
+    },
+    {
+      "source_identity": "C014:source:18:4ee3af30f7309a8ba892b996532f8de9922d18b2440df04df954a805106dc0f2",
+      "sha256": "4ee3af30f7309a8ba892b996532f8de9922d18b2440df04df954a805106dc0f2",
+      "byte_length": 41538,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/nicene/athanasius/tome-to-the-antiochenes.md"
+    },
+    {
+      "source_identity": "C014:source:19:470fd9ddb200f88870b02af73ad4dad4fddf04a8630cce4993686f3bde550844",
+      "sha256": "470fd9ddb200f88870b02af73ad4dad4fddf04a8630cce4993686f3bde550844",
+      "byte_length": 38995,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/nicene/athanasius/synodal-letter-to-the-bishops-of-africa.md"
+    },
+    {
+      "source_identity": "C014:source:20:fa7479477cea4147fb0a422da9490b345f383bbe5a1f469b9b5d27686e8ef7c3",
+      "sha256": "fa7479477cea4147fb0a422da9490b345f383bbe5a1f469b9b5d27686e8ef7c3",
+      "byte_length": 576563,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/nicene/athanasius/letters.md"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 21,
+    "nodes": 4197,
+    "edges": 4196,
+    "text_blocks": 4175,
+    "reader_order": 4175,
+    "search": 4175,
+    "embedding_inputs": 5415,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "HAS_SECTION": 4196
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 5415,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 26763264,
+    "sha256": "b3376b23a1bc9b810b565b911ef70203e09a87b49826ce4bb08b78ab9834beb1",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-24T16:12:33Z",
+  "readerExclusions": {
+    "frontMatterBlocks": 21,
+    "linkParagraphs": 0
+  },
+  "phaseSeconds": 1.25,
+  "archive": {
+    "format": "zstd",
+    "bytes": 3952144,
+    "sha256": "eca69db898dc6e79e906a103a41dc77003251ef94fce3c6389daedb1707fedd7",
+    "rawSha256": "b3376b23a1bc9b810b565b911ef70203e09a87b49826ce4bb08b78ab9834beb1",
+    "parts": [
+      {
+        "filename": "book.sqlite.zst.part000",
+        "bytes": 3000000,
+        "sha256": "55bf8a23e3048bbed6c06328fa4107d7a4061b97805b4e0bb382638fcff89626"
+      },
+      {
+        "filename": "book.sqlite.zst.part001",
+        "bytes": 952144,
+        "sha256": "bc7c1330d1cf3bbdd5c25c8ccda90c9b59a65e3dd202f0eacbef601606f1ca96"
+      }
+    ],
+    "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length."
+  }
+}

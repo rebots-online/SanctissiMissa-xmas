@@ -1,0 +1,48 @@
+{
+  "catalogueId": "C035",
+  "title": "Way of Perfection",
+  "author": "Teresa of Ávila",
+  "status": "acquired",
+  "rights": "Upstream explicit CC BY 4.0 including commercial use, with attribution to Andrew McAlorum and disclosure of changes; source identifies historical edition as public domain. Independent printed-page proofreading outstanding.",
+  "sourceUrls": [
+    "https://ccel.org/ccel/teresa/way/way"
+  ],
+  "sources": [
+    {
+      "path": "inbox/C035/2026-12-23/selected.txt",
+      "repositoryPath": "services/bookstore/acquisition/inbox/C035/2026-12-23/selected.txt",
+      "sha256": "9fe760ae13bde00b105e3c982cff55dab04280ee97325d3445732cf57780f0c4",
+      "bytes": 376206,
+      "sourceUrl": "https://github.com/ajmc/teresa-way-of-perfection/blob/main/book.txt",
+      "retrievedUrl": "https://github.com/ajmc/teresa-way-of-perfection/blob/main/book.txt",
+      "format": "text",
+      "rightsStatus": "Upstream explicit CC BY 4.0 including commercial use, with attribution to Andrew McAlorum and disclosure of changes; source identifies historical edition as public domain. Independent printed-page proofreading outstanding.",
+      "rightsEvidence": [
+        "https://github.com/ajmc/teresa-way-of-perfection/blob/main/README.md#licence",
+        "https://github.com/ajmc/teresa-way-of-perfection/blob/main/LICENSE"
+      ],
+      "sourceGitBlobSha": "074a14c08d9038fb11845eecd396d5d417f5a84c",
+      "notes": "1911 Stanbrook, all 42 chapters; corrected OCR"
+    }
+  ],
+  "sourceCompleteness": "1911 Stanbrook, all 42 chapters; corrected OCR",
+  "rightsEvidence": [
+    "https://github.com/ajmc/teresa-way-of-perfection/blob/main/README.md#licence",
+    "https://github.com/ajmc/teresa-way-of-perfection/blob/main/LICENSE"
+  ],
+  "archivedSources": [
+    {
+      "path": "inbox/C035/2026-12-23/alternate-original.txt",
+      "repositoryPath": "services/bookstore/acquisition/inbox/C035/2026-12-23/alternate-original.txt",
+      "sha256": "9782c50f5c9530a96f199229cbd8e427bdd45e4de50d7496e1ca61a15ed60c99",
+      "bytes": 470303,
+      "sourceUrl": "https://www.ccel.org/ccel/teresa/way/cache/way.txt",
+      "retrievedUrl": "https://www.ccel.org/ccel/teresa/way/cache/way.txt",
+      "format": "text",
+      "rightsStatus": "Alternative source archived only; not used for this selected edition. Rights review outstanding.",
+      "rightsEvidence": [],
+      "sourceGitBlobSha": null,
+      "notes": null
+    }
+  ]
+}
