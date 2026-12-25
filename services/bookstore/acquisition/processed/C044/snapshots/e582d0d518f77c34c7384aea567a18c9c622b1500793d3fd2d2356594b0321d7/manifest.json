@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.0.0",
+  "catalogueId": "C044",
+  "title": "On Loving God",
+  "sourceStatus": "acquired",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "archivedSources": [],
+    "author": "Bernard of Clairvaux",
+    "catalogueId": "C044",
+    "rights": "CCEL source internally acquired; publication rights not adjudicated; CCEL terms recorded.",
+    "rightsEvidence": [
+      "https://www.ccel.org/ccel/bernard/loving_god/cache/loving_god.txt",
+      "https://www.ccel.org/about/copyright.html"
+    ],
+    "sourceCompleteness": "Whole source download; no deliberate excerpts. CCEL full text includes source apparatus where present; printed-page completeness not independently certified.",
+    "sourceUrls": [
+      "https://www.ccel.org/ccel/bernard/loving_god.html"
+    ],
+    "status": "acquired",
+    "title": "On Loving God"
+  },
+  "sources": [
+    {
+      "source_identity": "C044:source:0:fd38d4894ec850aae15ae72e4ba986908791506071eee5efb9a42a3832465783",
+      "sha256": "fd38d4894ec850aae15ae72e4ba986908791506071eee5efb9a42a3832465783",
+      "byte_length": 93068,
+      "source_url": "https://www.ccel.org/ccel/bernard/loving_god/cache/loving_god.txt"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 1,
+    "nodes": 178,
+    "edges": 177,
+    "text_blocks": 176,
+    "reader_order": 176,
+    "search": 176,
+    "embedding_inputs": 196,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "HAS_SECTION": 177
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 196,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 729088,
+    "sha256": "e582d0d518f77c34c7384aea567a18c9c622b1500793d3fd2d2356594b0321d7",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-23T20:26:28Z",
+  "archive": {
+    "format": "zstd",
+    "bytes": 128342,
+    "sha256": "477447e04489b84ef799476d57c23c93a465f0e5a67f27daddef1d3b7fcf195c",
+    "rawSha256": "e582d0d518f77c34c7384aea567a18c9c622b1500793d3fd2d2356594b0321d7",
+    "parts": [
+      {
+        "filename": "book.sqlite.zst",
+        "bytes": 128342,
+        "sha256": "477447e04489b84ef799476d57c23c93a465f0e5a67f27daddef1d3b7fcf195c"
+      }
+    ],
+    "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length.",
+    "verifiedBy": "Local compressed/decompressed digest, SQLite quick_check, foreign_key_check and all table counts checked against manifest."
+  }
+}

@@ -1,0 +1,1039 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.1.0",
+  "catalogueId": "C058",
+  "title": "My Prayer Book: Happiness in Goodness",
+  "sourceStatus": "acquired",
+  "publication": "Private intake and QA; exact source evidence and complete-source hash verified, no public promotion.",
+  "sourceAssessment": {
+    "acquisitionBatch": "services/bookstore/acquisition/inbox/batch-2026-12-23-exact-archive-originals.json",
+    "author": "Francis Xavier Lasance",
+    "catalogueId": "C058",
+    "priorRegisteredAuthor": "Francis Xavier Lasance",
+    "priorRegisteredTitle": "My Prayer Book: Happiness in Goodness",
+    "priorRights": "No complete rights clearance recorded; internal acquisition only, publication hold.",
+    "priorSourceCompleteness": "not acquired",
+    "priorSourceStatus": "missing",
+    "rights": "Private intake and QA; exact source evidence and complete-source hash verified, no public promotion.",
+    "sourceCompleteness": "Full archive OCR includes original copyright/approval, text, index and publication advertisements. Also acquired complete separate 738-page historical scan PDF for independent collation. Complete provider OCR byte set; scan-level collation (OCR legibility) pending, not an excerpt product.",
+    "sourceScopeAudit": {
+      "completePrintedEditionAttested": false,
+      "exactRequestedEdition": true,
+      "independentLineByLineComparison": false,
+      "providerSha1AndMD5Verified": true,
+      "selectedWorkContentAcquired": true,
+      "sourceSetCoverageVerified": true
+    },
+    "sourceUrls": [
+      "https://www.catholickingdom.com/s_Library/Books/P/My_Prayer_Book_Lasance_OCR_CK.pdf",
+      "https://archive.org/details/MyPrayerBookHappinessInGoodness",
+      "https://archive.org/download/MyPrayerBookHappinessInGoodness/MyPrayerBookHappinessInGoodness_djvu.txt",
+      "https://en.wikisource.org/wiki/My_Prayer-Book"
+    ],
+    "status": "acquired",
+    "title": "My Prayer Book: Happiness in Goodness"
+  },
+  "sources": [
+    {
+      "source_identity": "C058:source:0:4219a51a11076b057b9bc59f5226e6cf8cd08e93ecb20e5a5371584761338aee",
+      "sha256": "4219a51a11076b057b9bc59f5226e6cf8cd08e93ecb20e5a5371584761338aee",
+      "byte_length": 1252531,
+      "source_url": "https://archive.org/download/MyPrayerBookHappinessInGoodness/MyPrayerBookHappinessInGoodness_djvu.txt"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 1,
+    "nodes": 9018,
+    "edges": 9017,
+    "text_blocks": 9016,
+    "reader_order": 9016,
+    "search": 9016,
+    "embedding_inputs": 9028,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "HAS_SECTION": 9017
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 9028,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 12754944,
+    "sha256": "a35515fde8b5aa9e6a487427fa502055fda925c99c26abf3d598d9cef83a1470",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-24T16:48:12Z",
+  "readerExclusions": {
+    "frontMatterBlocks": 0,
+    "linkParagraphs": 0
+  },
+  "cleaning": {
+    "checks": "passed",
+    "filesCleaned": 1,
+    "removedHeadings": [
+      {
+        "count": 25,
+        "text": "General  Devotions"
+      },
+      {
+        "count": 15,
+        "text": "Holy  Communion"
+      },
+      {
+        "count": 13,
+        "text": "Miscellaneous  Prayers"
+      },
+      {
+        "count": 12,
+        "text": "The  Stations  of  the  Cross"
+      },
+      {
+        "count": 8,
+        "text": "The  Ordinary  of  the  Mass"
+      },
+      {
+        "count": 7,
+        "text": "The  Holy  Sacrifice  of  the  Mass"
+      },
+      {
+        "count": 6,
+        "text": "The  Imitation  of  Christ"
+      },
+      {
+        "count": 5,
+        "text": "Daily  Spiritual  Food"
+      },
+      {
+        "count": 5,
+        "text": "Devotions  for  Communion"
+      },
+      {
+        "count": 5,
+        "text": "Devotions  for  Confession"
+      },
+      {
+        "count": 5,
+        "text": "Mental  Prayer"
+      },
+      {
+        "count": 5,
+        "text": "The  Eucharistic  Rosary"
+      },
+      {
+        "count": 5,
+        "text": "Vespers  for  Sundays"
+      },
+      {
+        "count": 4,
+        "text": "Evening  Prayer"
+      },
+      {
+        "count": 4,
+        "text": "Prayers  at  Holy  Mass"
+      },
+      {
+        "count": 4,
+        "text": "Vocal  Prayer"
+      },
+      {
+        "count": 3,
+        "text": "Another  Exercise  for  Communion"
+      },
+      {
+        "count": 3,
+        "text": "The  Holy  Ghost"
+      },
+      {
+        "count": 3,
+        "text": "The  Saved  and  Lost"
+      },
+      {
+        "count": 3,
+        "text": "The  Seven  Penitential  Psalms"
+      },
+      {
+        "count": 2,
+        "text": "A  Rule  of  Life"
+      },
+      {
+        "count": 2,
+        "text": "Acts  in  Presence  of  the  Blessed  Sacrament  533"
+      },
+      {
+        "count": 2,
+        "text": "Father  Faber  on  Kindness"
+      },
+      {
+        "count": 2,
+        "text": "Happiness  in  Suffering"
+      },
+      {
+        "count": 2,
+        "text": "Mass  for  Communion  Days"
+      },
+      {
+        "count": 2,
+        "text": "Third  Exercise  for  Communion"
+      },
+      {
+        "count": 1,
+        "text": "$44  The  Seven  Penitential  Psalms"
+      },
+      {
+        "count": 1,
+        "text": "$4©  The  Seven  Penitential  Psalms"
+      },
+      {
+        "count": 1,
+        "text": "'  Prayer?  at  Holy  Mass  257"
+      },
+      {
+        "count": 1,
+        "text": "*5#  The  Holy  Sacrifice  of  the  Mass"
+      },
+      {
+        "count": 1,
+        "text": "-Prayers  at  Holy  Mass  243"
+      },
+      {
+        "count": 1,
+        "text": "126        Devotion  to  the  Blessed  Sacrament"
+      },
+      {
+        "count": 1,
+        "text": "144  Vocal  Prayer"
+      },
+      {
+        "count": 1,
+        "text": "150  The  Apostleship  of  Prayer"
+      },
+      {
+        "count": 1,
+        "text": "156  Happiness  in  Goodness"
+      },
+      {
+        "count": 1,
+        "text": "168     Reflections  on  the  Gems  of  the  Months"
+      },
+      {
+        "count": 1,
+        "text": "170      Reflections  on  the  Gems  of  the  Months."
+      },
+      {
+        "count": 1,
+        "text": "172     Reflections  on  the  Gems  of  the  Months"
+      },
+      {
+        "count": 1,
+        "text": "194  Advantages  of  a  Rule  of  Life"
+      },
+      {
+        "count": 1,
+        "text": "220  Prayers  During  the  Day"
+      },
+      {
+        "count": 1,
+        "text": "222  Prayers  During  the  Day"
+      },
+      {
+        "count": 1,
+        "text": "226  Prayers  During  the  Day"
+      },
+      {
+        "count": 1,
+        "text": "228  Prayers  During  the  Day"
+      },
+      {
+        "count": 1,
+        "text": "230  Prtyers  During  the  Day^"
+      },
+      {
+        "count": 1,
+        "text": "234         The  Holy  Sacrifice  of  the  Mass"
+      },
+      {
+        "count": 1,
+        "text": "238  The  Holy  Sacrifice  of  the  Mass"
+      },
+      {
+        "count": 1,
+        "text": "242  The  Holy  Sacrifice  of  the  Mass"
+      },
+      {
+        "count": 1,
+        "text": "246         The  Holy  Sacrifice  of  the  Mass"
+      },
+      {
+        "count": 1,
+        "text": "256         The  Holy  Sacrifice  of  the  Mass"
+      },
+      {
+        "count": 1,
+        "text": "262  The  Holy  'Sacrifice  of  the  Mass"
+      },
+      {
+        "count": 1,
+        "text": "264         The  Holy  Sacrifice  of  the  Mass"
+      },
+      {
+        "count": 1,
+        "text": "266  The  Holy  Sacrifice  of  the  Mass"
+      },
+      {
+        "count": 1,
+        "text": "270  The  Holy  Sacrifice  of  the  Mass"
+      },
+      {
+        "count": 1,
+        "text": "272         The  Holy  Sacrifice  of  the  Mass"
+      },
+      {
+        "count": 1,
+        "text": "276         The  Holy  Sacrifice  of  the  Mass"
+      },
+      {
+        "count": 1,
+        "text": "292  The  Holy  Sacrifice  of  the  Mass"
+      },
+      {
+        "count": 1,
+        "text": "302  The  Holy  Sacrifice  of  the  Muss"
+      },
+      {
+        "count": 1,
+        "text": "306  The  Holy  Sacrifice  of  the  Mass"
+      },
+      {
+        "count": 1,
+        "text": "308  The  Holy  Sacrifice  of  the  Mass"
+      },
+      {
+        "count": 1,
+        "text": "312  The  Holy  Sacrifice  of  the  Mass"
+      },
+      {
+        "count": 1,
+        "text": "318  The  Holy  Sacrifice  of  the  Mass"
+      },
+      {
+        "count": 1,
+        "text": "324  The  Holy  Sacrifice  of  the  Mass"
+      },
+      {
+        "count": 1,
+        "text": "326  The  Holy  Sacrifice  of  the  Mass"
+      },
+      {
+        "count": 1,
+        "text": "328  The  Holy  Sacrifice  of  the  Mass"
+      },
+      {
+        "count": 1,
+        "text": "330  The  Holy  Sacrifice  of  the  Mass"
+      },
+      {
+        "count": 1,
+        "text": "348  ^Devotions  for  Confession"
+      },
+      {
+        "count": 1,
+        "text": "354  Devotions  Jar  Confession"
+      },
+      {
+        "count": 1,
+        "text": "366  Holy  Communion  1"
+      },
+      {
+        "count": 1,
+        "text": "376       *  Holy  Communion"
+      },
+      {
+        "count": 1,
+        "text": "388      '  Holy  Communion"
+      },
+      {
+        "count": 1,
+        "text": "398  Holy  Communion"
+      },
+      {
+        "count": 1,
+        "text": "404  Holy  Communion"
+      },
+      {
+        "count": 1,
+        "text": "412  Holy  Communion"
+      },
+      {
+        "count": 1,
+        "text": "426  Holy  Communion"
+      },
+      {
+        "count": 1,
+        "text": "43$       Benediction  of  the  Blessed  Sacrament"
+      },
+      {
+        "count": 1,
+        "text": "440       Benediction  of  the  Blessed  Sacrament"
+      },
+      {
+        "count": 1,
+        "text": "458  The  Stations  of  the  Cross"
+      },
+      {
+        "count": 1,
+        "text": "514  The  Holy  Sacrifice  o)  the  Mass"
+      },
+      {
+        "count": 1,
+        "text": "526  General  Devotions"
+      },
+      {
+        "count": 1,
+        "text": "534  General  Devotions"
+      },
+      {
+        "count": 1,
+        "text": "54         Holy  Indifference:  Self-Immolation"
+      },
+      {
+        "count": 1,
+        "text": "57*  General  Devotions"
+      },
+      {
+        "count": 1,
+        "text": "594  General  Devotions"
+      },
+      {
+        "count": 1,
+        "text": "630  The  Seven  Penitential  Psalms"
+      },
+      {
+        "count": 1,
+        "text": "634  The  Seven  Penitential  Psalms"
+      },
+      {
+        "count": 1,
+        "text": "638  The  Seven  Penitential  Psalms"
+      },
+      {
+        "count": 1,
+        "text": "66©  DaUy  Spiritual  Food"
+      },
+      {
+        "count": 1,
+        "text": "68  Father  Faber  on  Kindness"
+      },
+      {
+        "count": 1,
+        "text": "682  Marriage  Service  and  Mass"
+      },
+      {
+        "count": 1,
+        "text": "684  Marriage  Service  and  Mass"
+      },
+      {
+        "count": 1,
+        "text": "694  Vespers  for  Sundays"
+      },
+      {
+        "count": 1,
+        "text": "696  Vespers  for  Sundays"
+      },
+      {
+        "count": 1,
+        "text": "698  Vespers  for  Sundays"
+      },
+      {
+        "count": 1,
+        "text": "6>6  The  Sewn  Penitential  Psalms"
+      },
+      {
+        "count": 1,
+        "text": "700  Vespers  for  Sundays"
+      },
+      {
+        "count": 1,
+        "text": "704  Vespers  for  Sunday  ?"
+      },
+      {
+        "count": 1,
+        "text": "708  Vespers  for  Sundays"
+      },
+      {
+        "count": 1,
+        "text": "714  Vespers  for  Sundays"
+      },
+      {
+        "count": 1,
+        "text": "718  Vespers  for  Sundays"
+      },
+      {
+        "count": 1,
+        "text": "944  The  Holy  Sacrifice  of  the  Mass"
+      },
+      {
+        "count": 1,
+        "text": ":  Daily  Spiritual  Food  66ff"
+      },
+      {
+        "count": 1,
+        "text": "A  New  Virtue"
+      },
+      {
+        "count": 1,
+        "text": "A  Ride  of  Life"
+      },
+      {
+        "count": 1,
+        "text": "Acts  in  Presence  of  (he  Blessed  Sacrament  525"
+      },
+      {
+        "count": 1,
+        "text": "Acts  in  Presence  of  me  Blessed  Sacrament  531"
+      },
+      {
+        "count": 1,
+        "text": "Acts  in  Presence  of  the  Blessed  Sacrament  501"
+      },
+      {
+        "count": 1,
+        "text": "Acts  in  Presence  of  the  Blessed  Sacrament  507"
+      },
+      {
+        "count": 1,
+        "text": "Acts  in  Presence  of  the  Blessed  Sacrament  513"
+      },
+      {
+        "count": 1,
+        "text": "Acts  in  Presence  of  the  Blessed  Sacrament  515"
+      },
+      {
+        "count": 1,
+        "text": "Acts  in  Presence  of  the  Blessed  Sacrament  517"
+      },
+      {
+        "count": 1,
+        "text": "Acts  in  Presence  of  the  Blessed  Sacrament  519"
+      },
+      {
+        "count": 1,
+        "text": "Acts  in  Presence  of  the  Blessed  Sacrament  527"
+      },
+      {
+        "count": 1,
+        "text": "Acts  in  Presence  of  the  Blessed  Sacrament  535"
+      },
+      {
+        "count": 1,
+        "text": "Acts  in  Presence  of  the  Blessed  Sacrament  537"
+      },
+      {
+        "count": 1,
+        "text": "Acts  in  Presence  of  the  Blessed  Sacrament  5°3"
+      },
+      {
+        "count": 1,
+        "text": "Acts  in  Presence  of  the  Blessed  Sacrament  S°S"
+      },
+      {
+        "count": 1,
+        "text": "Acts  in  Presence  of  the  Blessed  Sacrament  £11"
+      },
+      {
+        "count": 1,
+        "text": "Acts  in  Presence  of  the*  Blessed  Sacrament  509"
+      },
+      {
+        "count": 1,
+        "text": "Acts  in  Presence  of  the.  Blessed  Sacrament  520"
+      },
+      {
+        "count": 1,
+        "text": "Another  Exercise  far  Communion  405"
+      },
+      {
+        "count": 1,
+        "text": "Another  Exercise  for  Communion  399"
+      },
+      {
+        "count": 1,
+        "text": "Another  Exercise  for  Communion  401"
+      },
+      {
+        "count": 1,
+        "text": "Another  Exercise  for  Communion  407"
+      },
+      {
+        "count": 1,
+        "text": "Another  Exercise  for  Communion  409"
+      },
+      {
+        "count": 1,
+        "text": "Another  Exercise  for  Communion  411"
+      },
+      {
+        "count": 1,
+        "text": "Another  Exercise  for  Communion  413"
+      },
+      {
+        "count": 1,
+        "text": "Another  Exercise  for  Communion  421"
+      },
+      {
+        "count": 1,
+        "text": "Another  Exercise  for  Communion  423"
+      },
+      {
+        "count": 1,
+        "text": "Another  Exercise  ftr  Communion  415"
+      },
+      {
+        "count": 1,
+        "text": "Benediction  of  the  Blessed  Sacrament"
+      },
+      {
+        "count": 1,
+        "text": "Benediction  of  the  Blessed  Sacrament  119"
+      },
+      {
+        "count": 1,
+        "text": "Benediction  of  the  Blessed  Sacrament  437"
+      },
+      {
+        "count": 1,
+        "text": "Contents  S3"
+      },
+      {
+        "count": 1,
+        "text": "Continual  Prayer"
+      },
+      {
+        "count": 1,
+        "text": "Daily  Attendance  at  Mass"
+      },
+      {
+        "count": 1,
+        "text": "Daily  Spiritual  Fctod"
+      },
+      {
+        "count": 1,
+        "text": "Daily  Spiritual  Food  $57"
+      },
+      {
+        "count": 1,
+        "text": "Daily  Spiritual  Food  659"
+      },
+      {
+        "count": 1,
+        "text": "Daily  Spiritual  Pood  651"
+      },
+      {
+        "count": 1,
+        "text": "Devotion  to  the  Blessed  Sacrament  125"
+      },
+      {
+        "count": 1,
+        "text": "Devotions  4o\\  the  Angels"
+      },
+      {
+        "count": 1,
+        "text": "Devotions  for  Confession  347"
+      },
+      {
+        "count": 1,
+        "text": "Devotions  for  Confession  355"
+      },
+      {
+        "count": 1,
+        "text": "Devotions  in  Honor  of  St.  Joseph  585"
+      },
+      {
+        "count": 1,
+        "text": "Devotions  ta  the  Amgels"
+      },
+      {
+        "count": 1,
+        "text": "Don't  Worry"
+      },
+      {
+        "count": 1,
+        "text": "Faith  and  Humor"
+      },
+      {
+        "count": 1,
+        "text": "Faith  and  Humor1"
+      },
+      {
+        "count": 1,
+        "text": "Father  Faber  on  Kindness  67"
+      },
+      {
+        "count": 1,
+        "text": "Father  Faber  on  Kindness  69"
+      },
+      {
+        "count": 1,
+        "text": "Fmih  and  Humor"
+      },
+      {
+        "count": 1,
+        "text": "Fraternal  Charity"
+      },
+      {
+        "count": 1,
+        "text": "Genetal  Devotions"
+      },
+      {
+        "count": 1,
+        "text": "Genfral  Devotions"
+      },
+      {
+        "count": 1,
+        "text": "Litany  for  Holy  Communion  393"
+      },
+      {
+        "count": 1,
+        "text": "Litany  of  the  '  Passion  481"
+      },
+      {
+        "count": 1,
+        "text": "Litany  of  the  Blessed  Sacrament"
+      },
+      {
+        "count": 1,
+        "text": "Litany  of  the  Saints"
+      },
+      {
+        "count": 1,
+        "text": "Litany  of  the  Saints  473"
+      },
+      {
+        "count": 1,
+        "text": "M6  Marriage  Service  and  Mass"
+      },
+      {
+        "count": 1,
+        "text": "Marriage  Service  and  Mass"
+      },
+      {
+        "count": 1,
+        "text": "Marriage  Service  and  Mass  68  j"
+      },
+      {
+        "count": 1,
+        "text": "Marriage  Service  and  Mass  687"
+      },
+      {
+        "count": 1,
+        "text": "Mass  for  Communion  .Days  371"
+      },
+      {
+        "count": 1,
+        "text": "Mass  for  Communion  Days  $6$"
+      },
+      {
+        "count": 1,
+        "text": "Mass  for  Communion  Days  361"
+      },
+      {
+        "count": 1,
+        "text": "Mass  for  Communion  Days  367"
+      },
+      {
+        "count": 1,
+        "text": "Mass  for  Communion  Days  369"
+      },
+      {
+        "count": 1,
+        "text": "Miscellaneous  Prayers  '  60s  -"
+      },
+      {
+        "count": 1,
+        "text": "Miscellaneous  Prayers  607"
+      },
+      {
+        "count": 1,
+        "text": "Miscellaneous  Prayers  615"
+      },
+      {
+        "count": 1,
+        "text": "Miscellaneous  Prayert"
+      },
+      {
+        "count": 1,
+        "text": "Morning  Prayer"
+      },
+      {
+        "count": 1,
+        "text": "Morning  Prayer  /  209"
+      },
+      {
+        "count": 1,
+        "text": "Morning  Prayer  211"
+      },
+      {
+        "count": 1,
+        "text": "Peace  is  Happiness"
+      },
+      {
+        "count": 1,
+        "text": "Prayers  <U  Holy  Mass  261"
+      },
+      {
+        "count": 1,
+        "text": "Prayers  During  the  Day"
+      },
+      {
+        "count": 1,
+        "text": "Prayers  During  the  Day  22$"
+      },
+      {
+        "count": 1,
+        "text": "Prayers  During  the  Day  225"
+      },
+      {
+        "count": 1,
+        "text": "Prayers  During  the  Day  227"
+      },
+      {
+        "count": 1,
+        "text": "Prayers  at  Hdy  Mass  253"
+      },
+      {
+        "count": 1,
+        "text": "Prayers  at  Holy  Mass  241"
+      },
+      {
+        "count": 1,
+        "text": "Prayers  at  Holy  Mass  249"
+      },
+      {
+        "count": 1,
+        "text": "Prayers  at  Holy  Mass  251"
+      },
+      {
+        "count": 1,
+        "text": "Prayers  at  Holy  Mass  265"
+      },
+      {
+        "count": 1,
+        "text": "Prayers  at  Holy  Mass  267"
+      },
+      {
+        "count": 1,
+        "text": "Prayers  at  Holy  Mass  271"
+      },
+      {
+        "count": 1,
+        "text": "Prayers  at  Holy  Mass  363"
+      },
+      {
+        "count": 1,
+        "text": "Prayers  at  Holy  Mass  369"
+      },
+      {
+        "count": 1,
+        "text": "Prayers  at  Holy  Mass  9$g"
+      },
+      {
+        "count": 1,
+        "text": "Prayers  for  Meditation"
+      },
+      {
+        "count": 1,
+        "text": "Prayers  for  Visits  to  the  Blessed  Sacrament  497"
+      },
+      {
+        "count": 1,
+        "text": "Reflections  on  the  Gems  of  the  Months  171"
+      },
+      {
+        "count": 1,
+        "text": "Reflections  on  the  Gems  of  the  Months  173"
+      },
+      {
+        "count": 1,
+        "text": "Reflections  on  the  Gems  of  the  Months  i6g"
+      },
+      {
+        "count": 1,
+        "text": "S40         The  Holy  Sacrifice  of  the  Mass"
+      },
+      {
+        "count": 1,
+        "text": "Sanctify  the  Month.  165"
+      },
+      {
+        "count": 1,
+        "text": "Spiritual  Reading"
+      },
+      {
+        "count": 1,
+        "text": "Te  Deum  Laudamus"
+      },
+      {
+        "count": 1,
+        "text": "The  Apostleship  of  Prayer"
+      },
+      {
+        "count": 1,
+        "text": "The  Apostleship  of  Prayer  151"
+      },
+      {
+        "count": 1,
+        "text": "The  Eucharistic  Rosary  341"
+      },
+      {
+        "count": 1,
+        "text": "The  Hdy  Sacrifice  of  the  Mass"
+      },
+      {
+        "count": 1,
+        "text": "The  Imitation  of  Chrid"
+      },
+      {
+        "count": 1,
+        "text": "The  Imitation  of  ChrisL"
+      },
+      {
+        "count": 1,
+        "text": "The  Ordinary  of  the  Mass  309"
+      },
+      {
+        "count": 1,
+        "text": "The  Ordinary  of  the  Mass  315"
+      },
+      {
+        "count": 1,
+        "text": "The  Ordinary  of  the  Mass  319"
+      },
+      {
+        "count": 1,
+        "text": "The  Ordinary  of  the  Mass  327"
+      },
+      {
+        "count": 1,
+        "text": "The  Ordinary  of  the  Mass  333"
+      },
+      {
+        "count": 1,
+        "text": "The  Ordinary  of  the  Mess"
+      },
+      {
+        "count": 1,
+        "text": "The  Seven  Penitential  Psalms  635"
+      },
+      {
+        "count": 1,
+        "text": "The  Seven  Penitential  Psalms  637"
+      },
+      {
+        "count": 1,
+        "text": "The  Seven  Penitential  Psalms  641"
+      },
+      {
+        "count": 1,
+        "text": "The  Seven  Penitential  Psalms  643"
+      },
+      {
+        "count": 1,
+        "text": "The  Stations  of  the  Cross  447"
+      },
+      {
+        "count": 1,
+        "text": "The  Stations  of  the  Cross  457"
+      },
+      {
+        "count": 1,
+        "text": "Third  Exercise  for  Communion  429"
+      },
+      {
+        "count": 1,
+        "text": "Thtrd  Exercise  far  Communion  427"
+      },
+      {
+        "count": 1,
+        "text": "Vesftrs  for  Sundays  693"
+      },
+      {
+        "count": 1,
+        "text": "Vespers  for  Sundays  695"
+      },
+      {
+        "count": 1,
+        "text": "Vespers  for  Sundays  699"
+      },
+      {
+        "count": 1,
+        "text": "Vespers  for  Sundays  7**"
+      },
+      {
+        "count": 1,
+        "text": "Vespers  for  Sundays  7*3"
+      },
+      {
+        "count": 1,
+        "text": "Vespers  for  Sundays  709"
+      },
+      {
+        "count": 1,
+        "text": "Vespers  for  Sundays  70S"
+      },
+      {
+        "count": 1,
+        "text": "Vespers  for  Sundays  719"
+      },
+      {
+        "count": 1,
+        "text": "Vespers  for  Sundays  ?©i"
+      },
+      {
+        "count": 1,
+        "text": "Visits  to  Jesus  in  the  Tabernacle"
+      }
+    ],
+    "rules": {
+      "R1": {
+        "lines": 28,
+        "words": 504
+      },
+      "R2": {
+        "lines": 771,
+        "words": 1646
+      },
+      "R3": {
+        "lines": 221,
+        "words": 221
+      },
+      "R4": {
+        "lines": 356,
+        "words": 1541
+      }
+    },
+    "wordsInCleanedFiles": 191657
+  },
+  "phaseSeconds": 0.804,
+  "archive": {
+    "format": "zstd",
+    "bytes": 2251117,
+    "sha256": "a461bb06eacbe72cf1e7ec72c5985c5d949ee10f35d9b0525b631b69fd1bcb65",
+    "rawSha256": "a35515fde8b5aa9e6a487427fa502055fda925c99c26abf3d598d9cef83a1470",
+    "repositoryPath": "services/bookstore/acquisition/processed/C058/snapshots/a35515fde8b5aa9e6a487427fa502055fda925c99c26abf3d598d9cef83a1470/book.sqlite.zst"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "catalogueId": "C067",
+  "title": "Latin Library Corpus",
+  "author": "The Latin Library; 691 indexed individual works (mixed authors)",
+  "status": "acquired",
+  "rights": "Private ingestion of entire pinned crawl, including pages flagged for publication exclusions. The Latin Library has site-level terms; source metadata and per-page provenance retained. No universal redistribution clearance asserted; publication hold.",
+  "sourceUrls": [
+    "https://www.thelatinlibrary.com/",
+    "https://codeload.github.com/nkprasad12/TheLatinLibrary/tar.gz/0add164aa2de66ad51f10afdced5a84d564132e7"
+  ],
+  "sources": [
+    {
+      "sourceUrl": "https://codeload.github.com/nkprasad12/TheLatinLibrary/tar.gz/0add164aa2de66ad51f10afdced5a84d564132e7",
+      "sha256": "1acf1f6999cea8c753127dccc141e006fd679b30d7f4ab1aa69eb0b4486d4b5c",
+      "bytes": 42341669,
+      "repositoryPath": "services/bookstore/acquisition/inbox/C067/2026-12-23/archive-index.json",
+      "format": "split-tar.gz",
+      "notes": "Exact original archive, 29 ordered verified chunks; generated reader sources are restored by render-crawl.py and verified by render-index.json.gz."
+    }
+  ],
+  "sourceCompleteness": "Complete pinned October 31, 2026 Latin Library crawl: 2682 raw pages verified individually against original manifest SHA-256; 2465 work pages; 691 distinct work IDs; 94 upstream publication-excluded pages explicitly retained privately. Every page staged; no deliberate excerpts; scope is entire pinned crawl, not attestation of current live site's completeness or historical printed editions. Exact HTML, manifest and audit preserved in archive.",
+  "archivedSources": [
+    {
+      "repositoryPath": "services/bookstore/acquisition/inbox/C067/2026-12-23/archive-index.json",
+      "sha256": "3e1adc234e8e305fe87c876e40902205e2bc44b3daa3ff959d22b66f1897b32a",
+      "bytes": 5600
+    },
+    {
+      "repositoryPath": "services/bookstore/acquisition/inbox/C067/2026-12-23/render-index.json.gz",
+      "sha256": "57f63b97aaa50b1660ae4f84f2e94b87f6b63d48e674fd319e03dc87d09aa981",
+      "bytes": 283713
+    },
+    {
+      "repositoryPath": "services/bookstore/acquisition/inbox/C067/2026-12-23/stage-manifest.json.gz",
+      "sha256": "4042c2f7387e196c2d5c7ce42c8dc954c7898f3efd99a1deff486f6a8216296b",
+      "bytes": 373992
+    }
+  ],
+  "rightsEvidence": [
+    "https://www.thelatinlibrary.com/about.html",
+    "https://github.com/nkprasad12/TheLatinLibrary/tree/0add164aa2de66ad51f10afdced5a84d564132e7",
+    "https://github.com/nkprasad12/TheLatinLibrary/blob/0add164aa2de66ad51f10afdced5a84d564132e7/audit/README.md"
+  ],
+  "internalReaderLimitation": "Current generic triple_ingest text_source stores the rendered source body in the English text_blocks field even when the source is Latin or multilingual. No text loss: exact original pages, rendered bytes, graph nodes, FTS and embedding inputs are preserved and verified. Language field normalization is a separate architecture-level correction; no publication clearance."
+}

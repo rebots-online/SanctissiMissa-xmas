@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.1.0",
+  "catalogueId": "C017",
+  "title": "Baltimore Catechism No. 1",
+  "sourceStatus": "acquired",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "author": "Third Plenary Council of Baltimore; edition contributors",
+    "catalogueId": "C017",
+    "rights": "No complete rights clearance recorded; internal acquisition only, publication hold.",
+    "rightsEvidence": [
+      {
+        "checkedDate": "2026-12-23",
+        "evidenceUrl": "https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/blob/05d0029395cee697416d1634d2d9a8c2adeb44d1/services/bookstore/acquisition/inbox/C017/pg-14551/metadata.yaml",
+        "licencePolicyUrl": "https://www.gutenberg.org/policy/license.html",
+        "metadataBlobSha": "95f112173e5a83685635506ad8cb1e0d8c137c6e",
+        "originalCatalogueUrl": "https://www.gutenberg.org/ebooks/14551",
+        "scope": "Source assertion only; US public domain, not territorial clearance or publication approval",
+        "sourceId": "14551",
+        "sourceSha256": "a6430e8d9f709e76972e79997e2bd5912181bc7b9bd187d36c346a300db1dcc0",
+        "statement": "Public domain in the USA."
+      }
+    ],
+    "sourceCompleteness": "exact acquisition batch source(s) verified; edition completeness and publication rights not yet verified",
+    "sourceUrls": [
+      "https://www.gutenberg.org/ebooks/14551"
+    ],
+    "status": "acquired",
+    "title": "Baltimore Catechism No. 1"
+  },
+  "sources": [
+    {
+      "source_identity": "C017:source:0:a6430e8d9f709e76972e79997e2bd5912181bc7b9bd187d36c346a300db1dcc0",
+      "sha256": "a6430e8d9f709e76972e79997e2bd5912181bc7b9bd187d36c346a300db1dcc0",
+      "byte_length": 91693,
+      "source_url": "https://github.com/GITenberg/A-Catechism-of-Christian-Doctrine_14551/blob/master/14551.txt"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 1,
+    "nodes": 517,
+    "edges": 516,
+    "text_blocks": 515,
+    "reader_order": 515,
+    "search": 515,
+    "embedding_inputs": 515,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "HAS_SECTION": 516
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 515,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 860160,
+    "sha256": "a012ea00328535086cae760cbc1dbacb040629479a3524342df63336fe96e521",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-24T16:12:35Z",
+  "readerExclusions": {
+    "frontMatterBlocks": 0,
+    "linkParagraphs": 0
+  },
+  "phaseSeconds": 0.04,
+  "archive": {
+    "format": "zstd",
+    "bytes": 148018,
+    "sha256": "6f62c99534b797b1e89c79b6dd5f76c997d9490d1a3df995272d93b8aa2a023e",
+    "rawSha256": "a012ea00328535086cae760cbc1dbacb040629479a3524342df63336fe96e521",
+    "repositoryPath": "services/bookstore/acquisition/processed/C017/snapshots/a012ea00328535086cae760cbc1dbacb040629479a3524342df63336fe96e521/book.sqlite.zst"
+  }
+}
