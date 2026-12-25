@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.1.0",
+  "catalogueId": "C062",
+  "title": "Clementine Vulgate Bible",
+  "sourceStatus": "corpus",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "author": "Attributed to St. Jerome; Clementine Vulgate edition lineage",
+    "catalogueId": "C062",
+    "rights": "Existing bundled corpus; exact edition completeness and rights scope not reassessed.",
+    "sourceCompleteness": "Existing base corpus includes 34,753 nonblank Latin verse rows, not fully reconciled to Clementine edition. corpus_version corpus-2026.12.17-0845, vendored commit 1022c77c217b; exact edition provenance not established.",
+    "sourceUrls": [
+      "https://sanctissimissa.online/#reading-list",
+      "https://www.latinvulgate.com/"
+    ],
+    "status": "corpus",
+    "title": "Clementine Vulgate Bible"
+  },
+  "sources": [
+    {
+      "source_identity": "approved-corpus:C062",
+      "sha256": "0ca3a578bc69feafe51257e4f950f7fdc563995982c67617a45fe81bc06b4238",
+      "byte_length": 221220864,
+      "source_url": null
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 1,
+    "nodes": 37220,
+    "edges": 37219,
+    "text_blocks": 35812,
+    "reader_order": 35812,
+    "search": 35812,
+    "embedding_inputs": 35812,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "HAS_CHAPTER": 1334,
+    "HAS_SECTION": 73,
+    "HAS_VERSE": 35812
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 35812,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 31432704,
+    "sha256": "01f8f4d6272db39029194feb0112764bebb1ed53b78d1ab8b14dc3488b94ce25",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-24T16:13:02Z",
+  "phaseSeconds": 1.304,
+  "archive": {
+    "format": "zstd",
+    "bytes": 7868433,
+    "sha256": "90d962b1b4863b67d946d19a0cbcf0748bcd87f614e26c6a764113d4c02f031a",
+    "rawSha256": "01f8f4d6272db39029194feb0112764bebb1ed53b78d1ab8b14dc3488b94ce25",
+    "parts": [
+      {
+        "filename": "book.sqlite.zst.part000",
+        "bytes": 3000000,
+        "sha256": "ebf0748acf17c89b5f493268eb8f2216877d205228de2c026cc8c5f5ab310d6b"
+      },
+      {
+        "filename": "book.sqlite.zst.part001",
+        "bytes": 3000000,
+        "sha256": "c260f69fcc6c19f0ff87411403582b175006d5974ef82bfa73093324d1e3a590"
+      },
+      {
+        "filename": "book.sqlite.zst.part002",
+        "bytes": 1868433,
+        "sha256": "cbf8d5afbcaef0b20a56a2ebadbead1734dc3fca7eed34c08e99266bdbed39fd"
+      }
+    ],
+    "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length."
+  }
+}

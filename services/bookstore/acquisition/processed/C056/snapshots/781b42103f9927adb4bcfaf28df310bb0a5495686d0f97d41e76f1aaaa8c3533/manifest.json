@@ -1,0 +1,1017 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.1.0",
+  "catalogueId": "C056",
+  "title": "Golden Manual",
+  "sourceStatus": "acquired",
+  "publication": "Private intake and QA; exact source evidence and complete-source hash verified, no public promotion.",
+  "sourceAssessment": {
+    "acquisitionBatch": "services/bookstore/acquisition/inbox/batch-2026-12-23-exact-archive-originals.json",
+    "author": "Catholic Church",
+    "catalogueId": "C056",
+    "priorRegisteredAuthor": "Compiled from approved Catholic sources; individual compiler unresolved",
+    "priorRegisteredTitle": "Golden Manual: guide to Catholic devotion, public and private",
+    "priorRights": "No complete rights clearance recorded; internal acquisition only, publication hold.",
+    "priorSourceCompleteness": "not acquired",
+    "priorSourceStatus": "missing",
+    "rights": "Private intake and QA; exact source evidence and complete-source hash verified, no public promotion.",
+    "sourceCompleteness": "Full imprint and historical approbation through alphabetical index and printer colophon, source scan as published. Complete provider OCR byte set; scan-level collation (OCR legibility) pending, not an excerpt product.",
+    "sourceScopeAudit": {
+      "completePrintedEditionAttested": false,
+      "exactRequestedEdition": true,
+      "independentLineByLineComparison": false,
+      "providerSha1AndMD5Verified": true,
+      "selectedWorkContentAcquired": true,
+      "sourceSetCoverageVerified": true
+    },
+    "sourceUrls": [
+      "https://archive.org/details/TheGoldenManual1850",
+      "https://archive.org/download/TheGoldenManual1850/TheGoldenManual1850_djvu.txt"
+    ],
+    "status": "acquired",
+    "title": "Golden Manual"
+  },
+  "sources": [
+    {
+      "source_identity": "C056:source:0:946322e4dcc8965a2b5f013efd91a0bb8e9038c982e41d1c0ab275fcd8b0d806",
+      "sha256": "946322e4dcc8965a2b5f013efd91a0bb8e9038c982e41d1c0ab275fcd8b0d806",
+      "byte_length": 1714437,
+      "source_url": "https://archive.org/download/TheGoldenManual1850/TheGoldenManual1850_djvu.txt"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 1,
+    "nodes": 15587,
+    "edges": 15586,
+    "text_blocks": 15585,
+    "reader_order": 15585,
+    "search": 15585,
+    "embedding_inputs": 15602,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "HAS_SECTION": 15586
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 15602,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 19333120,
+    "sha256": "781b42103f9927adb4bcfaf28df310bb0a5495686d0f97d41e76f1aaaa8c3533",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-24T16:48:11Z",
+  "readerExclusions": {
+    "frontMatterBlocks": 0,
+    "linkParagraphs": 0
+  },
+  "cleaning": {
+    "checks": "passed",
+    "filesCleaned": 1,
+    "removedHeadings": [
+      {
+        "count": 36,
+        "text": "INSTRUCTIONS  AND  DEVOTIONS"
+      },
+      {
+        "count": 28,
+        "text": "OFFICE  OF  THE  BLESSED  VIRGIN."
+      },
+      {
+        "count": 17,
+        "text": "HYMNS."
+      },
+      {
+        "count": 15,
+        "text": "FOR  THE  SICK."
+      },
+      {
+        "count": 14,
+        "text": "APPENDIX."
+      },
+      {
+        "count": 12,
+        "text": "DEVOTIONS  FOR  MASS."
+      },
+      {
+        "count": 12,
+        "text": "INDEX."
+      },
+      {
+        "count": 11,
+        "text": "FOR  COMMUNION."
+      },
+      {
+        "count": 9,
+        "text": "CANON  OF  THE  MASS."
+      },
+      {
+        "count": 9,
+        "text": "ORDINARY  OF  THE  MASS."
+      },
+      {
+        "count": 9,
+        "text": "STATIONS  OF  THE  CROSS."
+      },
+      {
+        "count": 8,
+        "text": "VESPERS  FOR  SUNDAYS  AND  FESTIVALS."
+      },
+      {
+        "count": 7,
+        "text": "A METHOD  OF  HEARING  MASS"
+      },
+      {
+        "count": 7,
+        "text": "INSTRUCTIONS  FOR  HEARING  MASS."
+      },
+      {
+        "count": 7,
+        "text": "PRAYERS  AND  DEVOTIONS."
+      },
+      {
+        "count": 7,
+        "text": "THE  SACRAMENT  OF  BAPTISM."
+      },
+      {
+        "count": 6,
+        "text": "COMPLINE."
+      },
+      {
+        "count": 6,
+        "text": "MORNING."
+      },
+      {
+        "count": 6,
+        "text": "THE  BURIAL  OF  THE  DEAD."
+      },
+      {
+        "count": 5,
+        "text": "DEVOTION  TO  THE"
+      },
+      {
+        "count": 5,
+        "text": "EVENING."
+      },
+      {
+        "count": 5,
+        "text": "LAUDS."
+      },
+      {
+        "count": 5,
+        "text": "ORDINARY  OP  THE  MASS."
+      },
+      {
+        "count": 5,
+        "text": "PRAYERS  FOR  THE  DEAD."
+      },
+      {
+        "count": 5,
+        "text": "PRIVATE  PRAYERS."
+      },
+      {
+        "count": 5,
+        "text": "THE  ROSARY  OF  THE"
+      },
+      {
+        "count": 4,
+        "text": "FAMILY  PRAYERS."
+      },
+      {
+        "count": 4,
+        "text": "LITANY  OF  THE  SAINTS."
+      },
+      {
+        "count": 4,
+        "text": "MATINS."
+      },
+      {
+        "count": 4,
+        "text": "MOST  BLESSED  VIRGIN  MARY."
+      },
+      {
+        "count": 4,
+        "text": "OCCASIONAL  PRAYERS."
+      },
+      {
+        "count": 4,
+        "text": "THE  PSALTER  OF  JESUS."
+      },
+      {
+        "count": 4,
+        "text": "THE  SACRAMENT  OP  BAPTISM."
+      },
+      {
+        "count": 3,
+        "text": "BENEDICTION  AFTER  CHILDBIRTH."
+      },
+      {
+        "count": 3,
+        "text": "CANON  OP  THE  MASS."
+      },
+      {
+        "count": 3,
+        "text": "FOR  CONFESSION."
+      },
+      {
+        "count": 3,
+        "text": "HYMNS,"
+      },
+      {
+        "count": 3,
+        "text": "INSTRUCTIONS  ON  INDULGENCES,"
+      },
+      {
+        "count": 3,
+        "text": "PRATERS  AND  DEVOTIONS."
+      },
+      {
+        "count": 3,
+        "text": "PRAYERS  FOR  A HAPPY  DEATH."
+      },
+      {
+        "count": 3,
+        "text": "STATIONS  OP  THE  CROSS."
+      },
+      {
+        "count": 3,
+        "text": "THE  SACRAMENT  OF  CONFIRMATION,"
+      },
+      {
+        "count": 3,
+        "text": "THE  SACRAMENT  OP  CONFIRMATION."
+      },
+      {
+        "count": 3,
+        "text": "THE  SACRAMENT  OP  MATRIMONY."
+      },
+      {
+        "count": 3,
+        "text": "VESPERS."
+      },
+      {
+        "count": 2,
+        "text": "AFTER  COMMUNION."
+      },
+      {
+        "count": 2,
+        "text": "AN  EXERCISE  OF  UNION"
+      },
+      {
+        "count": 2,
+        "text": "AN  EXERCISE  OP  UNION"
+      },
+      {
+        "count": 2,
+        "text": "CHRISTIAN  DOCTRINE."
+      },
+      {
+        "count": 2,
+        "text": "CONTENTS."
+      },
+      {
+        "count": 2,
+        "text": "FOR  THE  FAITHFUL  DEPARTED."
+      },
+      {
+        "count": 2,
+        "text": "LITANY  OP  THE  SAINTS."
+      },
+      {
+        "count": 2,
+        "text": "MEDITATIONS  FOR  THE  WEEK."
+      },
+      {
+        "count": 2,
+        "text": "MOST  BLESSED  VIRGIN  MART."
+      },
+      {
+        "count": 2,
+        "text": "OFFICE  OF  THE  BLESSED  VIRGIN,"
+      },
+      {
+        "count": 2,
+        "text": "PENITENTIAL  PSALMS."
+      },
+      {
+        "count": 2,
+        "text": "PRAYERS  TO  THE  BLESSED  VIRGIN."
+      },
+      {
+        "count": 2,
+        "text": "PRIVATE  PRATERS."
+      },
+      {
+        "count": 2,
+        "text": "Pray  for  us."
+      },
+      {
+        "count": 2,
+        "text": "TERCE."
+      },
+      {
+        "count": 2,
+        "text": "THE  GOLDEN  LITANY."
+      },
+      {
+        "count": 2,
+        "text": "THE  SACRAMENT  OF  CONFIRMATION."
+      },
+      {
+        "count": 2,
+        "text": "THE  SACRAMENT  OF  MATRIMONY."
+      },
+      {
+        "count": 1,
+        "text": ". A METHOD  OF  HEARING  MASS"
+      },
+      {
+        "count": 1,
+        "text": ". THE  BURIAL  OP  THE  DEAD."
+      },
+      {
+        "count": 1,
+        "text": "124  STATIONS  OF  THE  CROSS."
+      },
+      {
+        "count": 1,
+        "text": "142  ‘ THE  ROTARY  OF  THE"
+      },
+      {
+        "count": 1,
+        "text": "160  SEVEN  DOLOURS  OF  THE  BLESSED  VIRGIN  MART."
+      },
+      {
+        "count": 1,
+        "text": "170  INSTRUCTIONS  AND  DEVOTIONS"
+      },
+      {
+        "count": 1,
+        "text": "176  INSTRUCTIONS  AND  DEVOTIONS"
+      },
+      {
+        "count": 1,
+        "text": "18  SUMMARY  OF  FAITH  AND  PRACTICE."
+      },
+      {
+        "count": 1,
+        "text": "186  INSTRUCTIONS  AND  DEVOTIONS"
+      },
+      {
+        "count": 1,
+        "text": "192  INSTRUCTIONS  ON  INDULGENCES."
+      },
+      {
+        "count": 1,
+        "text": "194  INSTRUCTIONS  ON  INDULGENCES,"
+      },
+      {
+        "count": 1,
+        "text": "2 66  INSTRUCTIONS  FOR  HEARING  MASS."
+      },
+      {
+        "count": 1,
+        "text": "20  SUMMARY  OF  FAITH  AND  PRACTICE."
+      },
+      {
+        "count": 1,
+        "text": "224  ORDINARY  OF  THE  MASS."
+      },
+      {
+        "count": 1,
+        "text": "228  ORDINARY  OF  THE  MASS."
+      },
+      {
+        "count": 1,
+        "text": "246  CANON  OF  THE  MASS."
+      },
+      {
+        "count": 1,
+        "text": "264  INSTRUCTIONS  FOR  HEARING  MASS."
+      },
+      {
+        "count": 1,
+        "text": "272  INSTRUCTIONS  FOR  HEARING  MASS."
+      },
+      {
+        "count": 1,
+        "text": "274  INSTRUCTIONS  FOR  HEARING  MASS."
+      },
+      {
+        "count": 1,
+        "text": "322  INSTRUCTIONS  AND  DEVOTIONS"
+      },
+      {
+        "count": 1,
+        "text": "328  INSTRUCTIONS  AND  DEVOTIONS"
+      },
+      {
+        "count": 1,
+        "text": "348  A METHOD  OF  HEARINO  MASS"
+      },
+      {
+        "count": 1,
+        "text": "368  A VISIT  TO  THE  MOST  HOLY  SACRAMENT."
+      },
+      {
+        "count": 1,
+        "text": "370  A VISIT  TO  THE  MOST  HOLY  SACRAMENT."
+      },
+      {
+        "count": 1,
+        "text": "394  PRAYERS  TO  THE  BLESSED  VIRGIN."
+      },
+      {
+        "count": 1,
+        "text": "400  INSTRUCTIONS  AND  DEVOTIONS"
+      },
+      {
+        "count": 1,
+        "text": "550  ~ OFFICE  OF  THE  BLESSED  VIRGIN."
+      },
+      {
+        "count": 1,
+        "text": "576  OFFICE  OF  THE  BLESSED  VIRGIN."
+      },
+      {
+        "count": 1,
+        "text": "600  OFFICE  OF  THE  IMMACULATE  CONCEPTION"
+      },
+      {
+        "count": 1,
+        "text": "602  OPPICE  OF  THE  IMMACULATE  CONCEPTION"
+      },
+      {
+        "count": 1,
+        "text": "61  OCCASIONAL  PRAYERS."
+      },
+      {
+        "count": 1,
+        "text": "630  LITANY  OP  THE  HOLY  NAME  OP  JESUS."
+      },
+      {
+        "count": 1,
+        "text": "740  APPENDIX."
+      },
+      {
+        "count": 1,
+        "text": "8TATION3  OF  THE  CROSS."
+      },
+      {
+        "count": 1,
+        "text": "8TATION8  OF  THE  CROSS."
+      },
+      {
+        "count": 1,
+        "text": "A MASS  OF  THANKSGIVING"
+      },
+      {
+        "count": 1,
+        "text": "A MASS  OP  THANKSGIVING"
+      },
+      {
+        "count": 1,
+        "text": "A METHOD  OF  HEARING  MASS."
+      },
+      {
+        "count": 1,
+        "text": "A SCRIPTURAL  LITANY."
+      },
+      {
+        "count": 1,
+        "text": "A VISIT  TO  THE  MOST  HOLY  SACRAMENT.  367"
+      },
+      {
+        "count": 1,
+        "text": "A VISIT  TO  THE  MOST  HOLY  SACRAMENT.  369"
+      },
+      {
+        "count": 1,
+        "text": "A VISIT  TO  THE  MOST  HOLY  SACRAMENT.  371"
+      },
+      {
+        "count": 1,
+        "text": "AFPENDIX#  729"
+      },
+      {
+        "count": 1,
+        "text": "APPENDIX.  739"
+      },
+      {
+        "count": 1,
+        "text": "BY  WAY  OF  MEDITATION."
+      },
+      {
+        "count": 1,
+        "text": "BY  WAY  OP  MEDITATION."
+      },
+      {
+        "count": 1,
+        "text": "CANON  OF  THE  MASS,"
+      },
+      {
+        "count": 1,
+        "text": "CANON  OF  THE  MASS.  237"
+      },
+      {
+        "count": 1,
+        "text": "COMPLINE,"
+      },
+      {
+        "count": 1,
+        "text": "COMPLINE.  519"
+      },
+      {
+        "count": 1,
+        "text": "COMPLINE.  ol5"
+      },
+      {
+        "count": 1,
+        "text": "DEVOTIONS  FOE  MAS8."
+      },
+      {
+        "count": 1,
+        "text": "DEVOTIONS  FOE  MASS."
+      },
+      {
+        "count": 1,
+        "text": "DEVOTIONS  POE  HASS."
+      },
+      {
+        "count": 1,
+        "text": "DEVOTIONS  POE  MASS."
+      },
+      {
+        "count": 1,
+        "text": "EVENING,"
+      },
+      {
+        "count": 1,
+        "text": "EVENING.  57"
+      },
+      {
+        "count": 1,
+        "text": "FOE  CONFESSION."
+      },
+      {
+        "count": 1,
+        "text": "FOR  AN  INTENDING  COMMUNICANT."
+      },
+      {
+        "count": 1,
+        "text": "FOR  AN  INTENDING  COMMUNICANT.  349"
+      },
+      {
+        "count": 1,
+        "text": "FOR  COMMUNION*"
+      },
+      {
+        "count": 1,
+        "text": "FOR  COMMUNION.  339"
+      },
+      {
+        "count": 1,
+        "text": "FOR  CONFESSION.  173"
+      },
+      {
+        "count": 1,
+        "text": "FOR  CONFESSION.  175"
+      },
+      {
+        "count": 1,
+        "text": "FOR  CONFESSION.  183"
+      },
+      {
+        "count": 1,
+        "text": "FOR  THE  8ICK."
+      },
+      {
+        "count": 1,
+        "text": "FOR  THE  FAITHFUL  DEPARTED.  259"
+      },
+      {
+        "count": 1,
+        "text": "FOR  THE  SICK*"
+      },
+      {
+        "count": 1,
+        "text": "FOR  THE  SICK.  445"
+      },
+      {
+        "count": 1,
+        "text": "FRAYERS  AND  DEVOTIONS."
+      },
+      {
+        "count": 1,
+        "text": "HYMNS#"
+      },
+      {
+        "count": 1,
+        "text": "HYMNS.  721"
+      },
+      {
+        "count": 1,
+        "text": "I'HE  CREED  OF  ST.  ATHANASIUS."
+      },
+      {
+        "count": 1,
+        "text": "INDEX,"
+      },
+      {
+        "count": 1,
+        "text": "INDEX.  747"
+      },
+      {
+        "count": 1,
+        "text": "INDEX.  753"
+      },
+      {
+        "count": 1,
+        "text": "INSTRUCTIONS  FOR  HEARING  MASS.  271"
+      },
+      {
+        "count": 1,
+        "text": "INSTRUCTIONS  ON  INDULGENCES."
+      },
+      {
+        "count": 1,
+        "text": "LAST  GOSFEL*"
+      },
+      {
+        "count": 1,
+        "text": "LAUDS,"
+      },
+      {
+        "count": 1,
+        "text": "LAUDS.  54  7"
+      },
+      {
+        "count": 1,
+        "text": "LAUDS.  553"
+      },
+      {
+        "count": 1,
+        "text": "LITANIES.  617"
+      },
+      {
+        "count": 1,
+        "text": "LITANT  OF  THE  BLESSED  VIRGIN."
+      },
+      {
+        "count": 1,
+        "text": "LITANY  OF  INTERCESSION  FOR  ENGLAND*"
+      },
+      {
+        "count": 1,
+        "text": "LITANY  OF  PENANCE."
+      },
+      {
+        "count": 1,
+        "text": "LITANY  OF  ST.  FRANCIS  XAVIER."
+      },
+      {
+        "count": 1,
+        "text": "LITANY  OF  ST.  JOSEPH."
+      },
+      {
+        "count": 1,
+        "text": "LITANY  OF  THE  BLESSED  SACRAMENT."
+      },
+      {
+        "count": 1,
+        "text": "LITANY  OF  THE  DYING."
+      },
+      {
+        "count": 1,
+        "text": "LITANY  OF  THE  HOLY  ANQEL8."
+      },
+      {
+        "count": 1,
+        "text": "LITANY  OF  THE  HOLY  GHOST."
+      },
+      {
+        "count": 1,
+        "text": "LITANY  OF  THE  HOLY  NAME  OF  JESUS."
+      },
+      {
+        "count": 1,
+        "text": "LITANY  OF  THE  INCARNATE  WORD."
+      },
+      {
+        "count": 1,
+        "text": "LITANY  OF  THE  PASSION."
+      },
+      {
+        "count": 1,
+        "text": "LITANY  OP  THE  HOLY  NAME  Of  JESUS."
+      },
+      {
+        "count": 1,
+        "text": "MATINS,"
+      },
+      {
+        "count": 1,
+        "text": "MATINS.  539"
+      },
+      {
+        "count": 1,
+        "text": "MOST  BLESSED  VIRGIN  MART.  151"
+      },
+      {
+        "count": 1,
+        "text": "MOST  BLESSED  VIRGIN  MART.  155"
+      },
+      {
+        "count": 1,
+        "text": "MOST  BLESSED  VIRGIN  MARY.  157"
+      },
+      {
+        "count": 1,
+        "text": "NONE."
+      },
+      {
+        "count": 1,
+        "text": "OCCASIONAL  PRAYER8."
+      },
+      {
+        "count": 1,
+        "text": "OCCASIONAL  PRAYERS*"
+      },
+      {
+        "count": 1,
+        "text": "OEDINAEY  OP  THE  MASS."
+      },
+      {
+        "count": 1,
+        "text": "OF  THE  BLESSED  MARY."
+      },
+      {
+        "count": 1,
+        "text": "OF  THE  BLESSED  MARY.  60 1"
+      },
+      {
+        "count": 1,
+        "text": "OFFICE  OF  THE  BLE88ED  VIRGIN."
+      },
+      {
+        "count": 1,
+        "text": "OFFICE  OF  THE  BLESSED  VIKGIN."
+      },
+      {
+        "count": 1,
+        "text": "OFFICE  OF  THF  B7.ESSED  VIRGIN,"
+      },
+      {
+        "count": 1,
+        "text": "ORDINARY  OF  THE  MA88.  209"
+      },
+      {
+        "count": 1,
+        "text": "ORDINARY  OF  THE  MAMS.  211"
+      },
+      {
+        "count": 1,
+        "text": "ORDINARY  OF  THE  MASS,"
+      },
+      {
+        "count": 1,
+        "text": "ORDINARY  OF  THE  MASS.  213"
+      },
+      {
+        "count": 1,
+        "text": "ORDINARY  OP  THE  MAS8."
+      },
+      {
+        "count": 1,
+        "text": "ORDINARY  OP  THE  MASS.  215"
+      },
+      {
+        "count": 1,
+        "text": "OTHER  OCCASIONAL  PSALMS."
+      },
+      {
+        "count": 1,
+        "text": "OTHER  OCCASIONAL  PSALMS.  611"
+      },
+      {
+        "count": 1,
+        "text": "PENITENTIAL  PSALM&."
+      },
+      {
+        "count": 1,
+        "text": "PIOUS  EJACULATIONS"
+      },
+      {
+        "count": 1,
+        "text": "POK  CONFESSION."
+      },
+      {
+        "count": 1,
+        "text": "POR  AN  INTENDING  COMMUNICANT.  351"
+      },
+      {
+        "count": 1,
+        "text": "POR  COMMUNION."
+      },
+      {
+        "count": 1,
+        "text": "POR  CONFESSION.  177"
+      },
+      {
+        "count": 1,
+        "text": "POR  THE  SICK."
+      },
+      {
+        "count": 1,
+        "text": "PRATERS  AND  DEVOTIONS.  89"
+      },
+      {
+        "count": 1,
+        "text": "PRATERS  FOR  A HAPPY  DEATH."
+      },
+      {
+        "count": 1,
+        "text": "PRATERS  FOR  THE  DEAD."
+      },
+      {
+        "count": 1,
+        "text": "PRATERS  FOR  THE  DEAD.  497"
+      },
+      {
+        "count": 1,
+        "text": "PRAYERS  AMD  DEVOTIONS."
+      },
+      {
+        "count": 1,
+        "text": "PRAYERS  AND  DEVOTION8."
+      },
+      {
+        "count": 1,
+        "text": "PRAYERS  FOR  A HAPPY  DEATH*"
+      },
+      {
+        "count": 1,
+        "text": "PRAYERS  TO  THE  BLESSED  VIRGIN.  391"
+      },
+      {
+        "count": 1,
+        "text": "PRIME*  563"
+      },
+      {
+        "count": 1,
+        "text": "PRIME."
+      },
+      {
+        "count": 1,
+        "text": "PRIVATE  PRAYBR8."
+      },
+      {
+        "count": 1,
+        "text": "PRIVATE  PRAYERS*"
+      },
+      {
+        "count": 1,
+        "text": "PltAYERS  AND  DEVOTIONS."
+      },
+      {
+        "count": 1,
+        "text": "SACRED  HEART  OF  JESUS."
+      },
+      {
+        "count": 1,
+        "text": "SACRED  HEART  OF  JESUS.  379"
+      },
+      {
+        "count": 1,
+        "text": "SACRED  HEART  OF  JESl'S."
+      },
+      {
+        "count": 1,
+        "text": "SACRED  HEART  OF  MART*"
+      },
+      {
+        "count": 1,
+        "text": "STATI0N8  OF  THE  CROSS."
+      },
+      {
+        "count": 1,
+        "text": "STATIONS  OF  THE  CROSS*"
+      },
+      {
+        "count": 1,
+        "text": "STATIONS  OF  THE  CROSS.  113"
+      },
+      {
+        "count": 1,
+        "text": "SUMMARY  OF  FAITH  AND  PRACTICE.  19"
+      },
+      {
+        "count": 1,
+        "text": "TAB  PSALTER  OF  JESUS.  103"
+      },
+      {
+        "count": 1,
+        "text": "THE  8ACRAMENT  OF  CONFIRMATION."
+      },
+      {
+        "count": 1,
+        "text": "THE  PSALTER  OF  JE8U8."
+      },
+      {
+        "count": 1,
+        "text": "THE  PSALTER  OF  JESUS*"
+      },
+      {
+        "count": 1,
+        "text": "THE  PSALTER  OP  JESUS."
+      },
+      {
+        "count": 1,
+        "text": "THE  SACRAMENT  OF  MATRIMONY*  431"
+      },
+      {
+        "count": 1,
+        "text": "THE  SACRAMENT  OP  CONFIRMATION.  417"
+      },
+      {
+        "count": 1,
+        "text": "THE  SACRAMENT  OP  MATRIMONY,"
+      },
+      {
+        "count": 1,
+        "text": "THURSDAY.  73"
+      },
+      {
+        "count": 1,
+        "text": "VESPERS  POR  SUNDAYS  AND  FESTIVALS."
+      },
+      {
+        "count": 1,
+        "text": "WITH  DEVOTIONS."
+      },
+      {
+        "count": 1,
+        "text": "WITH  DEVOTIONS.  195"
+      },
+      {
+        "count": 1,
+        "text": "WITH  THE  SACRED  HEART  OP  JESUS."
+      },
+      {
+        "count": 1,
+        "text": "WITH  THE  SACRED  HEART  OP  JESUS.  3C9"
+      }
+    ],
+    "rules": {
+      "R2": {
+        "lines": 829,
+        "words": 2255
+      },
+      "R3": {
+        "lines": 636,
+        "words": 636
+      },
+      "R4": {
+        "lines": 521,
+        "words": 1756
+      }
+    },
+    "wordsInCleanedFiles": 267366
+  },
+  "phaseSeconds": 1.055,
+  "archive": {
+    "format": "zstd",
+    "bytes": 3532363,
+    "sha256": "9ff32a9792354f4263a96f6721825c6d784f5738996f0b05a71c5e01350d2d8d",
+    "rawSha256": "781b42103f9927adb4bcfaf28df310bb0a5495686d0f97d41e76f1aaaa8c3533",
+    "parts": [
+      {
+        "filename": "book.sqlite.zst.part000",
+        "bytes": 3000000,
+        "sha256": "39bffa7bd02bd53c8b607059024c31f688109a32e876282f25448c32f0fa25ef"
+      },
+      {
+        "filename": "book.sqlite.zst.part001",
+        "bytes": 532363,
+        "sha256": "db986c000a7a131bef0af8a74e16f2a127896682b5e0175738daac5ad7f067a7"
+      }
+    ],
+    "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length."
+  }
+}

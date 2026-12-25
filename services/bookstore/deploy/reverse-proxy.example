@@ -1,0 +1,55 @@
+# ==============================================================================
+# SanctissiMissa Bookstore — Reverse Proxy Drop-In Snippets
+# ==============================================================================
+# The bookstore service listens on 127.0.0.1:8787 with TRUST_PROXY=true.
+# Pick whichever reverse proxy already terminates SSL in your environment.
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# OPTION A — Homelab Existing Nginx (SSL certs already managed by your proxy)
+# Drop this into your existing server {} block or include it as a vhost.
+# ------------------------------------------------------------------------------
+# server {
+#     listen 443 ssl http2;
+#     server_name books.sanctissimissa.example;
+#
+#     # Reuse your existing homelab cert paths:
+#     ssl_certificate     /etc/letsencrypt/live/books.sanctissimissa.example/fullchain.pem;
+#     ssl_certificate_key /etc/letsencrypt/live/books.sanctissimissa.example/privkey.pem;
+#
+#     client_max_body_size 1m;
+#
+#     location / {
+#         proxy_pass http://127.0.0.1:8787;
+#         proxy_http_version 1.1;
+#         proxy_set_header Host $host;
+#         proxy_set_header X-Real-IP $remote_addr;
+#         proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+#         proxy_set_header X-Forwarded-Proto $scheme;
+#         # Preserve HTTP Range headers for 206 resumable book downloads:
+#         proxy_set_header Range $http_range;
+#         proxy_set_header If-Range $http_if_range;
+#         proxy_buffering off;
+#     }
+# }
+
+# ------------------------------------------------------------------------------
+# OPTION B — Homelab Existing Caddy (SSL already managed) OR Oracle Cloud Standalone
+# ------------------------------------------------------------------------------
+# books.sanctissimissa.example {
+#     encode zstd gzip
+#     reverse_proxy 127.0.0.1:8787 {
+#         header_up X-Real-IP {remote_host}
+#         flush_interval -1
+#     }
+# }
+
+# ------------------------------------------------------------------------------
+# OPTION C — Homelab Existing Traefik (add labels to docker-compose.yml service)
+# ------------------------------------------------------------------------------
+# labels:
+#   - "traefik.enable=true"
+#   - "traefik.http.routers.sm-bookstore.rule=Host(`books.sanctissimissa.example`)"
+#   - "traefik.http.routers.sm-bookstore.entrypoints=websecure"
+#   - "traefik.http.routers.sm-bookstore.tls=true"
+#   - "traefik.http.services.sm-bookstore.loadbalancer.server.port=8787"

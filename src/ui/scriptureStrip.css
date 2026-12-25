@@ -1,0 +1,62 @@
+.main .mapstrip.scr-books {
+  padding: 0;
+  overflow: visible;
+  position: relative;
+  z-index: 12;
+}
+.scr-books .scr-track {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--card-border) transparent;
+  overscroll-behavior-x: contain;
+}
+.scr-books button {
+  color: var(--ink);
+  background: transparent;
+  border: 0;
+  font: 1rem var(--serif);
+  min-width: 44px;
+  min-height: 44px;
+  cursor: pointer;
+}
+.scr-books button:focus-visible { outline: 2px solid var(--accent); outline-offset: -3px; }
+.scr-books .scr-step { color: var(--accent); font-size: 1.7rem; }
+.scr-books .scr-step:disabled { opacity: .25; cursor: default; }
+.main .scr-books .scr-track button.mstation {
+  flex: none;
+  max-width: none;
+  min-width: 82px;
+  min-height: 50px;
+  padding: 0 14px;
+  gap: 5px;
+  white-space: nowrap;
+}
+.scr-books button:hover, .scr-books button[aria-expanded=true] { background: var(--surface-2); color: var(--accent); }
+.scr-books .mstation.active { color: var(--accent); font-weight: bold; }
+.scr-panel {
+  position: fixed;
+  display: grid;
+  grid-template-columns: min(144px,42%) 1fr;
+  grid-template-rows: auto minmax(0,1fr);
+  width: min(392px, 100vw - 12px);
+  box-sizing: border-box;
+  border: 1px solid var(--card-border);
+  border-top: 3px solid var(--accent);
+  border-radius: 0 0 10px 10px;
+  background: var(--card);
+  box-shadow: 0 10px 24px #24140733;
+  overflow: hidden;
+}
+.scr-panel header { grid-column: 1 / -1; display: flex; justify-content: space-between; background: var(--surface-2); }
+.scr-panel header button:first-child { text-align: left; padding-inline: 13px; font-weight: bold; }
+.scr-chapters,.scr-verses { overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; }
+.scr-chapters { border-right: 1px solid var(--card-border); }
+.scr-chapters button { display: flex; justify-content: space-between; align-items: center; padding: 0 10px; width: 100%; }
+.scr-chapters button[aria-expanded=true] { background: var(--accent); color: var(--on-accent); }
+.scr-verses { display: grid; grid-template-columns: repeat(auto-fit,minmax(44px,1fr)); align-content: start; }
+.scr-verses button:first-child { grid-column: 1 / -1; color: var(--accent); font-weight: bold; }
+.scr-verses button { font-variant-numeric: tabular-nums; }
+.scr-panel .scr-hint { padding: 16px; color: var(--ink-soft); font: italic 1rem/1.5 var(--serif); }

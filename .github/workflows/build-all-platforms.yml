@@ -1,0 +1,16 @@
+name: Run canonical release
+on:
+  workflow_dispatch:
+    inputs:
+      mac:
+        description: Also build the Mac version
+        type: boolean
+        default: false
+permissions:
+  contents: write
+jobs:
+  release:
+    uses: ./.github/workflows/hosted-native.yml
+    with:
+      mac: ${{ inputs.mac }}
+    secrets: inherit

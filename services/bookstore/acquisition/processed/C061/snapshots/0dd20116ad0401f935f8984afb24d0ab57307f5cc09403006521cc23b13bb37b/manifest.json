@@ -1,0 +1,236 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.1.0",
+  "catalogueId": "C061",
+  "title": "The Liturgical Year",
+  "sourceStatus": "acquired",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "acquisitionBatch": "services/bookstore/acquisition/inbox/batch-2026-12-23-historical-acquisition.json",
+    "author": "Prosper Guéranger and continuators",
+    "catalogueId": "C061",
+    "priorRegisteredAuthor": "Prosper Guéranger; Lucien Fromage; James Laurence Shepherd and other translators",
+    "priorRegisteredTitle": "The Liturgical Year, multi-volume set",
+    "priorRights": "No complete rights clearance recorded; internal acquisition only, publication hold.",
+    "priorSourceCompleteness": "not acquired",
+    "priorSourceStatus": "missing",
+    "rights": "Private processing only; clickable source evidence per file. No commercial release authorized.",
+    "sourceCompleteness": "15/15 full English OCR source volumes, with each complete unmodified digitized text and matching book/edition metadata. Printings 1868–1912; source is raw, noisily interleaved OCR not a polished reader edition. No removal of any page or text. Independent comparison against scan needed.",
+    "sourceScopeAudit": {
+      "completePrintedEditionAttested": false,
+      "exactRequestedEdition": false,
+      "independentLineByLineComparison": false,
+      "selectedWorkContentAcquired": true,
+      "sourceSetCoverageVerified": true
+    },
+    "sourceUrls": [
+      "https://en.wikisource.org/wiki/The_Liturgical_Year",
+      "https://archive.org/details/V01TheLiturgicalYear",
+      "https://archive.org/details/V03TheLiturgicalYear",
+      "https://archive.org/details/V04TheLiturgicalYear",
+      "https://archive.org/details/V05TheLiturgicalYear",
+      "https://archive.org/details/V06TheLiturgicalYear",
+      "https://archive.org/details/V07TheLiturgicalYear",
+      "https://archive.org/details/V08TheLiturgicalYear",
+      "https://archive.org/details/V09TheLiturgicalYear",
+      "https://archive.org/details/V10TheLiturgicalYear",
+      "https://archive.org/details/V11TheLiturgicalYear",
+      "https://archive.org/details/V12TheLiturgicalYear",
+      "https://archive.org/details/V13TheLiturgicalYear",
+      "https://archive.org/details/V14TheLiturgicalYear",
+      "https://archive.org/details/V15TheLiturgicalYear",
+      "https://archive.org/details/liturgicalyear02gura"
+    ],
+    "status": "acquired",
+    "title": "The Liturgical Year"
+  },
+  "sources": [
+    {
+      "source_identity": "C061:source:0:09ed78038e7cb44f683d0647aab8e86104ab64676db046c31905b826d3c7a457",
+      "sha256": "09ed78038e7cb44f683d0647aab8e86104ab64676db046c31905b826d3c7a457",
+      "byte_length": 1162858,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/annee-liturgique/01-advent-en/sources/english-originals/V01TheLiturgicalYear.txt"
+    },
+    {
+      "source_identity": "C061:source:1:975e7e8e9be717c0e122e46e4bbe5cce7c27c75993e791ff4e9a494e73d0c7f8",
+      "sha256": "975e7e8e9be717c0e122e46e4bbe5cce7c27c75993e791ff4e9a494e73d0c7f8",
+      "byte_length": 1083311,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/annee-liturgique/02-christmas-1-en/sources/english-originals/liturgicalyear02gura.txt"
+    },
+    {
+      "source_identity": "C061:source:2:23e2de2285729682f4a1e2fac8ea461209f5af8f426d41826093591a2e8f3571",
+      "sha256": "23e2de2285729682f4a1e2fac8ea461209f5af8f426d41826093591a2e8f3571",
+      "byte_length": 1340030,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/annee-liturgique/03-christmas-2-en/sources/english-originals/V03TheLiturgicalYear.txt"
+    },
+    {
+      "source_identity": "C061:source:3:b8142b15b566d0b550efbfe2bbfde2ca1c8a59f36fd710f5644c5018cc2a608d",
+      "sha256": "b8142b15b566d0b550efbfe2bbfde2ca1c8a59f36fd710f5644c5018cc2a608d",
+      "byte_length": 761871,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/annee-liturgique/04-septuagesima-en/sources/english-originals/V04TheLiturgicalYear.txt"
+    },
+    {
+      "source_identity": "C061:source:4:cc8fb421030764e55934dd74c66ae375ca7dd9ab997ee44dd3c4253197e53ed9",
+      "sha256": "cc8fb421030764e55934dd74c66ae375ca7dd9ab997ee44dd3c4253197e53ed9",
+      "byte_length": 1154920,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/annee-liturgique/05-lent-en/sources/english-originals/V05TheLiturgicalYear.txt"
+    },
+    {
+      "source_identity": "C061:source:5:45b7ab8f687cbb96c080fd7d26a8db151809dd881b342229b7589efc7a62013f",
+      "sha256": "45b7ab8f687cbb96c080fd7d26a8db151809dd881b342229b7589efc7a62013f",
+      "byte_length": 1478561,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/annee-liturgique/06-passiontide-en/sources/english-originals/V06TheLiturgicalYear.txt"
+    },
+    {
+      "source_identity": "C061:source:6:d86d58623720b78365b80c6b82a0785a8df00815c3e1cb96d62148842bdaf60d",
+      "sha256": "d86d58623720b78365b80c6b82a0785a8df00815c3e1cb96d62148842bdaf60d",
+      "byte_length": 699837,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/annee-liturgique/07-paschal-1-en/sources/english-originals/V07TheLiturgicalYear.txt"
+    },
+    {
+      "source_identity": "C061:source:7:ab998d8e36f3b1129a639234d7204201ac0e14c0968a9677204f853228862039",
+      "sha256": "ab998d8e36f3b1129a639234d7204201ac0e14c0968a9677204f853228862039",
+      "byte_length": 1512216,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/annee-liturgique/08-paschal-2-en/sources/english-originals/V08TheLiturgicalYear.txt"
+    },
+    {
+      "source_identity": "C061:source:8:b1fce2246868a406cdcbc4c804514663906e0fced9ad69d7ec1131e1ebf574ad",
+      "sha256": "b1fce2246868a406cdcbc4c804514663906e0fced9ad69d7ec1131e1ebf574ad",
+      "byte_length": 829397,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/annee-liturgique/09-paschal-3-en/sources/english-originals/V09TheLiturgicalYear.txt"
+    },
+    {
+      "source_identity": "C061:source:9:68111bbd33be0a7d7b4c2ca11b14ba92ae840827fbb4bcab4cae535724825b95",
+      "sha256": "68111bbd33be0a7d7b4c2ca11b14ba92ae840827fbb4bcab4cae535724825b95",
+      "byte_length": 932624,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/annee-liturgique/10-after-pentecost-1-en/sources/english-originals/V10TheLiturgicalYear.txt"
+    },
+    {
+      "source_identity": "C061:source:10:f4c31a52e210be7d6439c674baad74ff5e7e9af6cf9dda4776d57d2bdf73506e",
+      "sha256": "f4c31a52e210be7d6439c674baad74ff5e7e9af6cf9dda4776d57d2bdf73506e",
+      "byte_length": 1169523,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/annee-liturgique/11-after-pentecost-2-en/sources/english-originals/V11TheLiturgicalYear.txt"
+    },
+    {
+      "source_identity": "C061:source:11:e3ada81d16596186cd9c8fc7d2177747b5ba00d374387989e0dd13a28a11dc5d",
+      "sha256": "e3ada81d16596186cd9c8fc7d2177747b5ba00d374387989e0dd13a28a11dc5d",
+      "byte_length": 1225575,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/annee-liturgique/12-after-pentecost-3-en/sources/english-originals/V12TheLiturgicalYear.txt"
+    },
+    {
+      "source_identity": "C061:source:12:dd195b9dedddc0b0a168eea3f8080442c8139e0855e7c152ffcfaad377d26769",
+      "sha256": "dd195b9dedddc0b0a168eea3f8080442c8139e0855e7c152ffcfaad377d26769",
+      "byte_length": 1089326,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/annee-liturgique/13-after-pentecost-4-en/sources/english-originals/V13TheLiturgicalYear.txt"
+    },
+    {
+      "source_identity": "C061:source:13:ba84d8195122fbfdc5767829036d6ceeb57719f1f4ef7aea08a160af3bba7c95",
+      "sha256": "ba84d8195122fbfdc5767829036d6ceeb57719f1f4ef7aea08a160af3bba7c95",
+      "byte_length": 869925,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/annee-liturgique/14-after-pentecost-5-en/sources/english-originals/V14TheLiturgicalYear.txt"
+    },
+    {
+      "source_identity": "C061:source:14:60f88b56ed482ac0b4f492913041fd7eeda14e388072d96d41a150ecfc05acc1",
+      "sha256": "60f88b56ed482ac0b4f492913041fd7eeda14e388072d96d41a150ecfc05acc1",
+      "byte_length": 785326,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/annee-liturgique/15-after-pentecost-6-en/sources/english-originals/V15TheLiturgicalYear.txt"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 15,
+    "nodes": 97949,
+    "edges": 97948,
+    "text_blocks": 97933,
+    "reader_order": 97933,
+    "search": 97933,
+    "embedding_inputs": 98218,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "HAS_SECTION": 97948
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 98218,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 149204992,
+    "sha256": "0dd20116ad0401f935f8984afb24d0ab57307f5cc09403006521cc23b13bb37b",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-24T16:13:00Z",
+  "readerExclusions": {
+    "frontMatterBlocks": 0,
+    "linkParagraphs": 1
+  },
+  "phaseSeconds": 9.114,
+  "archive": {
+    "format": "zstd",
+    "bytes": 26607561,
+    "sha256": "fdd91df88b6354a51e3c4f1215485c5b6783fef677eadb5799358a0c1cfaff6b",
+    "rawSha256": "0dd20116ad0401f935f8984afb24d0ab57307f5cc09403006521cc23b13bb37b",
+    "parts": [
+      {
+        "filename": "book.sqlite.zst.part000",
+        "bytes": 3000000,
+        "sha256": "80fff82c22e0a1f505a64c87b3a0273597bbb754a78db67dbd2781a79cc91448"
+      },
+      {
+        "filename": "book.sqlite.zst.part001",
+        "bytes": 3000000,
+        "sha256": "3c2cd3afe1ad319d3fd62bd8eb54c3878f4a4f50515cc162431809189c0dcbac"
+      },
+      {
+        "filename": "book.sqlite.zst.part002",
+        "bytes": 3000000,
+        "sha256": "1d1b1070a32a09a54c7af64b2d41116b0275cad0b1d1035642eb067529bc0ace"
+      },
+      {
+        "filename": "book.sqlite.zst.part003",
+        "bytes": 3000000,
+        "sha256": "76ca2ef238f8050fb315c45d4b74ecea123ba03832214b2f3694c384c0e0674d"
+      },
+      {
+        "filename": "book.sqlite.zst.part004",
+        "bytes": 3000000,
+        "sha256": "18073485f43bd53d91d3e00454443e279477029873846f9d1b0de7db2d280ac2"
+      },
+      {
+        "filename": "book.sqlite.zst.part005",
+        "bytes": 3000000,
+        "sha256": "dbc39478c9deef26ee902f6c1204c19a9c1fc6de70f9ed66350b0de26a69d01e"
+      },
+      {
+        "filename": "book.sqlite.zst.part006",
+        "bytes": 3000000,
+        "sha256": "76939812039aaf6706415fb63ee20c4eb785275ffaff1a2e2a0683a8ac3bde70"
+      },
+      {
+        "filename": "book.sqlite.zst.part007",
+        "bytes": 3000000,
+        "sha256": "4fc3cd62ad5cda8322b941b8336a9f3571177b6c9e1f4fa058105c43ecf9296e"
+      },
+      {
+        "filename": "book.sqlite.zst.part008",
+        "bytes": 2607561,
+        "sha256": "26f2eea150dea9c95fd30ec121ad16d212b4e01d0b4dc1fea840f5404a47f40a"
+      }
+    ],
+    "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length."
+  }
+}

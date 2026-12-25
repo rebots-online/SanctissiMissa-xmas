@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.1.0",
+  "catalogueId": "C049",
+  "title": "Lives of the Saints, with reflections for every day",
+  "sourceStatus": "acquired",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "archivedSources": [
+      {
+        "bytes": 1003726,
+        "format": "text",
+        "notes": null,
+        "path": "inbox/C049/2026-12-23/alternate-original.txt",
+        "repositoryPath": "services/bookstore/acquisition/inbox/C049/2026-12-23/alternate-original.txt",
+        "retrievedUrl": "https://archive.org/download/livesofsaintswith00butl/livesofsaintswith00butl_djvu.txt",
+        "rightsEvidence": [],
+        "rightsStatus": "Alternative source archived only; not used for this selected edition. Rights review outstanding.",
+        "sha256": "feed80cde237689450b601870ef82a993e3133e8a7ec6c3dbe745b2aabb34929",
+        "sourceGitBlobSha": null,
+        "sourceUrl": "https://archive.org/download/livesofsaintswith00butl/livesofsaintswith00butl_djvu.txt"
+      }
+    ],
+    "author": "Alban Butler; historical abridgment/editors",
+    "catalogueId": "C049",
+    "previousSourceCandidates": [],
+    "rights": "Upstream explicit CC BY 4.0 including commercial use, with attribution to Andrew McAlorum and disclosure of changes; source identifies historical edition as public domain. Independent printed-page proofreading outstanding.",
+    "rightsEvidence": [
+      "https://github.com/ajmc/butler-lives-of-the-saints-1894/blob/main/README.md#licence",
+      "https://github.com/ajmc/butler-lives-of-the-saints-1894/blob/main/LICENSE"
+    ],
+    "sourceCompleteness": "1894 Benziger, 400 lives with reflections across 365 distinct dates; corrected OCR",
+    "sourceUrls": [
+      "https://archive.org/details/livesofsaintswith00butl"
+    ],
+    "status": "acquired",
+    "title": "Lives of the Saints, with reflections for every day"
+  },
+  "sources": [
+    {
+      "source_identity": "C049:source:0:f67b2819ccb98c2582a0fe66cb68e41429f7530a2d0068d681f5e4f089fc805f",
+      "sha256": "f67b2819ccb98c2582a0fe66cb68e41429f7530a2d0068d681f5e4f089fc805f",
+      "byte_length": 756053,
+      "source_url": "https://github.com/ajmc/butler-lives-of-the-saints-1894/blob/main/lives.txt"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 1,
+    "nodes": 1286,
+    "edges": 1285,
+    "text_blocks": 1284,
+    "reader_order": 1284,
+    "search": 1284,
+    "embedding_inputs": 1407,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "HAS_SECTION": 1285
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 1407,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 5378048,
+    "sha256": "ef847ba6a4020db862aa7944c09eba1f66b1dc5f3ef10d4b5c94041fabe7fab8",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-24T16:12:46Z",
+  "readerExclusions": {
+    "frontMatterBlocks": 0,
+    "linkParagraphs": 0
+  },
+  "phaseSeconds": 0.229,
+  "archive": {
+    "format": "zstd",
+    "bytes": 786919,
+    "sha256": "0e36412001f1f7f9ed5c84cba0141fa95c69fefc34b9e7a46e80b0ae37aa2a50",
+    "rawSha256": "ef847ba6a4020db862aa7944c09eba1f66b1dc5f3ef10d4b5c94041fabe7fab8",
+    "repositoryPath": "services/bookstore/acquisition/processed/C049/snapshots/ef847ba6a4020db862aa7944c09eba1f66b1dc5f3ef10d4b5c94041fabe7fab8/book.sqlite.zst"
+  }
+}

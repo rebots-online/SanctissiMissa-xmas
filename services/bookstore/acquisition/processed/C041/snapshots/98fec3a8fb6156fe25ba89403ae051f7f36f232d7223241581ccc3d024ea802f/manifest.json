@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.1.0",
+  "catalogueId": "C041",
+  "title": "Spiritual Exercises",
+  "sourceStatus": "acquired",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "archivedSources": [],
+    "author": "Ignatius of Loyola",
+    "catalogueId": "C041",
+    "previousSourceCandidates": [],
+    "rights": "CCEL source internally acquired; publication rights not adjudicated; CCEL terms recorded.",
+    "rightsEvidence": [
+      "https://www.ccel.org/ccel/ignatius/exercises/cache/exercises.txt",
+      "https://www.ccel.org/about/copyright.html"
+    ],
+    "sourceCompleteness": "Whole source download; no deliberate excerpts. CCEL full text includes source apparatus where present; printed-page completeness not independently certified.",
+    "sourceUrls": [
+      "https://www.ccel.org/ccel/ignatius/exercises.html"
+    ],
+    "status": "acquired",
+    "title": "Spiritual Exercises"
+  },
+  "sources": [
+    {
+      "source_identity": "C041:source:0:a2914792b4234cd61e5aaf2ea774aa652d226ebeb4caea347a36c2ddf7d6ffcb",
+      "sha256": "a2914792b4234cd61e5aaf2ea774aa652d226ebeb4caea347a36c2ddf7d6ffcb",
+      "byte_length": 206871,
+      "source_url": "https://www.ccel.org/ccel/ignatius/exercises/cache/exercises.txt"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 1,
+    "nodes": 1343,
+    "edges": 1342,
+    "text_blocks": 1341,
+    "reader_order": 1341,
+    "search": 1341,
+    "embedding_inputs": 1341,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "HAS_SECTION": 1342
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 1341,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 1986560,
+    "sha256": "98fec3a8fb6156fe25ba89403ae051f7f36f232d7223241581ccc3d024ea802f",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-24T16:12:45Z",
+  "readerExclusions": {
+    "frontMatterBlocks": 0,
+    "linkParagraphs": 1
+  },
+  "phaseSeconds": 0.097,
+  "archive": {
+    "format": "zstd",
+    "bytes": 341993,
+    "sha256": "dadad67c7b6ae0d7a9c00e448c65da8861e7e86c8a883337cc619a2fe2035d0f",
+    "rawSha256": "98fec3a8fb6156fe25ba89403ae051f7f36f232d7223241581ccc3d024ea802f",
+    "repositoryPath": "services/bookstore/acquisition/processed/C041/snapshots/98fec3a8fb6156fe25ba89403ae051f7f36f232d7223241581ccc3d024ea802f/book.sqlite.zst"
+  }
+}

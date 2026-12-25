@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.1.0",
+  "catalogueId": "C016",
+  "title": "Sulpitius Severus, Vincent of Lérins, John Cassian",
+  "sourceStatus": "acquired",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "acquisitionBatch": "services/bookstore/acquisition/inbox/batch-2026-12-23-anf-npnf.json",
+    "author": "Named Fathers; NPNF editors/translators",
+    "catalogueId": "C016",
+    "rights": "No complete rights clearance recorded; internal acquisition only, publication hold. Private processing only; exact clickable evidence linked in per-file records.",
+    "sourceCompleteness": "Five Sulpitius works incl. doubtful letters, Vincent Commonitory, and Cassian Institutes I–XII, Conferences I–XXIV, Against Nestorius I–VII, plus historic editorial prolegomena, in source order; printed front matter and indexes not certified.",
+    "sourceScopeAudit": {
+      "facsimileFrontMatterAndIndexCoverage": false,
+      "independentLineByLineComparison": false,
+      "independentlyCorroboratedHeadingCoverage": true
+    },
+    "sourceUrls": [
+      "https://www.ccel.org/ccel/schaff/npnf211.html",
+      "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_XI"
+    ],
+    "status": "acquired",
+    "title": "Sulpitius Severus, Vincent of Lérins, John Cassian"
+  },
+  "sources": [
+    {
+      "source_identity": "C016:source:0:525e2052a383038d97f787ff34db3df04597fd22ba622df342c2dcd11ece90d5",
+      "sha256": "525e2052a383038d97f787ff34db3df04597fd22ba622df342c2dcd11ece90d5",
+      "byte_length": 7901,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/nicene/alexander-roberts/life-and-writings-of-sulpitius-severus.md"
+    },
+    {
+      "source_identity": "C016:source:1:98a0407ec5177f77942566321c21a056fb10b292bbefccd7c66e09e766e290a2",
+      "sha256": "98a0407ec5177f77942566321c21a056fb10b292bbefccd7c66e09e766e290a2",
+      "byte_length": 83172,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/nicene/sulpitius-severus/life-of-st-martin.md"
+    },
+    {
+      "source_identity": "C016:source:2:54e229bf7b10370c0360735815008e3e541e8b555d95f443625a914979f2d9a3",
+      "sha256": "54e229bf7b10370c0360735815008e3e541e8b555d95f443625a914979f2d9a3",
+      "byte_length": 34032,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/nicene/sulpitius-severus/letters.md"
+    },
+    {
+      "source_identity": "C016:source:3:fd8e01b0315057320d750c05e0b8876e264b86018097d0e00599c54339b186f3",
+      "sha256": "fd8e01b0315057320d750c05e0b8876e264b86018097d0e00599c54339b186f3",
+      "byte_length": 164530,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/nicene/sulpitius-severus/dialogues.md"
+    },
+    {
+      "source_identity": "C016:source:4:b0389fbf01e4fd535927108640a4fa7d7a9d3d4b39572d8a004e261fb887c487",
+      "sha256": "b0389fbf01e4fd535927108640a4fa7d7a9d3d4b39572d8a004e261fb887c487",
+      "byte_length": 84428,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/nicene/sulpitius-severus/doubtful-letters.md"
+    },
+    {
+      "source_identity": "C016:source:5:01d21a2c7a71d0f9f75ccbc6886fea2aaf0112f9b6d61a0bf1c0d8cdf12905fc",
+      "sha256": "01d21a2c7a71d0f9f75ccbc6886fea2aaf0112f9b6d61a0bf1c0d8cdf12905fc",
+      "byte_length": 274775,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/nicene/sulpitius-severus/sacred-history.md"
+    },
+    {
+      "source_identity": "C016:source:6:abebb4c640fa548edd1fc072ac071302ba208d17821079a08b6486c92a3229a8",
+      "sha256": "abebb4c640fa548edd1fc072ac071302ba208d17821079a08b6486c92a3229a8",
+      "byte_length": 172616,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/nicene/vincent-of-lerins/commonitory.md"
+    },
+    {
+      "source_identity": "C016:source:7:aab6296f8d7bc01b3e60c657ac5f3871768e48eb81438f18a2c235e44ab165b2",
+      "sha256": "aab6296f8d7bc01b3e60c657ac5f3871768e48eb81438f18a2c235e44ab165b2",
+      "byte_length": 82833,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/nicene/edgar-c-s-gibson/prolegomena-to-john-cassian.md"
+    },
+    {
+      "source_identity": "C016:source:8:5cca0064e5fa975890ec457c65f41f650febf7ef0879cf78e5346117834d4397",
+      "sha256": "5cca0064e5fa975890ec457c65f41f650febf7ef0879cf78e5346117834d4397",
+      "byte_length": 497640,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/nicene/john-cassian/institutes.md"
+    },
+    {
+      "source_identity": "C016:source:9:503200aa767cf9164d99571108c278ba040305552845552a478705e746bdd94b",
+      "sha256": "503200aa767cf9164d99571108c278ba040305552845552a478705e746bdd94b",
+      "byte_length": 1376433,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/nicene/john-cassian/conferences.md"
+    },
+    {
+      "source_identity": "C016:source:10:19ad356efdc28670cf6e65cfa889998041a23fc73dca3bec27052c7f0f2eb80e",
+      "sha256": "19ad356efdc28670cf6e65cfa889998041a23fc73dca3bec27052c7f0f2eb80e",
+      "byte_length": 390760,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/nicene/john-cassian/on-the-incarnation-against-nestorius.md"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 11,
+    "nodes": 4456,
+    "edges": 4455,
+    "text_blocks": 4444,
+    "reader_order": 4444,
+    "search": 4444,
+    "embedding_inputs": 5295,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "HAS_SECTION": 4455
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 5295,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 21159936,
+    "sha256": "42aff5b867ad471a9ef3e2ef3379c49b43e6bba64ac534e88324c568380b53a4",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-24T16:12:35Z",
+  "readerExclusions": {
+    "frontMatterBlocks": 11,
+    "linkParagraphs": 0
+  },
+  "phaseSeconds": 0.925,
+  "archive": {
+    "format": "zstd",
+    "bytes": 3108285,
+    "sha256": "f77f49b900bf6d1d558c1b0247dde1f793696181818668432162bfd9f8db3960",
+    "rawSha256": "42aff5b867ad471a9ef3e2ef3379c49b43e6bba64ac534e88324c568380b53a4",
+    "parts": [
+      {
+        "filename": "book.sqlite.zst.part000",
+        "bytes": 3000000,
+        "sha256": "3894b051ddcc95a290521e41db35cfa5eb5e2e79e75fd5abe1e6b325b67d3cbe"
+      },
+      {
+        "filename": "book.sqlite.zst.part001",
+        "bytes": 108285,
+        "sha256": "e2653f3e9bf9ffbe6dae9622d87b530d8a61b764ba2aa94de283b936154624e6"
+      }
+    ],
+    "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length."
+  }
+}
