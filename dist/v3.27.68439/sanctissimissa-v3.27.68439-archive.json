@@ -1,0 +1,212 @@
+{
+  "entries": [
+    {
+      "bytes": 2645,
+      "filename": "sanctissimissa-v3.27.68439-INTERNAL-SHA256SUMS.txt",
+      "git_path": "dist/v3.27.68439/sanctissimissa-v3.27.68439-INTERNAL-SHA256SUMS.txt",
+      "sha256": "c5a09d6bf3ad40f98fadccaf5c34db1933ca18abaf84284fe874c6c19b81f156",
+      "storage": "git"
+    },
+    {
+      "asset_download_url": "https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/releases/download/v3.27.68439/sanctissimissa-v3.27.68439-SHA256SUMS.txt",
+      "bytes": 1028,
+      "filename": "sanctissimissa-v3.27.68439-SHA256SUMS.txt",
+      "git_path": "dist/v3.27.68439/sanctissimissa-v3.27.68439-SHA256SUMS.txt",
+      "sha256": "12850b345c2269cc0fd475056ed8a81fe42fc08dee459f52dbde572ce0006791",
+      "storage": "git+release"
+    },
+    {
+      "bytes": 5268,
+      "filename": "sanctissimissa-v3.27.68439-android-manifest.json",
+      "git_path": "dist/v3.27.68439/sanctissimissa-v3.27.68439-android-manifest.json",
+      "sha256": "ecc3a81cd01f3f61ed402e9cd89a313cbb931f49da760629e7a8011c25dedf14",
+      "storage": "git"
+    },
+    {
+      "bytes": 560960602,
+      "filename": "sanctissimissa-v3.27.68439-android-native-debug-symbols.zip",
+      "logical_dist_path": "dist/v3.27.68439/sanctissimissa-v3.27.68439-android-native-debug-symbols.zip",
+      "parts": [
+        {
+          "bytes": 94000000,
+          "filename": "sanctissimissa-v3.27.68439-android-native-debug-symbols.zip.part-0001",
+          "git_path": "dist/v3.27.68439/sanctissimissa-v3.27.68439-android-native-debug-symbols.zip.part-0001",
+          "sha256": "dc5bd06e0c3b84fa8d2c314d9a601bc6fddc9ae91a2cf3625a4e424bf79e8d6d"
+        },
+        {
+          "bytes": 94000000,
+          "filename": "sanctissimissa-v3.27.68439-android-native-debug-symbols.zip.part-0002",
+          "git_path": "dist/v3.27.68439/sanctissimissa-v3.27.68439-android-native-debug-symbols.zip.part-0002",
+          "sha256": "69c1abbce3d88940591f5980ccb4d7691263a42b593a5a10dd5cc181959f57ba"
+        },
+        {
+          "bytes": 94000000,
+          "filename": "sanctissimissa-v3.27.68439-android-native-debug-symbols.zip.part-0003",
+          "git_path": "dist/v3.27.68439/sanctissimissa-v3.27.68439-android-native-debug-symbols.zip.part-0003",
+          "sha256": "c133939416d600c5e4006973a1e93ad4ed1c662a4ca21f7e56c4b9187114d95e"
+        },
+        {
+          "bytes": 94000000,
+          "filename": "sanctissimissa-v3.27.68439-android-native-debug-symbols.zip.part-0004",
+          "git_path": "dist/v3.27.68439/sanctissimissa-v3.27.68439-android-native-debug-symbols.zip.part-0004",
+          "sha256": "6a3fe4e1811dc5baf9e8c7cf1589cca83034466e33091b7e28b43932a6dec700"
+        },
+        {
+          "bytes": 94000000,
+          "filename": "sanctissimissa-v3.27.68439-android-native-debug-symbols.zip.part-0005",
+          "git_path": "dist/v3.27.68439/sanctissimissa-v3.27.68439-android-native-debug-symbols.zip.part-0005",
+          "sha256": "e3f238598673db3c49dda52941c2c25821fbc77963cef6984b05981f70c5c427"
+        },
+        {
+          "bytes": 90960602,
+          "filename": "sanctissimissa-v3.27.68439-android-native-debug-symbols.zip.part-0006",
+          "git_path": "dist/v3.27.68439/sanctissimissa-v3.27.68439-android-native-debug-symbols.zip.part-0006",
+          "sha256": "b3b3447e69de91d27e290e77ea6da9152469ff9868199965a9cca08418d47f8c"
+        }
+      ],
+      "sha256": "0e55aa255657513dd19b06fef50378fac950209138da085614236c2231814edf",
+      "storage": "git-parts"
+    },
+    {
+      "bytes": 94000000,
+      "filename": "sanctissimissa-v3.27.68439-android-native-debug-symbols.zip.part-0001",
+      "git_path": "dist/v3.27.68439/sanctissimissa-v3.27.68439-android-native-debug-symbols.zip.part-0001",
+      "sha256": "dc5bd06e0c3b84fa8d2c314d9a601bc6fddc9ae91a2cf3625a4e424bf79e8d6d",
+      "storage": "git"
+    },
+    {
+      "bytes": 94000000,
+      "filename": "sanctissimissa-v3.27.68439-android-native-debug-symbols.zip.part-0002",
+      "git_path": "dist/v3.27.68439/sanctissimissa-v3.27.68439-android-native-debug-symbols.zip.part-0002",
+      "sha256": "69c1abbce3d88940591f5980ccb4d7691263a42b593a5a10dd5cc181959f57ba",
+      "storage": "git"
+    },
+    {
+      "bytes": 94000000,
+      "filename": "sanctissimissa-v3.27.68439-android-native-debug-symbols.zip.part-0003",
+      "git_path": "dist/v3.27.68439/sanctissimissa-v3.27.68439-android-native-debug-symbols.zip.part-0003",
+      "sha256": "c133939416d600c5e4006973a1e93ad4ed1c662a4ca21f7e56c4b9187114d95e",
+      "storage": "git"
+    },
+    {
+      "bytes": 94000000,
+      "filename": "sanctissimissa-v3.27.68439-android-native-debug-symbols.zip.part-0004",
+      "git_path": "dist/v3.27.68439/sanctissimissa-v3.27.68439-android-native-debug-symbols.zip.part-0004",
+      "sha256": "6a3fe4e1811dc5baf9e8c7cf1589cca83034466e33091b7e28b43932a6dec700",
+      "storage": "git"
+    },
+    {
+      "bytes": 94000000,
+      "filename": "sanctissimissa-v3.27.68439-android-native-debug-symbols.zip.part-0005",
+      "git_path": "dist/v3.27.68439/sanctissimissa-v3.27.68439-android-native-debug-symbols.zip.part-0005",
+      "sha256": "e3f238598673db3c49dda52941c2c25821fbc77963cef6984b05981f70c5c427",
+      "storage": "git"
+    },
+    {
+      "bytes": 90960602,
+      "filename": "sanctissimissa-v3.27.68439-android-native-debug-symbols.zip.part-0006",
+      "git_path": "dist/v3.27.68439/sanctissimissa-v3.27.68439-android-native-debug-symbols.zip.part-0006",
+      "sha256": "b3b3447e69de91d27e290e77ea6da9152469ff9868199965a9cca08418d47f8c",
+      "storage": "git"
+    },
+    {
+      "asset_download_url": "https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/releases/download/v3.27.68439/sanctissimissa-v3.27.68439-android-universal-release.aab",
+      "bytes": 567398231,
+      "filename": "sanctissimissa-v3.27.68439-android-universal-release.aab",
+      "sha256": "666e8a7118ba4ece462b19e1e7cbbc2aed8e48a1dee4890057662a1cd8949b69",
+      "storage": "release"
+    },
+    {
+      "asset_download_url": "https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/releases/download/v3.27.68439/sanctissimissa-v3.27.68439-android-universal-release.apk",
+      "bytes": 1261022629,
+      "filename": "sanctissimissa-v3.27.68439-android-universal-release.apk",
+      "sha256": "4b1307cd7f2446c8d692c0c86c6f290411874f59a3e9cf065dcdea8a3724e9e5",
+      "storage": "release"
+    },
+    {
+      "bytes": 837,
+      "filename": "sanctissimissa-v3.27.68439-linux-manifest.json",
+      "git_path": "dist/v3.27.68439/sanctissimissa-v3.27.68439-linux-manifest.json",
+      "sha256": "f1f39325e3bb961baf52ba4e42884444c9d7ec3add24c59fc8129f456632dab2",
+      "storage": "git"
+    },
+    {
+      "asset_download_url": "https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/releases/download/v3.27.68439/sanctissimissa-v3.27.68439-linux-release.AppImage",
+      "bytes": 204474872,
+      "filename": "sanctissimissa-v3.27.68439-linux-release.AppImage",
+      "sha256": "55e9f9ab66fb9d6b6c5d066ba24f2e19a32399c2a80adf1f48af9ca57da7f174",
+      "storage": "release"
+    },
+    {
+      "asset_download_url": "https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/releases/download/v3.27.68439/sanctissimissa-v3.27.68439-linux-release.deb",
+      "bytes": 131336868,
+      "filename": "sanctissimissa-v3.27.68439-linux-release.deb",
+      "sha256": "e93f7b715de1a8b04edab42b3b484993a81b107911c6edb19b3cb109f1e8fef1",
+      "storage": "release"
+    },
+    {
+      "asset_download_url": "https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/releases/download/v3.27.68439/sanctissimissa-v3.27.68439-linux-release.rpm",
+      "bytes": 131343820,
+      "filename": "sanctissimissa-v3.27.68439-linux-release.rpm",
+      "sha256": "f199863005b4ae1f3163e96761f23a63da14eac2e4519c3bd872649523dae334",
+      "storage": "release"
+    },
+    {
+      "bytes": 464,
+      "filename": "sanctissimissa-v3.27.68439-macos-manifest.json",
+      "git_path": "dist/v3.27.68439/sanctissimissa-v3.27.68439-macos-manifest.json",
+      "sha256": "4e53aa6379047e63210f2f8e56d76eef75d1c1ccae06a8b5277244797a885353",
+      "storage": "git"
+    },
+    {
+      "asset_download_url": "https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/releases/download/v3.27.68439/sanctissimissa-v3.27.68439-macos-release.dmg",
+      "bytes": 137625779,
+      "filename": "sanctissimissa-v3.27.68439-macos-release.dmg",
+      "sha256": "7d3e26d6fb16f2e438b2a210be22add42e6f5539b88ad8ad1fb947991d4d349d",
+      "storage": "release"
+    },
+    {
+      "bytes": 459,
+      "filename": "sanctissimissa-v3.27.68439-web-manifest.json",
+      "git_path": "dist/v3.27.68439/sanctissimissa-v3.27.68439-web-manifest.json",
+      "sha256": "09d443dcf9cc64975f1c57a3d6dad657f983bad8e7112a7a0ff97ac1d48db074",
+      "storage": "git"
+    },
+    {
+      "asset_download_url": "https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/releases/download/v3.27.68439/sanctissimissa-v3.27.68439-web-release.zip",
+      "bytes": 80014004,
+      "filename": "sanctissimissa-v3.27.68439-web-release.zip",
+      "git_path": "dist/v3.27.68439/sanctissimissa-v3.27.68439-web-release.zip",
+      "sha256": "2b3f597542ca7a049cb31ca3542acbe3321d04d0290d3ffe4d3ef6f1e9572180",
+      "storage": "git+release"
+    },
+    {
+      "bytes": 675,
+      "filename": "sanctissimissa-v3.27.68439-windows-manifest.json",
+      "git_path": "dist/v3.27.68439/sanctissimissa-v3.27.68439-windows-manifest.json",
+      "sha256": "ae1f9b9f9bdf1a173c236ce1f0a2f220274c5da2db52354fe500267c7116317e",
+      "storage": "git"
+    },
+    {
+      "asset_download_url": "https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/releases/download/v3.27.68439/sanctissimissa-v3.27.68439-windows-release.exe",
+      "bytes": 268096512,
+      "filename": "sanctissimissa-v3.27.68439-windows-release.exe",
+      "sha256": "3bf448285fc17ed57893fe476e894093df192ca5765a65471893281281f28e9d",
+      "storage": "release"
+    },
+    {
+      "asset_download_url": "https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/releases/download/v3.27.68439/sanctissimissa-v3.27.68439-windows-setup.exe",
+      "bytes": 109116572,
+      "filename": "sanctissimissa-v3.27.68439-windows-setup.exe",
+      "sha256": "ac8db22bae32ecd3270ca0a0fc7bbeb7c175ba3ad83acb7553801c651fc7c0d3",
+      "storage": "release"
+    }
+  ],
+  "product": "sanctissimissa",
+  "release_url": "https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/releases/tag/v3.27.68439",
+  "reserved_revision": "40aaeb26d6bf2329d827b569b2f0916db016b364",
+  "schema": 2,
+  "source_run_id": 51560726373,
+  "source_run_url": "https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/actions/runs/51560726373",
+  "version": "3.27.68439"
+}

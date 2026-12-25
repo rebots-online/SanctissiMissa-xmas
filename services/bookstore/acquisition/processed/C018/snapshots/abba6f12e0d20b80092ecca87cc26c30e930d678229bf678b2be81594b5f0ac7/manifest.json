@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.0.0",
+  "catalogueId": "C018",
+  "title": "Baltimore Catechism No. 2",
+  "sourceStatus": "acquired",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "author": "Third Plenary Council of Baltimore; edition contributors",
+    "catalogueId": "C018",
+    "rights": "No complete rights clearance recorded; internal acquisition only, publication hold.",
+    "rightsEvidence": [
+      {
+        "checkedDate": "2026-12-23",
+        "evidenceUrl": "https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/blob/05d0029395cee697416d1634d2d9a8c2adeb44d1/services/bookstore/acquisition/inbox/C018/pg-14552/metadata.yaml",
+        "licencePolicyUrl": "https://www.gutenberg.org/policy/license.html",
+        "metadataBlobSha": "a75812068764d0a5e69aa913bfc17100da44842a",
+        "originalCatalogueUrl": "https://www.gutenberg.org/ebooks/14552",
+        "scope": "Source assertion only; US public domain, not territorial clearance or publication approval",
+        "sourceId": "14552",
+        "sourceSha256": "14012913adadf3c1129a01f79f3f24568b944bc033983985fe7f4a85aac29cd1",
+        "statement": "Public domain in the USA."
+      }
+    ],
+    "sourceCompleteness": "exact acquisition batch source(s) verified; edition completeness and publication rights not yet verified",
+    "sourceUrls": [
+      "https://www.gutenberg.org/ebooks/14552"
+    ],
+    "status": "acquired",
+    "title": "Baltimore Catechism No. 2"
+  },
+  "sources": [
+    {
+      "source_identity": "C018:source:0:14012913adadf3c1129a01f79f3f24568b944bc033983985fe7f4a85aac29cd1",
+      "sha256": "14012913adadf3c1129a01f79f3f24568b944bc033983985fe7f4a85aac29cd1",
+      "byte_length": 137661,
+      "source_url": "https://github.com/GITenberg/A-Catechism-of-Christian-Doctrine_14552/blob/master/14552.txt"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 1,
+    "nodes": 734,
+    "edges": 733,
+    "text_blocks": 732,
+    "reader_order": 732,
+    "search": 732,
+    "embedding_inputs": 732,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "HAS_SECTION": 733
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 732,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 1216512,
+    "sha256": "abba6f12e0d20b80092ecca87cc26c30e930d678229bf678b2be81594b5f0ac7",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-23T20:19:30Z",
+  "archive": {
+    "format": "zstd",
+    "bytes": 218227,
+    "sha256": "381f60c2b6c0a74467ae1722df48d902e6363d52e191fbf268b235aafd5b9e05",
+    "rawSha256": "abba6f12e0d20b80092ecca87cc26c30e930d678229bf678b2be81594b5f0ac7",
+    "parts": [
+      {
+        "filename": "book.sqlite.zst",
+        "bytes": 218227,
+        "sha256": "381f60c2b6c0a74467ae1722df48d902e6363d52e191fbf268b235aafd5b9e05"
+      }
+    ],
+    "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length.",
+    "verifiedBy": "Local compressed/decompressed digest, SQLite quick_check, foreign_key_check and all table counts checked against manifest."
+  }
+}

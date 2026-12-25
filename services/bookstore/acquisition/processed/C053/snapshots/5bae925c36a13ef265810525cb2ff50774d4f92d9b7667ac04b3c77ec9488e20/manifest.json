@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.1.0",
+  "catalogueId": "C053",
+  "title": "Mary, the Help of Christians: novenas",
+  "sourceStatus": "acquired",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "author": "Bonaventure Hammer",
+    "catalogueId": "C053",
+    "rights": "No complete rights clearance recorded; internal acquisition only, publication hold.",
+    "rightsEvidence": [
+      {
+        "checkedDate": "2026-12-23",
+        "evidenceUrl": "https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/blob/05d0029395cee697416d1634d2d9a8c2adeb44d1/services/bookstore/acquisition/inbox/C053/pg-33671/metadata.yaml",
+        "licencePolicyUrl": "https://www.gutenberg.org/policy/license.html",
+        "metadataBlobSha": "51bb8821db8ce4a87eeb2f25394f431f7f7cbc4f",
+        "originalCatalogueUrl": "https://www.gutenberg.org/ebooks/33671",
+        "scope": "Source assertion only; US public domain, not territorial clearance or publication approval",
+        "sourceId": "33671",
+        "sourceSha256": "3774a2c43971f177e81f4707e55af38371540b077319bc6acd929a8d08da5f24",
+        "statement": "Public domain in the USA."
+      },
+      {
+        "checkedDate": "2026-12-23",
+        "evidenceUrl": "https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/blob/05d0029395cee697416d1634d2d9a8c2adeb44d1/services/bookstore/acquisition/inbox/C053/pg-33596/metadata.yaml",
+        "licencePolicyUrl": "https://www.gutenberg.org/policy/license.html",
+        "metadataBlobSha": "9f1e8de011a6fb9660cfc2c626d7ec4242e650fb",
+        "originalCatalogueUrl": "https://www.gutenberg.org/ebooks/33596",
+        "scope": "Source assertion only; US public domain, not territorial clearance or publication approval",
+        "sourceId": "33596",
+        "sourceSha256": "1f7d813ff4de2176b247e9d470ab8eb883a200b7e47233ad8fbe180a2e5a40cb",
+        "statement": "Public domain in the USA."
+      }
+    ],
+    "sourceCompleteness": "exact acquisition batch source(s) verified; edition completeness and publication rights not yet verified",
+    "sourceUrls": [
+      "https://www.gutenberg.org/ebooks/33671",
+      "https://www.gutenberg.org/ebooks/33596"
+    ],
+    "status": "acquired",
+    "title": "Mary, the Help of Christians: novenas"
+  },
+  "sources": [
+    {
+      "source_identity": "C053:source:0:3774a2c43971f177e81f4707e55af38371540b077319bc6acd929a8d08da5f24",
+      "sha256": "3774a2c43971f177e81f4707e55af38371540b077319bc6acd929a8d08da5f24",
+      "byte_length": 152159,
+      "source_url": "https://github.com/GITenberg/Mary-the-Help-of-ChristiansNovenas-in-Preparation-for-the-Principal-Feasts-of-the-Blessed-Vir__33671/blob/master/33671.txt"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 1,
+    "nodes": 723,
+    "edges": 722,
+    "text_blocks": 721,
+    "reader_order": 721,
+    "search": 721,
+    "embedding_inputs": 722,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "HAS_SECTION": 722
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 722,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 1331200,
+    "sha256": "5bae925c36a13ef265810525cb2ff50774d4f92d9b7667ac04b3c77ec9488e20",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-24T16:12:46Z",
+  "readerExclusions": {
+    "frontMatterBlocks": 0,
+    "linkParagraphs": 0
+  },
+  "phaseSeconds": 0.063,
+  "archive": {
+    "format": "zstd",
+    "bytes": 202487,
+    "sha256": "789f0bb55d6f2848473087c9155de65fccc94561c2550a30f466d3d3dc6ac995",
+    "rawSha256": "5bae925c36a13ef265810525cb2ff50774d4f92d9b7667ac04b3c77ec9488e20",
+    "repositoryPath": "services/bookstore/acquisition/processed/C053/snapshots/5bae925c36a13ef265810525cb2ff50774d4f92d9b7667ac04b3c77ec9488e20/book.sqlite.zst"
+  }
+}

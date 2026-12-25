@@ -1,0 +1,44 @@
+{
+  "catalogueId": "C011",
+  "title": "First Apology",
+  "author": "Justin Martyr",
+  "status": "acquired",
+  "rights": "Private processing only; exact clickable evidence linked in per-file records.",
+  "sourceUrls": [
+    "https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_I"
+  ],
+  "sourceCompleteness": "Chapters I–LXVIII and the three appended imperial letters.",
+  "sourceScopeAudit": {
+    "independentlyCorroboratedHeadingCoverage": true,
+    "independentLineByLineComparison": false,
+    "facsimileFrontMatterAndIndexCoverage": null
+  },
+  "sources": [
+    {
+      "path": "services/bookstore/acquisition/inbox/C011/helives-b55ba6108b91/first-apology.md",
+      "repositoryPath": "services/bookstore/acquisition/inbox/C011/helives-b55ba6108b91/first-apology.md",
+      "sha256": "871eb4f276f106e5f77bcd4cbd61245cf53b0707491d1afdc506674eb0881051",
+      "bytes": 155651,
+      "sourceUrl": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/ante-nicene/justin-martyr/first-apology.md",
+      "retrievedUrl": "https://raw.githubusercontent.com/baney75/helives/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/ante-nicene/justin-martyr/first-apology.md",
+      "primarySourceUrl": "https://www.ccel.org/ccel/schaff/anf01.xml",
+      "sourceGitBlobSha": "1738dcdf4d8446198bbde5b88b23103bfaa19342",
+      "sourceId": "b55ba6108b916653c09605efa7a2b9ef85b0ab36:library/ante-nicene/justin-martyr/first-apology.md",
+      "format": "text",
+      "title": "The First Apology",
+      "author": "justin-martyr",
+      "edition": "Ante-Nicene Fathers, Vol. 1 (1885), ed. Roberts, Donaldson and Coxe",
+      "translator": "Marcus Dods and George Reith",
+      "licenseClaim": "Public domain",
+      "licenseBasis": "Published 1885 in the United States; ThML edition from the Christian Classics Ethereal Library",
+      "rightsEvidenceUrl": "https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_I",
+      "rightsEvidenceMirrorUrl": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/LICENSE",
+      "ccelCommercialReusePolicy": "https://www.ccel.org/about/copyright.html",
+      "rightsStatus": "Historical text provenance and public-domain claim recorded; mirror derived from CCEL which asks permission for commercial use; independent Wikisource historical edition TOC provides alternate source route; private processing only while publication rights unresolved.",
+      "headings": 73,
+      "verified": true,
+      "role": "selected-source-for-private-graph",
+      "completeSourceArchive": true
+    }
+  ]
+}

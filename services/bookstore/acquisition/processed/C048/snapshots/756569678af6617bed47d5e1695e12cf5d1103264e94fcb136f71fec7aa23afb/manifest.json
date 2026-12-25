@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.0.0",
+  "catalogueId": "C048",
+  "title": "Apologia pro Vita Sua",
+  "sourceStatus": "acquired",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "author": "John Henry Newman",
+    "catalogueId": "C048",
+    "rights": "No complete rights clearance recorded; internal acquisition only, publication hold.",
+    "rightsEvidence": [
+      {
+        "checkedDate": "2026-12-23",
+        "evidenceUrl": "https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/blob/05d0029395cee697416d1634d2d9a8c2adeb44d1/services/bookstore/acquisition/inbox/C048/pg-19690/metadata.yaml",
+        "licencePolicyUrl": "https://www.gutenberg.org/policy/license.html",
+        "metadataBlobSha": "08210562e642ebfd7a523df5a9d872b2a7db7ddd",
+        "originalCatalogueUrl": "https://www.gutenberg.org/ebooks/19690",
+        "scope": "Source assertion only; US public domain, not territorial clearance or publication approval",
+        "sourceId": "19690",
+        "sourceSha256": "07a1e0224fc6bfa72ed00787fbb75565ad61327aaab3a1df8dd7c384c238c9a7",
+        "statement": "Public domain in the USA."
+      }
+    ],
+    "sourceCompleteness": "exact acquisition batch source(s) verified; edition completeness and publication rights not yet verified",
+    "sourceUrls": [
+      "https://www.gutenberg.org/ebooks/19690"
+    ],
+    "status": "acquired",
+    "title": "Apologia pro Vita Sua"
+  },
+  "sources": [
+    {
+      "source_identity": "C048:source:0:07a1e0224fc6bfa72ed00787fbb75565ad61327aaab3a1df8dd7c384c238c9a7",
+      "sha256": "07a1e0224fc6bfa72ed00787fbb75565ad61327aaab3a1df8dd7c384c238c9a7",
+      "byte_length": 794287,
+      "source_url": "https://github.com/GITenberg/Apologia-pro-Vita-Sua_19690/blob/master/19690.txt"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 1,
+    "nodes": 960,
+    "edges": 959,
+    "text_blocks": 958,
+    "reader_order": 958,
+    "search": 958,
+    "embedding_inputs": 1064,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "HAS_SECTION": 959
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 1064,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 4927488,
+    "sha256": "756569678af6617bed47d5e1695e12cf5d1103264e94fcb136f71fec7aa23afb",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-23T20:19:33Z",
+  "archive": {
+    "format": "zstd",
+    "bytes": 946403,
+    "sha256": "0321d881ecb43fff4c0fc21dfd483d9ae5167894a486c7d5e2814de1a6074430",
+    "rawSha256": "756569678af6617bed47d5e1695e12cf5d1103264e94fcb136f71fec7aa23afb",
+    "parts": [
+      {
+        "filename": "book.sqlite.zst",
+        "bytes": 946403,
+        "sha256": "0321d881ecb43fff4c0fc21dfd483d9ae5167894a486c7d5e2814de1a6074430"
+      }
+    ],
+    "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length.",
+    "verifiedBy": "Local compressed/decompressed digest, SQLite quick_check, foreign_key_check and all table counts checked against manifest."
+  }
+}

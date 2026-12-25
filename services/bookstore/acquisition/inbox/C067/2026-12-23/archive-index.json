@@ -1,0 +1,158 @@
+{
+  "sourceUrl": "https://codeload.github.com/nkprasad12/TheLatinLibrary/tar.gz/0add164aa2de66ad51f10afdced5a84d564132e7",
+  "archiveSha256": "1acf1f6999cea8c753127dccc141e006fd679b30d7f4ab1aa69eb0b4486d4b5c",
+  "archiveBytes": 42341669,
+  "parts": [
+    {
+      "path": "original-crawl.tar.gz.part-000",
+      "bytes": 1500000,
+      "sha256": "b48f245e200c3a011da20da4ac47ab04aedac71e065170b457dcf4a478f04025"
+    },
+    {
+      "path": "original-crawl.tar.gz.part-001",
+      "bytes": 1500000,
+      "sha256": "336c67c493d7b34cd196f9b7f41373acfd7835ca01e8e5c37ed1933b42e925b8"
+    },
+    {
+      "path": "original-crawl.tar.gz.part-002",
+      "bytes": 1500000,
+      "sha256": "9f1a7dc2c59fdfe4629d5d5a531d71c6e7d79be728e3e1400c288f8e61c64393"
+    },
+    {
+      "path": "original-crawl.tar.gz.part-003",
+      "bytes": 1500000,
+      "sha256": "b0f3b35b446acc52d52f8bd553934b841ad57ed762fb14ff52bf2e196f896794"
+    },
+    {
+      "path": "original-crawl.tar.gz.part-004",
+      "bytes": 1500000,
+      "sha256": "0ceba45c10a6409e55b969374656382afe509d3e96971aedc60b25be3a67cc8a"
+    },
+    {
+      "path": "original-crawl.tar.gz.part-005",
+      "bytes": 1500000,
+      "sha256": "33a50381463e83b9e5badfb4c1d55c523d0fffbb2ea597ff7d977d91381f552b"
+    },
+    {
+      "path": "original-crawl.tar.gz.part-006",
+      "bytes": 1500000,
+      "sha256": "e0af8a7ad648fca031d937c6ef169c175732502c0c9486069986d1b740f666b7"
+    },
+    {
+      "path": "original-crawl.tar.gz.part-007",
+      "bytes": 1500000,
+      "sha256": "2dadb0afe743e159c44ebd9920d0d436e933b566fa1c40064b27dd69c10f0828"
+    },
+    {
+      "path": "original-crawl.tar.gz.part-008",
+      "bytes": 1500000,
+      "sha256": "7efa35cc261d9fb283ec86f616ca33dd343f5af1648f422b40f41bd179952096"
+    },
+    {
+      "path": "original-crawl.tar.gz.part-009",
+      "bytes": 1500000,
+      "sha256": "d0ec85b422d7db83e05b3b5925907bea23d09e1799df0129e49f3bffdcc03c5b"
+    },
+    {
+      "path": "original-crawl.tar.gz.part-010",
+      "bytes": 1500000,
+      "sha256": "ce2131b6ca761a7281de02059ee9e411490224f9f8c83bd49f709ab2c2fa2101"
+    },
+    {
+      "path": "original-crawl.tar.gz.part-011",
+      "bytes": 1500000,
+      "sha256": "ec93be9d8184fccdb45fbcf2ad451b5d571742dd29d2b558bf9308c0d284b4b9"
+    },
+    {
+      "path": "original-crawl.tar.gz.part-012",
+      "bytes": 1500000,
+      "sha256": "3d37c403872e6cc1b70e0163f3351c17b0d49b0111669f6b98b1f07e6dc8ac20"
+    },
+    {
+      "path": "original-crawl.tar.gz.part-013",
+      "bytes": 1500000,
+      "sha256": "48ed434eba15092b01628e988659fd18c57584209f71c5a0a4bf16205a152d59"
+    },
+    {
+      "path": "original-crawl.tar.gz.part-014",
+      "bytes": 1500000,
+      "sha256": "35d4bbc61ed4120e73b2752fc7a9a007a3dfa3c510c4df4d690256893b5ebe94"
+    },
+    {
+      "path": "original-crawl.tar.gz.part-015",
+      "bytes": 1500000,
+      "sha256": "436746c1e8b8ddbc95c7e6d2eb243023696c558d65e52daefe057c1e78000e08"
+    },
+    {
+      "path": "original-crawl.tar.gz.part-016",
+      "bytes": 1500000,
+      "sha256": "73bb2fc90e3d6cd0d023e26d3669f6630e1f69bd299406246295d265fe19ac01"
+    },
+    {
+      "path": "original-crawl.tar.gz.part-017",
+      "bytes": 1500000,
+      "sha256": "9f81a4eacd9d1e5f67a7835e9bc797dadde92ed670149d408110063b09fbd99b"
+    },
+    {
+      "path": "original-crawl.tar.gz.part-018",
+      "bytes": 1500000,
+      "sha256": "d71a0bf26db7b9ff49b528bbd6fbd808d069699eff80cabd33c23a7e0a02a2b0"
+    },
+    {
+      "path": "original-crawl.tar.gz.part-019",
+      "bytes": 1500000,
+      "sha256": "2eb643fcd36e0648e5e79660423c2cc9f347e471f6b2e72b7f0db0db7f62bf4b"
+    },
+    {
+      "path": "original-crawl.tar.gz.part-020",
+      "bytes": 1500000,
+      "sha256": "d1543ad281ac9e80297f3a71c6bfa54a7e3c32d4d1953db3622a88354e879372"
+    },
+    {
+      "path": "original-crawl.tar.gz.part-021",
+      "bytes": 1500000,
+      "sha256": "c63f45ae0a4ea10f109f6d3bbbb109b41ec5d56bd24879ea394f920b99cd638e"
+    },
+    {
+      "path": "original-crawl.tar.gz.part-022",
+      "bytes": 1500000,
+      "sha256": "bc580680706c74ca7b015317ae996e2432762f32f1d618a2897ca4f63a4cbc3e"
+    },
+    {
+      "path": "original-crawl.tar.gz.part-023",
+      "bytes": 1500000,
+      "sha256": "f048b291980d86ad625ff6140d35f94e4ee05d9d03cdff79756eb9fed165ed02"
+    },
+    {
+      "path": "original-crawl.tar.gz.part-024",
+      "bytes": 1500000,
+      "sha256": "ce9325d46c697113759e7d94c356ec4e67f86bacb0bbad364cbef1426aae6166"
+    },
+    {
+      "path": "original-crawl.tar.gz.part-025",
+      "bytes": 1500000,
+      "sha256": "7e6f68798944af16081c3a274b36edc1098ab1b18406df5f807091029fe7567c"
+    },
+    {
+      "path": "original-crawl.tar.gz.part-026",
+      "bytes": 1500000,
+      "sha256": "ec745868ec78f4fd62fae89ae23d9239245f8c68a9b3c28a784373e83b011a7c"
+    },
+    {
+      "path": "original-crawl.tar.gz.part-027",
+      "bytes": 1500000,
+      "sha256": "a3707279efb194aae1e3c90d02468a367ea4da8f41c17d106462a797312fcea3"
+    },
+    {
+      "path": "original-crawl.tar.gz.part-028",
+      "bytes": 341669,
+      "sha256": "d80ef509cd47ca1f5de1dd9150ec6b0c5de81758e38a524584ae821149509cd8"
+    }
+  ],
+  "pageCount": 2682,
+  "workPageCount": 2465,
+  "distinctWorkIds": 691,
+  "upstreamPublicationExclusions": 94,
+  "usage": "private ingestion only; not authorized for any public release",
+  "rebuild": "Concatenate archive chunks in ascending numerical order, check archiveSha256; run render-crawl.py in same directory, verifies every original page SHA and every derived text SHA against render-index.json.gz. The script expands stage-manifest.json.gz. Run triple_ingest.py --manifest PATH_TO_STAGE_MANIFEST --root REPO_ROOT/services/bookstore/acquisition --processed INTERNAL_OUTPUT --corpus VERIFIED_CORPUS_DB --phase stage."
+}

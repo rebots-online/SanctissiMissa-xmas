@@ -1,0 +1,492 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-23",
+  "purpose": "Private structural graph/reader/FTS ingestion for newly acquired 11 works. No publication. Embedding snapshots may subsequently advance independently.",
+  "corpusSha256": "9c35b030e7c228660d77acc1e82d7dbac2e4ba0e03e54ac9b0265d11ee05f57b",
+  "sourceManifestSha256": "ae203edc8e0fe736ba28f7a2b9772182f2bc164e39c4f983e328c7a5275f71ce",
+  "works": [
+    {
+      "catalogueId": "C006",
+      "title": "First Epistle to the Corinthians",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "publication": "hold/internal-preparation",
+      "counts": {
+        "sources": 1,
+        "nodes": 280,
+        "edges": 279,
+        "text_blocks": 278,
+        "reader_order": 278,
+        "search": 278,
+        "embedding_inputs": 284,
+        "embeddings": 0
+      },
+      "edgeTypes": {
+        "HAS_SECTION": 279
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 284,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 937984,
+        "sha256": "71543924f4fe3be9e8dfe6fed2e42b04ffb51d895e2c176e96cefd96dae35d8f",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      }
+    },
+    {
+      "catalogueId": "C007",
+      "title": "Epistles of Ignatius",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "publication": "hold/internal-preparation",
+      "counts": {
+        "sources": 9,
+        "nodes": 681,
+        "edges": 680,
+        "text_blocks": 671,
+        "reader_order": 671,
+        "search": 671,
+        "embedding_inputs": 695,
+        "embeddings": 0
+      },
+      "edgeTypes": {
+        "HAS_SECTION": 680
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 695,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 2441216,
+        "sha256": "1def4f1cb8cc617dc784e6298efbe5a383f6e62bd71b539acf7ec0735cf5f9af",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      }
+    },
+    {
+      "catalogueId": "C008",
+      "title": "Epistle to the Philippians",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "publication": "hold/internal-preparation",
+      "counts": {
+        "sources": 1,
+        "nodes": 58,
+        "edges": 57,
+        "text_blocks": 56,
+        "reader_order": 56,
+        "search": 56,
+        "embedding_inputs": 56,
+        "embeddings": 0
+      },
+      "edgeTypes": {
+        "HAS_SECTION": 57
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 56,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 282624,
+        "sha256": "3c4f1fe65e52d1a28f5a59cd5ad8eae5e07152be14de23be7cfd04464bb6adaf",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      }
+    },
+    {
+      "catalogueId": "C009",
+      "title": "Martyrdom of Polycarp",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "publication": "hold/internal-preparation",
+      "counts": {
+        "sources": 1,
+        "nodes": 80,
+        "edges": 79,
+        "text_blocks": 78,
+        "reader_order": 78,
+        "search": 78,
+        "embedding_inputs": 79,
+        "embeddings": 0
+      },
+      "edgeTypes": {
+        "HAS_SECTION": 79
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 79,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 319488,
+        "sha256": "42c4916177ca813701708316da443a4145b0b462999f9e7bd85e3a483cd7a649",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      }
+    },
+    {
+      "catalogueId": "C010",
+      "title": "Epistle to Diognetus",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "publication": "hold/internal-preparation",
+      "counts": {
+        "sources": 1,
+        "nodes": 50,
+        "edges": 49,
+        "text_blocks": 48,
+        "reader_order": 48,
+        "search": 48,
+        "embedding_inputs": 57,
+        "embeddings": 0
+      },
+      "edgeTypes": {
+        "HAS_SECTION": 49
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 57,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 356352,
+        "sha256": "f25643a26a4c97b10bd4758d9d708e00b6954d658f597fec824b84fe4cdcfe90",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      }
+    },
+    {
+      "catalogueId": "C011",
+      "title": "First Apology",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "publication": "hold/internal-preparation",
+      "counts": {
+        "sources": 1,
+        "nodes": 225,
+        "edges": 224,
+        "text_blocks": 223,
+        "reader_order": 223,
+        "search": 223,
+        "embedding_inputs": 247,
+        "embeddings": 0
+      },
+      "edgeTypes": {
+        "HAS_SECTION": 224
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 247,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 1114112,
+        "sha256": "5516c7b03a918a7375981bc3f8f17990fef96e04003851570c8b81f0d0d08234",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      }
+    },
+    {
+      "catalogueId": "C012",
+      "title": "Second Apology",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "publication": "hold/internal-preparation",
+      "counts": {
+        "sources": 1,
+        "nodes": 45,
+        "edges": 44,
+        "text_blocks": 43,
+        "reader_order": 43,
+        "search": 43,
+        "embedding_inputs": 50,
+        "embeddings": 0
+      },
+      "edgeTypes": {
+        "HAS_SECTION": 44
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 50,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 303104,
+        "sha256": "799a56d2d66ae8a85913ea21c83d47bc1d50e5ecce6f5e7fc678a5704e465f71",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      }
+    },
+    {
+      "catalogueId": "C013",
+      "title": "Against Heresies, books I–V",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "publication": "hold/internal-preparation",
+      "counts": {
+        "sources": 1,
+        "nodes": 1138,
+        "edges": 1137,
+        "text_blocks": 1136,
+        "reader_order": 1136,
+        "search": 1136,
+        "embedding_inputs": 1516,
+        "embeddings": 0
+      },
+      "edgeTypes": {
+        "HAS_SECTION": 1137
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 1516,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 9768960,
+        "sha256": "8f2041def300f37f5080115d097176fdfa21f5fe70efa68185d7c6760da932e5",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      }
+    },
+    {
+      "catalogueId": "C014",
+      "title": "Select Works and Letters",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "publication": "hold/internal-preparation",
+      "counts": {
+        "sources": 21,
+        "nodes": 4218,
+        "edges": 4217,
+        "text_blocks": 4196,
+        "reader_order": 4196,
+        "search": 4196,
+        "embedding_inputs": 5436,
+        "embeddings": 0
+      },
+      "edgeTypes": {
+        "HAS_SECTION": 4217
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 5436,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 26832896,
+        "sha256": "ee9f0ed7685807cdabedaef8840ef79c2bbe2d0f41d12055d900053a6ad946fe",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      }
+    },
+    {
+      "catalogueId": "C015",
+      "title": "Selected Works and Letters",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "publication": "hold/internal-preparation",
+      "counts": {
+        "sources": 10,
+        "nodes": 4407,
+        "edges": 4406,
+        "text_blocks": 4396,
+        "reader_order": 4396,
+        "search": 4396,
+        "embedding_inputs": 4460,
+        "embeddings": 0
+      },
+      "edgeTypes": {
+        "HAS_SECTION": 4406
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 4460,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 16924672,
+        "sha256": "d2d0778ac47a728122482587acd33fd6fd0ef2d1682d6c2edd5fdae16a497039",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      }
+    },
+    {
+      "catalogueId": "C016",
+      "title": "Sulpitius Severus, Vincent of Lérins, John Cassian",
+      "sourceStatus": "acquired",
+      "processing": "graph-and-reader-ready",
+      "publication": "hold/internal-preparation",
+      "counts": {
+        "sources": 11,
+        "nodes": 4467,
+        "edges": 4466,
+        "text_blocks": 4455,
+        "reader_order": 4455,
+        "search": 4455,
+        "embedding_inputs": 5306,
+        "embeddings": 0
+      },
+      "edgeTypes": {
+        "HAS_SECTION": 4466
+      },
+      "embedding": {
+        "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+        "dimension": 512,
+        "dtype": "float32-le",
+        "actualRows": 0,
+        "expectedRows": 5306,
+        "batches": 0,
+        "batchRows": 0,
+        "tokens": 0,
+        "wallApiSeconds": 0,
+        "tokenFeesUsd": 0,
+        "runtimeReceipts": []
+      },
+      "sqlite": {
+        "filename": "book.sqlite",
+        "bytes": 21200896,
+        "sha256": "afe12298df935104091ebc7282c1a2f3a32d40df370a15100757f62eb7b3090f",
+        "quickCheck": "ok",
+        "foreignKeyCheck": "ok"
+      }
+    }
+  ],
+  "totals": {
+    "sources": 58,
+    "nodes": 15649,
+    "edges": 15638,
+    "text_blocks": 15580,
+    "reader_order": 15580,
+    "search": 15580,
+    "embedding_inputs": 18186,
+    "embeddings": 0
+  }
+}
