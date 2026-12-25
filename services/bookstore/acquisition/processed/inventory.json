@@ -1,0 +1,487 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-24T16:20:54Z",
+  "works": [
+    {
+      "catalogueId": "C001",
+      "title": "Douay–Rheims Bible, complete",
+      "sourceStatus": "corpus",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C002",
+      "title": "Haydock Catholic Bible Commentary",
+      "sourceStatus": "corpus",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C003",
+      "title": "Catena Aurea, commentary on the four Gospels",
+      "sourceStatus": "corpus",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C004",
+      "title": "Confessions",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C005",
+      "title": "City of God, volumes I–II",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C006",
+      "title": "First Epistle to the Corinthians",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C007",
+      "title": "Epistles of Ignatius",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C008",
+      "title": "Epistle to the Philippians",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C009",
+      "title": "Martyrdom of Polycarp",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C010",
+      "title": "Epistle to Diognetus",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C011",
+      "title": "First Apology",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C012",
+      "title": "Second Apology",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C013",
+      "title": "Against Heresies, books I–V",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C014",
+      "title": "Select Works and Letters",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C015",
+      "title": "Selected Works and Letters",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C016",
+      "title": "Sulpitius Severus, Vincent of Lérins, John Cassian",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C017",
+      "title": "Baltimore Catechism No. 1",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C018",
+      "title": "Baltimore Catechism No. 2",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C019",
+      "title": "Baltimore Catechism No. 3",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C020",
+      "title": "Explanation of the Baltimore Catechism",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C021",
+      "title": "Catechism of the Council of Trent",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C022",
+      "title": "A Full Catechism of Catholic Religion",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C023",
+      "title": "The Faith of Our Fathers",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C024",
+      "title": "Summa Theologica: Prima Pars",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C025",
+      "title": "Summa Theologica: Prima Secundae",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C026",
+      "title": "Summa Theologica: Secunda Secundae",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C027",
+      "title": "Summa Theologica: Tertia Pars",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C028",
+      "title": "On Prayer and the Contemplative Life",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C029",
+      "title": "Essay on the Development of Christian Doctrine",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C030",
+      "title": "Essay in Aid of a Grammar of Assent",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C031",
+      "title": "Imitation of Christ",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C032",
+      "title": "Introduction to the Devout Life",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C033",
+      "title": "Treatise on the Love of God",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C034",
+      "title": "Interior Castle / The Mansions",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C035",
+      "title": "Way of Perfection",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C036",
+      "title": "Life of St. Teresa of Jesus",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C037",
+      "title": "Ascent of Mount Carmel",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C038",
+      "title": "Dark Night of the Soul",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C039",
+      "title": "Spiritual Canticle",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C040",
+      "title": "Dialogue",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C041",
+      "title": "Spiritual Exercises",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C042",
+      "title": "Spiritual Combat, with supplement and Path of Paradise",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C043",
+      "title": "Practice of the Presence of God",
+      "sourceStatus": "acquired",
+      "publication": "hold/source-held",
+      "holdReason": "Project Gutenberg 5657 is a copyrighted 2002 edition",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C044",
+      "title": "On Loving God",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C045",
+      "title": "Friendship of Christ",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C046",
+      "title": "Story of a Soul, with additional writings",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C047",
+      "title": "Autobiography of St. Ignatius",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C048",
+      "title": "Apologia pro Vita Sua",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C049",
+      "title": "Lives of the Saints, with reflections for every day",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C050",
+      "title": "Little Flowers of St. Francis",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C051",
+      "title": "Glories of Mary",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C052",
+      "title": "True Devotion to the Blessed Virgin",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C053",
+      "title": "Mary, the Help of Christians: novenas",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C054",
+      "title": "General Catholic Devotions",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C055",
+      "title": "Our Monthly Devotions",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C056",
+      "title": "Golden Manual",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C057",
+      "title": "Raccolta",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C058",
+      "title": "My Prayer Book: Happiness in Goodness",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C059",
+      "title": "Holy Sacrifice of the Mass",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C060",
+      "title": "Explanation of the Prayers and Ceremonies of Holy Mass",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C061",
+      "title": "The Liturgical Year",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C062",
+      "title": "Clementine Vulgate Bible",
+      "sourceStatus": "corpus",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C063",
+      "title": "Roman Martyrology",
+      "sourceStatus": "acquired",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C064",
+      "title": "Golden Legend",
+      "sourceStatus": "acquired",
+      "publication": "hold/source-held",
+      "holdReason": "saved web pages with site menus and a site copyright notice",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C065",
+      "title": "Rule of St. Benedict",
+      "sourceStatus": "acquired",
+      "publication": "hold/source-held",
+      "holdReason": "folder holds a copyrighted 2026 translation, a 1948 copyrighted translation and software files",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C066",
+      "title": "Patrologia Latina",
+      "sourceStatus": "missing",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C067",
+      "title": "Latin Library Corpus",
+      "sourceStatus": "acquired",
+      "publication": "hold/source-held",
+      "holdReason": "registered file is an index of archive pieces; the complete crawl (29 pieces, 2,682 web pages) is present but no text file is registered from it",
+      "processing": "no-verified-package"
+    },
+    {
+      "catalogueId": "C068",
+      "title": "Acta Sanctorum",
+      "sourceStatus": "missing",
+      "publication": "hold/internal-preparation",
+      "processing": "no-verified-package"
+    }
+  ],
+  "errors": []
+}

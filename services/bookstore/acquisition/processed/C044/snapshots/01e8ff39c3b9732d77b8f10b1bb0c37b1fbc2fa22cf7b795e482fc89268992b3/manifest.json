@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.1.0",
+  "catalogueId": "C044",
+  "title": "On Loving God",
+  "sourceStatus": "acquired",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "archivedSources": [],
+    "author": "Bernard of Clairvaux",
+    "catalogueId": "C044",
+    "previousSourceCandidates": [],
+    "rights": "CCEL source internally acquired; publication rights not adjudicated; CCEL terms recorded.",
+    "rightsEvidence": [
+      "https://www.ccel.org/ccel/bernard/loving_god/cache/loving_god.txt",
+      "https://www.ccel.org/about/copyright.html"
+    ],
+    "sourceCompleteness": "Whole source download; no deliberate excerpts. CCEL full text includes source apparatus where present; printed-page completeness not independently certified.",
+    "sourceUrls": [
+      "https://www.ccel.org/ccel/bernard/loving_god.html"
+    ],
+    "status": "acquired",
+    "title": "On Loving God"
+  },
+  "sources": [
+    {
+      "source_identity": "C044:source:0:fd38d4894ec850aae15ae72e4ba986908791506071eee5efb9a42a3832465783",
+      "sha256": "fd38d4894ec850aae15ae72e4ba986908791506071eee5efb9a42a3832465783",
+      "byte_length": 93068,
+      "source_url": "https://www.ccel.org/ccel/bernard/loving_god/cache/loving_god.txt"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 1,
+    "nodes": 177,
+    "edges": 176,
+    "text_blocks": 175,
+    "reader_order": 175,
+    "search": 175,
+    "embedding_inputs": 189,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "HAS_SECTION": 176
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 189,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 688128,
+    "sha256": "01e8ff39c3b9732d77b8f10b1bb0c37b1fbc2fa22cf7b795e482fc89268992b3",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-24T16:12:45Z",
+  "readerExclusions": {
+    "frontMatterBlocks": 0,
+    "linkParagraphs": 1
+  },
+  "phaseSeconds": 0.035,
+  "archive": {
+    "format": "zstd",
+    "bytes": 101335,
+    "sha256": "85e13d53943b2ec7b4ebb79a5d28180cd8c1b2d114a4711f42a7db00da43b713",
+    "rawSha256": "01e8ff39c3b9732d77b8f10b1bb0c37b1fbc2fa22cf7b795e482fc89268992b3",
+    "repositoryPath": "services/bookstore/acquisition/processed/C044/snapshots/01e8ff39c3b9732d77b8f10b1bb0c37b1fbc2fa22cf7b795e482fc89268992b3/book.sqlite.zst"
+  }
+}

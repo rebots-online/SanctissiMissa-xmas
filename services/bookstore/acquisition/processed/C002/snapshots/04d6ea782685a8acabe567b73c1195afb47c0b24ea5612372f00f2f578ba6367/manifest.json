@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.0.0",
+  "catalogueId": "C002",
+  "title": "Haydock Catholic Bible Commentary",
+  "sourceStatus": "corpus",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "author": "George Leo Haydock and contributors",
+    "catalogueId": "C002",
+    "rights": "Existing bundled corpus provenance; publication/edition scope not reassessed.",
+    "sampleDescriptor": {
+      "access": "free",
+      "byteLength": 6172,
+      "editionId": "haydock-commentary-en",
+      "provenance": "1859 public-domain Douay-Haydock Catholic Bible Commentary (curated liturgical study selections bundled offline).",
+      "sha256": "bd46fdae31ed8f6b253d7ea486b0bfddf68139a0a404d22e51700019267f2e85"
+    },
+    "sourceCompleteness": "existing canonical corpus coverage; edition completeness separately unverified",
+    "sourceUrls": [
+      "https://johnblood.gitlab.io/haydock/id2.html"
+    ],
+    "status": "corpus",
+    "title": "Haydock Catholic Bible Commentary"
+  },
+  "sources": [
+    {
+      "source_identity": "approved-corpus:C002",
+      "sha256": "9c35b030e7c228660d77acc1e82d7dbac2e4ba0e03e54ac9b0265d11ee05f57b",
+      "byte_length": 197292032,
+      "source_url": null
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 1,
+    "nodes": 40848,
+    "edges": 40858,
+    "text_blocks": 20249,
+    "reader_order": 20249,
+    "search": 20249,
+    "embedding_inputs": 20810,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "COMMENTS_ON": 20609,
+    "HAS_SECTION": 20249
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 20810,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 51736576,
+    "sha256": "04d6ea782685a8acabe567b73c1195afb47c0b24ea5612372f00f2f578ba6367",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-23T20:19:25Z",
+  "archive": {
+    "format": "zstd",
+    "bytes": 11404451,
+    "sha256": "cece7eef5775321c22893c34e29e96b356a15eccb7ec442e5dab9013216f7176",
+    "rawSha256": "04d6ea782685a8acabe567b73c1195afb47c0b24ea5612372f00f2f578ba6367",
+    "parts": [
+      {
+        "filename": "book.sqlite.zst.part000",
+        "bytes": 3000000,
+        "sha256": "f2f1c12fae27c114c149325c78135355c81eeb4152874f94419fe281747a7c26"
+      },
+      {
+        "filename": "book.sqlite.zst.part001",
+        "bytes": 3000000,
+        "sha256": "38aa8a7057fe42a450cdadb2ebe91bd49584fd963219de843d3e41379fad72c7"
+      },
+      {
+        "filename": "book.sqlite.zst.part002",
+        "bytes": 3000000,
+        "sha256": "950dd1d6adf2796441d4aa5758c013247b987e663695c7eeb876b8ae70d60541"
+      },
+      {
+        "filename": "book.sqlite.zst.part003",
+        "bytes": 2404451,
+        "sha256": "ea727bf04c28d079b26a99633a40f8c955fba9313ded02175d73cda656a7fffb"
+      }
+    ],
+    "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length.",
+    "verifiedBy": "Local compressed/decompressed digest, SQLite quick_check, foreign_key_check and all table counts checked against manifest."
+  }
+}

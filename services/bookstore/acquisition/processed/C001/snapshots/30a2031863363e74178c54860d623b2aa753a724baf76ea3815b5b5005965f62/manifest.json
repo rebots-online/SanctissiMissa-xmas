@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.0.0",
+  "catalogueId": "C001",
+  "title": "Douay–Rheims Bible, complete",
+  "sourceStatus": "corpus",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "author": "Traditional Catholic translation; Challoner revision lineage",
+    "catalogueId": "C001",
+    "rights": "Existing bundled corpus provenance; publication/edition scope not reassessed.",
+    "sourceCompleteness": "existing canonical corpus coverage; edition completeness separately unverified",
+    "sourceUrls": [
+      "https://www.gutenberg.org/ebooks/8300"
+    ],
+    "status": "corpus",
+    "title": "Douay–Rheims Bible, complete"
+  },
+  "sources": [
+    {
+      "source_identity": "approved-corpus:C001",
+      "sha256": "9c35b030e7c228660d77acc1e82d7dbac2e4ba0e03e54ac9b0265d11ee05f57b",
+      "byte_length": 197292032,
+      "source_url": null
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 1,
+    "nodes": 37555,
+    "edges": 37554,
+    "text_blocks": 36190,
+    "reader_order": 36190,
+    "search": 36190,
+    "embedding_inputs": 36190,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "HAS_CHAPTER": 1291,
+    "HAS_SECTION": 73,
+    "HAS_VERSE": 36190
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 36190,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 49704960,
+    "sha256": "30a2031863363e74178c54860d623b2aa753a724baf76ea3815b5b5005965f62",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-23T20:19:24Z",
+  "archive": {
+    "format": "zstd",
+    "bytes": 12669039,
+    "sha256": "9f1f562fe312301ccbc796446ec931c41aaca837649f62f0174e220b9e4b8433",
+    "rawSha256": "30a2031863363e74178c54860d623b2aa753a724baf76ea3815b5b5005965f62",
+    "parts": [
+      {
+        "filename": "book.sqlite.zst.part000",
+        "bytes": 3000000,
+        "sha256": "c084aa38d87ace0f03f9299dfe79720db86008e6e41f3bad192c5f79ad566b16"
+      },
+      {
+        "filename": "book.sqlite.zst.part001",
+        "bytes": 3000000,
+        "sha256": "e2d4e7460c9c7a98d2b51e423d1a51f9300793bac6064f583cb27ec707bf7c7d"
+      },
+      {
+        "filename": "book.sqlite.zst.part002",
+        "bytes": 3000000,
+        "sha256": "4ee87264a306f5e14226f88d23d74a27e0b0f148f7c1762c262d9257caf251ab"
+      },
+      {
+        "filename": "book.sqlite.zst.part003",
+        "bytes": 3000000,
+        "sha256": "a24a47a3aeaaa2c1d76209442a62f7da89dd49a8d2e63b7146df4efd0815c89f"
+      },
+      {
+        "filename": "book.sqlite.zst.part004",
+        "bytes": 669039,
+        "sha256": "7df6995e0b9ca57e9a8182520084b6ef4f5f9e98b976ff4c674f3d32e47aa274"
+      }
+    ],
+    "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length.",
+    "verifiedBy": "Local compressed/decompressed digest, SQLite quick_check, foreign_key_check and all table counts checked against manifest."
+  }
+}

@@ -1,0 +1,597 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.0.0",
+  "catalogueId": "C022",
+  "title": "A Full Catechism of Catholic Religion",
+  "sourceStatus": "acquired",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "author": "Joseph Deharbe, S.J.",
+    "catalogueId": "C022",
+    "rights": "Private processing only; clickable source evidence per file. No commercial release authorized.",
+    "sourceCompleteness": "86/86 sections in source metadata, six ordered corpus divisions including front matter, all three catechism parts, history and recapitulation. Full 1924 Sixth American Edition, John Fander translation, alternate to specified 1890 edition; independent scan collation and exact edition selection pending.",
+    "sourceScopeAudit": {
+      "completePrintedEditionAttested": false,
+      "exactRequestedEdition": false,
+      "independentLineByLineComparison": false,
+      "selectedWorkContentAcquired": true,
+      "sourceSetCoverageVerified": true
+    },
+    "sourceUrls": [
+      "https://archive.org/details/completecatechis00deharich"
+    ],
+    "status": "acquired",
+    "title": "A Full Catechism of Catholic Religion"
+  },
+  "sources": [
+    {
+      "source_identity": "C022:source:0:d05a4922ae0db78e7e057c94d76ccc2b6c02adcaec4c9aac0347fe41f7378be8",
+      "sha256": "d05a4922ae0db78e7e057c94d76ccc2b6c02adcaec4c9aac0347fe41f7378be8",
+      "byte_length": 3549,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/00-front-matter/01-preface.md"
+    },
+    {
+      "source_identity": "C022:source:1:5f7df5e53a6dd32257a4d13d539c1883dfceabe16828e213fbdab974696eff98",
+      "sha256": "5f7df5e53a6dd32257a4d13d539c1883dfceabe16828e213fbdab974696eff98",
+      "byte_length": 7109,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/00-front-matter/02-teaching-of-the-catechism.md"
+    },
+    {
+      "source_identity": "C022:source:2:df3af380e1b786b5875cb76c9b14e8135bdd5754b2814091dc2abbf70da5a991",
+      "sha256": "df3af380e1b786b5875cb76c9b14e8135bdd5754b2814091dc2abbf70da5a991",
+      "byte_length": 353,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/00-front-matter/03-abbreviations-and-marks.md"
+    },
+    {
+      "source_identity": "C022:source:3:01fe07880cfe1b023196144edb63188308097c2154d241a87c594c679b46e6cf",
+      "sha256": "01fe07880cfe1b023196144edb63188308097c2154d241a87c594c679b46e6cf",
+      "byte_length": 5170,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/01-history-of-revealed-religion/00-introduction.md"
+    },
+    {
+      "source_identity": "C022:source:4:5aa5824ecc321cb4ca4ebb85d10bc546443c44bf0bf6617b37eddcc874c92b49",
+      "sha256": "5aa5824ecc321cb4ca4ebb85d10bc546443c44bf0bf6617b37eddcc874c92b49",
+      "byte_length": 9178,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/01-history-of-revealed-religion/01-before-christ-adam-to-moses.md"
+    },
+    {
+      "source_identity": "C022:source:5:536e04cc8f842a274b4e85ebf48347d27366ae91a82286ee95acf79cafd7e994",
+      "sha256": "536e04cc8f842a274b4e85ebf48347d27366ae91a82286ee95acf79cafd7e994",
+      "byte_length": 14195,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/01-history-of-revealed-religion/02-before-christ-moses-to-christ.md"
+    },
+    {
+      "source_identity": "C022:source:6:a8362bfb4c3eef57233b958f08721e27cf9d851c7e81ccaaf607a6f07e0de9a7",
+      "sha256": "a8362bfb4c3eef57233b958f08721e27cf9d851c7e81ccaaf607a6f07e0de9a7",
+      "byte_length": 12841,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/01-history-of-revealed-religion/03-history-of-christ.md"
+    },
+    {
+      "source_identity": "C022:source:7:df52fda885059a5dc78e044ff0833e81670c1c8c3fbef4ee2ac2dae3e2379233",
+      "sha256": "df52fda885059a5dc78e044ff0833e81670c1c8c3fbef4ee2ac2dae3e2379233",
+      "byte_length": 12245,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/01-history-of-revealed-religion/04-church-ascension-to-constantine.md"
+    },
+    {
+      "source_identity": "C022:source:8:667d65395a9d2ba6d6fd6ed24dd3fdc4663db8f5cb0480ae8bed59722b28a0e4",
+      "sha256": "667d65395a9d2ba6d6fd6ed24dd3fdc4663db8f5cb0480ae8bed59722b28a0e4",
+      "byte_length": 24274,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/01-history-of-revealed-religion/05-church-constantine-to-protestantism.md"
+    },
+    {
+      "source_identity": "C022:source:9:f698207fbc1561f748ea5b387659852c8afbb91048b695aff3383f037d1ef32e",
+      "sha256": "f698207fbc1561f748ea5b387659852c8afbb91048b695aff3383f037d1ef32e",
+      "byte_length": 31223,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/01-history-of-revealed-religion/06-church-protestantism-to-present.md"
+    },
+    {
+      "source_identity": "C022:source:10:4e700a839fe7b919b9f2f7e2bf1e32697c806dd7c69227a36c6ef05b2ed79a82",
+      "sha256": "4e700a839fe7b919b9f2f7e2bf1e32697c806dd7c69227a36c6ef05b2ed79a82",
+      "byte_length": 10608,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/01-history-of-revealed-religion/07-concluding-remarks.md"
+    },
+    {
+      "source_identity": "C022:source:11:583c01e552cb23be6c1e45d48deba9e84cffeaa6a69842e6854229415c96a408",
+      "sha256": "583c01e552cb23be6c1e45d48deba9e84cffeaa6a69842e6854229415c96a408",
+      "byte_length": 12299,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/01-history-of-revealed-religion/08-chronological-succession-of-popes.md"
+    },
+    {
+      "source_identity": "C022:source:12:93f556ddf1a33346552af4cc57f722d094f027916328fb7930cd0c57d9dbaab9",
+      "sha256": "93f556ddf1a33346552af4cc57f722d094f027916328fb7930cd0c57d9dbaab9",
+      "byte_length": 4825,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/02-part-i-on-faith/00-introduction-christian-doctrine.md"
+    },
+    {
+      "source_identity": "C022:source:13:fb8e549415a01f960e145bbc00cfe4b6ce1b7d65bddbe7e5b653d81eef72cf8a",
+      "sha256": "fb8e549415a01f960e145bbc00cfe4b6ce1b7d65bddbe7e5b653d81eef72cf8a",
+      "byte_length": 3809,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/02-part-i-on-faith/01-faith-nature-and-necessity.md"
+    },
+    {
+      "source_identity": "C022:source:14:cc322ed79853af2a5060e60dfd0155f0aedae5a4e3519d47d675843038ad7e41",
+      "sha256": "cc322ed79853af2a5060e60dfd0155f0aedae5a4e3519d47d675843038ad7e41",
+      "byte_length": 3877,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/02-part-i-on-faith/02-faith-object-and-rule.md"
+    },
+    {
+      "source_identity": "C022:source:15:6e99f182ece4c77738e816126b217249cc78f168602e52f8a8534403197e6640",
+      "sha256": "6e99f182ece4c77738e816126b217249cc78f168602e52f8a8534403197e6640",
+      "byte_length": 1315,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/02-part-i-on-faith/03-faith-mysteries.md"
+    },
+    {
+      "source_identity": "C022:source:16:d3ba23f2e24f2773a99c315bdfbcff08ede6e690319f4d423d7ded743c258ad9",
+      "sha256": "d3ba23f2e24f2773a99c315bdfbcff08ede6e690319f4d423d7ded743c258ad9",
+      "byte_length": 6313,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/02-part-i-on-faith/04-faith-holy-scripture.md"
+    },
+    {
+      "source_identity": "C022:source:17:a9d60b274c5dcc95dfaa327671a9b28f64fc07bc0bdde8124f1956fcea404bba",
+      "sha256": "a9d60b274c5dcc95dfaa327671a9b28f64fc07bc0bdde8124f1956fcea404bba",
+      "byte_length": 3325,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/02-part-i-on-faith/05-faith-tradition.md"
+    },
+    {
+      "source_identity": "C022:source:18:3e574709a7851312d967f33b0098a096ee641c3638c58448d6fab6cbc416e817",
+      "sha256": "3e574709a7851312d967f33b0098a096ee641c3638c58448d6fab6cbc416e817",
+      "byte_length": 5812,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/02-part-i-on-faith/06-faith-qualities.md"
+    },
+    {
+      "source_identity": "C022:source:19:02f768a95212d67ac652fbefcf7ee38d99f62195b3e47ccf5b2eabc8c9c4fc73",
+      "sha256": "02f768a95212d67ac652fbefcf7ee38d99f62195b3e47ccf5b2eabc8c9c4fc73",
+      "byte_length": 12923,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/02-part-i-on-faith/07-creed-art1-god-attributes.md"
+    },
+    {
+      "source_identity": "C022:source:20:5c45388f384c9bd3a5cee27a01e701cdbb88a733238a128b3d83c4f62a3557ac",
+      "sha256": "5c45388f384c9bd3a5cee27a01e701cdbb88a733238a128b3d83c4f62a3557ac",
+      "byte_length": 4717,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/02-part-i-on-faith/08-creed-art1-three-divine-persons.md"
+    },
+    {
+      "source_identity": "C022:source:21:e9a790bff76dd318a060c70cb5ea9b4da3b705be4427da9ede55a2fae556974a",
+      "sha256": "e9a790bff76dd318a060c70cb5ea9b4da3b705be4427da9ede55a2fae556974a",
+      "byte_length": 6621,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/02-part-i-on-faith/09-creed-art1-creation-government.md"
+    },
+    {
+      "source_identity": "C022:source:22:a0b6f59d8de51e503e7c8e7e1f20fee9d11ebab3868fcf57adc54997b4ea8bc2",
+      "sha256": "a0b6f59d8de51e503e7c8e7e1f20fee9d11ebab3868fcf57adc54997b4ea8bc2",
+      "byte_length": 4495,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/02-part-i-on-faith/10-creed-art1-angels.md"
+    },
+    {
+      "source_identity": "C022:source:23:8caa2f10500f80be2d520503c4cc9d55e984ad4958657e229170675233e6d95c",
+      "sha256": "8caa2f10500f80be2d520503c4cc9d55e984ad4958657e229170675233e6d95c",
+      "byte_length": 9558,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/02-part-i-on-faith/11-creed-art1-man-and-fall.md"
+    },
+    {
+      "source_identity": "C022:source:24:b881ef12e76c9cfd2a39718efa214683f0fc9c0c77adb8879ce5ab0e5c8ecde0",
+      "sha256": "b881ef12e76c9cfd2a39718efa214683f0fc9c0c77adb8879ce5ab0e5c8ecde0",
+      "byte_length": 4603,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/02-part-i-on-faith/12-creed-art2-jesus-christ-intro.md"
+    },
+    {
+      "source_identity": "C022:source:25:c306fee0151b704c937ac2a85ce4cb1a61d23910b88001f20c3616e65747f5ee",
+      "sha256": "c306fee0151b704c937ac2a85ce4cb1a61d23910b88001f20c3616e65747f5ee",
+      "byte_length": 7375,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/02-part-i-on-faith/13-creed-art2-promised-messias.md"
+    },
+    {
+      "source_identity": "C022:source:26:1bcec6b197933fc47e8c1e0029c172ed928e0c2929307677dd163411a12b329d",
+      "sha256": "1bcec6b197933fc47e8c1e0029c172ed928e0c2929307677dd163411a12b329d",
+      "byte_length": 8910,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/02-part-i-on-faith/14-creed-art2-true-god.md"
+    },
+    {
+      "source_identity": "C022:source:27:eef9c0fe30d157d225f28cadb47f22d8e6776a40182ed85549d2f1f35829fba1",
+      "sha256": "eef9c0fe30d157d225f28cadb47f22d8e6776a40182ed85549d2f1f35829fba1",
+      "byte_length": 5988,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/02-part-i-on-faith/15-creed-art3-incarnation.md"
+    },
+    {
+      "source_identity": "C022:source:28:e88b8ada2ce7413465a733952668e0234fc6d547e343d1976b29424bd8fb4c74",
+      "sha256": "e88b8ada2ce7413465a733952668e0234fc6d547e343d1976b29424bd8fb4c74",
+      "byte_length": 6123,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/02-part-i-on-faith/16-creed-art4-passion-death.md"
+    },
+    {
+      "source_identity": "C022:source:29:cbdfd805d581d2edb764a2c1f24032757ba2ba83d92cf37961f6a022825be70e",
+      "sha256": "cbdfd805d581d2edb764a2c1f24032757ba2ba83d92cf37961f6a022825be70e",
+      "byte_length": 4867,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/02-part-i-on-faith/17-creed-art5-descent-resurrection.md"
+    },
+    {
+      "source_identity": "C022:source:30:4ebc89a0d9aaebf2de864e8451b2d7b90a8dd2fd7caff8be86d37d406ac38930",
+      "sha256": "4ebc89a0d9aaebf2de864e8451b2d7b90a8dd2fd7caff8be86d37d406ac38930",
+      "byte_length": 2255,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/02-part-i-on-faith/18-creed-art6-ascension.md"
+    },
+    {
+      "source_identity": "C022:source:31:fdc3223c0b8fc02fbf24d719734c1df8cb6a0bca827d51a2c4ba6f914dfe4314",
+      "sha256": "fdc3223c0b8fc02fbf24d719734c1df8cb6a0bca827d51a2c4ba6f914dfe4314",
+      "byte_length": 6175,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/02-part-i-on-faith/19-creed-art7-judgment.md"
+    },
+    {
+      "source_identity": "C022:source:32:6773507c1990bcfa6c6ffc6280ca38f9d71037b1d5be5a96aec934fa80dfbb72",
+      "sha256": "6773507c1990bcfa6c6ffc6280ca38f9d71037b1d5be5a96aec934fa80dfbb72",
+      "byte_length": 6186,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/02-part-i-on-faith/20-creed-art8-holy-ghost.md"
+    },
+    {
+      "source_identity": "C022:source:33:6975e2ac84408d3a58dceee01699f91d9be859162e93614acd73a06450c29fa6",
+      "sha256": "6975e2ac84408d3a58dceee01699f91d9be859162e93614acd73a06450c29fa6",
+      "byte_length": 15052,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/02-part-i-on-faith/21-creed-art9-church-government.md"
+    },
+    {
+      "source_identity": "C022:source:34:d1a1d61fd0a44936693c924998e3509477ff97a60248b61f2a5a0c1c17c3cafb",
+      "sha256": "d1a1d61fd0a44936693c924998e3509477ff97a60248b61f2a5a0c1c17c3cafb",
+      "byte_length": 7760,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/02-part-i-on-faith/22-creed-art9-marks-of-church.md"
+    },
+    {
+      "source_identity": "C022:source:35:89b598fa9759086577446de3c4b02519b99b010c5dc29d0dfea08a62843757b2",
+      "sha256": "89b598fa9759086577446de3c4b02519b99b010c5dc29d0dfea08a62843757b2",
+      "byte_length": 11008,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/02-part-i-on-faith/23-creed-art9-end-and-qualities.md"
+    },
+    {
+      "source_identity": "C022:source:36:8ae2d68dcde6cfc7b9ccb3e8df3c12f6f9a9be0f59b4ca364d4fa5c8600ab747",
+      "sha256": "8ae2d68dcde6cfc7b9ccb3e8df3c12f6f9a9be0f59b4ca364d4fa5c8600ab747",
+      "byte_length": 5567,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/02-part-i-on-faith/24-creed-art9-salvation-in-church.md"
+    },
+    {
+      "source_identity": "C022:source:37:689487ca3aadfcf3c9aed62e137fe856868c9eb994f70bc7a9386b14cc941e4a",
+      "sha256": "689487ca3aadfcf3c9aed62e137fe856868c9eb994f70bc7a9386b14cc941e4a",
+      "byte_length": 3812,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/02-part-i-on-faith/25-creed-art9-communion-of-saints.md"
+    },
+    {
+      "source_identity": "C022:source:38:4928476e9b88e496407507cf7eff8c007641521959985767067804a55cb4f6b2",
+      "sha256": "4928476e9b88e496407507cf7eff8c007641521959985767067804a55cb4f6b2",
+      "byte_length": 1730,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/02-part-i-on-faith/26-creed-art10-forgiveness-of-sins.md"
+    },
+    {
+      "source_identity": "C022:source:39:e2984f52c0bac3f1e4a95f003b6b02abd3889f400f5484ef8dbbaf13d82a9c34",
+      "sha256": "e2984f52c0bac3f1e4a95f003b6b02abd3889f400f5484ef8dbbaf13d82a9c34",
+      "byte_length": 5167,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/02-part-i-on-faith/27-creed-art11-resurrection-of-body.md"
+    },
+    {
+      "source_identity": "C022:source:40:3b569cbe3e908b45cb57f0b2e115cbae131a75531788779a108d79f7a318be1c",
+      "sha256": "3b569cbe3e908b45cb57f0b2e115cbae131a75531788779a108d79f7a318be1c",
+      "byte_length": 7603,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/02-part-i-on-faith/28-creed-art12-life-everlasting.md"
+    },
+    {
+      "source_identity": "C022:source:41:f2798edf6b41bc5ddb9e806d98de9ef1d49a988ef163d32fe61625f756999213",
+      "sha256": "f2798edf6b41bc5ddb9e806d98de9ef1d49a988ef163d32fe61625f756999213",
+      "byte_length": 2123,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/03-part-ii-the-commandments/01-commandments-in-general.md"
+    },
+    {
+      "source_identity": "C022:source:42:4254aefc69462ba8e5c5d5b69837f786e3d28d4cc48076f5552f9c44e21c8a2a",
+      "sha256": "4254aefc69462ba8e5c5d5b69837f786e3d28d4cc48076f5552f9c44e21c8a2a",
+      "byte_length": 4600,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/03-part-ii-the-commandments/02-love-of-god.md"
+    },
+    {
+      "source_identity": "C022:source:43:a8dc8a4f93b00e3c0a54b4c6e3696f3c0dc2c8cc88daf895e620fb57d9c4e0cb",
+      "sha256": "a8dc8a4f93b00e3c0a54b4c6e3696f3c0dc2c8cc88daf895e620fb57d9c4e0cb",
+      "byte_length": 8684,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/03-part-ii-the-commandments/03-love-of-neighbor.md"
+    },
+    {
+      "source_identity": "C022:source:44:6d5f4bd0dd1ac92dfc80b7f96aac93ad3c7ac00aa263c6217c150ebf6527f121",
+      "sha256": "6d5f4bd0dd1ac92dfc80b7f96aac93ad3c7ac00aa263c6217c150ebf6527f121",
+      "byte_length": 4229,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/03-part-ii-the-commandments/04-christian-self-love.md"
+    },
+    {
+      "source_identity": "C022:source:45:7d3a7bb4661898f217b81d88003f6cb7bd31cf6e97e536dc0d35db3966fb9d44",
+      "sha256": "7d3a7bb4661898f217b81d88003f6cb7bd31cf6e97e536dc0d35db3966fb9d44",
+      "byte_length": 2164,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/03-part-ii-the-commandments/05-ten-commandments-intro.md"
+    },
+    {
+      "source_identity": "C022:source:46:76fe9e7d8b0e8c810e1140cfa20f7e0da9e8cc61fbd032a22bf4f36c2a1ba2f6",
+      "sha256": "76fe9e7d8b0e8c810e1140cfa20f7e0da9e8cc61fbd032a22bf4f36c2a1ba2f6",
+      "byte_length": 9840,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/03-part-ii-the-commandments/06-cmd-01-worship-of-god.md"
+    },
+    {
+      "source_identity": "C022:source:47:bc6a8a6a709b78f82da5d2b39067873bbc2ffaf63e4a1bfbd9c33c3a1f31bed6",
+      "sha256": "bc6a8a6a709b78f82da5d2b39067873bbc2ffaf63e4a1bfbd9c33c3a1f31bed6",
+      "byte_length": 9745,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/03-part-ii-the-commandments/07-cmd-01-veneration-of-saints.md"
+    },
+    {
+      "source_identity": "C022:source:48:1ea968e263a4f73b9e5c0eaa8a6fa96605d4bd68482374588be2306ffe3f2416",
+      "sha256": "1ea968e263a4f73b9e5c0eaa8a6fa96605d4bd68482374588be2306ffe3f2416",
+      "byte_length": 7731,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/03-part-ii-the-commandments/08-cmd-02-name-of-god.md"
+    },
+    {
+      "source_identity": "C022:source:49:35bb509a702e7c80741a524c6362139852456c06ec48f2feb45cf53a73236386",
+      "sha256": "35bb509a702e7c80741a524c6362139852456c06ec48f2feb45cf53a73236386",
+      "byte_length": 4702,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/03-part-ii-the-commandments/09-cmd-03-lords-day.md"
+    },
+    {
+      "source_identity": "C022:source:50:0c694d0ef5a5cabc9cf0530c8142c8caaf1490b25d72aa9598f02db2260ce354",
+      "sha256": "0c694d0ef5a5cabc9cf0530c8142c8caaf1490b25d72aa9598f02db2260ce354",
+      "byte_length": 15341,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/03-part-ii-the-commandments/10-cmd-04-parents-superiors.md"
+    },
+    {
+      "source_identity": "C022:source:51:692699089f7974359eed17c1ef86a38bee0e53439ec326aa2f0034a1473b71f6",
+      "sha256": "692699089f7974359eed17c1ef86a38bee0e53439ec326aa2f0034a1473b71f6",
+      "byte_length": 6693,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/03-part-ii-the-commandments/11-cmd-05-thou-shalt-not-kill.md"
+    },
+    {
+      "source_identity": "C022:source:52:6b77472cc6067d26fb84fdeb6c8ecd0d75ee6fd5c7c12b0739f1830b2342e0b2",
+      "sha256": "6b77472cc6067d26fb84fdeb6c8ecd0d75ee6fd5c7c12b0739f1830b2342e0b2",
+      "byte_length": 6598,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/03-part-ii-the-commandments/12-cmd-06-09-purity.md"
+    },
+    {
+      "source_identity": "C022:source:53:6acab143e9e6daca8a7231b52d91bf8296d8544c2b14ef6599b961902c3466d6",
+      "sha256": "6acab143e9e6daca8a7231b52d91bf8296d8544c2b14ef6599b961902c3466d6",
+      "byte_length": 6045,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/03-part-ii-the-commandments/13-cmd-07-justice-property.md"
+    },
+    {
+      "source_identity": "C022:source:54:fd31075c83f0fedc9eba7104010fda7f63d10a58d20d729065289005e29e6fac",
+      "sha256": "fd31075c83f0fedc9eba7104010fda7f63d10a58d20d729065289005e29e6fac",
+      "byte_length": 7644,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/03-part-ii-the-commandments/14-cmd-08-truthfulness.md"
+    },
+    {
+      "source_identity": "C022:source:55:b8a432401cd569f70e15fee1de7bf66ef5d1b77fe814f6d242572f9b0f55023f",
+      "sha256": "b8a432401cd569f70e15fee1de7bf66ef5d1b77fe814f6d242572f9b0f55023f",
+      "byte_length": 1874,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/03-part-ii-the-commandments/15-cmd-10-covetousness.md"
+    },
+    {
+      "source_identity": "C022:source:56:f86dcae1168cb849c502a237ff02e3a3616b6c88d8ca55dced1650049903176c",
+      "sha256": "f86dcae1168cb849c502a237ff02e3a3616b6c88d8ca55dced1650049903176c",
+      "byte_length": 2828,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/03-part-ii-the-commandments/16-church-commandments-intro.md"
+    },
+    {
+      "source_identity": "C022:source:57:da2b4a04be31cf29a5b530540e0f5ea0706e28db24b94407e8ba01fadf9b30d4",
+      "sha256": "da2b4a04be31cf29a5b530540e0f5ea0706e28db24b94407e8ba01fadf9b30d4",
+      "byte_length": 7284,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/03-part-ii-the-commandments/17-church-cmd-01-mass-holydays.md"
+    },
+    {
+      "source_identity": "C022:source:58:7317161999e23c2aae2c8592583f69f8e16291e0f2fe94af428be1a4fb3815c1",
+      "sha256": "7317161999e23c2aae2c8592583f69f8e16291e0f2fe94af428be1a4fb3815c1",
+      "byte_length": 7346,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/03-part-ii-the-commandments/18-church-cmd-02-fast-abstinence.md"
+    },
+    {
+      "source_identity": "C022:source:59:cbd0d643d03b28a929588826c354fdf97ffc44e4c77380d66cc8083b123e8700",
+      "sha256": "cbd0d643d03b28a929588826c354fdf97ffc44e4c77380d66cc8083b123e8700",
+      "byte_length": 4528,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/03-part-ii-the-commandments/19-church-cmd-03-to-06.md"
+    },
+    {
+      "source_identity": "C022:source:60:77da9cfc37477bf6b6964d67889f14003188f6c45816fa10508472131895e18a",
+      "sha256": "77da9cfc37477bf6b6964d67889f14003188f6c45816fa10508472131895e18a",
+      "byte_length": 5127,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/03-part-ii-the-commandments/20-sin-in-general.md"
+    },
+    {
+      "source_identity": "C022:source:61:d3cc00f9bd55f8a5451ef807add9e55e225bcaba7021131ec61a70b1a2fc1c7f",
+      "sha256": "d3cc00f9bd55f8a5451ef807add9e55e225bcaba7021131ec61a70b1a2fc1c7f",
+      "byte_length": 6570,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/03-part-ii-the-commandments/21-sin-kinds-mortal-venial.md"
+    },
+    {
+      "source_identity": "C022:source:62:c3d29a8f7bed5cafd4c1e58f8f597f35a636730b9493d182c0c0e39a7206f08c",
+      "sha256": "c3d29a8f7bed5cafd4c1e58f8f597f35a636730b9493d182c0c0e39a7206f08c",
+      "byte_length": 4100,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/03-part-ii-the-commandments/22-sin-capital-and-crying.md"
+    },
+    {
+      "source_identity": "C022:source:63:d3c09d1d1940a7164d4dae50df09a0eb31df607ce0e2d919a8d292df77236c3e",
+      "sha256": "d3c09d1d1940a7164d4dae50df09a0eb31df607ce0e2d919a8d292df77236c3e",
+      "byte_length": 8231,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/03-part-ii-the-commandments/23-virtue.md"
+    },
+    {
+      "source_identity": "C022:source:64:efb8c8c8de9d9323aa944d434361400d94f07c6b2932cb86217e1ecb790a8f66",
+      "sha256": "efb8c8c8de9d9323aa944d434361400d94f07c6b2932cb86217e1ecb790a8f66",
+      "byte_length": 9129,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/03-part-ii-the-commandments/24-christian-perfection.md"
+    },
+    {
+      "source_identity": "C022:source:65:0bc74f921c7f7381489e0e882efdd7d1e3ee7027e28943583994ffe341d62679",
+      "sha256": "0bc74f921c7f7381489e0e882efdd7d1e3ee7027e28943583994ffe341d62679",
+      "byte_length": 5822,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/04-part-iii-the-means-of-grace/01-grace-of-assistance.md"
+    },
+    {
+      "source_identity": "C022:source:66:4e3b1147aa2048a405b58700f5dcb9f0036cd57b7008f2b6044a3561201f5ac7",
+      "sha256": "4e3b1147aa2048a405b58700f5dcb9f0036cd57b7008f2b6044a3561201f5ac7",
+      "byte_length": 7593,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/04-part-iii-the-means-of-grace/02-grace-of-sanctification.md"
+    },
+    {
+      "source_identity": "C022:source:67:d084a2a9ece42eedf6dd6976584ce49af8646e3d2832534fdd3c6fc0750a5988",
+      "sha256": "d084a2a9ece42eedf6dd6976584ce49af8646e3d2832534fdd3c6fc0750a5988",
+      "byte_length": 5526,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/04-part-iii-the-means-of-grace/03-sacraments-in-general.md"
+    },
+    {
+      "source_identity": "C022:source:68:469a317a99e3d4cc00275ed2668ad4b4560599ed905d81c1cfaf3717a84f077d",
+      "sha256": "469a317a99e3d4cc00275ed2668ad4b4560599ed905d81c1cfaf3717a84f077d",
+      "byte_length": 10359,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/04-part-iii-the-means-of-grace/04-baptism.md"
+    },
+    {
+      "source_identity": "C022:source:69:380ac77067b2bf436731f449c9b22822b1ae08aa6e5f2eda3901b73fbdf89f64",
+      "sha256": "380ac77067b2bf436731f449c9b22822b1ae08aa6e5f2eda3901b73fbdf89f64",
+      "byte_length": 8151,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/04-part-iii-the-means-of-grace/05-confirmation.md"
+    },
+    {
+      "source_identity": "C022:source:70:0e41cb9dc29a42144c463a5a68a402d6d79e07f87108311c09d7905f76fefa4c",
+      "sha256": "0e41cb9dc29a42144c463a5a68a402d6d79e07f87108311c09d7905f76fefa4c",
+      "byte_length": 8674,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/04-part-iii-the-means-of-grace/06-eucharist-real-presence.md"
+    },
+    {
+      "source_identity": "C022:source:71:8d9a02b0162a94907919f6fa41a832ab59eac46077863ed275b29b777aa0560e",
+      "sha256": "8d9a02b0162a94907919f6fa41a832ab59eac46077863ed275b29b777aa0560e",
+      "byte_length": 12979,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/04-part-iii-the-means-of-grace/07-eucharist-holy-mass.md"
+    },
+    {
+      "source_identity": "C022:source:72:6dba1ce7b157d362d2f60307ba3c0e483441a09d7e29cb96b7a0d94e48e2a264",
+      "sha256": "6dba1ce7b157d362d2f60307ba3c0e483441a09d7e29cb96b7a0d94e48e2a264",
+      "byte_length": 13212,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/04-part-iii-the-means-of-grace/08-eucharist-holy-communion.md"
+    },
+    {
+      "source_identity": "C022:source:73:26506985be0f783b18e2e92e22209fff88fc3e2c655c76ac8df4199f34944ffb",
+      "sha256": "26506985be0f783b18e2e92e22209fff88fc3e2c655c76ac8df4199f34944ffb",
+      "byte_length": 8252,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/04-part-iii-the-means-of-grace/09-penance-intro-examination.md"
+    },
+    {
+      "source_identity": "C022:source:74:a5ccd40746cd9078603fa10ea20985b7391cf627fba5105c3d571dfdc82d0c0e",
+      "sha256": "a5ccd40746cd9078603fa10ea20985b7391cf627fba5105c3d571dfdc82d0c0e",
+      "byte_length": 8566,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/04-part-iii-the-means-of-grace/10-penance-contrition-resolution.md"
+    },
+    {
+      "source_identity": "C022:source:75:79da635f7a17ce342760753d88bc58ee252ef701d4c6a9b6d3d68474ec7d2f6e",
+      "sha256": "79da635f7a17ce342760753d88bc58ee252ef701d4c6a9b6d3d68474ec7d2f6e",
+      "byte_length": 12303,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/04-part-iii-the-means-of-grace/11-penance-confession-satisfaction.md"
+    },
+    {
+      "source_identity": "C022:source:76:12c531ff85f5bfa489be829a12012661c2274ecb320cda795b511a5afaf50cf3",
+      "sha256": "12c531ff85f5bfa489be829a12012661c2274ecb320cda795b511a5afaf50cf3",
+      "byte_length": 6747,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/04-part-iii-the-means-of-grace/12-penance-indulgences.md"
+    },
+    {
+      "source_identity": "C022:source:77:9e65efa8edbd8604411528cea1dcfef42f6c8a0a0c081561e65445dc7ec05687",
+      "sha256": "9e65efa8edbd8604411528cea1dcfef42f6c8a0a0c081561e65445dc7ec05687",
+      "byte_length": 6025,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/04-part-iii-the-means-of-grace/13-extreme-unction.md"
+    },
+    {
+      "source_identity": "C022:source:78:d2c54b7a87b671462c941c1bb119c03627e08bfa44662ac365456b8e366e7482",
+      "sha256": "d2c54b7a87b671462c941c1bb119c03627e08bfa44662ac365456b8e366e7482",
+      "byte_length": 7551,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/04-part-iii-the-means-of-grace/14-holy-orders.md"
+    },
+    {
+      "source_identity": "C022:source:79:d5b4c9fc66aba1ebab8a47afd50babc6b08746c36b4bcd16839d502630f452e4",
+      "sha256": "d5b4c9fc66aba1ebab8a47afd50babc6b08746c36b4bcd16839d502630f452e4",
+      "byte_length": 10420,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/04-part-iii-the-means-of-grace/15-matrimony.md"
+    },
+    {
+      "source_identity": "C022:source:80:bed468e7c91b800dfb0b6175f3356b0d5d13c846c23b4a4305f39f57f8c98386",
+      "sha256": "bed468e7c91b800dfb0b6175f3356b0d5d13c846c23b4a4305f39f57f8c98386",
+      "byte_length": 8009,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/04-part-iii-the-means-of-grace/16-prayer-in-general.md"
+    },
+    {
+      "source_identity": "C022:source:81:4ab8ddd1e713aa71d5969915c191e0fe8f5ffb34dfde42bb6eedf7d492f39a4c",
+      "sha256": "4ab8ddd1e713aa71d5969915c191e0fe8f5ffb34dfde42bb6eedf7d492f39a4c",
+      "byte_length": 5977,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/04-part-iii-the-means-of-grace/17-lords-prayer.md"
+    },
+    {
+      "source_identity": "C022:source:82:e20875b0510ec124c593c90b5f042ebaefccda446c82003f186ad44290654e50",
+      "sha256": "e20875b0510ec124c593c90b5f042ebaefccda446c82003f186ad44290654e50",
+      "byte_length": 6904,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/04-part-iii-the-means-of-grace/18-angelical-salutation.md"
+    },
+    {
+      "source_identity": "C022:source:83:2aa7fd401168b94bcb99a73079d9b7c999c4dedd3c14a512051d092fa20527cc",
+      "sha256": "2aa7fd401168b94bcb99a73079d9b7c999c4dedd3c14a512051d092fa20527cc",
+      "byte_length": 6318,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/04-part-iii-the-means-of-grace/19-sacramentals.md"
+    },
+    {
+      "source_identity": "C022:source:84:1d35a23e93534e25b9a2f685fc9929399bb8263594f53ee5585466b8fbd5c273",
+      "sha256": "1d35a23e93534e25b9a2f685fc9929399bb8263594f53ee5585466b8fbd5c273",
+      "byte_length": 7026,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/04-part-iii-the-means-of-grace/20-religious-practices-ceremonies.md"
+    },
+    {
+      "source_identity": "C022:source:85:c119b2efd0cbfe5124651b03473752de7a0058e6ef75e4fa1eabd138749f85ad",
+      "sha256": "c119b2efd0cbfe5124651b03473752de7a0058e6ef75e4fa1eabd138749f85ad",
+      "byte_length": 1110,
+      "source_url": "https://github.com/dmic7995/Deharbe-Catechism/blob/5b9fc548e63c13f60852274f9c8f16fb3e5a801e/corpus/05-recapitulation/01-recapitulation.md"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 86,
+    "nodes": 4214,
+    "edges": 4213,
+    "text_blocks": 4127,
+    "reader_order": 4127,
+    "search": 4127,
+    "embedding_inputs": 4142,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "HAS_SECTION": 4213
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 4142,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 6533120,
+    "sha256": "0a52491502c5bf528acc06a7e3b1bdbd7a181454b1504c002cf987a7e417dac8",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-23T20:26:27Z",
+  "archive": {
+    "format": "zstd",
+    "bytes": 1481980,
+    "sha256": "8a3ad30164b6e9f92b9da7e3e3ecab9c0a52bf23832d2d2f12f07f2724126e8c",
+    "rawSha256": "0a52491502c5bf528acc06a7e3b1bdbd7a181454b1504c002cf987a7e417dac8",
+    "parts": [
+      {
+        "filename": "book.sqlite.zst",
+        "bytes": 1481980,
+        "sha256": "8a3ad30164b6e9f92b9da7e3e3ecab9c0a52bf23832d2d2f12f07f2724126e8c"
+      }
+    ],
+    "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length.",
+    "verifiedBy": "Local compressed/decompressed digest, SQLite quick_check, foreign_key_check and all table counts checked against manifest."
+  }
+}
