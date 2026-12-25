@@ -1,0 +1,888 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SanctissiMissa → Hello, Word (mba.robin.helloword) v3.0 — Release Alignment, Bookstore Spec &amp; Rubric SPA</title>
+  <style>
+    :root {
+      --bg: #f8f4ec;
+      --surface: #fffdf8;
+      --surface-2: #f1eadc;
+      --ink: #221c16;
+      --ink-muted: #5e5245;
+      --accent: #7b1e26;
+      --accent-soft: #f5e6e8;
+      --gold: #9a6d1f;
+      --gold-soft: #f7eed9;
+      --ok: #1f6b43;
+      --ok-soft: #e3f3ea;
+      --warn: #945208;
+      --warn-soft: #fcf0dc;
+      --border: #dfd6c6;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      --serif: Georgia, "Palatino Linotype", "Book Antiqua", serif;
+      --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    [data-theme="dark"] {
+      --bg: #15120f;
+      --surface: #1e1915;
+      --surface-2: #27211b;
+      --ink: #f3ece1;
+      --ink-muted: #b8aa98;
+      --accent: #e06c75;
+      --accent-soft: #351b1e;
+      --gold: #e0b45c;
+      --gold-soft: #312714;
+      --ok: #64c992;
+      --ok-soft: #162e22;
+      --warn: #f0b15d;
+      --warn-soft: #332411;
+      --border: #3a3128;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      line-height: 1.55;
+    }
+    .shell {
+      display: grid;
+      grid-template-columns: 270px 1fr;
+      min-height: 100vh;
+    }
+    aside {
+      background: var(--surface);
+      border-right: 1px solid var(--border);
+      padding: 20px 16px;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .brand {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 14px;
+    }
+    .eyebrow {
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 700;
+    }
+    .brand h1 {
+      font-family: var(--serif);
+      font-size: 18px;
+      margin: 4px 0 6px;
+      line-height: 1.25;
+    }
+    .brand p {
+      margin: 0;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+    .seq-bar {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .nav-btn {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      width: 100%;
+      text-align: left;
+      padding: 9px 11px;
+      border-radius: 7px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--ink);
+      font-size: 13.5px;
+      cursor: pointer;
+      transition: background 0.15s, border-color 0.15s;
+    }
+    .nav-btn:hover { background: var(--surface-2); }
+    .nav-btn.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--surface-2);
+      font-size: 11.5px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    .nav-btn.active .step-num {
+      background: var(--accent);
+      color: #fff;
+    }
+    .rail-footer {
+      margin-top: auto;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+    .util-row { display: flex; gap: 6px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 11px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--ink);
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .btn:hover { border-color: var(--accent); color: var(--accent); }
+    main {
+      padding: 28px 36px 72px;
+      max-width: 1180px;
+      width: 100%;
+    }
+    .stage-banner {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      padding: 10px 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      margin-bottom: 22px;
+      font-size: 12.5px;
+    }
+    .stage-item {
+      padding: 3px 9px;
+      border-radius: 5px;
+      background: var(--surface-2);
+      color: var(--ink-muted);
+      font-weight: 600;
+    }
+    .stage-item.current { background: var(--accent); color: #fff; }
+    .stage-item.done { background: var(--ok-soft); color: var(--ok); }
+    .panel { display: none; }
+    .panel.active { display: block; }
+    h2 {
+      font-family: var(--serif);
+      font-size: 26px;
+      margin: 0 0 8px;
+      color: var(--accent);
+    }
+    h3 {
+      font-family: var(--serif);
+      font-size: 18px;
+      margin: 24px 0 10px;
+      color: var(--ink);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 5px;
+    }
+    .lead {
+      font-size: 15px;
+      color: var(--ink-muted);
+      margin: 0 0 20px;
+    }
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+      margin: 16px 0 22px;
+    }
+    .kpi {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 16px;
+    }
+    .kpi-label { font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink-muted); font-weight: 700; }
+    .kpi-val { font-family: var(--serif); font-size: 21px; font-weight: 700; margin: 4px 0 2px; }
+    .kpi-sub { font-size: 12.5px; color: var(--ink-muted); }
+    .callout {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 7px;
+      padding: 14px 16px;
+      margin: 14px 0;
+    }
+    .callout.warn { border-left-color: var(--warn); background: var(--warn-soft); }
+    .callout.ok { border-left-color: var(--ok); background: var(--ok-soft); }
+    .callout.gold { border-left-color: var(--gold); background: var(--gold-soft); }
+    .callout strong { display: block; margin-bottom: 4px; }
+    .controls {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin: 14px 0;
+      align-items: center;
+    }
+    input[type="search"], select {
+      padding: 8px 11px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      font-size: 13.5px;
+    }
+    input[type="search"] { min-width: 240px; flex: 1; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      font-size: 13.2px;
+      margin: 12px 0 20px;
+    }
+    th, td {
+      padding: 9px 11px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: var(--surface-2);
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--ink-muted);
+    }
+    tr:last-child td { border-bottom: none; }
+    .tag {
+      display: inline-block;
+      padding: 2px 7px;
+      border-radius: 4px;
+      font-size: 11.5px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .tag-ok { background: var(--ok-soft); color: var(--ok); }
+    .tag-warn { background: var(--warn-soft); color: var(--warn); }
+    .tag-accent { background: var(--accent-soft); color: var(--accent); }
+    .tag-gold { background: var(--gold-soft); color: var(--gold); }
+    .tag-muted { background: var(--surface-2); color: var(--ink-muted); }
+    pre {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 16px;
+      overflow-x: auto;
+      font-family: var(--mono);
+      font-size: 12px;
+      line-height: 1.45;
+    }
+    code {
+      font-family: var(--mono);
+      font-size: 12.2px;
+      background: var(--surface-2);
+      padding: 1px 5px;
+      border-radius: 4px;
+    }
+    .checklist { list-style: none; padding: 0; margin: 10px 0 18px; display: flex; flex-direction: column; gap: 7px; }
+    .checklist li {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 9px 12px;
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      font-size: 13.5px;
+    }
+    .checklist input[type="checkbox"] { margin-top: 3px; accent-color: var(--accent); }
+    .wave-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin-bottom: 12px;
+    }
+    .wave-hdr {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 6px;
+    }
+    .wave-title { font-family: var(--serif); font-size: 16px; font-weight: 700; color: var(--accent); }
+    .pager {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+    @media (max-width: 960px) {
+      .shell { grid-template-columns: 1fr; }
+      aside { position: static; height: auto; border-right: none; border-bottom: 1px solid var(--border); }
+      main { padding: 20px 16px 56px; }
+    }
+    @media print {
+      aside, .stage-banner, .controls, .pager { display: none !important; }
+      .shell { display: block; }
+      .panel { display: block !important; page-break-after: always; }
+      main { max-width: none; padding: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <aside>
+      <div class="brand">
+        <div class="eyebrow">SanctissiMissa · v3.0 Review SPA</div>
+        <h1>mba.robin.helloword Alignment, Bookstore Spec &amp; Rubric</h1>
+        <p>Revision 2 · 2026-12-05 · Mirrors <code>DOCS/PLAY-ALIGNMENT-STITCH-AUDIT-AND-RELEASE-RUBRIC-2026-12-05.docx</code></p>
+      </div>
+      <nav class="seq-bar" aria-label="Report sequence">
+        <button class="nav-btn active" data-tab="findings"><span class="step-num">1</span>Findings (Baseline &amp; Gaps)</button>
+        <button class="nav-btn" data-tab="analysis"><span class="step-num">2</span>Analysis &amp; Collisions</button>
+        <button class="nav-btn" data-tab="bookstore"><span class="step-num">3</span>Bookstore Spec &amp; Plan</button>
+        <button class="nav-btn" data-tab="play"><span class="step-num">4</span>Play Alignment Checklist</button>
+        <button class="nav-btn" data-tab="matrix"><span class="step-num">5</span>Stitch vs. Local (28)</button>
+        <button class="nav-btn" data-tab="rubric"><span class="step-num">6</span>Check-Pass Rubric (12)</button>
+        <button class="nav-btn" data-tab="signoff"><span class="step-num">7</span>Recommendations &amp; Sign-Off</button>
+      </nav>
+      <div class="rail-footer">
+        <div><strong>Status:</strong> Awaiting Discussion &amp; Sign-Off (zero app code edited yet)</div>
+        <div class="util-row">
+          <button class="btn" id="toggle-theme" type="button">◐ Light / Dark</button>
+          <button class="btn" onclick="window.print()" type="button">⎙ Print / PDF</button>
+          <a class="btn" href="/">← Open Missal App</a>
+        </div>
+      </div>
+    </aside>
+
+    <main>
+      <div class="stage-banner" aria-label="Logical workflow progression">
+        <span class="stage-item done">1. Findings</span><span>→</span>
+        <span class="stage-item done">2. Analysis</span><span>→</span>
+        <span class="stage-item done">3. Recommendations &amp; Plan</span><span>→</span>
+        <span class="stage-item current">4. Discuss &amp; Sign-Off</span><span>→</span>
+        <span class="stage-item">5. Execute</span><span>→</span>
+        <span class="stage-item">6. Review</span>
+      </div>
+
+      <!-- TAB 1: FINDINGS -->
+      <section class="panel active" id="tab-findings">
+        <h2>1. Findings — Ground Truth Across Play, Repo, Liturgy &amp; Stitch</h2>
+        <p class="lead">Everything below is verified directly against the live Google Play listing, the local codebase, the Nov 8 Google Stitch canvas, and the committed architecture contracts.</p>
+
+        <div class="kpi-grid">
+          <div class="kpi">
+            <div class="kpi-label">Live Google Play</div>
+            <div class="kpi-val">2.37.42002</div>
+            <div class="kpi-sub"><code>mba.robin.helloword</code> · Oct 18, 2026 · <code>minSdk 24</code></div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-label">Current Local Repo</div>
+            <div class="kpi-val">1.66.30030</div>
+            <div class="kpi-sub"><code>mba.robin.sanctissimissa</code> · <code>versionCode 100066</code></div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-label">Bookstore Code Wired</div>
+            <div class="kpi-val">0 / 15 Tasks</div>
+            <div class="kpi-sub">70 RC entitlements &amp; 80 RC products in seed; 0 UI/API/ready books coded</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-label">Nov 8, 2026 Liturgy</div>
+            <div class="kpi-val">PentEpi5-0</div>
+            <div class="kpi-sub">Class II Green ✅ · Defect found: IV-class commem leaked (<code>CAL-5</code>)</div>
+          </div>
+        </div>
+
+        <div class="callout ok">
+          <strong>Confirmed Operator Decisions (Incorporated into Revision 2)</strong>
+          1) Align <strong>all platforms</strong> to <code>mba.robin.helloword</code> ·
+          2) Android launcher display name (<code>app_name</code>): <strong>SanctissiMissa</strong> ·
+          3) Edition posture: <strong>-Lite (no AI/LLM inference)</strong> ·
+          4) <strong>Bookstore must be functional for v3.0</strong> (promoted from deferred to mandatory release scope).
+        </div>
+
+        <h3>1.1 Google Play Listing vs. Repository Reality</h3>
+        <table>
+          <thead><tr><th>Dimension</th><th>Live Play (<code>mba.robin.helloword</code>)</th><th>Local Repo Today</th><th>Gap</th></tr></thead>
+          <tbody>
+            <tr><td>Package / Application ID</td><td><code>mba.robin.helloword</code></td><td><code>mba.robin.sanctissimissa</code></td><td><span class="tag tag-accent">Mismatch</span> Must align all manifests, Gradle, Kotlin, Tauri, MSIX, scripts</td></tr>
+            <tr><td>Version &amp; <code>versionCode</code></td><td><code>2.37.42002</code> (<code>&gt;= 200037</code>)</td><td><code>1.66.30030</code> (<code>100066</code>)</td><td><span class="tag tag-accent">Rejected by Play</span> Must jump to <code>3.0.&lt;BUILD&gt;</code> (<code>300000+</code>)</td></tr>
+            <tr><td>In-Place Upgrade Storage</td><td>Live users on <code>mba.robin.helloword</code></td><td>Fallbacks only check <code>sanctissimissa</code> → <code>standroidsmissal</code></td><td><span class="tag tag-warn">Data Loss Risk</span> Must add read-only <code>helloword</code> IDB &amp; localStorage fallback</td></tr>
+            <tr><td>Lite Inference Hygiene</td><td>No inference</td><td>Companion UI removed, but <code>Cargo.toml</code> still sets <code>default = ["native-inference"]</code></td><td><span class="tag tag-warn">Binary Bloat</span> Change to <code>default = []</code></td></tr>
+            <tr><td>Data Safety &amp; Store Policy</td><td><em>No data collected / No sign-in required (or even possible!)</em></td><td>Bookstore contract requires OIDC sign-in + RevenueCat Play Billing</td><td><span class="tag tag-accent">Policy Change</span> Must update Play Data Safety, Privacy Policy &amp; add Account Deletion</td></tr>
+          </tbody>
+        </table>
+
+        <h3>1.2 Liturgical &amp; Corpus Findings</h3>
+        <ul>
+          <li><strong>Calendar engine:</strong> Correctly resolves <code>2026-11-08</code> → <code>Tempora/PentEpi5-0</code> (5th Sunday after Epiphany resumed, Class II, green), <code>2026-11-15</code> → <code>PentEpi6-0</code>, <code>2026-11-22</code> → <code>Pent24-0</code>, and <code>2026-11-29</code> → <code>Adv1-0</code>.</li>
+          <li><strong>1960 Commemoration Defect (<code>CAL-5</code>):</strong> <code>src/core/data/liturgicalDay.ts</code> lines 188–190 currently emit every non-winning Sanctoral feast with <code>rankNum &gt; 0</code> as a commemoration—erroneously including IV-class <em>Four Crowned Martyrs</em> (<code>Sancti/11-08</code>, <code>rankNum: 1.1</code>) on a II-class Sunday, contrary to 1960 Codex Rubricarum §111.</li>
+          <li><strong>Production DB sovereignty:</strong> This container uses <code>scripts/bootstrap-db.mjs</code> for preview because <code>VENDORED/divinum-officium/</code> is absent here; the Play AAB must always compile with the full ingested <code>assets/missal.db</code>.</li>
+        </ul>
+
+        <h3>1.3 Bookstore &amp; Google Stitch Findings</h3>
+        <ul>
+          <li><strong>0% of the Nov 8 Stitch project (<code>7192660594233084032</code>, 19 frames) is wired in <code>src/</code>.</strong> That includes Bookstore, My Library, Book Reader, Audiobook Player, Gregorian Chant, Mass Reference, and Account &amp; Sync.</li>
+          <li><strong>What DOES already exist in the repo for Bookstore:</strong>
+            <ul>
+              <li><code>content/library/catalogue.seed.json</code>: 61 works (<code>C001</code>–<code>C061</code>), 8 prayer collections, 7 bundles — all currently <code>publication: "candidate"</code>.</li>
+              <li><code>content/library/commerce.seed.json</code>: <strong>70 RevenueCat entitlements (<code>entl...</code>)</strong> and <strong>80 RevenueCat products (<code>prod...</code>)</strong> recorded on Sept 17 under <code>mba.robin.sanctissimissa</code>, with Haydock (<code>C002</code>) permanently free.</li>
+              <li><code>LIBS/UI/STITCH/sanctissimissa-library-20260913/</code>: 5 frozen Stitch HTML exports (<code>bookstore.html</code>, <code>library.html</code>, <code>reader.html</code>, <code>chant.html</code>, <code>mass-reference.html</code>) with exact addressable DOM IDs.</li>
+              <li>Binding contracts: <code>DOCS/ARCHITECTURE/library-study-20260913.md</code> and <code>DOCS/ARCHITECTURE/bookstore-service-20260913.md</code> + <code>CHECKLIST.md</code> tasks <code>BS-S1</code>–<code>BS-S5</code> and <code>LS.01</code>–<code>LS.10</code> (all 15 unchecked).</li>
+            </ul>
+          </li>
+          <li><strong>Meanwhile, local <code>src/</code> already delivers 19 working daily liturgical, exegesis, study, and reliability features</strong> absent from the Nov 8 Stitch canvas (see Tab 5).</li>
+        </ul>
+      </section>
+
+      <!-- TAB 2: ANALYSIS -->
+      <section class="panel" id="tab-analysis">
+        <h2>2. Analysis — Risks, Trade-Offs &amp; 5 Namespace Collisions</h2>
+        <p class="lead">Combining Play Store continuity (<code>mba.robin.helloword</code> v3.0) with a mandatory functional Bookstore surfaces five concrete collisions that must be resolved cleanly by design before writing code.</p>
+
+        <div class="callout warn">
+          <strong>Collision 1 — Native OIDC Deep-Link Redirect URI</strong>
+          The Sept 13 contract hardcodes <code>mba.robin.sanctissimissa://auth/callback</code>. Aligning all platforms to <code>mba.robin.helloword</code> requires amending this to <code>mba.robin.helloword://auth/callback</code> across <code>AndroidManifest.xml</code>, Tauri deep-link capabilities, <code>IdentityController</code>, <code>.env.example</code>, and the OIDC issuer client registration.
+        </div>
+
+        <div class="callout warn">
+          <strong>Collision 2 — Android Kotlin CommercePlugin Package</strong>
+          <code>LS.09</code> placed <code>CommercePlugin.kt</code> under <code>java/mba/robin/sanctissimissa/</code>. It must live at <code>src-tauri/gen/android/app/src/main/java/mba/robin/helloword/CommercePlugin.kt</code> (<code>package mba.robin.helloword</code>) alongside the relocated <code>MainActivity.kt</code>.
+        </div>
+
+        <div class="callout warn">
+          <strong>Collision 3 — RevenueCat vs. Google Play Billing SKUs (<code>commerce.seed.json</code>)</strong>
+          All 80 product IDs in <code>commerce.seed.json</code> use <code>mba.robin.sanctissimissa.iap.*</code>. The good news: RevenueCat's 70 internal <code>rcEntitlementId</code>s (<code>entl...</code>) and Web Billing <code>rcProductId</code>s (<code>prod...</code>) remain reusable inside your existing RevenueCat project. However, Google Play Billing products belong strictly to the <code>mba.robin.helloword</code> app in Play Console. You must attach/link the <code>mba.robin.helloword</code> Android Play app in RevenueCat, create concise Play Console SKUs (remember Play caps subscription IDs at 40 chars), and map them explicitly in <code>content/library/offers.json</code>.
+        </div>
+
+        <div class="callout warn">
+          <strong>Collision 4 — Play Data Safety, Privacy Policy &amp; Mandatory Account Deletion</strong>
+          Live <code>mba.robin.helloword</code> declares <em>No data collected</em> and <em>"No sign-in required (or even possible!)"</em>. Shipping a functional Bookstore with OIDC sign-in + Play Billing + entitlement sync requires: (a) updating Play Data Safety (<em>Purchase history</em> + opaque <em>User IDs</em>), (b) updating Play listing copy to distinguish 100% offline/no-sign-in daily liturgy from optional Bookstore sign-in, and (c) shipping a Google Play–mandatory <strong>in-app + web Account Deletion</strong> path (<code>DELETE /v1/account</code> in <code>services/bookstore/</code>) that clears server account links while preserving local on-device study notes.
+        </div>
+
+        <div class="callout warn">
+          <strong>Collision 5 — Play Payments Policy &amp; Decoupling Bookstore from Chant/Mass Reference</strong>
+          (a) The Play AAB MUST build with <code>VITE_COMMERCE_CHANNEL=play</code> so <code>@revenuecat/purchases-js</code> / Web Billing / Stripe URLs are stripped at compile time and digital books transact solely through Play Billing.
+          (b) In <code>CHECKLIST.md</code>, <code>LS.10</code> historically blocked shell integration on <code>CH1–CH6</code> (Gregorian Chant + 37 Mass Reference articles). <strong>Recommendation:</strong> Decouple Bookstore/Library/Reader (<code>BS-S1–S5</code> + <code>LS.01–LS.10-Bookstore</code>) from <code>CH1–CH6</code> so v3.0 launches with a working Bookstore without being blocked by chant score engraving clearances and 37 liturgical articles.
+        </div>
+
+        <h3>Additional Critical Risks</h3>
+        <table>
+          <thead><tr><th>Risk</th><th>Impact</th><th>Mitigation</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Zero <code>ready</code> Editions Today</strong></td><td>Even after coding all 15 Bookstore tasks, an empty ready catalog means zero purchasable books at launch.</td><td>Launch with a curated <strong>Starter Pack</strong>: Free <code>C002</code> Haydock (<code>included.json</code>) + 3–5 rights-cleared, signed paid flagship books (e.g. Catena Aurea, Confessions, Imitation of Christ, Trent Catechism, Gihr on the Mass). All other 55+ works display cleanly as <em>Coming soon</em> and activate server-side with zero app update.</td></tr>
+            <tr><td><strong><code>versionCode</code> Collision</strong></td><td>Upload rejected if <code>&lt;= 200037</code> or any hidden Play track code.</td><td>Check Play Console <em>App Bundle Explorer</em> first; stamp <code>3.0.&lt;BUILD&gt;</code> with <code>versionCode 300000+</code>.</td></tr>
+            <tr><td><strong><code>2.37.42002</code> User Data Loss</strong></td><td>Upgrading Play users lose notes/highlights if old keys aren't read.</td><td>Add read-only <code>helloword</code> IndexedDB &amp; <code>localStorage</code> fallbacks + physical device <code>adb install -r</code> upgrade test.</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- TAB 3: BOOKSTORE SPEC & REALIZATION PLAN -->
+      <section class="panel" id="tab-bookstore">
+        <h2>3. Comprehensive Bookstore Functional Spec &amp; Realization Plan</h2>
+        <p class="lead">Complete specification from current repository state (0/15 coded) to a live, signed, Play-compliant &amp; Web-Billing-capable Bookstore in v3.0.</p>
+
+        <h3>3.1 End-to-End Architecture</h3>
+        <pre>┌──────────────────────────────────────────────────────────────────────────────┐
+│                     CLIENT (React + Tauri · mba.robin.helloword)             │
+│                                                                              │
+│  ┌──────────────┐   ┌──────────────┐   ┌──────────────────────────────────┐  │
+│  │ BookstoreView│   │ LibraryView  │   │ LibraryReader (reuses            │  │
+│  │ (Catalogue,  │   │ (My Books,   │   │ SectionReader + StudyTools +     │  │
+│  │  Provenance, │   │  Downloads,  │   │ RecordingPanel + Sidecar Notes)  │  │
+│  │  Purchase)   │   │  Resume)     │   └──────────────────────────────────┘  │
+│  └──────┬───────┘   └──────┬───────┘                    ▲                    │
+│         └──────────────────┼────────────────────────────┘                    │
+│                            ▼                                                 │
+│  ┌────────────────────────────────────────────────────────────────────────┐  │
+│  │  EntitlementController (Single Authority · lookupKeys only)            │  │
+│  │   ├─ IdentityController (OIDC PKCE S256 · mba.robin.helloword://auth)  │  │
+│  │   ├─ PurchaseController                                                │  │
+│  │   │    ├─ VITE_COMMERCE_CHANNEL=play → PlayPurchaseAdapter             │  │
+│  │   │    │     → Tauri commerce.rs → CommercePlugin.kt → RC Android SDK  │  │
+│  │   │    └─ VITE_COMMERCE_CHANNEL=web  → WebPurchaseAdapter              │  │
+│  │   │          → @revenuecat/purchases-js (RC Web Billing / Stripe)      │  │
+│  │   ├─ EditionInstaller (WebCrypto Ed25519 verify + HTTP 206 Resume +    │  │
+│  │   │    SHA-256 atomic swap → IDB *.library.packages.v1 + included.json)│  │
+│  │   └─ LibraryStore (SidecarDb library.state.v1) + LibraryMediaStore     │  │
+│  └──────────────────────────┬─────────────────────────────────────────────┘  │
+└─────────────────────────────┼────────────────────────────────────────────────┘
+                              │ HTTPS + Bearer Access JWT (no cookies)
+                              ▼
+┌──────────────────────────────────────────────────────────────────────────────┐
+│             BOOKSTORE SERVICE (services/bookstore/ · Node 24)                │
+│  GET  /healthz · /readyz · /v1/identity · /v1/entitlements                   │
+│  POST /v1/reconcile · /v1/license · /v1/webhooks/revenuecat (HMAC-SHA256)    │
+│  GET|HEAD /v1/packages/:editionId/:revision/{manifest,content} (Range/ETag)  │
+│  DELETE /v1/account (Google Play Policy Account Deletion — v3.0 amendment)   │
+└─────────────────────────────┬────────────────────────────────────────────────┘
+                              ▼
+             RevenueCat v2 API + Webhooks ◄──► Google Play Billing / Stripe</pre>
+
+        <h3>3.2 Functional Contract Summary</h3>
+        <ul>
+          <li><strong>Catalogue Discovery (<code>LS.01</code>, <code>LS.06</code>):</strong> Browse all 61 works, 8 prayer collections, and 7 bundles with accent-insensitive search, category/author/status filters, and exact frozen Stitch DOM IDs (<code>#catalogue-search</code>, <code>#catalogue-grid</code>, <code>#book-detail</code>, <code>#edition-provenance</code>, <code>#purchase-options</code>, <code>#library-grid</code>, <code>#download-manager</code>, <code>#book-reader-host</code>).</li>
+          <li><strong>Four Honest Card States:</strong> <code>Free · included</code> (Haydock <code>C002</code> + verified free works in <code>included.json</code>, zero sign-in) · <code>Owned</code> (permanent offline license, survives subscription expiry) · <code>Available · [localized store price]</code> (zero hardcoded <code>$2.99</code>) · <code>Coming soon</code> (candidate/reviewed works browsable with source links, Buy disabled).</li>
+          <li><strong>Fail-Closed Security &amp; Offline Ownership (<code>LS.04</code>, <code>BS-S4</code>):</strong> Missing commerce keys leave free Missal/Office/Scripture/Haydock 100% usable and lock new paid checkout. Client never grants access from a local payment callback; it always reconciles via <code>POST /v1/reconcile</code> → <code>POST /v1/license</code> and verifies the Ed25519 signature via WebCrypto with pinned public keys.</li>
+          <li><strong>Shared Reader &amp; Protected Personal Work (<code>LS.02</code>, <code>LS.05</code>, <code>LS.07</code>):</strong> <code>LibraryReader</code> mounts the existing <code>SectionReader</code> (monolingual English renders cleanly without a fake Latin column). Highlights, CKEditor study notes (<code>document_anchor</code> on <code>accompaniments</code>), bookmarks, progress, and explicit-gesture local voice memos survive package removal, refund, logout, or subscription expiry and export ungated forever.</li>
+        </ul>
+
+        <h3>3.3 Wave-by-Wave Realization Plan (From Here to Live Marketplace)</h3>
+        <div id="waves-container"></div>
+      </section>
+
+      <!-- TAB 4: PLAY ALIGNMENT CHECKLIST -->
+      <section class="panel" id="tab-play">
+        <h2>4. Google Play Alignment Checklist (<code>mba.robin.helloword</code> v3.0)</h2>
+        <p class="lead">Interactive tracking view of Part 1.3 from the report. Check items locally while reviewing.</p>
+        <div id="play-checklist-container"></div>
+      </section>
+
+      <!-- TAB 5: STITCH VS LOCAL MATRIX -->
+      <section class="panel" id="tab-matrix">
+        <h2>5. Full Interface Audit — Stitch vs. Local (28 Features)</h2>
+        <p class="lead">Filter by implementation status or search across all 28 audited features.</p>
+        <div class="controls">
+          <input type="search" id="matrix-search" placeholder="Search features, components, or Stitch frames…" />
+          <select id="matrix-filter">
+            <option value="all">All 28 Features</option>
+            <option value="built">Built Locally (19)</option>
+            <option value="v3-bookstore">Mandatory v3.0 Bookstore Scope (5)</option>
+            <option value="deferred">Deferred Post-v3.0 Expansion (4)</option>
+          </select>
+        </div>
+        <div id="matrix-count" style="font-size:12.5px;color:var(--ink-muted);margin-bottom:6px;"></div>
+        <table>
+          <thead>
+            <tr><th>#</th><th>Feature / Surface</th><th>Local (<code>src/</code>)</th><th>Stitch (Nov 8 / Base)</th><th>v3.0 Scope</th><th>Better UX &amp; Rationale</th></tr>
+          </thead>
+          <tbody id="matrix-body"></tbody>
+        </table>
+      </section>
+
+      <!-- TAB 6: RUBRIC -->
+      <section class="panel" id="tab-rubric">
+        <h2>6. Exhaustive Final-Build Check-Pass Rubric (12 Blocking Domains)</h2>
+        <p class="lead">Zero-waiver release gate. Every PASS requires direct inspection of archived stills, screencasts, or tool logs from the compiled release binary.</p>
+        <div class="controls">
+          <input type="search" id="rubric-search" placeholder="Search check IDs (GP-1, CAL-5, BS-4, LITE-2)…" />
+          <select id="rubric-domain"></select>
+          <select id="rubric-driver">
+            <option value="all">All Drivers</option>
+            <option value="AUTO">AUTO (Automated / Container / Build Host)</option>
+            <option value="OP">OPERATOR (Physical Device / Play Console)</option>
+          </select>
+        </div>
+        <div id="rubric-count" style="font-size:12.5px;color:var(--ink-muted);margin-bottom:6px;"></div>
+        <table>
+          <thead>
+            <tr><th>ID</th><th>Domain</th><th>Check</th><th>Driver</th><th>Pass Criteria</th><th>Required Attestation</th></tr>
+          </thead>
+          <tbody id="rubric-body"></tbody>
+        </table>
+      </section>
+
+      <!-- TAB 7: RECOMMENDATIONS & SIGN-OFF -->
+      <section class="panel" id="tab-signoff">
+        <h2>7. Recommendations &amp; Explicit Sign-Off Gates Before Execution</h2>
+        <p class="lead">No application source files have been modified yet. Review these concrete recommendations and confirm your execution decision in chat.</p>
+
+        <div class="callout gold">
+          <strong>Recommendation 1 — Execute Code in Sequenced Waves (Wave 0 → Wave 4), Verify Every Wave</strong>
+          Start with <strong>Wave 0</strong> (all-platform <code>mba.robin.helloword</code> + <code>v3.0.&lt;BUILD&gt;</code> + <code>SanctissiMissa</code> label + <code>helloword</code> storage migration + <code>CAL-5</code> 1960 commemoration fix + Lite Cargo default + <code>⇤</code>/<code>⇥</code> rail collapse), then build <strong>Wave 1</strong> (<code>services/bookstore/</code> backend + <code>DELETE /v1/account</code>), <strong>Wave 2</strong> (Client Library domain, storage, ingestion CLI, Ed25519 installer &amp; shared StudyTools), <strong>Wave 3</strong> (OIDC PKCE, RC Web/Play adapters, <code>CommercePlugin.kt</code> &amp; <code>commerce.rs</code>), and <strong>Wave 4</strong> (Stitch-faithful <code>BookstoreView</code>, <code>LibraryView</code>, <code>LibraryReader</code> &amp; shell routes).
+        </div>
+
+        <div class="callout gold">
+          <strong>Recommendation 2 — Decouple v3.0 Bookstore from Gregorian Chant &amp; Mass Reference (<code>CH1–CH6</code>)</strong>
+          Historically <code>LS.10</code> waited for <code>CH1–CH6</code>. Decoupling Bookstore/Library/Reader from Chant, Audiobook, and Mass Reference lets v3.0 ship a complete, verifiable Bookstore without waiting on chant engraving rights or 37 liturgical reference reviews.
+        </div>
+
+        <div class="callout gold">
+          <strong>Recommendation 3 — Ship a Rights-Cleared Starter Pack (Free Haydock + 3–5 Paid Flagships)</strong>
+          Activate <code>C002</code> Haydock free in <code>included.json</code> plus 3–5 verified paid flagship editions (e.g., <em>Catena Aurea</em>, <em>Confessions</em>, <em>Imitation of Christ</em>, <em>Catechism of the Council of Trent</em>, <em>Holy Sacrifice of the Mass</em>) for v3.0 day-one purchase, while all remaining 55+ works browse cleanly as <em>Coming soon</em> and go live server-side without another Play update.
+        </div>
+
+        <h3>Remaining Sign-Off Decisions Before Wave 0 Begins</h3>
+        <table>
+          <thead><tr><th>Gate</th><th>Decision Needed from Operator</th><th>Recommended Default</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Gate A</strong></td><td>Confirm decoupling v3.0 Bookstore from Chant (<code>CH1–CH6</code>), Mass Reference, and Catena Audiobook</td><td><strong>Yes — decouple</strong> so v3.0 focuses cleanly on Play Alignment + Lite + Functional Bookstore</td></tr>
+            <tr><td><strong>Gate B</strong></td><td>Confirm Play Store Data Safety &amp; Account Deletion update (<code>DELETE /v1/account</code> + public web URL) for optional Bookstore sign-in</td><td><strong>Yes — include <code>DELETE /v1/account</code></strong> in Wave 1 and update Play Data Safety before submission</td></tr>
+            <tr><td><strong>Gate C</strong></td><td>Confirm execution start order</td><td><strong>Start Wave 0 now</strong>, review &amp; verify Wave 0, then continue cleanly through Waves 1 → 4</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <div class="pager">
+        <button class="btn" id="prev-tab" type="button">← Previous Section</button>
+        <button class="btn" id="next-tab" type="button">Next Section →</button>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    const TABS = ["findings", "analysis", "bookstore", "play", "matrix", "rubric", "signoff"];
+    let currentTab = "findings";
+
+    const WAVES = [
+      {
+        wave: "Wave 0 — Foundation & Play Alignment",
+        owner: "Code (Container)",
+        tag: "tag-ok",
+        summary: "Align all platforms to mba.robin.helloword (app_name = SanctissiMissa), bump version to 3.0.<BUILD> (versionCode 300000+), add read-only helloword IndexedDB & localStorage migration fallback, fix CAL-5 1960 Sunday commemoration rubric (Nov 8, 2026), set Cargo.toml default = [] (Lite no-inference), upgrade desktop rail toggle to ⇤/⇥.",
+        gate: "Unit tests green (computus, forkStorage, storageRoot, orientation), compile_applet + lint_applet clean, Chromium verified."
+      },
+      {
+        wave: "Wave 1 — Bookstore Backend (BS-S1–BS-S5 + Play Account Deletion)",
+        owner: "Code (Container)",
+        tag: "tag-ok",
+        summary: "Build services/bookstore/ (Node 24, ESM TS, jose, node:sqlite): config/catalog/schema (BS-S1), OIDC JWKS JWT verifier & SQLite WAL ledger (BS-S2), RevenueCat v2 REST read adapter & EntitlementSyncBridge (BS-S3), HMAC webhook intake + Ed25519 manifest/license signer + HTTP 206 Range package server + sign:edition CLI (BS-S4), HTTP server + DELETE /v1/account + activate:check + systemd unit (BS-S5).",
+        gate: "npm --prefix services/bookstore run test 100% green across all 5 suites (hermetic loopback, generated RSA/Ed25519 fixtures)."
+      },
+      {
+        wave: "Wave 2 — Client Library Domain, Storage, Ingestion & Ed25519 Installer (LS.01–LS.05)",
+        owner: "Code (Container)",
+        tag: "tag-ok",
+        summary: "Build src/core/library/{types,catalogue,store,media,content,download,recording,versions,viewState}.ts, src/core/entitlements/{api,license}.ts, scripts/library/{ingest-edition,validate-editions}.mjs, StudyTools + RecordingPanel + SectionReader documentContext + accompaniments.document_anchor migration, initial included.json / editions.json / bundles.json.",
+        gate: "libraryCatalogue, libraryStore, libraryContent, libraryDownloads, libraryRecording suites 100% green."
+      },
+      {
+        wave: "Wave 3 — OIDC Identity, RevenueCat Web/Play Adapters & Android Bridge (LS.08–LS.09)",
+        owner: "Code (Container)",
+        tag: "tag-ok",
+        summary: "Install @revenuecat/purchases-js, oidc-client-ts, @tauri-apps/plugin-{opener,deep-link}; implement IdentityController (mba.robin.helloword://auth/callback), PurchaseController, EntitlementController, PlayPurchaseAdapter, src-tauri/src/commerce.rs, Android java/mba/robin/helloword/CommercePlugin.kt (RC Android SDK >= 7.11), compile-time VITE_COMMERCE_CHANNEL gate, content/library/offers.json.",
+        gate: "libraryEntitlements.test.ts 100% green (Play excludes Web Billing, fail-closed missing keys, reconcile-before-grant); Kotlin compiles on build host."
+      },
+      {
+        wave: "Wave 4 — Bookstore / Library / Book Reader UI & Shell Wiring (LS.06, LS.07, LS.10-Bookstore)",
+        owner: "Code (Container)",
+        tag: "tag-ok",
+        summary: "Mechanically adapt frozen Stitch bookstore.html, library.html, reader.html into BookstoreView, LibraryView, LibraryReader, library.css (scoped to all 16 theme tokens + 1100px breakpoint); wire library, bookstore, book-reader routes & #/library/<edition>/<block> deep links in App.tsx (decoupled from CH1–CH6 Chant & Mass Reference).",
+        gate: "Full test suite + compile_applet + lint_applet green; live Chromium verification across Catalogue, Purchase Sheet, Free Library, SectionReader, Dark/Light themes, 0 console errors."
+      },
+      {
+        wave: "Wave 5 — Operator Provisioning, Content Signing & Google Play Release",
+        owner: "Operator (Host + Play Console + Device)",
+        tag: "tag-warn",
+        summary: "1) Verify Play Console highest versionCode; 2) Provision OIDC issuer (mba.robin.helloword://auth/callback + API audience); 3) Deploy services/bookstore/ behind HTTPS + Ed25519 keys + RC HMAC webhook + pass activate:check; 4) Link mba.robin.helloword Play app in RevenueCat + create Play SKUs + populate offers.json; 5) Rights-review, ingest & sign:edition starter pack (Free Haydock + 3–5 paid flagships); 6) Ingest full VENDORED/divinum-officium/ assets/missal.db; 7) Build & sign AAB (VITE_COMMERCE_CHANNEL=play), verify aapt2/apksigner/16KB ELF/symbols; 8) Update Play Data Safety + Account Deletion URL + Store Listing; 9) Run physical-device sandbox purchase, restore, offline read, refund & 2.37.42002 → 3.0.x upgrade test → Internal Testing → Pre-Launch → Staged Rollout.",
+        gate: "Every applicable Part 4 Rubric row = ✅ PASS → Verdict SHIP-READY."
+      }
+    ];
+
+    const PLAY_CHECKS = [
+      { group: "A. Version & Package Identity Alignment (All Platforms → mba.robin.helloword)", items: [
+        "A1. Inspect Play Console → mba.robin.helloword → App Bundle Explorer for highest historical versionCode across all tracks.",
+        "A2. Stamp major version 3.0.<BUILD> (versionCode >= 300000) across version.txt, version.json, package.json, package-lock.json, tauri.conf.json, Cargo.toml, Package.appxmanifest.",
+        "A3. Align identifier/namespace/applicationId to mba.robin.helloword; move MainActivity.kt to java/mba/robin/helloword/; delete stale sanctissimissa Java dir; set app_name = SanctissiMissa.",
+        "A4. Update native OIDC deep-link callback to mba.robin.helloword://auth/callback in AndroidManifest.xml, IdentityController, and OIDC issuer."
+      ]},
+      { group: "B. Upgrade Safety, Liturgical Rubric & Lite Hygiene", items: [
+        "B1. Add read-only helloword IndexedDB & helloword.annotations.v1 localStorage fallbacks + unit tests in tests/forkStorage.test.ts.",
+        "B2. Fix CAL-5 (1960 Codex Rubricarum §111): omit IV-class commemorations (rank <= 1.1) on I/II-class Sundays + tests for 2026-11-08.",
+        "B3. Set Cargo.toml default = [] so Lite excludes llama-cpp-2 by default; ensure @mlc-ai/web-llm excluded from Lite bundles.",
+        "B4. Ingest canonical assets/missal.db from VENDORED/divinum-officium/ and pass online scripts/verify-calendar.mjs."
+      ]},
+      { group: "C. Signing, Bookstore Compliance & Play Console Rollout", items: [
+        "C1. Sign AAB with exact registered mba.robin.helloword upload keystore; confirm SHA-256 against Play Console App Integrity.",
+        "C2. Verify aapt2 badging, apksigner certs, readelf 16 KB ELF alignment (arm64-v8a & x86_64), and DWARF debug symbols zip.",
+        "C3. Verify VITE_COMMERCE_CHANNEL=play strips Web Billing/Stripe URLs from Play AAB; link Play SKUs in RevenueCat & offers.json.",
+        "C4. Update Play Listing, Data Safety (Purchase history + opaque User ID), Privacy Policy URL, and in-app + web Account Deletion.",
+        "C5. Run physical-device 2.37.42002 → 3.0.x upgrade + sandbox Bookstore E2E (adb screenrecord), clear Pre-Launch Report, staged rollout."
+      ]}
+    ];
+
+    const MATRIX = [
+      [1, "Nav Rail & Shell Layout", "10 items, ☰ toggle, live date picker pinned in footer", "12–14 items, ⇤/⇥ collapse, no date picker", "built", "Hybrid: keep Local's pinned date picker; adopt Stitch's ⇤/⇥ desktop collapse."],
+      [2, "Pinned Horizontal Map Strip", "Built (MapStrip.tsx)", "Absent in Nov 8 Stitch", "built", "Local is far better UX (hide on non-liturgical Book Reader per LS.10)."],
+      [3, "Holy Mass — Vertical Subway Map", "Built (SubwayMap.tsx + lore flyouts)", "Nav link only", "built", "Local is superior: dynamic seasonal routing + live day previews."],
+      [4, "Missal Reader (Bilingual)", "Built (ReaderView + shared SectionReader)", "Nav link only", "built", "Local is superior; Bookstore's LibraryReader MUST reuse SectionReader."],
+      [5, "Perpetual Calendar", "Built (computus, homily chips, theme painting)", "Nav link only", "built", "Local is superior."],
+      [6, "Divine Office (8 Canonical Hours)", "Built (OfficeView + OfficeHourMap)", "Nav link only", "built", "Local is superior."],
+      [7, "Sacred Scripture (73 Books + Atlas)", "Built (Vulgate + Douay-Rheims + Atlas)", "Nav link only", "built", "Local is superior."],
+      [8, "Exegesis / Meaning Inspector", "Built (FTS5 + vector SVG + Ordinary pin)", "Hinted (+ Insert in Homily)", "built", "Local for search/vector; borrow Stitch's + Insert in Homily shortcut."],
+      [9, "Journal & Journal Sidecar", "Built (SQLite Sidecar + CKEditor)", "Nav link only", "built", "Local is superior: unified Accompaniment model."],
+      [10, "Homily Planner", "Built (base + per-year overlay recycling)", "Base Stitch had list table", "built", "Tie / Complementary."],
+      [11, "Annotations Index", "Built (AnnotationIndex.tsx)", "Nav link only (no screen)", "built", "Local is clearly better."],
+      [12, "Presentation Tray", "Built (Mass form, 5 roles, rubrics, fonts)", "Absent in Nov 8 Stitch", "built", "Local is clearly better."],
+      [13, "Theme System (8×2 + Glass)", "Built (Light/Dark/System + liturgical accent)", "Light parchment only", "built", "Local is superior (essential dark mode for churches)."],
+      [14, "Settings (6 Tabs)", "Built (Appearance, Missal, Account, Library, Journal, Sync)", "Nav link only", "built", "Local is cleaner; wire Bookstore sign-in/restore/delete into Account."],
+      [15, "Help · About + Lightbox", "Built (media montage + 2× zoom/pan)", "Nav link only", "built", "Parity."],
+      [16, "Guided Orientation Tour (Lite)", "Built (5 steps, Start/Dismiss/Later)", "Missing", "built", "Local is clearly better; extend with Bookstore step in Wave 4."],
+      [17, "Share-Passage Plaque", "Built (#/s/<payload> souvenir card)", "Missing", "built", "Local is clearly better."],
+      [18, "Export (HTML/MD/JSON) & Print", "Built (3 formats + @media print)", "Adds PDF receipt/folio", "built", "Local for Mass/Office; print-to-PDF CSS for books/reference."],
+      [19, "PWA Self-Update & Diagnostics", "Built (draft-safe auto-update + drawer)", "Missing", "built", "Local is clearly better."],
+      [20, "Bookstore › Catalogue", "0% wired (61-work seed & frozen HTML only)", "Designed (Frames 2, 7, 20)", "v3-bookstore", "MANDATORY v3.0: runtime price slots, Free Haydock vs Owned vs Buy vs Coming soon."],
+      [21, "Bookstore › Purchase Sheet", "0% wired", "Designed (Frame 5)", "v3-bookstore", "MANDATORY v3.0: honest permanent/sub terms, Restore purchases, channel-gated checkout."],
+      [22, "My Library (Personal Corpus)", "0% wired", "Designed (Frames 10, 11)", "v3-bookstore", "MANDATORY v3.0: acquired/free books, download manager, remove text keeping notes."],
+      [23, "Library Book Reader & Voice Notes", "0% wired", "Designed (Frame 4)", "v3-bookstore", "MANDATORY v3.0: mount shared SectionReader + StudyTools + local audio memos."],
+      [24, "Account, OIDC Sign-In & Deletion", "0% wired (Settings Account ungated)", "Designed (Frames 9, 14–16)", "v3-bookstore", "MANDATORY v3.0 SUBSET: OIDC PKCE + rcAppUserId + Restore + Play Account Deletion (defer AI credits)."],
+      [25, "Catena Aurea Audiobook Player", "0% wired", "Designed (Frames 3, 6, 8)", "deferred", "Defer past v3.0: exemplary TTS UX for dedicated Audio wave."],
+      [26, "Metered-Data Voice Gate (~250 MB)", "0% wired", "Designed (Stitch prompt)", "deferred", "Defer with Audiobook: exemplary cellular consent UX."],
+      [27, "Gregorian Chant Workspace (4 States)", "0% wired (CH1–CH6 pending)", "Designed (Frames 12,13,17,18)", "deferred", "Defer past v3.0 so Bookstore isn't blocked by chant engraving clearances."],
+      [28, "Mass Reference Guide (37 Articles)", "0% wired (CH5–CH6 pending)", "Designed (Frame 19)", "deferred", "Defer past v3.0 until all 37 articles pass liturgical review."]
+    ];
+
+    const RUBRIC = [
+      ["GP-1", "1. Play Alignment", "Package ID & launcher label", "AUTO", "aapt2 dump badging → name='mba.robin.helloword', label='SanctissiMissa'", "logs/GP-1-aapt2.txt"],
+      ["GP-2", "1. Play Alignment", "Monotonic 3.0.x & versionCode", "AUTO", "3.0.<BUILD> across all manifests; versionCode >= 300000 > Play max", "logs/GP-2-version.txt + Play still"],
+      ["GP-3", "1. Play Alignment", "Upload signing key parity", "AUTO", "apksigner SHA-256 matches mba.robin.helloword Play upload key", "logs/GP-3-apksigner.txt"],
+      ["GP-4", "1. Play Alignment", "Target SDK & 16 KB ELF align", "AUTO", "minSdk 24, targetSdk 36; readelf Align 0x4000 on arm64-v8a & x86_64", "logs/GP-4-elf-16kb.txt"],
+      ["GP-5", "1. Play Alignment", "Native DWARF debug symbols", "AUTO", "Unstripped symbols zip matches AAB Build-IDs; uploads cleanly", "logs/GP-5-symbols.txt + Play still"],
+      ["GP-6", "1. Play Alignment", "In-place upgrade 2.37.42002 → 3.0.x", "OP", "Live Play 2.37.42002 upgraded in-place → 0 crashes, notes/highlights intact", "NN-GP-6-upgrade.mp4 + stills"],
+      ["GP-7", "1. Play Alignment", "AAB size & PAD compliance", "AUTO", "Base AAB within Play 200 MB limit (or PAD corpus_pack verified)", "logs/GP-7-bundletool.txt"],
+      ["GP-8", "1. Play Alignment", "Data Safety & Account Deletion", "OP", "Network audit matches Data Safety; in-app + web Account Deletion live", "logs/GP-8-network.txt + stills"],
+      ["GP-9", "1. Play Alignment", "Play Pre-Launch Report", "OP", "Internal testing Pre-Launch: 0 crashes, 0 ANRs, 0 security alerts", "NN-GP-9-prelaunch.png"],
+      ["CAL-1", "2. Corpus & Calendar", "Production corpus (not bootstrap)", "AUTO", "missal.db from VENDORED/divinum-officium/ (files>=1332, sections>=12769)", "logs/CAL-1-corpus-sql.txt"],
+      ["CAL-3", "2. Corpus & Calendar", "Divinum Officium parity battery", "AUTO", "Online verify-calendar.mjs 100% green across 40+ dates", "logs/CAL-3-verify-calendar.txt"],
+      ["CAL-4", "2. Corpus & Calendar", "Nov 2026 Resumed Epiphany", "AUTO", "Nov 8=PentEpi5-0 (II, green), Nov 15=PentEpi6-0, Nov 22=Pent24-0, Nov 29=Adv1-0", "logs/CAL-4-nov2026.txt + still"],
+      ["CAL-5", "2. Corpus & Calendar", "1960 Commemoration rubric (§111)", "AUTO", "II-class Sundays omit IV-class commemorations (rank<=1.1); retain valid II-class", "logs/CAL-5-commem.txt + still"],
+      ["CAL-6", "2. Corpus & Calendar", "Full automated unit test suites", "AUTO", "All client + services/bookstore/ unit tests exit 0", "logs/CAL-6-tests.txt"],
+      ["MASS-1..8", "3. Holy Mass", "Subway Map, Lore, Ordinary⋈Propers, Narrow Rubrics, MapStrip", "AUTO", "Seasonal routes, clickable stations, zero raw DO tokens, commune badges, <1100px rubrics", "Stills + screencasts NN-MASS-*"],
+      ["OFF-1..6", "4. Divine Office", "All 8 Hours, Psalter, Seasonal Rubrics, Marian Antiphons, 14-day Sweep", "AUTO", "8 hours complete, all 4 Marian antiphons, zero undocumented gaps, OfficeHourMap tracks scroll", "Logs + screencasts NN-OFF-*"],
+      ["SCRI-1..3", "5. Scripture & Exegesis", "73 Books Bilingual, Scripture Strip/Atlas, Meaning Panel", "AUTO", "Vulgate + Douay-Rheims, #/verse/ deep links, FTS5 + vector SVG + Ordinary pin", "Logs + screencasts NN-SCRI-*"],
+      ["STDY-1..6", "6. Study & Sidecar", "Highlights, AnnotationIndex, Journal, Homily, Calendar Paint, Sync .db", "AUTO", "Exact dual-language ranges, CKEditor persistence, base+year homily, .db backup/restore", "Screencasts NN-STDY-*"],
+      ["UX-1..7", "7. UX, Themes & A11y", "Orientation (3-opt), Tray, 8×2 Themes, Print, Back/⇤⇥, Mobile, Lightbox", "AUTO", "Start/Dismiss/Later lifecycle, 16 theme tokens, clean print, zero overflow, 0 console errors", "Stills + screencasts NN-UX-*"],
+      ["LITE-1..3", "8. Lite Hygiene", "Zero Companion UI, Zero WebGPU Probe, Inference Excluded", "AUTO", "No ChatView/models/WebGPU logs; Cargo default=[] excludes llama-cpp-2; no web-llm chunk", "DOM + bundle logs NN-LITE-*"],
+      ["BS-1", "9. Bookstore (v3.0)", "Catalogue, Filters & Honest States", "AUTO", "61 works, 8 collections, 7 bundles; Haydock Free; candidates disabled; ready uses runtime price", "NN-BS-1-catalogue.mp4 + still"],
+      ["BS-2", "9. Bookstore (v3.0)", "Play Billing Channel Isolation", "AUTO", "Play AAB (VITE_COMMERCE_CHANNEL=play) has ZERO web-billing/Stripe imports or links", "logs/BS-2-channel-audit.txt"],
+      ["BS-3", "9. Bookstore (v3.0)", "Backend Service & Activation Check", "OP", "services/bookstore/ live HTTPS passes npm run activate:check (OIDC + RC v2 + Ed25519 + DB)", "logs/BS-3-activate-check.txt"],
+      ["BS-4", "9. Bookstore (v3.0)", "E2E OIDC Sign-In, Buy, Restore & Refund", "OP", "Android (mba.robin.helloword://auth/callback) + Web: buy → reconcile → signed license → restore → refund keeps notes; forged webhook 401", "NN-BS-4-commerce-e2e.mp4"],
+      ["BS-5", "9. Bookstore (v3.0)", "Signed Package Download, Resume & Offline Read", "OP", "Ed25519 verified, Range 206 resume, tamper rejected, airplane-mode read via SectionReader", "NN-BS-5-download-offline.mp4"],
+      ["BS-6", "9. Bookstore (v3.0)", "Shared Book Study Tools & Voice Memos", "AUTO", "Book highlights/notes/bookmarks/audio survive removal/expiry & export ungated; mic released on exit", "NN-BS-6-reader-study.mp4"],
+      ["BS-7", "9. Bookstore (v3.0)", "In-App & Web Account Deletion", "OP", "DELETE /v1/account clears server mapping while preserving local notes; public URL verified", "NN-BS-7-account-delete.mp4"],
+      ["EXP-1..3", "10. Export, Share & PWA", "HTML/MD/JSON Export, #/s/ & #/library/ Links, Safe PWA Update", "AUTO", "Valid exports, safe malformed-link fallback, offline SW & draft-safe auto-update", "Screencasts NN-EXP-*"],
+      ["PKG-1..5", "11. Packaging & Parity", "Single 3.0.x Identity, Cross-OS Parity, Linux/Win/Android Device Pass", "OP", "Identical liturgical output across hosts; physical Android full pass recorded", "adb screenrecord + SHA-256"],
+      ["SEC-1..3", "12. Security & Store", "Zero Secrets, CSP & Cleartext=false, Plain-Text EditionContent", "AUTO", "Secret scan clean; no inline scripts; no raw HTML execution from books/notes", "logs/SEC-1..3.txt"]
+    ];
+
+    function setTab(id) {
+      currentTab = id;
+      document.querySelectorAll(".nav-btn").forEach(b => b.classList.toggle("active", b.dataset.tab === id));
+      document.querySelectorAll(".panel").forEach(p => p.classList.toggle("active", p.id === "tab-" + id));
+      const idx = TABS.indexOf(id);
+      document.getElementById("prev-tab").disabled = idx <= 0;
+      document.getElementById("next-tab").disabled = idx >= TABS.length - 1;
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    document.querySelectorAll(".nav-btn").forEach(b => b.addEventListener("click", () => setTab(b.dataset.tab)));
+    document.getElementById("prev-tab").addEventListener("click", () => {
+      const i = TABS.indexOf(currentTab);
+      if (i > 0) setTab(TABS[i - 1]);
+    });
+    document.getElementById("next-tab").addEventListener("click", () => {
+      const i = TABS.indexOf(currentTab);
+      if (i < TABS.length - 1) setTab(TABS[i + 1]);
+    });
+    document.getElementById("toggle-theme").addEventListener("click", () => {
+      const d = document.documentElement;
+      d.dataset.theme = d.dataset.theme === "dark" ? "" : "dark";
+    });
+
+    // Render Waves
+    const wavesEl = document.getElementById("waves-container");
+    WAVES.forEach(w => {
+      const card = document.createElement("div");
+      card.className = "wave-card";
+      card.innerHTML = `<div class="wave-hdr"><span class="wave-title">${w.wave}</span><span class="tag ${w.tag}">${w.owner}</span></div>
+        <p style="margin:4px 0 8px;font-size:13.5px;">${w.summary}</p>
+        <div style="font-size:12.5px;color:var(--ink-muted);"><strong>Exit Gate:</strong> ${w.gate}</div>`;
+      wavesEl.appendChild(card);
+    });
+
+    // Render Play Checklist
+    const playEl = document.getElementById("play-checklist-container");
+    PLAY_CHECKS.forEach(sec => {
+      const h = document.createElement("h3");
+      h.textContent = sec.group;
+      playEl.appendChild(h);
+      const ul = document.createElement("ul");
+      ul.className = "checklist";
+      sec.items.forEach(txt => {
+        const li = document.createElement("li");
+        li.innerHTML = `<input type="checkbox" /><span>${txt}</span>`;
+        ul.appendChild(li);
+      });
+      playEl.appendChild(ul);
+    });
+
+    // Render Matrix
+    function renderMatrix() {
+      const q = document.getElementById("matrix-search").value.trim().toLowerCase();
+      const f = document.getElementById("matrix-filter").value;
+      const body = document.getElementById("matrix-body");
+      const rows = MATRIX.filter(r => {
+        if (f !== "all" && r[4] !== f) return false;
+        if (!q) return true;
+        return r.join(" ").toLowerCase().includes(q);
+      });
+      document.getElementById("matrix-count").textContent = `Showing ${rows.length} of ${MATRIX.length} features`;
+      const badges = {
+        built: '<span class="tag tag-ok">Built Locally</span>',
+        "v3-bookstore": '<span class="tag tag-accent">Mandatory v3.0</span>',
+        deferred: '<span class="tag tag-muted">Deferred Post-v3.0</span>'
+      };
+      body.innerHTML = rows.map(r => `<tr>
+        <td><strong>${r[0]}</strong></td>
+        <td><strong>${r[1]}</strong></td>
+        <td>${r[2]}</td>
+        <td>${r[3]}</td>
+        <td>${badges[r[4]]}</td>
+        <td>${r[5]}</td>
+      </tr>`).join("");
+    }
+    document.getElementById("matrix-search").addEventListener("input", renderMatrix);
+    document.getElementById("matrix-filter").addEventListener("change", renderMatrix);
+    renderMatrix();
+
+    // Render Rubric
+    const domains = [...new Set(RUBRIC.map(r => r[1]))];
+    const domSel = document.getElementById("rubric-domain");
+    domSel.innerHTML = '<option value="all">All 12 Domains</option>' + domains.map(d => `<option value="${d}">${d}</option>`).join("");
+    function renderRubric() {
+      const q = document.getElementById("rubric-search").value.trim().toLowerCase();
+      const d = domSel.value;
+      const dr = document.getElementById("rubric-driver").value;
+      const rows = RUBRIC.filter(r => {
+        if (d !== "all" && r[1] !== d) return false;
+        if (dr !== "all" && r[3] !== dr) return false;
+        if (!q) return true;
+        return r.join(" ").toLowerCase().includes(q);
+      });
+      document.getElementById("rubric-count").textContent = `Showing ${rows.length} rubric entries across ${d === "all" ? "all 12 domains" : d}`;
+      document.getElementById("rubric-body").innerHTML = rows.map(r => `<tr>
+        <td><code>${r[0]}</code></td>
+        <td>${r[1]}</td>
+        <td><strong>${r[2]}</strong></td>
+        <td><span class="tag ${r[3] === "AUTO" ? "tag-ok" : "tag-gold"}">${r[3]}</span></td>
+        <td>${r[4]}</td>
+        <td><code>${r[5]}</code></td>
+      </tr>`).join("");
+    }
+    document.getElementById("rubric-search").addEventListener("input", renderRubric);
+    domSel.addEventListener("change", renderRubric);
+    document.getElementById("rubric-driver").addEventListener("change", renderRubric);
+    renderRubric();
+  </script>
+</body>
+</html>

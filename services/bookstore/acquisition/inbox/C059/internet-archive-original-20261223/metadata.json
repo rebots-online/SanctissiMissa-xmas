@@ -1,0 +1,44 @@
+{
+  "catalogueId": "C059",
+  "title": "Holy Sacrifice of the Mass",
+  "author": "Nicholas Gihr",
+  "status": "acquired",
+  "rights": "Private intake and QA; exact source evidence and complete-source hash verified, no public promotion.",
+  "sourceUrls": [
+    "https://archive.org/details/TheHolySacrificeOfTheMass1902",
+    "https://archive.org/download/TheHolySacrificeOfTheMass1902/TheHolySacrificeOfTheMass1902_djvu.txt",
+    "https://openlibrary.org/books/OL26325098M/The_Holy_Sacrifice_Of_The_Mass"
+  ],
+  "sourceCompleteness": "Full archive OCR includes title/imprimatur, contents, whole work and alphabetical index through Z. Complete provider OCR byte set; scan-level collation (OCR legibility) pending, not an excerpt product.",
+  "sourceScopeAudit": {
+    "selectedWorkContentAcquired": true,
+    "sourceSetCoverageVerified": true,
+    "independentLineByLineComparison": false,
+    "exactRequestedEdition": true,
+    "completePrintedEditionAttested": false,
+    "providerSha1AndMD5Verified": true
+  },
+  "sources": [
+    {
+      "path": "services/bookstore/acquisition/inbox/C059/internet-archive-original-20261223/TheHolySacrificeOfTheMass1902_djvu.txt",
+      "repositoryPath": "services/bookstore/acquisition/inbox/C059/internet-archive-original-20261223/TheHolySacrificeOfTheMass1902_djvu.txt",
+      "sha256": "08f27c737526e27507ce332dc9f25b3f6e4526630be0b655de3c9b13cf9f1c0f",
+      "bytes": 3010783,
+      "sourceUrl": "https://archive.org/download/TheHolySacrificeOfTheMass1902/TheHolySacrificeOfTheMass1902_djvu.txt",
+      "retrievedUrl": "https://archive.org/download/TheHolySacrificeOfTheMass1902/TheHolySacrificeOfTheMass1902_djvu.txt",
+      "primarySourceUrl": "https://archive.org/details/TheHolySacrificeOfTheMass1902",
+      "rightsEvidenceUrl": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "rightsEvidenceAlternateUrl": "https://openlibrary.org/books/OL26325098M/The_Holy_Sacrifice_Of_The_Mass",
+      "sourceProviderMetadataUrl": "https://archive.org/metadata/TheHolySacrificeOfTheMass1902",
+      "sourceProviderSha1": "18c86145ff01d45e1adc1f8eac7a4c13ddd2d49e",
+      "sourceProviderMD5": "230d1354f3f0180471851dbc41a89ee0",
+      "sourceId": "TheHolySacrificeOfTheMass1902:TheHolySacrificeOfTheMass1902_djvu.txt",
+      "format": "text",
+      "role": "selected-source-for-private-graph",
+      "verified": true,
+      "completeSourceArchive": true,
+      "edition": "1902 B. Herder, St Louis, sixth German edition translation",
+      "rightsStatus": "Historical source metadata and edition evidence recorded. Private processing only; public sale pending edition collation and rights review. Public Domain Mark claimed by Internet Archive item; Google digitization notice may request non-commercial use, recorded separately; do not conflate with historical print rights."
+    }
+  ]
+}

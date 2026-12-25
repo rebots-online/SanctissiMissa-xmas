@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.0.0",
+  "catalogueId": "C015",
+  "title": "Selected Works and Letters",
+  "sourceStatus": "missing",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "author": "Ambrose of Milan; edition editors",
+    "catalogueId": "C015",
+    "rights": "Private processing only; exact clickable evidence linked in per-file records.",
+    "sourceCompleteness": "Eight works plus Selected Letters collection and translator prolegomena; constituent works and epistle headings matched to independently published TOC; printed front matter and indexes not certified.",
+    "sourceScopeAudit": {
+      "facsimileFrontMatterAndIndexCoverage": false,
+      "independentLineByLineComparison": false,
+      "independentlyCorroboratedHeadingCoverage": true
+    },
+    "sourceUrls": [
+      "https://en.wikisource.org/wiki/Nicene_and_Post-Nicene_Fathers:_Series_II/Volume_X"
+    ],
+    "status": "acquired",
+    "title": "Selected Works and Letters"
+  },
+  "sources": [
+    {
+      "source_identity": "C015:source:0:4dabf9f8cf4481300be81a30e55db7d35d6085329209e7d645240c2f2ddf4d08",
+      "sha256": "4dabf9f8cf4481300be81a30e55db7d35d6085329209e7d645240c2f2ddf4d08",
+      "byte_length": 57594,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/nicene/h-de-romestin/prolegomena-to-ambrose.md"
+    },
+    {
+      "source_identity": "C015:source:1:ff8f00d8ab322c34ea347dce42a6fbb983dbfd53545d03fdec1c583536673ce0",
+      "sha256": "ff8f00d8ab322c34ea347dce42a6fbb983dbfd53545d03fdec1c583536673ce0",
+      "byte_length": 488891,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/nicene/ambrose/on-the-duties-of-the-clergy.md"
+    },
+    {
+      "source_identity": "C015:source:2:ee618c5c57aa0935440ff7d382299a263ae0e25e83412eb1f3efae58b70068c8",
+      "sha256": "ee618c5c57aa0935440ff7d382299a263ae0e25e83412eb1f3efae58b70068c8",
+      "byte_length": 381228,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/nicene/ambrose/on-the-holy-spirit.md"
+    },
+    {
+      "source_identity": "C015:source:3:1690d0f89b7728d58c523a62605ba1a1d85d9d463fb2a7954140f057df93875c",
+      "sha256": "1690d0f89b7728d58c523a62605ba1a1d85d9d463fb2a7954140f057df93875c",
+      "byte_length": 185785,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/nicene/ambrose/on-the-decease-of-his-brother-satyrus.md"
+    },
+    {
+      "source_identity": "C015:source:4:c68ab45160d8940fba682f5d445625a77f237eb824b2e7abc88016b39bb0dda3",
+      "sha256": "c68ab45160d8940fba682f5d445625a77f237eb824b2e7abc88016b39bb0dda3",
+      "byte_length": 689177,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/nicene/ambrose/exposition-of-the-christian-faith.md"
+    },
+    {
+      "source_identity": "C015:source:5:b17be8dedf4105d0d028dd2a41ede64b252bf3020780741d24668b1d9e4d2365",
+      "sha256": "b17be8dedf4105d0d028dd2a41ede64b252bf3020780741d24668b1d9e4d2365",
+      "byte_length": 48258,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/nicene/ambrose/on-the-mysteries.md"
+    },
+    {
+      "source_identity": "C015:source:6:378367d2fa359d00a28c6e76e4d7cf1eed278d67e7853263fa9702812576833f",
+      "sha256": "378367d2fa359d00a28c6e76e4d7cf1eed278d67e7853263fa9702812576833f",
+      "byte_length": 172255,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/nicene/ambrose/concerning-repentance.md"
+    },
+    {
+      "source_identity": "C015:source:7:1c8a52833b7505024a3b21d7407c0182e6073eade52efaddae6053f18306f114",
+      "sha256": "1c8a52833b7505024a3b21d7407c0182e6073eade52efaddae6053f18306f114",
+      "byte_length": 134008,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/nicene/ambrose/concerning-virgins.md"
+    },
+    {
+      "source_identity": "C015:source:8:b70e04241d87ffc170333f8fda8f5ae7543cb94287cf1a8f56ef1190afc0b923",
+      "sha256": "b70e04241d87ffc170333f8fda8f5ae7543cb94287cf1a8f56ef1190afc0b923",
+      "byte_length": 91981,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/nicene/ambrose/concerning-widows.md"
+    },
+    {
+      "source_identity": "C015:source:9:7e5e8c5d0915530fb4b890a97dbc7692811b51e5822fe9ea6274801c9e3f934c",
+      "sha256": "7e5e8c5d0915530fb4b890a97dbc7692811b51e5822fe9ea6274801c9e3f934c",
+      "byte_length": 324092,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/nicene/ambrose/selected-letters.md"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 10,
+    "nodes": 4407,
+    "edges": 4406,
+    "text_blocks": 4396,
+    "reader_order": 4396,
+    "search": 4396,
+    "embedding_inputs": 4460,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "HAS_SECTION": 4406
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 4460,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 16924672,
+    "sha256": "8ff922d68b8372807c0ff61960ee403055519ed65003e12da0c4d090b39d3b87",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-23T20:19:29Z",
+  "archive": {
+    "format": "zstd",
+    "bytes": 2964617,
+    "sha256": "8973a3d45ec4b35fcaf91d7b41d2ba820dea5720300186827888887336b3ceee",
+    "rawSha256": "8ff922d68b8372807c0ff61960ee403055519ed65003e12da0c4d090b39d3b87",
+    "parts": [
+      {
+        "filename": "book.sqlite.zst",
+        "bytes": 2964617,
+        "sha256": "8973a3d45ec4b35fcaf91d7b41d2ba820dea5720300186827888887336b3ceee"
+      }
+    ],
+    "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length.",
+    "verifiedBy": "Local compressed/decompressed digest, SQLite quick_check, foreign_key_check and all table counts checked against manifest."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "product": "sanctissimissa",
+  "platform": "windows",
+  "version": "3.16.66214",
+  "versionCode": 3000016,
+  "revision": "c54c7e58e9c9ae4905b5aed4940ce7fd2af7aff0",
+  "builtAt": 1797972922,
+  "status": "built",
+  "artifacts": [
+    {
+      "name": "sanctissimissa-v3.16.66214-windows-release.exe",
+      "bytes": 268037120,
+      "sha256": "baaaa4ec3e8469b3cea39ca69a8f1d3923b69b300059e45fbb2c387953cd4ba4"
+    },
+    {
+      "name": "sanctissimissa-v3.16.66214-windows-setup.exe",
+      "bytes": 109102564,
+      "sha256": "108534ed32ca61c91f16c1b3449dc181ef7d5b1961c8a0e55ebae970afb90e0d"
+    }
+  ],
+  "acceptance": "pending",
+  "dirty": false
+}

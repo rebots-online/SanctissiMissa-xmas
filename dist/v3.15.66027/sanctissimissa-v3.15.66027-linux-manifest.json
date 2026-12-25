@@ -1,0 +1,28 @@
+{
+  "product": "sanctissimissa",
+  "platform": "linux",
+  "version": "3.15.66027",
+  "versionCode": 3000015,
+  "revision": "45162a7b0d6d1a0fb656ba6639b3d882a20eb90e",
+  "builtAt": 1797961726,
+  "status": "built",
+  "artifacts": [
+    {
+      "name": "sanctissimissa-v3.15.66027-linux-release.deb",
+      "bytes": 131287824,
+      "sha256": "3fad3548157b4987f2c1b341ccba14968a8f778c2dc1c6e1b83147b21aca7f3e"
+    },
+    {
+      "name": "sanctissimissa-v3.15.66027-linux-release.rpm",
+      "bytes": 131292890,
+      "sha256": "615f010869d7341ce07241cb8fb8f62c22dfddb801dbfa40e3a4a7ae2a76ca18"
+    },
+    {
+      "name": "sanctissimissa-v3.15.66027-linux-release.AppImage",
+      "bytes": 204409336,
+      "sha256": "ac3a261a32cde89940190a6463cdf1f48b00dfd11e92302dbf9ee811b7ee5025"
+    }
+  ],
+  "acceptance": "pending",
+  "dirty": false
+}
