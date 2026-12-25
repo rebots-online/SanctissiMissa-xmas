@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.1.0",
+  "catalogueId": "C029",
+  "title": "Essay on the Development of Christian Doctrine",
+  "sourceStatus": "acquired",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "author": "John Henry Newman",
+    "catalogueId": "C029",
+    "rights": "No complete rights clearance recorded; internal acquisition only, publication hold.",
+    "rightsEvidence": [
+      {
+        "checkedDate": "2026-12-23",
+        "evidenceUrl": "https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/blob/05d0029395cee697416d1634d2d9a8c2adeb44d1/services/bookstore/acquisition/inbox/C029/pg-35110/metadata.yaml",
+        "licencePolicyUrl": "https://www.gutenberg.org/policy/license.html",
+        "metadataBlobSha": "d917bc0f954a8757c23fb2df753afd16d01336c3",
+        "originalCatalogueUrl": "https://www.gutenberg.org/ebooks/35110",
+        "scope": "Source assertion only; US public domain, not territorial clearance or publication approval",
+        "sourceId": "35110",
+        "sourceSha256": "4747f6e2fe4e572fe4fdcbf04f404c45ef9c08a1f4f5ed1e5058be5d44694c8a",
+        "statement": "Public domain in the USA."
+      }
+    ],
+    "sourceCompleteness": "exact acquisition batch source(s) verified; edition completeness and publication rights not yet verified",
+    "sourceUrls": [
+      "https://www.gutenberg.org/ebooks/35110"
+    ],
+    "status": "acquired",
+    "title": "Essay on the Development of Christian Doctrine"
+  },
+  "sources": [
+    {
+      "source_identity": "C029:source:0:4747f6e2fe4e572fe4fdcbf04f404c45ef9c08a1f4f5ed1e5058be5d44694c8a",
+      "sha256": "4747f6e2fe4e572fe4fdcbf04f404c45ef9c08a1f4f5ed1e5058be5d44694c8a",
+      "byte_length": 846266,
+      "source_url": "https://github.com/GITenberg/An-Essay-on-the-Development-of-Christian-Doctrine_35110/blob/master/35110-0.txt"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 1,
+    "nodes": 1682,
+    "edges": 1681,
+    "text_blocks": 1680,
+    "reader_order": 1680,
+    "search": 1680,
+    "embedding_inputs": 1807,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "HAS_SECTION": 1681
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 1807,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 5881856,
+    "sha256": "fa0b3fa0ee5853536a1657d06e755575ea0f2c19f0f7693908e5b3816f58cbf6",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-24T16:12:42Z",
+  "readerExclusions": {
+    "frontMatterBlocks": 0,
+    "linkParagraphs": 0
+  },
+  "phaseSeconds": 0.244,
+  "archive": {
+    "format": "zstd",
+    "bytes": 893104,
+    "sha256": "6455c04579f3fcb785eba67b21e4774afbc20a8eedb9f2ac9711ed03aeffac04",
+    "rawSha256": "fa0b3fa0ee5853536a1657d06e755575ea0f2c19f0f7693908e5b3816f58cbf6",
+    "repositoryPath": "services/bookstore/acquisition/processed/C029/snapshots/fa0b3fa0ee5853536a1657d06e755575ea0f2c19f0f7693908e5b3816f58cbf6/book.sqlite.zst"
+  }
+}

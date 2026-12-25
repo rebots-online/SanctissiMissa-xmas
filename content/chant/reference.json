@@ -1,0 +1,737 @@
+{
+  "schemaVersion": 1,
+  "normativeRite": "1962 Missale Romanum (Codex Rubricarum 1960, AAS 52)",
+  "articles": [
+    {
+      "id": "intro-missal-1962",
+      "stationId": null,
+      "group": "introduction",
+      "order": 1,
+      "title": "The 1962 Roman Missal & Its Rubrics",
+      "latinTitle": "Missale Romanum MCMLXII",
+      "summary": "Origins, canonical status, and structure of the 1962 typical edition promulgated by St. John XXIII.",
+      "body": [
+        "The 1962 Missale Romanum is the typical edition of the Roman Missal promulgated by St. John XXIII following the 1960 Codex Rubricarum (motu proprio Rubricarum instructum, AAS 52, 593–740). It stands in direct continuity with the codification of St. Pius V (Quo primum, 1570) and the revisions of Clement VIII, Urban VIII, St. Pius X, and Pius XII.",
+        "Every Mass in the 1962 Missal combines two interwoven layers: the Ordo Missae (the fixed prayers, dialogues, and Roman Canon) and the Propers (texts changing according to the Temporale of seasons or the Sanctorale of feasts). Red rubrics direct every posture, inflection, tone of voice, and gesture of the priest and servers.",
+        "Three voice registers govern the rite: clara voce (clear audible voice for collects, readings, preface, and Pater noster), aliquantulum elevata voce (slightly raised voice for Orate fratres, Nobis quoque peccatoribus, and Domine non sum dignus), and secreto (silent prayer heard by the priest alone, above all throughout the Roman Canon)."
+      ],
+      "ordinaryFormNote": "The 1970 Roman Missal (third typical edition 2002) introduces four principal Eucharistic Prayers, a three-year Sunday Lectionary, vernacular celebration, and simplified rubrics.",
+      "ordinaryFormLink": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html",
+      "sources": [
+        "St. John XXIII, Motu Proprio Rubricarum instructum (25 July 1960), AAS 52 (1960), 593–740.",
+        "Missale Romanum ex decreto Sacrosancti Concilii Tridentini restitutum, editio typica 1962.",
+        "Adrian Fortescue & J. B. O'Connell, The Ceremonies of the Roman Rite Described, 12th ed. (1962)."
+      ]
+    },
+    {
+      "id": "intro-liturgical-year",
+      "stationId": null,
+      "group": "introduction",
+      "order": 2,
+      "title": "Liturgical Year, Classes & Precedence",
+      "latinTitle": "Annus Liturgicus et Tabula Praecedentiae",
+      "summary": "How the 1960 Codex Rubricarum ranks I–IV class days, regulates commemorations, and assigns liturgical colors.",
+      "body": [
+        "The 1960 Codex Rubricarum replaces the older double, semidouble, and simple ranks with four clean classes: First Class (I classis), Second Class (II classis), Third Class (III classis), and Fourth Class (IV classis). Sundays are I class in Advent, Lent, Passiontide, and Eastertide, and II class during the remainder of the year.",
+        "When a feast of the Sanctorale falls on the same civil date as a Sunday or privileged feria of the Temporale, the Table of Precedence (Rubricae Generales §§91–105) determines which Mass wins and whether the lower-ranking office receives a commemoration (added Collect, Secret, and Postcommunion).",
+        "Crucially under Rubricae Generales §§106–114, a IV-class office (including ordinary ferias and IV-class memorials) is never commemorated on any Sunday or on a I- or II-class feast, and never more than two commemorations occur at Low Mass (or one at Sung Mass)."
+      ],
+      "ordinaryFormNote": "The 1969 General Norms for the Liturgical Year classify celebrations as Solemnities, Feasts, Obligatory Memorials, and Optional Memorials, and omit multiple Collects.",
+      "ordinaryFormLink": "https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal",
+      "sources": [
+        "Codex Rubricarum 1960, Rubricae Generales §§91–114 (Table of Precedence & Commemorations).",
+        "J. B. O'Connell, The Celebration of Mass: A Study of the Rubrics of the Roman Missal (1964)."
+      ]
+    },
+    {
+      "id": "intro-sanctuary-vestments",
+      "stationId": null,
+      "group": "introduction",
+      "order": 3,
+      "title": "Sanctuary, Altar & Sacred Vestments",
+      "latinTitle": "Altare et Sacra Paramenta",
+      "summary": "Altar architecture, three linen cloths, altar cards, six liturgical colors, and the vesting prayers.",
+      "body": [
+        "The traditional altar faces liturgical East (ad orientem) whenever architecture permits, so priest and faithful turn together toward the rising Christ. The mensa holds a consecrated altar stone with relics of martyrs, covered by three white linen cloths symbolizing the burial linens of Christ.",
+        "Three altar cards (tabellae secretarum) rest on the mensa: the center card carries the Gloria, Munda cor meum, Credo, Offertory prayers, and words of consecration; the Epistle-side card holds the Lavabo and Deus qui humanae; the Gospel-side card carries the Prologue of St. John for the Last Gospel.",
+        "Six liturgical colors govern the vestments (amice, alb, cincture, maniple, stole, and chasuble): White for feasts of Our Lord, Our Lady, and non-martyr saints; Red for Pentecost, the Precious Blood, Apostles, and Martyrs; Green for Sundays after Epiphany and Pentecost; Violet for Advent, Septuagesima, Lent, and Vigils; Rose on Gaudete and Laetare Sundays; and Black for Good Friday and Requiem Masses."
+      ],
+      "ordinaryFormNote": "The General Instruction of the Roman Missal (GIRM §§296–347) recommends freestanding altars permitting celebration versus populum, omits the maniple and altar cards, and allows violet or white alongside black for funerals.",
+      "ordinaryFormLink": "https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-5",
+      "sources": [
+        "Missale Romanum 1962, Ritus servandus in celebratione Missae, Tit. I & XX.",
+        "Fortescue & O'Connell, The Ceremonies of the Roman Rite Described, Part I, Ch. 1–3."
+      ]
+    },
+    {
+      "id": "intro-ministers-vessels",
+      "stationId": null,
+      "group": "introduction",
+      "order": 4,
+      "title": "Ministers & Sacred Vessels",
+      "latinTitle": "Ministri et Vasa Sacra",
+      "summary": "The roles of celebrant, deacon, subdeacon, acolytes, thurifer, and the consecrated vessels of the sacrifice.",
+      "body": [
+        "In Solemn High Mass the celebrant is assisted by a deacon (in dalmatic) and subdeacon (in tunicle), together with a master of ceremonies, thurifer, two acolytes, and torchbearers. In Missa Cantata and Low Mass one or two servers represent the congregation in answering the liturgical dialogues.",
+        "The chalice (with gold-plated interior cup) and paten are consecrated by a bishop with sacred chrism. They are dressed with the purificator, pall, silk chalice veil in the liturgical color of the day, and burse containing the starched linen corporal.",
+        "On the credence table stand the cruets of wine and water, the lavabo dish and finger towel, the altar bell, and the Communion paten (used whenever the faithful communicate)."
+      ],
+      "ordinaryFormNote": "The Ordinary Form retains the deacon and acolyte, suppresses the subdiaconate as a distinct minor/major order, and permits lay lectors and extraordinary ministers of Holy Communion.",
+      "ordinaryFormLink": "https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-3",
+      "sources": [
+        "Missale Romanum 1962, Ritus servandus, Tit. I–II.",
+        "Caeremoniale Episcoporum (editio typica prior)."
+      ]
+    },
+    {
+      "id": "intro-postures-gestures",
+      "stationId": null,
+      "group": "introduction",
+      "order": 5,
+      "title": "Postures, Gestures & Sacred Silence",
+      "latinTitle": "Gestus, Inclinationes et Silentium",
+      "summary": "Standing, kneeling, sitting, bows of head and body, genuflections, and the discipline of contemplation.",
+      "body": [
+        "Sacred gestures bind body and soul into one act of worship. The faithful kneel during the Prayers at the Foot of the Altar, from the Sanctus through the Pater noster (and through Communion at Low Mass), and for the final blessing; they stand for the Gospel, the Credo (kneeling at Et incarnatus est), and the Last Gospel; they sit for the Epistle and sermon.",
+        "Bows follow strict gradation: a simple bow of the head at the Holy Name of Jesus, the name of Mary, the saint of the day, and the Gloria Patri; a moderate bow at certain prayers; and a profound bow at the Confiteor, Te igitur, and Supplices te rogamus.",
+        "Extended intervals of silence—especially throughout the Canon Missae—are not pauses in the liturgy but its deepest contemplative register, inviting every person present to unite their personal offerings with the unbloody sacrifice of Calvary."
+      ],
+      "ordinaryFormNote": "The Ordinary Form emphasizes spoken and sung vocal participation throughout the Eucharistic Prayer, with posture norms adapted by regional Bishops' Conferences (GIRM §§42–44).",
+      "ordinaryFormLink": "https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-2",
+      "sources": [
+        "Sacred Congregation of Rites, Instruction De musica sacra et sacra liturgia (3 Sept. 1958), AAS 50, 630–663.",
+        "Missale Romanum 1962, Ritus servandus, Tit. V–XII."
+      ]
+    },
+    {
+      "id": "intro-forms-of-mass",
+      "stationId": null,
+      "group": "introduction",
+      "order": 6,
+      "title": "Low, Sung & Solemn Mass",
+      "latinTitle": "Missa Lecta, Cantata et Solemnis",
+      "summary": "How the three ceremonial grades of the Roman Mass express the same sacrifice with distinct musical and ceremonial fullness.",
+      "body": [
+        "Solemn Mass (Missa Solemnis) is the normative archetype of the Roman Rite: celebrant, deacon, and subdeacon chant the sacred texts, incense honors the altar, Gospel book, oblations, and people, and the schola sings the complete Gregorian Propers and Ordinary.",
+        "Sung Mass (Missa Cantata) preserves the chanted tones, choral Propers, and (by indult/custom) incense while celebrated by a priest without deacon or subdeacon. Low Mass (Missa Lecta) is spoken calmly by the priest with one or two servers, or as a Dialogue Mass (Missa dialogata) in which the faithful join in the responses.",
+        "All three forms celebrate the identical unbloody renewal of Christ's sacrifice; the rubrics of Low Mass are historically an abbreviation of the full Solemn Rite."
+      ],
+      "ordinaryFormNote": "The Ordinary Form treats sung Mass with congregation as normative without strict ceremonial division into Low, Sung, and Solemn grades.",
+      "ordinaryFormLink": "https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-4",
+      "sources": [
+        "Codex Rubricarum 1960, Rubricae Generales §§271–273.",
+        "Instruction De musica sacra (1958), §§22–34."
+      ]
+    },
+    {
+      "id": "station-asperges",
+      "stationId": "asperges",
+      "group": "catechumens",
+      "order": 7,
+      "title": "Asperges me & Vidi aquam",
+      "latinTitle": "Asperges me / Vidi aquam",
+      "summary": "The Sunday baptismal sprinkling rite before the principal Mass, recalling purification and the living waters of Easter.",
+      "body": [
+        "Before the principal Sunday Mass (Sung or Solemn), the celebrant vested in cope sprinkles the altar, clergy, and congregation with blessed water while the choir chants Asperges me (Psalm 50:9) from Trinity Sunday through Palm Sunday, or Vidi aquam (Ezekiel 47:1) throughout Paschaltide from Easter Sunday to Pentecost.",
+        "The rite recalls the washing of baptism and prepares the assembly to approach the Holy of Holies with a clean heart. Returning to the altar, the celebrant chants the versicles and prayer Exaudi nos before exchanging the cope for the chasuble.",
+        "Under the 1962 rubrics, the Asperges is omitted on Palm Sunday when the Blessing of Palms precedes Mass, and is never performed before Requiem Masses."
+      ],
+      "ordinaryFormNote": "The Ordinary Form offers an optional Rite for the Blessing and Sprinkling of Water on Sundays in place of the Penitential Act (GIRM §51).",
+      "ordinaryFormLink": "https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-2",
+      "sources": [
+        "Missale Romanum 1962, Ordo ad faciendam aquam benedictam et Asperges.",
+        "Fortescue & O'Connell, Ceremonies of the Roman Rite Described, Ch. 8."
+      ]
+    },
+    {
+      "id": "station-iudica",
+      "stationId": "iudica",
+      "group": "catechumens",
+      "order": 8,
+      "title": "Prayers at the Foot of the Altar",
+      "latinTitle": "Iudica me, Deus",
+      "summary": "Psalm 42 and its antiphon Introibo ad altare Dei, expressing longing to ascend the mountain of God.",
+      "body": [
+        "Standing at the lowest step before the altar, the priest makes the Sign of the Cross (In nomine Patris...) and alternates Psalm 42 (Iudica me, Deus) with the servers, framed by the antiphon Introibo ad altare Dei, ad Deum qui laetificat iuventutem meam.",
+        "Originally private preparatory prayers recited in the sacristy or during the entrance procession, these verses were fixed at the altar foot by St. Pius V in 1570. They voice both awe at approaching the sanctuary and trust in divine deliverance.",
+        "During Passiontide (from Passion Sunday through Holy Saturday) and at Requiem Masses, Psalm 42 and the Gloria Patri are omitted so the priest moves directly from the antiphon Introibo to Adiutorium nostrum."
+      ],
+      "ordinaryFormNote": "The 1970 Missal removes Psalm 42 at the foot of the altar; the Entrance Rite begins with the Sign of the Cross and Greeting at the chair after the Entrance Chant.",
+      "ordinaryFormLink": "https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-2",
+      "sources": [
+        "Missale Romanum 1962, Ritus servandus, Tit. III, §§1–7.",
+        "Josef A. Jungmann, The Mass of the Roman Rite, Vol. I, Part III, Ch. 1."
+      ]
+    },
+    {
+      "id": "station-confiteor",
+      "stationId": "confiteor",
+      "group": "catechumens",
+      "order": 9,
+      "title": "Confiteor & Absolution",
+      "latinTitle": "Confiteor Deo omnipotenti",
+      "summary": "The double mutual confession of priest and servers before the court of heaven, followed by the ascent to the altar.",
+      "body": [
+        "Bowing profoundly, the celebrant first recites the Confiteor alone before God, Blessed Mary ever Virgin, St. Michael, St. John the Baptist, Sts. Peter and Paul, all the Saints, and the brethren, striking his breast three times at mea culpa, mea culpa, mea maxima culpa.",
+        "The servers answer Misereatur tui and then recite their own Confiteor turning slightly toward the priest, who pronounces Misereatur vestri and the general prayer for pardon Indulgentiam, absolutionem, et remissionem peccatorum nostrorum.",
+        "After brief versicles from Psalm 84 and 101, the priest ascends the steps praying silently Aufer a nobis and Oramus te, Domine, kissing the altar stone where the relics of the martyrs rest."
+      ],
+      "ordinaryFormNote": "The Ordinary Form uses a single shorter Confiteor recited jointly by priest and people, with two alternative Penitential Acts (GIRM §51).",
+      "ordinaryFormLink": "https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-2",
+      "sources": [
+        "Missale Romanum 1962, Ritus servandus, Tit. III, §§7–10.",
+        "Fortescue & O'Connell, Ceremonies of the Roman Rite Described, Ch. 5."
+      ]
+    },
+    {
+      "id": "station-introitus",
+      "stationId": "introitus",
+      "group": "catechumens",
+      "order": 10,
+      "title": "The Introit",
+      "latinTitle": "Introitus",
+      "summary": "The opening proper antiphon, psalm verse, and Gloria Patri announcing the theological keynote of the day's Mass.",
+      "body": [
+        "At the Epistle corner of the altar, the celebrant signs himself at the opening words of the Introit (except at Requiem Masses, when he makes the Sign of the Cross over the Missal as if blessing the departed). At Sung Mass, the schola chants the Introit during the entrance procession and incensation of the altar.",
+        "Structured as Antiphon — Psalm Verse — Gloria Patri — repeated Antiphon, the Introit sets the scriptural and spiritual mood of the entire celebration. Many Sundays take their traditional names from its first Latin word (Gaudete, Laetare, Quasimodo, Rorate).",
+        "The Gloria Patri is omitted in Passiontide and at Requiem Masses, preserving the penitential or mournful character of the liturgy."
+      ],
+      "ordinaryFormNote": "The Ordinary Form Entrance Antiphon may be replaced by an approved Entrance Chant or hymn (GIRM §48) and omits the psalm-verse-and-doxology recitation by the priest at the altar.",
+      "ordinaryFormLink": "https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-2",
+      "sources": [
+        "Missale Romanum 1962, Ritus servandus, Tit. IV, §1.",
+        "Jungmann, The Mass of the Roman Rite, Vol. I, Part III, Ch. 2."
+      ]
+    },
+    {
+      "id": "station-kyrie",
+      "stationId": "kyrie",
+      "group": "catechumens",
+      "order": 11,
+      "title": "Kyrie eleison",
+      "latinTitle": "Kyrie, eleison",
+      "summary": "The ninefold Greek cry for mercy surviving from the ancient Roman litany, addressed to the Blessed Trinity.",
+      "body": [
+        "Moving to the center of the altar, the celebrant alternates nine invocations with the server or choir: three Kyrie eleison, three Christe eleison, and three Kyrie eleison. It is the principal Greek text remaining in the Western Mass.",
+        "Historically the remnant of an ancient litany of intercession (depredatio) abbreviated by St. Gregory the Great around 598, the ninefold symmetry came to be contemplated as three petitions to the Father, three to the Son, and three to the Holy Spirit.",
+        "In Sung Mass the melodies of the Kyriale match the liturgical season—festive melismatic chants on solemnities, stark syllabic melodies in Lent and Advent."
+      ],
+      "ordinaryFormNote": "The Ordinary Form normally reduces the Kyrie to six invocations (twofold each) and omits it when the third Penitential Act already includes Kyrie tropes (GIRM §52).",
+      "ordinaryFormLink": "https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-2",
+      "sources": [
+        "Missale Romanum 1962, Ritus servandus, Tit. IV, §2.",
+        "St. Gregory the Great, Epistola IX, 26 (PL 77, 956)."
+      ]
+    },
+    {
+      "id": "station-gloria",
+      "stationId": "gloria",
+      "group": "catechumens",
+      "order": 12,
+      "title": "Gloria in excelsis Deo",
+      "latinTitle": "Gloria in excelsis Deo",
+      "summary": "The angelic hymn of Christmas morning expanded into a grand doxology of Father, Son, and Holy Spirit.",
+      "body": [
+        "When the rubrics prescribe it, the priest extends and raises his hands while intoning Gloria in excelsis Deo, bowing his head at Deo, Adoramus te, Gratias agimus tibi, Jesu Christe (twice), and Suscipe deprecationem nostram, and signing himself at the closing Cum Sancto Spiritu.",
+        "The Gloria is said on Sundays outside Advent, Septuagesima, and Lent, on all feasts of I–III class, during octaves, and on festive votive Masses; it is omitted on penitential Sundays and ferias, ferial vigils, and Requiem Masses.",
+        "Its silence during Advent and Lent heightens the burst of joy when the bells ring out at Midnight Mass of Christmas and at the Easter Vigil."
+      ],
+      "ordinaryFormNote": "The Ordinary Form follows essentially the same seasonal presence on Sundays outside Advent and Lent, Solemnities, and Feasts (GIRM §53).",
+      "ordinaryFormLink": "https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-2",
+      "sources": [
+        "Codex Rubricarum 1960, Rubricae Generales §431.",
+        "Missale Romanum 1962, Ritus servandus, Tit. IV, §3."
+      ]
+    },
+    {
+      "id": "station-oratio",
+      "stationId": "oratio",
+      "group": "catechumens",
+      "order": 13,
+      "title": "The Collect",
+      "latinTitle": "Oratio",
+      "summary": "The concise Roman presidential prayer gathering the intentions of the assembly into one petition through Christ.",
+      "body": [
+        "Kissing the altar and turning to greet the faithful with Dominus vobiscum (answered Et cum spiritu tuo), the priest proceeds to the Epistle side, extends his hands, and proclaims Oremus followed by the day's Collect.",
+        "Classic Roman Collects are masterpieces of Latin brevity: an invocation of God, an attribute recalling His saving deeds, a single crisp petition, and a Trinitarian conclusion (Per Dominum nostrum Iesum Christum...) sealing the prayer with the people's Amen.",
+        "When commemorations occur under the 1960 rules (never more than two at Low Mass, one at Sung Mass, and never IV-class offices on Sundays), their Collects follow immediately under a single concluding formula only when prescribed, or each with its own Oremus."
+      ],
+      "ordinaryFormNote": "The Ordinary Form always recites a single Collect at the presidential chair and encourages a brief silent pause after Oremus (GIRM §54).",
+      "ordinaryFormLink": "https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-2",
+      "sources": [
+        "Codex Rubricarum 1960, Rubricae Generales §§434–460.",
+        "Missale Romanum 1962, Ritus servandus, Tit. V, §§1–3."
+      ]
+    },
+    {
+      "id": "station-lectio-l1",
+      "stationId": "lectio-l1",
+      "group": "catechumens",
+      "order": 14,
+      "title": "Ember Day Lesson",
+      "latinTitle": "Lectio prior (Quatuor Temporum)",
+      "summary": "Old Testament prophecies proclaimed on the seasonal Ember Days and great vigils before the Epistle.",
+      "body": [
+        "On the Ember Wednesdays and Saturdays of the four seasons (Advent, Lent, Pentecost, and September) as well as certain historic vigils, the Roman Mass preserves an older multiple-reading structure with one to five Old Testament prophecies before the Epistle.",
+        "Each prophecy is announced as Lectio prophetae (Isaiah, Joel, Amos, Daniel, etc.) and concludes with Deo gratias. These seasonal readings sanctify the turning of the agricultural year and traditionally accompanied the ordination of clergy.",
+        "On the Subway Map this forms the Ember-Day loop branching cleanly between the Collect and the Epistle whenever the day's propers contain LectioL1."
+      ],
+      "ordinaryFormNote": "Ember Days are no longer fixed in the General Roman Calendar, though Bishops' Conferences may establish seasonal Days of Prayer with variable readings.",
+      "ordinaryFormLink": "https://www.usccb.org/prayer-and-worship/liturgical-year",
+      "sources": [
+        "Missale Romanum 1962, Feria IV et Sabbato Quatuor Temporum.",
+        "Jungmann, The Mass of the Roman Rite, Vol. I, Part III, Ch. 6."
+      ]
+    },
+    {
+      "id": "station-graduale-l1",
+      "stationId": "graduale-l1",
+      "group": "catechumens",
+      "order": 15,
+      "title": "Ember Day Gradual",
+      "latinTitle": "Graduale I (Quatuor Temporum)",
+      "summary": "The meditative psalm chant separating an Ember Day prophecy from its prayer and the ensuing Epistle.",
+      "body": [
+        "Following an Ember Day Old Testament lesson, the liturgy inserts a dedicated Gradual or Canticle (such as the Canticle of the Three Young Men, Benedictus es, on Ember Saturdays) so the assembly may meditate upon the word just proclaimed.",
+        "Historically, every reading in the early Roman stational liturgy was answered by its own psalm before the next lesson began—a rhythm still audible in Ember Masses and at the Easter Vigil."
+      ],
+      "ordinaryFormNote": "Multiple Old Testament readings with intervening Responsorial Psalms appear principally at the Easter Vigil and Pentecost Vigil.",
+      "ordinaryFormLink": "https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-2",
+      "sources": [
+        "Missale Romanum 1962, Graduale Romanum, Quatuor Temporum.",
+        "Fortescue & O'Connell, Ceremonies of the Roman Rite Described, Ch. 24."
+      ]
+    },
+    {
+      "id": "station-oratio-l1",
+      "stationId": "oratio-l1",
+      "group": "catechumens",
+      "order": 16,
+      "title": "Ember Day Collect & Flectamus Genua",
+      "latinTitle": "Oratio altera",
+      "summary": "The solemn kneeling invitation Flectamus genua — Levate and intercessory prayer framing Ember Day lessons.",
+      "body": [
+        "Before each Ember Day lesson (and on Good Friday), the celebrant announces Oremus, the deacon or celebrant cries Flectamus genua ('Let us bend the knee'), all kneel briefly in silent prayer, and the subdeacon or server replies Levate ('Arise') before the prayer is chanted.",
+        "This ancient dialogical gesture recalls the Roman stational vigils, uniting bodily penance with attentive hearing of Scripture."
+      ],
+      "ordinaryFormNote": "Flectamus genua — Levate survives in the Ordinary Form chiefly in the Solemn Intercessions of Good Friday.",
+      "ordinaryFormLink": "https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal",
+      "sources": [
+        "Codex Rubricarum 1960, Rubricae Generales §440.",
+        "Missale Romanum 1962, Ritus servandus, Tit. V, §4."
+      ]
+    },
+    {
+      "id": "station-lectio",
+      "stationId": "lectio",
+      "group": "catechumens",
+      "order": 17,
+      "title": "The Epistle",
+      "latinTitle": "Lectio / Epistola",
+      "summary": "The apostolic or prophetic reading preparing the mind for the proclamation of the Gospel.",
+      "body": [
+        "Placing his hands upon the Missal at the right (Epistle) side of the altar—or chanted by the subdeacon at Solemn Mass—the priest reads the day's Epistle, usually drawn from St. Paul, the Catholic Epistles, Acts, or Old Testament Wisdom and Prophecy.",
+        "The server answers Deo gratias at its close and transfers the Missal to the Gospel (left) side of the altar—an action mystically interpreted since the Middle Ages as the passage of the Gospel from Israel to the Gentiles.",
+        "The one-year Sunday Lectionary of 1962 has remained largely intact since St. Gregory the Great, weaving a dense web of seasonal resonance with the Introit, Gradual, and Collect."
+      ],
+      "ordinaryFormNote": "The Ordinary Form provides two readings before the Gospel on Sundays and Solemnities (Old Testament + Epistle) across a three-year Lectionary cycle (GIRM §§57–61).",
+      "ordinaryFormLink": "https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-2",
+      "sources": [
+        "Missale Romanum 1962, Ritus servandus, Tit. VI, §1.",
+        "Jungmann, The Mass of the Roman Rite, Vol. I, Part III, Ch. 6."
+      ]
+    },
+    {
+      "id": "station-graduale",
+      "stationId": "graduale",
+      "group": "catechumens",
+      "order": 18,
+      "title": "The Gradual",
+      "latinTitle": "Graduale",
+      "summary": "The ornate solo-and-choir psalm chant sung from the ambo steps between the Epistle and Gospel.",
+      "body": [
+        "Named from the gradus (steps) of the ancient ambo from which the cantor sang, the Gradual is the oldest and most musically elaborate chant of the Mass. Unlike processional chants, it accompanies no action at all; it exists purely for prayerful meditation on the Word.",
+        "The Gradual is used throughout the year outside Paschaltide, paired either with an Alleluia verse or—during Septuagesima, Lent, and Requiems—with a Tract."
+      ],
+      "ordinaryFormNote": "The Ordinary Form replaces the Gradual with a Responsorial Psalm sung with a congregational refrain, though the traditional Gregorian Gradual remains officially permitted (GIRM §61).",
+      "ordinaryFormLink": "https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-2",
+      "sources": [
+        "Missale Romanum 1962, Ritus servandus, Tit. VI, §1.",
+        "Willi Apel, Gregorian Chant (1958), Ch. 3."
+      ]
+    },
+    {
+      "id": "station-alleluia",
+      "stationId": "alleluia",
+      "group": "catechumens",
+      "order": 19,
+      "title": "The Alleluia Verse",
+      "latinTitle": "Alleluia",
+      "summary": "The joyful jubilus heralding the coming of Christ in the Gospel outside penitential seasons.",
+      "body": [
+        "Immediately after the Gradual on Sundays and feasts outside Septuagesima and Lent, the liturgy raises the Hebrew acclamation Alleluia ('Praise the Lord') crowned by the jubilus—a wordless melisma which St. Augustine described as the heart overflowing when words fail.",
+        "A brief verse follows, and the Alleluia is repeated while the liturgical ministers prepare the Gospel procession with candles and incense. On certain great feasts (Easter, Pentecost, Corpus Christi, Seven Sorrows, and Requiem), a Sequence follows the Alleluia or Tract."
+      ],
+      "ordinaryFormNote": "The Ordinary Form retains the Alleluia Gospel Acclamation outside Lent, using a different verse acclamation during Lent (GIRM §62).",
+      "ordinaryFormLink": "https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-2",
+      "sources": [
+        "Codex Rubricarum 1960, Rubricae Generales §470.",
+        "St. Augustine, Enarrationes in Psalmos, Ps. 32 & Ps. 99."
+      ]
+    },
+    {
+      "id": "station-tractus",
+      "stationId": "tractus",
+      "group": "catechumens",
+      "order": 20,
+      "title": "The Tract",
+      "latinTitle": "Tractus",
+      "summary": "The uninterrupted penitential psalm chant replacing the Alleluia from Septuagesima through Holy Week and at Requiems.",
+      "body": [
+        "From Septuagesima Sunday until the Easter Vigil, the joyful Alleluia is laid aside and replaced by the Tract—a series of psalm verses chanted straight through (in uno tractu, without refrain) in solemn Mode II or Mode VIII melodies.",
+        "Often extended to great length (such as Psalm 90 on the First Sunday of Lent or Psalm 21 on Palm Sunday), the Tract deepens the atmosphere of fasting, watchfulness, and longing for the Resurrection."
+      ],
+      "ordinaryFormNote": "The Ordinary Form substitutes a brief Lenten Gospel Acclamation ('Praise to you, Lord Jesus Christ, King of endless glory') in place of the Tract (GIRM §62).",
+      "ordinaryFormLink": "https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-2",
+      "sources": [
+        "Codex Rubricarum 1960, Rubricae Generales §470.",
+        "Jungmann, The Mass of the Roman Rite, Vol. I, Part III, Ch. 7."
+      ]
+    },
+    {
+      "id": "station-graduale-p",
+      "stationId": "graduale-p",
+      "group": "catechumens",
+      "order": 21,
+      "title": "The Paschal Alleluia",
+      "latinTitle": "Alleluia paschale",
+      "summary": "The double Alleluia replacing the Gradual from Low Sunday through the Vigil of Pentecost.",
+      "body": [
+        "During Paschaltide (from the Saturday after Easter until the Saturday after Pentecost), the Gradual itself gives way to the Paschal Alleluia (known in the corpus as GradualeP): two successive Alleluia verses framing the proclamation of the Risen Christ.",
+        "Everything in the liturgy echoes the victory of Easter; even the Introit, Offertory, and Communion antiphons receive appended Alleluias throughout the fifty days."
+      ],
+      "ordinaryFormNote": "In the Ordinary Form the Responsorial Psalm remains in place throughout Eastertide followed by a single Alleluia Gospel Acclamation.",
+      "ordinaryFormLink": "https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-2",
+      "sources": [
+        "Codex Rubricarum 1960, Rubricae Generales §470b.",
+        "Missale Romanum 1962, Proprium de Tempore, Tempore Paschali."
+      ]
+    },
+    {
+      "id": "station-evangelium",
+      "stationId": "evangelium",
+      "group": "catechumens",
+      "order": 22,
+      "title": "The Holy Gospel",
+      "latinTitle": "Evangelium",
+      "summary": "The summit of the Mass of the Catechumens, prepared by Munda cor meum and honored with standing posture, lights, and incense.",
+      "body": [
+        "Bowing deeply at the center of the altar, the priest silently prays Munda cor meum ('Cleanse my heart and my lips, O Almighty God, who didst cleanse the lips of the prophet Isaiah with a burning coal') and asks a blessing (Iube, Domine, benedicere) before walking to the Gospel (north) side.",
+        "At Dominus vobiscum — Sequentia sancti Evangelii, both celebrant and faithful trace the small triple Sign of the Cross on forehead, lips, and breast, praying that the Gospel be in their thoughts, on their speech, and within their heart. At Solemn Mass the deacon incenses the Gospel book and chants facing liturgical North, accompanied by acolytes with lighted candles.",
+        "At the close, the server answers Laus tibi, Christe, and the priest kisses the sacred text saying silently Per evangelica dicta deleantur nostra delicta."
+      ],
+      "ordinaryFormNote": "The Ordinary Form proclaims the Gospel from the ambo facing the assembly, ending with Verbum Domini / Laus tibi, Christe (GIRM §60).",
+      "ordinaryFormLink": "https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-2",
+      "sources": [
+        "Missale Romanum 1962, Ritus servandus, Tit. VI, §§2–5.",
+        "Fortescue & O'Connell, Ceremonies of the Roman Rite Described, Ch. 5 & 9."
+      ]
+    },
+    {
+      "id": "station-credo",
+      "stationId": "credo",
+      "group": "catechumens",
+      "order": 23,
+      "title": "The Nicene Creed",
+      "latinTitle": "Credo in unum Deum",
+      "summary": "The solemn profession of Catholic faith closing the Mass of the Catechumens on Sundays and principal feasts.",
+      "body": [
+        "Extending and joining his hands at the center of the altar, the celebrant intones Credo in unum Deum. All stand throughout, bowing at the Holy Name and at simul adoratur, and kneeling reverently at Et incarnatus est de Spiritu Sancto ex Maria Virgine: et homo factus est in homage to the Mystery of the Incarnation.",
+        "Under the 1960 Codex Rubricarum (§475), the Creed is said on all Sundays, I-class feasts, feasts of Our Lord and Our Lady, natal feasts of Apostles and Evangelists, feasts of Doctors of the Church, and solemn votive Masses.",
+        "With the closing Sign of the Cross at Et vitam venturi saeculi. Amen, the assembly seals its assent to revealed truth and crosses from the Mass of the Catechumens into the Mass of the Faithful."
+      ],
+      "ordinaryFormNote": "The Ordinary Form recites the Nicene or Apostles' Creed on Sundays and Solemnities, bowing profoundly at Et incarnatus est (kneeling only on the Annunciation and Christmas, GIRM §137).",
+      "ordinaryFormLink": "https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-2",
+      "sources": [
+        "Codex Rubricarum 1960, Rubricae Generales §475.",
+        "Missale Romanum 1962, Ritus servandus, Tit. VI, §6."
+      ]
+    },
+    {
+      "id": "station-offertorium",
+      "stationId": "offertorium",
+      "group": "faithful",
+      "order": 24,
+      "title": "The Offertory & Oblation of Bread and Wine",
+      "latinTitle": "Offertorium",
+      "summary": "The proper Offertory antiphon and the rich oblation prayers Suscipe, sancte Pater and Offerimus tibi.",
+      "body": [
+        "After greeting the people with Dominus vobiscum and Oremus, the priest recites the day's Offertory antiphon, unveils the chalice, and spreads the corporal. Lifting the paten with the unleavened host, he prays Suscipe, sancte Pater, omnipotens aeterne Deus, hanc immaculatam hostiam—anticipating the sacrifice about to be offered.",
+        "At the Epistle corner he pours wine and a few drops of water into the chalice while praying Deus, qui humanae substantiae, signifying the union of Christ's divinity with our humanity (omitting the blessing of the water at Requiem Masses).",
+        "Returning to the center, he raises the chalice with Offerimus tibi, Domine, calicem salutaris, bows with In spiritu humilitatis, invokes the Sanctifier (Veni, sanctificator), and at Solemn or Sung Mass incenses the oblations, altar, clergy, and people while praying Dirigatur, Domine, oratio mea sicut incensum."
+      ],
+      "ordinaryFormNote": "The 1970 Missal replaces Suscipe sancte Pater and Offerimus tibi with two short Jewish-inspired table blessings (Benedictus es, Domine, Deus universi, GIRM §§73–75).",
+      "ordinaryFormLink": "https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-2",
+      "sources": [
+        "Missale Romanum 1962, Ritus servandus, Tit. VII, §§1–5.",
+        "Jungmann, The Mass of the Roman Rite, Vol. II, Part III, Ch. 1–4."
+      ]
+    },
+    {
+      "id": "station-lavabo",
+      "stationId": "lavabo",
+      "group": "faithful",
+      "order": 25,
+      "title": "The Lavabo (Washing of Hands)",
+      "latinTitle": "Lavabo inter innocentes",
+      "summary": "The ritual washing of the priest's fingers with Psalm 25:6–12 before handling the consecrated Host.",
+      "body": [
+        "Stepping to the Epistle corner, the priest holds his thumbs and forefingers over the lavabo dish while the server pours water, reciting Psalm 25:6–12 (Lavabo inter innocentes manus meas, et circumdabo altare tuum, Domine) and drying his hands on the finger towel.",
+        "Originally practical after receiving material gifts and using incense, the Lavabo became a vivid symbol of interior purity prior to entering the Canon. As in the Introit, the Gloria Patri at its end is omitted during Passiontide and in Requiem Masses.",
+        "Returning to the center, the priest bows profoundly and recites Suscipe, sancta Trinitas, summarizing the entire mystery of Redemption—Passion, Resurrection, and Ascension—in honor of Our Lady and the Saints."
+      ],
+      "ordinaryFormNote": "The Ordinary Form reduces the Lavabo prayer to a single verse from Psalm 50: Lava me, Domine, ab iniquitate mea (GIRM §76).",
+      "ordinaryFormLink": "https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-2",
+      "sources": [
+        "Missale Romanum 1962, Ritus servandus, Tit. VII, §§6–7.",
+        "Fortescue & O'Connell, Ceremonies of the Roman Rite Described, Ch. 5."
+      ]
+    },
+    {
+      "id": "station-orate-fratres",
+      "stationId": "orate-fratres",
+      "group": "faithful",
+      "order": 26,
+      "title": "Orate, fratres",
+      "latinTitle": "Orate, fratres",
+      "summary": "The priest's last turn toward the people before the Canon, inviting them to pray that 'my sacrifice and yours' be acceptable.",
+      "body": [
+        "Kissing the altar, the celebrant turns toward the congregation and speaks the first two words aloud—Orate, fratres—continuing in a low voice while completing the circle back to the altar: ut meum ac vestrum sacrificium acceptabile fiat apud Deum Patrem omnipotentem.",
+        "The distinction 'my sacrifice and yours' expresses classic Catholic theology: the priest offers in persona Christi by sacramental ordination, while the baptized faithful join their own spiritual sacrifice through the royal priesthood of Baptism.",
+        "The server replies Suscipiat Dominus sacrificium de manibus tuis ad laudem et gloriam nominis sui, ad utilitatem quoque nostram, totiusque Ecclesiae suae sanctae, to which the priest quietly answers Amen."
+      ],
+      "ordinaryFormNote": "In the Ordinary Form the entire invitation Orate, fratres and the people's Suscipiat Dominus are spoken aloud (GIRM §77).",
+      "ordinaryFormLink": "https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-2",
+      "sources": [
+        "Missale Romanum 1962, Ritus servandus, Tit. VII, §7.",
+        "Pius XII, Encyclical Mediator Dei (1947), §§88–94."
+      ]
+    },
+    {
+      "id": "station-secreta",
+      "stationId": "secreta",
+      "group": "faithful",
+      "order": 27,
+      "title": "The Secret (Prayer over the Offerings)",
+      "latinTitle": "Secreta",
+      "summary": "The silent presidential prayer setting the gifts apart for sacrifice, breaking into audible voice at Per omnia saecula saeculorum.",
+      "body": [
+        "Without saying Oremus, the celebrant reads the day's Secret (and any commemorated Secrets, matching the number of Collects) completely in silence—hence the Latin name Secreta, both because it is prayed over the offerings 'set apart' (secernere) and because it is murmured secreto.",
+        "At the very last phrase of the final Secret, the priest raises his voice (or sings) Per omnia saecula saeculorum. The people's Amen seals the entire silent Offertory and launches the dialogue of the Preface."
+      ],
+      "ordinaryFormNote": "The Ordinary Form renames this prayer Oratio super oblata (Prayer over the Offerings) and directs that it be spoken or sung aloud (GIRM §77).",
+      "ordinaryFormLink": "https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-2",
+      "sources": [
+        "Missale Romanum 1962, Ritus servandus, Tit. VII, §8.",
+        "Codex Rubricarum 1960, Rubricae Generales §492."
+      ]
+    },
+    {
+      "id": "station-praefatio",
+      "stationId": "praefatio",
+      "group": "faithful",
+      "order": 28,
+      "title": "The Preface",
+      "latinTitle": "Praefatio",
+      "summary": "The solemn thanksgiving dialogue (Sursum corda) lifting hearts to heaven before the angelic song.",
+      "body": [
+        "With the ancient three-part dialogue—Dominus vobiscum, Sursum corda ('Lift up your hearts'), Gratias agamus Domino Deo nostro ('Let us give thanks to the Lord our God')—the entire assembly enters the great Eucharistic thanksgiving.",
+        "The 1962 Missal contains fifteen classic Prefaces assigned by season or mystery (Christmas, Epiphany, Lent, Holy Cross, Easter, Ascension, Sacred Heart, Pentecost, Holy Trinity, Blessed Virgin Mary, St. Joseph, Apostles, Christ the King, Requiem, and Common), each culminating in union with the Angels, Archangels, Thrones, and Dominations."
+      ],
+      "ordinaryFormNote": "The Ordinary Form greatly expands the corpus to over eighty seasonal, sanctoral, and thematic Prefaces (GIRM §79a).",
+      "ordinaryFormLink": "https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-2",
+      "sources": [
+        "Codex Rubricarum 1960, Rubricae Generales §§493–501.",
+        "Missale Romanum 1962, Ritus servandus, Tit. VII, §9."
+      ]
+    },
+    {
+      "id": "station-sanctus",
+      "stationId": "sanctus",
+      "group": "faithful",
+      "order": 29,
+      "title": "Sanctus & Benedictus",
+      "latinTitle": "Sanctus, Sanctus, Sanctus",
+      "summary": "The seraphic song of Isaiah 6 joined to the Palm Sunday acclamation, rung in with the altar bell.",
+      "body": [
+        "Joining his hands and bowing moderately, the priest recites the Sanctus while the server rings the altar bell three times to summon the faithful to kneel in adoration. At Benedictus qui venit in nomine Domini, the celebrant stands upright and makes the Sign of the Cross.",
+        "In Sung and Solemn Mass, the choir traditionally sings Sanctus before the Consecration and pauses to sing Benedictus qui venit immediately after the Elevations, letting the silence of the Consecration reign undisturbed."
+      ],
+      "ordinaryFormNote": "The Ordinary Form sings Sanctus and Benedictus continuously before the Eucharistic Prayer begins (GIRM §79b).",
+      "ordinaryFormLink": "https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-2",
+      "sources": [
+        "Missale Romanum 1962, Ritus servandus, Tit. VII, §10.",
+        "Instruction De musica sacra (1958), §27d."
+      ]
+    },
+    {
+      "id": "station-canon",
+      "stationId": "canon",
+      "group": "faithful",
+      "order": 30,
+      "title": "The Roman Canon",
+      "latinTitle": "Canon Missae",
+      "summary": "The venerable silent Eucharistic Prayer—Te igitur, Consecration, Anamnesis, Memento of the Dead, and Minor Elevation.",
+      "body": [
+        "The Roman Canon (in essence unchanged since St. Gregory the Great, with St. Joseph added to Communicantes in November 1962) is the still sanctuary at the heart of the Mass. Prayed entirely in sacred silence (except the brief raised-voice Nobis quoque peccatoribus and closing Per omnia saecula saeculorum), it proceeds through eleven woven prayers.",
+        "Before the Consecration come Te igitur (for Pope, Bishop, and Catholic faithful), Memento of the Living, Communicantes (invoking Our Lady, St. Joseph, twelve Apostles, and twelve Martyrs), Hanc igitur (hands spread over the oblations), and Quam oblationem.",
+        "At Qui pridie and Simili modo, leaning over the altar, the priest speaks the words of Christ over bread and chalice: Hoc est enim Corpus meum and Hic est enim Calix Sanguinis mei... Immediately after each Consecration he genuflects, elevates the Sacred Host and then the Precious Blood for the adoration of the faithful as bells ring and incense rises, and genuflects again.",
+        "After the Consecration follow Unde et memores (the Anamnesis), Supra quae, Supplices te rogamus (bowing profoundly), Memento of the Dead, Nobis quoque peccatoribus (striking the breast), and the great Trinitarian doxology Per ipsum, et cum ipso, et in ipso with the Minor Elevation."
+      ],
+      "ordinaryFormNote": "The Roman Canon appears in the Ordinary Form as Eucharistic Prayer I (recited aloud with a Memorial Acclamation after the Consecration), alongside Eucharistic Prayers II, III, IV, and specialized prayers (GIRM §79).",
+      "ordinaryFormLink": "https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-2",
+      "sources": [
+        "Missale Romanum 1962, Ritus servandus, Tit. VIII–IX.",
+        "Congregation of Rites Decree (13 Nov. 1962), AAS 54, 873 (insertion of St. Joseph in Communicantes).",
+        "Jungmann, The Mass of the Roman Rite, Vol. II, Part IV."
+      ]
+    },
+    {
+      "id": "station-pater-noster",
+      "stationId": "pater-noster",
+      "group": "faithful",
+      "order": 31,
+      "title": "Pater noster & Embolism",
+      "latinTitle": "Pater noster & Libera nos",
+      "summary": "The Lord's Prayer sung or spoken by the celebrant, answered Sed libera nos a malo, and expanded in the silent Libera nos.",
+      "body": [
+        "Breaking the profound silence of the Canon, the celebrant fixes his eyes upon the Sacred Host and chants or recites the Pater noster aloud after the solemn introduction Praeceptis salutaribus moniti. The server or choir responds with the final petition, Sed libera nos a malo, and the priest quietly seals it with Amen.",
+        "Taking the paten in his right hand, the priest silently prays the embolism Libera nos, quaesumus, Domine, asking deliverance through the intercession of Our Lady, Sts. Peter, Paul, and Andrew, signs himself with the paten, kisses it, and slips it beneath the Host.",
+        "He then breaks the Host into two halves over the chalice, detaches a small particle from the left half, signs the chalice thrice with Pax Domini sit semper vobiscum (answered Et cum spiritu tuo), and drops the particle into the Precious Blood praying Haec commixtio et consecratio."
+      ],
+      "ordinaryFormNote": "In the Ordinary Form the entire assembly recites the Pater noster together, the Libera nos is spoken aloud, and the people respond with the doxology Quia tuum est regnum (GIRM §§81–82).",
+      "ordinaryFormLink": "https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-2",
+      "sources": [
+        "Missale Romanum 1962, Ritus servandus, Tit. X, §§1–2.",
+        "Fortescue & O'Connell, Ceremonies of the Roman Rite Described, Ch. 5."
+      ]
+    },
+    {
+      "id": "station-agnus-dei",
+      "stationId": "agnus-dei",
+      "group": "faithful",
+      "order": 32,
+      "title": "Agnus Dei, Pax & Priest's Communion",
+      "latinTitle": "Agnus Dei",
+      "summary": "The threefold invocation of the Lamb of God, the three quiet prayers of preparation, and the priest's Communion.",
+      "body": [
+        "Bowing toward the Sacred Host and striking his breast three times, the priest recites Agnus Dei, qui tollis peccata mundi, miserere nobis (twice) and dona nobis pacem (third time). At Requiem Masses, miserere nobis becomes dona eis requiem and the third ends dona eis requiem sempiternam (without striking the breast).",
+        "Three deeply personal prayers follow in silence: Domine Iesu Christe, qui dixisti Apostolis tuis (for peace—at Solemn Mass the Kiss of Peace is passed to the deacon and clergy, omitted at Requiems), Domine Iesu Christe, Fili Dei vivi, and Perceptio Corporis tui.",
+        "Striking his breast three times at Domine, non sum dignus (aliquantulum elevata voce while the bell rings), the priest receives the Sacred Host and then the Precious Blood with Quid retribuam Domino. When the faithful communicate, the priest elevates the Host saying Ecce Agnus Dei and distributes Holy Communion on the tongue to kneeling communicants while saying Corpus Domini nostri Iesu Christi custodiat animam tuam in vitam aeternam. Amen."
+      ],
+      "ordinaryFormNote": "The Ordinary Form places the Sign of Peace before the Fraction/Agnus Dei, offers a single Domine non sum dignus, and uses the dialogue Corpus Christi / Amen (GIRM §§82–86).",
+      "ordinaryFormLink": "https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-2",
+      "sources": [
+        "Missale Romanum 1962, Ritus servandus, Tit. X, §§3–8.",
+        "Codex Rubricarum 1960, Rubricae Generales §503 (removal of second Confiteor before Communion)."
+      ]
+    },
+    {
+      "id": "station-communio",
+      "stationId": "communio",
+      "group": "faithful",
+      "order": 33,
+      "title": "Ablutions & Communion Antiphon",
+      "latinTitle": "Communio",
+      "summary": "The meticulous purification of chalice and fingers (Quod ore sumpsimus / Corpus tuum) followed by the proper Communion verse.",
+      "body": [
+        "After Communion the celebrant receives wine into the chalice (praying Quod ore sumpsimus, Domine, pura mente capiamus) and then wine and water poured over his consecrated thumbs and forefingers (praying Corpus tuum, Domine, quod sumpsi... ne in me remaneat scelerum macula), consuming both ablutions and wiping the chalice dry with the purificator.",
+        "Once the chalice is re-veiled at the center and the Missal has been returned to the Epistle corner, the priest reads the day's Communion antiphon—a brief scriptural jewel (often from the day's Gospel or Psalms) sung by the schola during the distribution of Holy Communion."
+      ],
+      "ordinaryFormNote": "The Ordinary Form permits purification of vessels by a deacon or instituted acolyte either at the altar or at the credence table after Communion (GIRM §163).",
+      "ordinaryFormLink": "https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-2",
+      "sources": [
+        "Missale Romanum 1962, Ritus servandus, Tit. XI, §§1–2.",
+        "Fortescue & O'Connell, Ceremonies of the Roman Rite Described, Ch. 5."
+      ]
+    },
+    {
+      "id": "station-postcommunio",
+      "stationId": "postcommunio",
+      "group": "faithful",
+      "order": 34,
+      "title": "The Postcommunion",
+      "latinTitle": "Postcommunio",
+      "summary": "The thanksgiving prayer asking that the Eucharistic mystery just received bear enduring fruit in daily life.",
+      "body": [
+        "Kissing the altar and greeting the assembly with Dominus vobiscum, the celebrant returns to the Epistle corner and proclaims Oremus followed by the day's Postcommunion (together with any commemorated Postcommunions matching the Collects and Secrets).",
+        "Brief and practical like the Collect, the Postcommunion prays that the temporal sacrament received on earth may become a pledge and medicine of eternal life."
+      ],
+      "ordinaryFormNote": "The Ordinary Form calls this the Prayer after Communion (Oratio post Communionem), always singular and preceded by a moment of silence (GIRM §89).",
+      "ordinaryFormLink": "https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-2",
+      "sources": [
+        "Missale Romanum 1962, Ritus servandus, Tit. XI, §2.",
+        "Codex Rubricarum 1960, Rubricae Generales §505."
+      ]
+    },
+    {
+      "id": "station-super-populum",
+      "stationId": "super-populum",
+      "group": "faithful",
+      "order": 35,
+      "title": "Prayer over the People",
+      "latinTitle": "Oratio super populum",
+      "summary": "The Lenten ferial blessing prayer introduced by Humiliate capita vestra Deo ('Bow down your heads to God').",
+      "body": [
+        "On weekdays of Lent from Ash Wednesday through Wednesday of Holy Week, after the Postcommunion the priest says Oremus, the deacon (or priest) proclaims Humiliate capita vestra Deo, and the celebrant extends his hands over the bowed faithful to pronounce an extra Lenten blessing prayer.",
+        "Historically a daily dismissal blessing throughout the year in ancient Rome, the Oratio super populum survives in the 1962 Missal as a distinctive penitential spur of the Lenten ferias."
+      ],
+      "ordinaryFormNote": "The Ordinary Form offers optional Prayers over the People (Orationes super populum) both in Lent and at any Mass before the Final Blessing (GIRM §90b).",
+      "ordinaryFormLink": "https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-2",
+      "sources": [
+        "Codex Rubricarum 1960, Rubricae Generales §506.",
+        "Missale Romanum 1962, Feria IV Cinerum et Ferias Quadragesimae."
+      ]
+    },
+    {
+      "id": "station-ite",
+      "stationId": "ite",
+      "group": "faithful",
+      "order": 36,
+      "title": "The Dismissal & Final Blessing",
+      "latinTitle": "Ite, missa est & Benedictio",
+      "summary": "The 1960 Codex Rubricarum §507 dismissal rule, Placeat tibi, sancta Trinitas, and the priestly blessing.",
+      "body": [
+        "Turning to the faithful at the center after Dominus vobiscum, the celebrant (or deacon at Solemn Mass) announces the dismissal. Under the 1960 Codex Rubricarum (AAS 52, §507), Ite, missa est is the usual dismissal—even when the Gloria was omitted (changing the pre-1960 custom).",
+        "Exactly two exceptions govern the 1962 rite: Benedicamus Domino is used only when a liturgical procession or sacred action immediately follows Mass (such as Corpus Christi or Holy Thursday), and Requiescant in pace is used at Requiem Masses (answered Amen instead of Deo gratias). Throughout the Octave of Easter, a double Alleluia is added to both Ite, missa est and Deo gratias.",
+        "Turning back to the altar, the priest bows profoundly to pray Placeat tibi, sancta Trinitas, kisses the altar, and turns to impart the Final Blessing: Benedicat vos omnipotens Deus, Pater, et Filius, et Spiritus Sanctus (omitted at Requiem Masses)."
+      ],
+      "ordinaryFormNote": "The Ordinary Form reverses the order—giving the Final Blessing before the Dismissal—and offers four optional dismissal formulas (GIRM §90).",
+      "ordinaryFormLink": "https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-2",
+      "sources": [
+        "Codex Rubricarum 1960, Rubricae Generales §507 (AAS 52, 1960).",
+        "Missale Romanum 1962, Ritus servandus, Tit. XI, §3 & Tit. XII, §1."
+      ]
+    },
+    {
+      "id": "station-ultimum-evangelium",
+      "stationId": "ultimum-evangelium",
+      "group": "faithful",
+      "order": 37,
+      "title": "The Last Gospel",
+      "latinTitle": "Ultimum Evangelium (Ioannes 1, 1–14)",
+      "summary": "The Prologue of St. John's Gospel anchoring the entire Eucharistic Sacrifice in the Eternal Word made flesh.",
+      "body": [
+        "Moving to the Gospel corner, the priest greets the people Dominus vobiscum, signs the altar and himself at Initium sancti Evangelii secundum Ioannem, and reads the Prologue of St. John (John 1:1–14), genuflecting together with the congregation at Et Verbum caro factum est.",
+        "Originally a private thanksgiving devotion of priests leaving the altar, the Prologue of St. John was fixed into the Missal by St. Pius V in 1570. Under the 1960 Codex Rubricarum (§510), it is omitted when Benedicamus Domino is said, at Requiem Masses followed by Absolution at the catafalque, on Palm Sunday when the Blessing of Palms precedes Mass, and at the Christmas Midnight and Easter Vigil Masses.",
+        "At Low Mass (outside privileged seasons or sung occasions) the Leonine Prayers—three Hail Marys, Salve Regina, Prayer to St. Michael, and threefold invocation to the Sacred Heart—were traditionally recited kneeling after the Last Gospel."
+      ],
+      "ordinaryFormNote": "The 1970 Missal suppresses the Last Gospel so that Mass concludes directly with the Dismissal and recessional.",
+      "ordinaryFormLink": "https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-2",
+      "sources": [
+        "Codex Rubricarum 1960, Rubricae Generales §§509–510.",
+        "Missale Romanum 1962, Ritus servandus, Tit. XII, §§2–4."
+      ]
+    }
+  ]
+}

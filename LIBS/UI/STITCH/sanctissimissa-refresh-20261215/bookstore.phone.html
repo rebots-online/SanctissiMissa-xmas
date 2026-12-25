@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SanctissiMissa - Bookstore</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "brand-gold": "#e9c46a",
+            "on-secondary-fixed": "#251a00",
+            "on-secondary-fixed-variant": "#5a4400",
+            "inverse-on-surface": "#ffedec",
+            "on-primary-container": "#ffb5b5",
+            "primary-fixed-dim": "#ffb3b3",
+            "surface-bright": "#fff8f7",
+            "ink-dark": "#efe6d4",
+            "surface-tint": "#ab323d",
+            "rubric-dark": "#e8959a",
+            "tertiary": "#00453b",
+            "error": "#ba1a1a",
+            "hairline-dark": "#3a3024",
+            "secondary": "#765a05",
+            "background-dark": "#17130e",
+            "tertiary-container": "#005f51",
+            "faint-text-light": "#6f6452",
+            "surface": "#fff8f7",
+            "hairline-light": "#e2d7bf",
+            "soft-text-dark": "#cfc3ad",
+            "primary-fixed": "#ffdad9",
+            "secondary-fixed-dim": "#e7c268",
+            "surface-container-low": "#fff0ef",
+            "nav-active": "#ffffff",
+            "outline": "#8b7170",
+            "card-dark": "#201a13",
+            "liturgical-gold": "#a97e13",
+            "on-surface": "#251918",
+            "on-primary-fixed-variant": "#8a1927",
+            "surface-container-high": "#fae3e2",
+            "on-primary": "#ffffff",
+            "on-surface-variant": "#584141",
+            "surface-container": "#ffe9e8",
+            "error-container": "#ffdad6",
+            "soft-text-light": "#4a4034",
+            "on-error": "#ffffff",
+            "primary": "#7b0c1e",
+            "primary-container": "#9c2733",
+            "liturgical-rose": "#94435b",
+            "nav-muted": "#a89b84",
+            "surface-container-highest": "#f4dddc",
+            "liturgical-violet": "#5d3a80",
+            "on-tertiary-fixed-variant": "#005144",
+            "rubric-red": "#9c2733",
+            "outline-variant": "#dfbfbe",
+            "background-light": "#f4eee0",
+            "tertiary-fixed": "#a5f1de",
+            "secondary-container": "#ffd87c",
+            "ink-light": "#221c14",
+            "liturgical-green": "#3f6b3a",
+            "on-error-container": "#93000a",
+            "card-light": "#fcf9f1",
+            "tertiary-fixed-dim": "#8ad5c3",
+            "gold-mark": "#d9a520",
+            "on-secondary": "#ffffff",
+            "on-tertiary-container": "#8bd6c4",
+            "secondary-fixed": "#ffdf96",
+            "nav-surface": "#241e17",
+            "nav-text": "#d9cdb8",
+            "on-secondary-container": "#795d08",
+            "surface-dim": "#ebd5d4",
+            "surface-container-lowest": "#ffffff",
+            "on-tertiary": "#ffffff",
+            "inverse-primary": "#ffb3b3",
+            "inverse-surface": "#3b2d2d",
+            "on-primary-fixed": "#400009",
+            "on-background": "#251918",
+            "surface-variant": "#f4dddc",
+            "faint-text-dark": "#a3977f",
+            "background": "#fff8f7",
+            "on-tertiary-fixed": "#00201a",
+            "liturgical-black": "#3a3530"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-sm": "8px",
+            "space-md": "12px",
+            "space-xs": "4px",
+            "space-xl": "24px",
+            "gutter": "16px",
+            "margin": "16px",
+            "space-2xl": "32px",
+            "space-lg": "16px"
+          },
+          "fontFamily": {
+            "screen-title-mobile": ["EB Garamond"],
+            "screen-title": ["EB Garamond"],
+            "label-md": ["Inter"],
+            "label-sm": ["Inter"],
+            "reading-latin": ["EB Garamond"],
+            "section-title": ["EB Garamond"],
+            "overline": ["Inter"],
+            "reading-english": ["EB Garamond"]
+          },
+          "fontSize": {
+            "screen-title-mobile": ["22px", { "lineHeight": "1.3", "fontWeight": "600" }],
+            "screen-title": ["28px", { "lineHeight": "1.3", "fontWeight": "600" }],
+            "label-md": ["14px", { "lineHeight": "1.4", "fontWeight": "500" }],
+            "label-sm": ["13px", { "lineHeight": "1.4", "fontWeight": "500" }],
+            "reading-latin": ["19px", { "lineHeight": "1.5", "fontWeight": "500" }],
+            "section-title": ["20px", { "lineHeight": "1.4", "fontWeight": "600" }],
+            "overline": ["11px", { "lineHeight": "1.4", "letterSpacing": "0.08em", "fontWeight": "600" }],
+            "reading-english": ["17px", { "lineHeight": "1.5", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light text-ink-light font-label-md antialiased min-h-screen flex flex-col justify-between selection:bg-rubric-red/20">
+<!-- TopAppBar -->
+<header class="bg-card-light text-primary flex justify-between items-center w-full px-4 h-14 sticky top-0 z-40 border-b border-hairline-light">
+<div class="flex items-center gap-3">
+<button aria-label="Menu" class="w-11 h-11 flex items-center justify-center rounded-lg hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 0;">menu</span>
+</button>
+<span class="font-screen-title-mobile text-ink-light">SanctissiMissa</span>
+</div>
+<button aria-label="Settings and tuning" class="w-11 h-11 flex items-center justify-center rounded-lg hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 0;">tune</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="w-full max-w-[390px] mx-auto px-4 pt-4 pb-24 flex-1 flex flex-col gap-5">
+<!-- 1. Header Section -->
+<section class="flex flex-col gap-1.5 pt-1">
+<div class="flex justify-between items-start">
+<h1 class="font-screen-title text-[26px] font-bold text-ink-light leading-tight">Bookstore</h1>
+<!-- My Library Button -->
+<a class="h-11 px-3 bg-card-light border border-hairline-light rounded-full flex items-center gap-2 hover:bg-surface-container-low transition-colors shadow-sm" href="#">
+<span class="material-symbols-outlined text-rubric-red text-lg" style="font-variation-settings: 'FILL' 1;">bookmark</span>
+<span class="font-label-sm text-ink-light font-medium">My Library · 1</span>
+</a>
+</div>
+<p class="font-reading-english text-soft-text-light text-[15px] leading-relaxed">
+        Sixty-one classics of the Catholic tradition, read beside the Mass.
+      </p>
+</section>
+<!-- 2. Featured-work hero card -->
+<section class="bg-card-light rounded-xl p-4 border border-hairline-light flex flex-col gap-3.5 shadow-sm relative overflow-hidden">
+<div class="flex items-center justify-between">
+<span class="px-2.5 py-0.5 bg-surface-container border border-hairline-light rounded-full text-overline text-rubric-red">Free edition</span>
+<span class="material-symbols-outlined text-faint-text-light text-lg">auto_stories</span>
+</div>
+<div class="flex flex-col gap-1">
+<h2 class="font-section-title text-[20px] font-bold text-ink-light">Haydock Catholic Bible Commentary</h2>
+<p class="font-label-sm text-soft-text-light leading-relaxed">
+          Scripture, the Fathers, the catechisms and the great spiritual writers. Each edition installs to your library and reads offline.
+        </p>
+</div>
+<div class="flex flex-col gap-2 pt-1">
+<button class="w-full h-11 bg-rubric-red text-on-primary font-label-md font-semibold rounded-lg flex items-center justify-center gap-2 hover:opacity-95 transition-opacity active:opacity-90">
+<span class="material-symbols-outlined text-lg">download</span>
+<span>Read Haydock free</span>
+</button>
+<button class="w-full h-8 text-faint-text-light font-label-sm hover:text-ink-light transition-colors text-center">
+          Restore purchases
+        </button>
+</div>
+</section>
+<!-- 3. Stats line -->
+<div class="px-1">
+<p class="font-overline text-faint-text-light tracking-wide text-[11px]">
+        5 ready to read  ·  56 in preparation  ·  8 shelves
+      </p>
+</div>
+<!-- 4. Filter chips -->
+<div class="flex gap-2 overflow-x-auto no-scrollbar pb-1 -mx-4 px-4">
+<button class="h-9 px-3.5 bg-primary text-on-primary rounded-full font-label-sm font-medium whitespace-nowrap shadow-xs">
+        All · 61
+      </button>
+<button class="h-9 px-3.5 bg-card-light border border-hairline-light text-soft-text-light rounded-full font-label-sm font-medium whitespace-nowrap hover:bg-surface-container-low transition-colors">
+        Scripture · 3
+      </button>
+<button class="h-9 px-3.5 bg-card-light border border-hairline-light text-soft-text-light rounded-full font-label-sm font-medium whitespace-nowrap hover:bg-surface-container-low transition-colors">
+        Fathers · 13
+      </button>
+<button class="h-9 px-3.5 bg-card-light border border-hairline-light text-soft-text-light rounded-full font-label-sm font-medium whitespace-nowrap hover:bg-surface-container-low transition-colors">
+        Spiritual life · 15
+      </button>
+<button class="h-9 px-3.5 bg-card-light border border-hairline-light text-soft-text-light rounded-full font-label-sm font-medium whitespace-nowrap hover:bg-surface-container-low transition-colors">
+        Ready to read only
+      </button>
+</div>
+<!-- 5. Shelves Section -->
+<div class="flex flex-col gap-6 pt-2">
+<!-- Shelf 1: FATHERS AND EARLY CHURCH -->
+<div class="flex flex-col gap-2.5">
+<div class="flex items-center justify-between px-0.5">
+<h3 class="font-overline text-faint-text-light text-[11px] font-bold tracking-wider">FATHERS AND EARLY CHURCH · 13</h3>
+<span class="text-xs text-faint-text-light">Scroll →</span>
+</div>
+<!-- Horizontal scrolling run of vertical book spines -->
+<div class="flex gap-3 overflow-x-auto no-scrollbar py-2 -mx-4 px-4 items-center">
+<!-- Spine 1: Confessions (Cloth) -->
+<div class="w-14 h-44 rounded-lg bg-[#274029] border border-[#1b2d1c] shadow-sm flex flex-col justify-between p-2 text-white shrink-0 relative cursor-pointer hover:translate-y-[-2px] transition-transform">
+<div class="flex flex-col items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-brand-gold"></span>
+<span class="text-[9px] uppercase tracking-widest text-brand-gold opacity-80">Aug</span>
+</div>
+<div class="writing-mode-vertical text-[11px] font-serif font-medium tracking-wide text-center py-2 text-amber-100" style="writing-mode: vertical-rl; text-orientation: mixed;">
+              Confessions
+            </div>
+<div class="flex flex-col items-center">
+<span class="text-[8px] text-brand-gold font-mono">READY</span>
+</div>
+</div>
+<!-- Spine 2: City of God (Cloth) -->
+<div class="w-14 h-44 rounded-lg bg-[#1f3044] border border-[#14202e] shadow-sm flex flex-col justify-between p-2 text-white shrink-0 relative cursor-pointer hover:translate-y-[-2px] transition-transform">
+<div class="flex flex-col items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-brand-gold"></span>
+<span class="text-[9px] uppercase tracking-widest text-brand-gold opacity-80">Aug</span>
+</div>
+<div class="writing-mode-vertical text-[11px] font-serif font-medium tracking-wide text-center py-2 text-amber-100" style="writing-mode: vertical-rl; text-orientation: mixed;">
+              City of God
+            </div>
+<div class="flex flex-col items-center">
+<span class="text-[8px] text-brand-gold font-mono">READY</span>
+</div>
+</div>
+<!-- Spine 3: Clement (Paper - In prep) -->
+<div class="w-12 h-40 rounded-lg bg-card-light border border-hairline-light shadow-2xs flex flex-col justify-between p-2 text-soft-text-light shrink-0 relative cursor-default">
+<div class="flex flex-col items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-hairline-light"></span>
+<span class="text-[8px] uppercase tracking-widest opacity-60">Cle</span>
+</div>
+<div class="writing-mode-vertical text-[10px] font-serif tracking-wide text-center py-2 text-faint-text-light" style="writing-mode: vertical-rl; text-orientation: mixed;">
+              Clement · Corinthians
+            </div>
+<div class="flex flex-col items-center">
+<span class="text-[7px] text-faint-text-light font-mono">SOON</span>
+</div>
+</div>
+<!-- Spine 4: Ignatius (Paper - In prep) -->
+<div class="w-12 h-40 rounded-lg bg-card-light border border-hairline-light shadow-2xs flex flex-col justify-between p-2 text-soft-text-light shrink-0 relative cursor-default">
+<div class="flex flex-col items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-hairline-light"></span>
+<span class="text-[8px] uppercase tracking-widest opacity-60">Ign</span>
+</div>
+<div class="writing-mode-vertical text-[10px] font-serif tracking-wide text-center py-2 text-faint-text-light" style="writing-mode: vertical-rl; text-orientation: mixed;">
+              Epistles of Ignatius
+            </div>
+<div class="flex flex-col items-center">
+<span class="text-[7px] text-faint-text-light font-mono">SOON</span>
+</div>
+</div>
+<!-- Spine 5: Against Heresies (Paper - In prep) -->
+<div class="w-12 h-40 rounded-lg bg-card-light border border-hairline-light shadow-2xs flex flex-col justify-between p-2 text-soft-text-light shrink-0 relative cursor-default">
+<div class="flex flex-col items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-hairline-light"></span>
+<span class="text-[8px] uppercase tracking-widest opacity-60">Ire</span>
+</div>
+<div class="writing-mode-vertical text-[10px] font-serif tracking-wide text-center py-2 text-faint-text-light" style="writing-mode: vertical-rl; text-orientation: mixed;">
+              Against Heresies
+            </div>
+<div class="flex flex-col items-center">
+<span class="text-[7px] text-faint-text-light font-mono">SOON</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Shelf 2: SCRIPTURE AND COMMENTARY -->
+<div class="flex flex-col gap-2.5">
+<div class="flex items-center justify-between px-0.5">
+<h3 class="font-overline text-faint-text-light text-[11px] font-bold tracking-wider">SCRIPTURE AND COMMENTARY · 3</h3>
+</div>
+<div class="flex gap-3 overflow-x-auto no-scrollbar py-2 -mx-4 px-4 items-center">
+<!-- Spine 1: Haydock Commentary (Cloth - Burgundy) -->
+<div class="w-14 h-44 rounded-lg bg-primary border border-[#520513] shadow-sm flex flex-col justify-between p-2 text-white shrink-0 relative cursor-pointer hover:translate-y-[-2px] transition-transform">
+<div class="flex flex-col items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-brand-gold"></span>
+<span class="text-[9px] uppercase tracking-widest text-brand-gold opacity-80">Bib</span>
+</div>
+<div class="writing-mode-vertical text-[11px] font-serif font-medium tracking-wide text-center py-2 text-amber-100" style="writing-mode: vertical-rl; text-orientation: mixed;">
+              Haydock Commentary
+            </div>
+<div class="flex flex-col items-center">
+<span class="text-[8px] text-brand-gold font-mono">READY</span>
+</div>
+</div>
+<!-- Spine 2: Douay-Rheims (Paper) -->
+<div class="w-12 h-40 rounded-lg bg-card-light border border-hairline-light shadow-2xs flex flex-col justify-between p-2 text-soft-text-light shrink-0 relative cursor-default">
+<div class="flex flex-col items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-hairline-light"></span>
+<span class="text-[8px] uppercase tracking-widest opacity-60">DR</span>
+</div>
+<div class="writing-mode-vertical text-[10px] font-serif tracking-wide text-center py-2 text-faint-text-light" style="writing-mode: vertical-rl; text-orientation: mixed;">
+              Douay–Rheims Bible
+            </div>
+<div class="flex flex-col items-center">
+<span class="text-[7px] text-faint-text-light font-mono">SOON</span>
+</div>
+</div>
+<!-- Spine 3: Catena Aurea (Paper) -->
+<div class="w-12 h-40 rounded-lg bg-card-light border border-hairline-light shadow-2xs flex flex-col justify-between p-2 text-soft-text-light shrink-0 relative cursor-default">
+<div class="flex flex-col items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-hairline-light"></span>
+<span class="text-[8px] uppercase tracking-widest opacity-60">Aqu</span>
+</div>
+<div class="writing-mode-vertical text-[10px] font-serif tracking-wide text-center py-2 text-faint-text-light" style="writing-mode: vertical-rl; text-orientation: mixed;">
+              Catena Aurea
+            </div>
+<div class="flex flex-col items-center">
+<span class="text-[7px] text-faint-text-light font-mono">SOON</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Shelf 3: SPIRITUAL LIFE AND PRAYER -->
+<div class="flex flex-col gap-2.5">
+<div class="flex items-center justify-between px-0.5">
+<h3 class="font-overline text-faint-text-light text-[11px] font-bold tracking-wider">SPIRITUAL LIFE AND PRAYER · 15</h3>
+</div>
+<div class="flex gap-3 overflow-x-auto no-scrollbar py-2 -mx-4 px-4 items-center">
+<!-- Spine 1: Imitation of Christ (Cloth - Gold/Brown) -->
+<div class="w-14 h-44 rounded-lg bg-[#5c4415] border border-[#3b2a0b] shadow-sm flex flex-col justify-between p-2 text-white shrink-0 relative cursor-pointer hover:translate-y-[-2px] transition-transform">
+<div class="flex flex-col items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-brand-gold"></span>
+<span class="text-[9px] uppercase tracking-widest text-brand-gold opacity-80">Kem</span>
+</div>
+<div class="writing-mode-vertical text-[11px] font-serif font-medium tracking-wide text-center py-2 text-amber-100" style="writing-mode: vertical-rl; text-orientation: mixed;">
+              Imitation of Christ
+            </div>
+<div class="flex flex-col items-center">
+<span class="text-[8px] text-brand-gold font-mono">READY</span>
+</div>
+</div>
+<!-- Spine 2: Devout Life (Cloth - Deep Red) -->
+<div class="w-14 h-44 rounded-lg bg-[#612128] border border-[#3e1419] shadow-sm flex flex-col justify-between p-2 text-white shrink-0 relative cursor-pointer hover:translate-y-[-2px] transition-transform">
+<div class="flex flex-col items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-brand-gold"></span>
+<span class="text-[9px] uppercase tracking-widest text-brand-gold opacity-80">Sal</span>
+</div>
+<div class="writing-mode-vertical text-[11px] font-serif font-medium tracking-wide text-center py-2 text-amber-100" style="writing-mode: vertical-rl; text-orientation: mixed;">
+              Devout Life
+            </div>
+<div class="flex flex-col items-center">
+<span class="text-[8px] text-brand-gold font-mono">READY</span>
+</div>
+</div>
+<!-- Spine 3: Interior Castle (Paper) -->
+<div class="w-12 h-40 rounded-lg bg-card-light border border-hairline-light shadow-2xs flex flex-col justify-between p-2 text-soft-text-light shrink-0 relative cursor-default">
+<div class="flex flex-col items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-hairline-light"></span>
+<span class="text-[8px] uppercase tracking-widest opacity-60">Avil</span>
+</div>
+<div class="writing-mode-vertical text-[10px] font-serif tracking-wide text-center py-2 text-faint-text-light" style="writing-mode: vertical-rl; text-orientation: mixed;">
+              Interior Castle
+            </div>
+<div class="flex flex-col items-center">
+<span class="text-[7px] text-faint-text-light font-mono">SOON</span>
+</div>
+</div>
+<!-- Spine 4: Spiritual Exercises (Paper) -->
+<div class="w-12 h-40 rounded-lg bg-card-light border border-hairline-light shadow-2xs flex flex-col justify-between p-2 text-soft-text-light shrink-0 relative cursor-default">
+<div class="flex flex-col items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-hairline-light"></span>
+<span class="text-[8px] uppercase tracking-widest opacity-60">Loy</span>
+</div>
+<div class="writing-mode-vertical text-[10px] font-serif tracking-wide text-center py-2 text-faint-text-light" style="writing-mode: vertical-rl; text-orientation: mixed;">
+              Spiritual Exercises
+            </div>
+<div class="flex flex-col items-center">
+<span class="text-[7px] text-faint-text-light font-mono">SOON</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav aria-label="Bottom Navigation" class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-2 h-14 bg-nav-surface text-nav-muted">
+<!-- Tab 1: Mass -->
+<a class="flex flex-col items-center justify-center text-nav-muted px-2 py-1 hover:text-nav-text transition-colors" href="#">
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 0;">church</span>
+<span class="font-label-sm text-[11px] leading-tight mt-0.5">Mass</span>
+</a>
+<!-- Tab 2: Missal -->
+<a class="flex flex-col items-center justify-center text-nav-muted px-2 py-1 hover:text-nav-text transition-colors" href="#">
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 0;">menu_book</span>
+<span class="font-label-sm text-[11px] leading-tight mt-0.5">Missal</span>
+</a>
+<!-- Tab 3: Office -->
+<a class="flex flex-col items-center justify-center text-nav-muted px-2 py-1 hover:text-nav-text transition-colors" href="#">
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 0;">schedule</span>
+<span class="font-label-sm text-[11px] leading-tight mt-0.5">Office</span>
+</a>
+<!-- Tab 4: Scripture -->
+<a class="flex flex-col items-center justify-center text-nav-muted px-2 py-1 hover:text-nav-text transition-colors" href="#">
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 0;">auto_stories</span>
+<span class="font-label-sm text-[11px] leading-tight mt-0.5">Scripture</span>
+</a>
+<!-- Tab 5: More (Active) -->
+<a class="flex flex-col items-center justify-center text-nav-active bg-primary-container/20 rounded-xl px-2 py-1 hover:opacity-80 transition-opacity" href="#">
+<span class="material-symbols-outlined text-xl" style="font-variation-settings: 'FILL' 1;">more_horiz</span>
+<span class="font-label-sm text-[11px] leading-tight mt-0.5 font-semibold">More</span>
+</a>
+</nav>
+</body></html>

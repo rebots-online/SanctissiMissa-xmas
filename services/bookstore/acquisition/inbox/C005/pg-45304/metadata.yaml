@@ -1,0 +1,40 @@
+_repo: The-City-of-God-Volume-I_45304
+_version: 0.1.0
+covers:
+- cover_type: generated
+  image_path: cover.png
+creator:
+  author:
+    agent_name: Augustine, Saint, Bishop of Hippo
+    alias: Augustine, Saint
+    birthdate: 354
+    deathdate: 430
+    gutenberg_agent_id: '1156'
+    url: http://www.gutenberg.org/2009/agents/1156
+    wikipedia: http://en.wikipedia.org/wiki/Augustine_of_Hippo
+  editor:
+    agent_name: Dods, Marcus
+    alias: Dodds, Marcus
+    birthdate: 1834
+    deathdate: 1909
+    gutenberg_agent_id: '5058'
+    url: http://www.gutenberg.org/2009/agents/5058
+    wikipedia: http://en.wikipedia.org/wiki/Marcus_Dods_%28theologian%29
+description: ''
+edition_identifiers:
+  edition_id: http://www.gutenberg.org/ebooks/45304#The-City-of-God-Volume-I
+gutenberg_issued: '2014-04-08'
+gutenberg_type: Text
+identifiers:
+  gutenberg: '45304'
+language: en
+publisher: Project Gutenberg
+rights: Public domain in the USA.
+rights_url: http://creativecommons.org/about/pdm
+subjects:
+- !lcsh 'Kingdom of God -- Early works to 1800'
+- !lcc 'BR'
+- !lcsh 'Apologetics -- Early works to 1800'
+- GITenberg
+title: The City of God, Volume I
+url: http://www.gutenberg.org/ebooks/45304

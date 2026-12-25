@@ -1,0 +1,6097 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.1.0",
+  "catalogueId": "C061",
+  "title": "The Liturgical Year",
+  "sourceStatus": "acquired",
+  "publication": "Private processing only; clickable source evidence per file. No commercial release authorized.",
+  "sourceAssessment": {
+    "acquisitionBatch": "services/bookstore/acquisition/inbox/batch-2026-12-23-historical-acquisition.json",
+    "author": "Prosper Guéranger and continuators",
+    "catalogueId": "C061",
+    "priorRegisteredAuthor": "Prosper Guéranger; Lucien Fromage; James Laurence Shepherd and other translators",
+    "priorRegisteredTitle": "The Liturgical Year, multi-volume set",
+    "priorRights": "No complete rights clearance recorded; internal acquisition only, publication hold.",
+    "priorSourceCompleteness": "not acquired",
+    "priorSourceStatus": "missing",
+    "rights": "Private processing only; clickable source evidence per file. No commercial release authorized.",
+    "sourceCompleteness": "15/15 full English OCR source volumes, with each complete unmodified digitized text and matching book/edition metadata. Printings 1868–1912; source is raw, noisily interleaved OCR not a polished reader edition. No removal of any page or text. Independent comparison against scan needed.",
+    "sourceScopeAudit": {
+      "completePrintedEditionAttested": false,
+      "exactRequestedEdition": false,
+      "independentLineByLineComparison": false,
+      "selectedWorkContentAcquired": true,
+      "sourceSetCoverageVerified": true
+    },
+    "sourceUrls": [
+      "https://en.wikisource.org/wiki/The_Liturgical_Year",
+      "https://archive.org/details/V01TheLiturgicalYear",
+      "https://archive.org/details/V03TheLiturgicalYear",
+      "https://archive.org/details/V04TheLiturgicalYear",
+      "https://archive.org/details/V05TheLiturgicalYear",
+      "https://archive.org/details/V06TheLiturgicalYear",
+      "https://archive.org/details/V07TheLiturgicalYear",
+      "https://archive.org/details/V08TheLiturgicalYear",
+      "https://archive.org/details/V09TheLiturgicalYear",
+      "https://archive.org/details/V10TheLiturgicalYear",
+      "https://archive.org/details/V11TheLiturgicalYear",
+      "https://archive.org/details/V12TheLiturgicalYear",
+      "https://archive.org/details/V13TheLiturgicalYear",
+      "https://archive.org/details/V14TheLiturgicalYear",
+      "https://archive.org/details/V15TheLiturgicalYear",
+      "https://archive.org/details/liturgicalyear02gura"
+    ],
+    "status": "acquired",
+    "title": "The Liturgical Year"
+  },
+  "sources": [
+    {
+      "source_identity": "C061:source:0:09ed78038e7cb44f683d0647aab8e86104ab64676db046c31905b826d3c7a457",
+      "sha256": "09ed78038e7cb44f683d0647aab8e86104ab64676db046c31905b826d3c7a457",
+      "byte_length": 1162858,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/annee-liturgique/01-advent-en/sources/english-originals/V01TheLiturgicalYear.txt"
+    },
+    {
+      "source_identity": "C061:source:1:975e7e8e9be717c0e122e46e4bbe5cce7c27c75993e791ff4e9a494e73d0c7f8",
+      "sha256": "975e7e8e9be717c0e122e46e4bbe5cce7c27c75993e791ff4e9a494e73d0c7f8",
+      "byte_length": 1083311,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/annee-liturgique/02-christmas-1-en/sources/english-originals/liturgicalyear02gura.txt"
+    },
+    {
+      "source_identity": "C061:source:2:23e2de2285729682f4a1e2fac8ea461209f5af8f426d41826093591a2e8f3571",
+      "sha256": "23e2de2285729682f4a1e2fac8ea461209f5af8f426d41826093591a2e8f3571",
+      "byte_length": 1340030,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/annee-liturgique/03-christmas-2-en/sources/english-originals/V03TheLiturgicalYear.txt"
+    },
+    {
+      "source_identity": "C061:source:3:b8142b15b566d0b550efbfe2bbfde2ca1c8a59f36fd710f5644c5018cc2a608d",
+      "sha256": "b8142b15b566d0b550efbfe2bbfde2ca1c8a59f36fd710f5644c5018cc2a608d",
+      "byte_length": 761871,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/annee-liturgique/04-septuagesima-en/sources/english-originals/V04TheLiturgicalYear.txt"
+    },
+    {
+      "source_identity": "C061:source:4:cc8fb421030764e55934dd74c66ae375ca7dd9ab997ee44dd3c4253197e53ed9",
+      "sha256": "cc8fb421030764e55934dd74c66ae375ca7dd9ab997ee44dd3c4253197e53ed9",
+      "byte_length": 1154920,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/annee-liturgique/05-lent-en/sources/english-originals/V05TheLiturgicalYear.txt"
+    },
+    {
+      "source_identity": "C061:source:5:45b7ab8f687cbb96c080fd7d26a8db151809dd881b342229b7589efc7a62013f",
+      "sha256": "45b7ab8f687cbb96c080fd7d26a8db151809dd881b342229b7589efc7a62013f",
+      "byte_length": 1478561,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/annee-liturgique/06-passiontide-en/sources/english-originals/V06TheLiturgicalYear.txt"
+    },
+    {
+      "source_identity": "C061:source:6:d86d58623720b78365b80c6b82a0785a8df00815c3e1cb96d62148842bdaf60d",
+      "sha256": "d86d58623720b78365b80c6b82a0785a8df00815c3e1cb96d62148842bdaf60d",
+      "byte_length": 699837,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/annee-liturgique/07-paschal-1-en/sources/english-originals/V07TheLiturgicalYear.txt"
+    },
+    {
+      "source_identity": "C061:source:7:ab998d8e36f3b1129a639234d7204201ac0e14c0968a9677204f853228862039",
+      "sha256": "ab998d8e36f3b1129a639234d7204201ac0e14c0968a9677204f853228862039",
+      "byte_length": 1512216,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/annee-liturgique/08-paschal-2-en/sources/english-originals/V08TheLiturgicalYear.txt"
+    },
+    {
+      "source_identity": "C061:source:8:b1fce2246868a406cdcbc4c804514663906e0fced9ad69d7ec1131e1ebf574ad",
+      "sha256": "b1fce2246868a406cdcbc4c804514663906e0fced9ad69d7ec1131e1ebf574ad",
+      "byte_length": 829397,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/annee-liturgique/09-paschal-3-en/sources/english-originals/V09TheLiturgicalYear.txt"
+    },
+    {
+      "source_identity": "C061:source:9:68111bbd33be0a7d7b4c2ca11b14ba92ae840827fbb4bcab4cae535724825b95",
+      "sha256": "68111bbd33be0a7d7b4c2ca11b14ba92ae840827fbb4bcab4cae535724825b95",
+      "byte_length": 932624,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/annee-liturgique/10-after-pentecost-1-en/sources/english-originals/V10TheLiturgicalYear.txt"
+    },
+    {
+      "source_identity": "C061:source:10:f4c31a52e210be7d6439c674baad74ff5e7e9af6cf9dda4776d57d2bdf73506e",
+      "sha256": "f4c31a52e210be7d6439c674baad74ff5e7e9af6cf9dda4776d57d2bdf73506e",
+      "byte_length": 1169523,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/annee-liturgique/11-after-pentecost-2-en/sources/english-originals/V11TheLiturgicalYear.txt"
+    },
+    {
+      "source_identity": "C061:source:11:e3ada81d16596186cd9c8fc7d2177747b5ba00d374387989e0dd13a28a11dc5d",
+      "sha256": "e3ada81d16596186cd9c8fc7d2177747b5ba00d374387989e0dd13a28a11dc5d",
+      "byte_length": 1225575,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/annee-liturgique/12-after-pentecost-3-en/sources/english-originals/V12TheLiturgicalYear.txt"
+    },
+    {
+      "source_identity": "C061:source:12:dd195b9dedddc0b0a168eea3f8080442c8139e0855e7c152ffcfaad377d26769",
+      "sha256": "dd195b9dedddc0b0a168eea3f8080442c8139e0855e7c152ffcfaad377d26769",
+      "byte_length": 1089326,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/annee-liturgique/13-after-pentecost-4-en/sources/english-originals/V13TheLiturgicalYear.txt"
+    },
+    {
+      "source_identity": "C061:source:13:ba84d8195122fbfdc5767829036d6ceeb57719f1f4ef7aea08a160af3bba7c95",
+      "sha256": "ba84d8195122fbfdc5767829036d6ceeb57719f1f4ef7aea08a160af3bba7c95",
+      "byte_length": 869925,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/annee-liturgique/14-after-pentecost-5-en/sources/english-originals/V14TheLiturgicalYear.txt"
+    },
+    {
+      "source_identity": "C061:source:14:60f88b56ed482ac0b4f492913041fd7eeda14e388072d96d41a150ecfc05acc1",
+      "sha256": "60f88b56ed482ac0b4f492913041fd7eeda14e388072d96d41a150ecfc05acc1",
+      "byte_length": 785326,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/annee-liturgique/15-after-pentecost-6-en/sources/english-originals/V15TheLiturgicalYear.txt"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 15,
+    "nodes": 81802,
+    "edges": 81801,
+    "text_blocks": 81786,
+    "reader_order": 81786,
+    "search": 81786,
+    "embedding_inputs": 82071,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "HAS_SECTION": 81801
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 82071,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 137879552,
+    "sha256": "ba450531f0d0f3565cb065b80fe0a09bd2bb484963658f50d16db990778a43fb",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-24T16:48:14Z",
+  "readerExclusions": {
+    "frontMatterBlocks": 0,
+    "linkParagraphs": 1
+  },
+  "cleaning": {
+    "checks": "passed",
+    "filesCleaned": 15,
+    "removedHeadings": [
+      {
+        "count": 370,
+        "text": "TIME  AFTER  PENTECOST."
+      },
+      {
+        "count": 316,
+        "text": "CHRISTMAS."
+      },
+      {
+        "count": 245,
+        "text": "PASCHAL  TIME."
+      },
+      {
+        "count": 237,
+        "text": "TIME  AFTER  PENTECOST"
+      },
+      {
+        "count": 236,
+        "text": "LENT"
+      },
+      {
+        "count": 196,
+        "text": "ADVENT."
+      },
+      {
+        "count": 146,
+        "text": "TIME AFTER PENTECOST."
+      },
+      {
+        "count": 132,
+        "text": "PASCHAL TIME"
+      },
+      {
+        "count": 126,
+        "text": "SEPTUAGESIMA"
+      },
+      {
+        "count": 100,
+        "text": "PASCHAL TIME."
+      },
+      {
+        "count": 84,
+        "text": "TIME AFTER PENTECOST"
+      },
+      {
+        "count": 39,
+        "text": "THE  ORDINARY  OF  THE  MASS."
+      },
+      {
+        "count": 30,
+        "text": "THE ORDINARY OF THE MASS"
+      },
+      {
+        "count": 29,
+        "text": "COMPLINE."
+      },
+      {
+        "count": 29,
+        "text": "THE ORDINARY OF THE MASS."
+      },
+      {
+        "count": 20,
+        "text": "CHEISTMAS."
+      },
+      {
+        "count": 18,
+        "text": "THE  ORDINARY  OF  THE  MASS"
+      },
+      {
+        "count": 17,
+        "text": "SS.  PETER  AND  PAUL,  APP."
+      },
+      {
+        "count": 16,
+        "text": "COMPLINE"
+      },
+      {
+        "count": 16,
+        "text": "NINTH  SUNDAY"
+      },
+      {
+        "count": 16,
+        "text": "SBPTUAGESIMA"
+      },
+      {
+        "count": 16,
+        "text": "VESPERS"
+      },
+      {
+        "count": 15,
+        "text": "MASS"
+      },
+      {
+        "count": 14,
+        "text": "THE  EPIPHANY."
+      },
+      {
+        "count": 13,
+        "text": "GENERAL  PREFACE."
+      },
+      {
+        "count": 13,
+        "text": "MATINS."
+      },
+      {
+        "count": 13,
+        "text": "TRINITY SUNDAY."
+      },
+      {
+        "count": 12,
+        "text": "PASCHAL TIMS"
+      },
+      {
+        "count": 12,
+        "text": "PROPER  OF  THE  TIME"
+      },
+      {
+        "count": 12,
+        "text": "SEPTUAGBSIMA"
+      },
+      {
+        "count": 12,
+        "text": "ST.  LAURENCE."
+      },
+      {
+        "count": 11,
+        "text": "TENTH  SUNDAY"
+      },
+      {
+        "count": 11,
+        "text": "THE  VISITATION  OF  B.  M.  V."
+      },
+      {
+        "count": 11,
+        "text": "TIMS AFTER PENTECOST."
+      },
+      {
+        "count": 10,
+        "text": "CHKISTMAS."
+      },
+      {
+        "count": 10,
+        "text": "CORPUS CHRISTI."
+      },
+      {
+        "count": 10,
+        "text": "EIGHTH  SUNDAY"
+      },
+      {
+        "count": 10,
+        "text": "TIMB AFTER PENTECOST"
+      },
+      {
+        "count": 10,
+        "text": "TIMB AFTER PENTECOST."
+      },
+      {
+        "count": 9,
+        "text": "PASCHAL TIMB"
+      },
+      {
+        "count": 9,
+        "text": "SEVENTH  SUNDAY"
+      },
+      {
+        "count": 9,
+        "text": "SIXTH  SUNDAY"
+      },
+      {
+        "count": 9,
+        "text": "ST.  BASIL  THE  GREAT."
+      },
+      {
+        "count": 9,
+        "text": "WHIT SUNDAY"
+      },
+      {
+        "count": 8,
+        "text": "EIGHTEENTH  SUNDAY"
+      },
+      {
+        "count": 8,
+        "text": "NIGHT PRAYERS."
+      },
+      {
+        "count": 8,
+        "text": "TWELFTH  SUNDAY"
+      },
+      {
+        "count": 7,
+        "text": "ELEVENTH  SUNDAY"
+      },
+      {
+        "count": 7,
+        "text": "FIFTH  SUNDAY"
+      },
+      {
+        "count": 7,
+        "text": "FOURTEENTH  SUNDAY"
+      },
+      {
+        "count": 7,
+        "text": "FOURTH  SUNDAY"
+      },
+      {
+        "count": 7,
+        "text": "MORNING AND NIGHT PRAYERS"
+      },
+      {
+        "count": 7,
+        "text": "SIXTEENTH  SUNDAY"
+      },
+      {
+        "count": 7,
+        "text": "SUNDAY'S VESPERS."
+      },
+      {
+        "count": 6,
+        "text": "ASH WEDNESDAY"
+      },
+      {
+        "count": 6,
+        "text": "DEC.  7.     ST.  AMBROSE."
+      },
+      {
+        "count": 6,
+        "text": "LAUDS."
+      },
+      {
+        "count": 6,
+        "text": "MASS."
+      },
+      {
+        "count": 6,
+        "text": "PALM  SUNDAY:  MASS"
+      },
+      {
+        "count": 6,
+        "text": "PASSIONTIDE  AND  HOLT  WEEK"
+      },
+      {
+        "count": 6,
+        "text": "SEPTU AGE SIM A"
+      },
+      {
+        "count": 6,
+        "text": "THE ANNUNCIATION"
+      },
+      {
+        "count": 6,
+        "text": "THIRTEENTH  SUNDAY"
+      },
+      {
+        "count": 6,
+        "text": "TWENTIETH  SUNDAY"
+      },
+      {
+        "count": 6,
+        "text": "TWENTY-FOURTH  SUNDAY"
+      },
+      {
+        "count": 5,
+        "text": "FIFTEENTH  SUNDAY"
+      },
+      {
+        "count": 5,
+        "text": "JAN.  14.     ST.  HILARY."
+      },
+      {
+        "count": 5,
+        "text": "MORNING PRAYERS."
+      },
+      {
+        "count": 5,
+        "text": "NIGHT  PRAYERS."
+      },
+      {
+        "count": 5,
+        "text": "NINETEENTH  SUNDAY"
+      },
+      {
+        "count": 5,
+        "text": "PASCHAL  TIME"
+      },
+      {
+        "count": 5,
+        "text": "PASCHAL TTMB"
+      },
+      {
+        "count": 5,
+        "text": "PASSION  SUNDAY"
+      },
+      {
+        "count": 5,
+        "text": "ROGATION DAYS: MONDAY"
+      },
+      {
+        "count": 5,
+        "text": "SAINT AUGUSTINE"
+      },
+      {
+        "count": 5,
+        "text": "SEPTUAGESIMA SUNDAY"
+      },
+      {
+        "count": 5,
+        "text": "SEVENTEENTH  SUNDAY"
+      },
+      {
+        "count": 5,
+        "text": "ST.  MARY  MAGDALENE."
+      },
+      {
+        "count": 5,
+        "text": "ST.  PAULINUS."
+      },
+      {
+        "count": 5,
+        "text": "THE PENITENTIAL PSALMS"
+      },
+      {
+        "count": 5,
+        "text": "TIME  AFTER  PENTECOST,"
+      },
+      {
+        "count": 5,
+        "text": "TWENTY-FIRST  SUNDAY"
+      },
+      {
+        "count": 5,
+        "text": "TWENTY-THIRD  SUNDAY"
+      },
+      {
+        "count": 4,
+        "text": "88.  PETER  AND  PAUL,  APP."
+      },
+      {
+        "count": 4,
+        "text": "CONTENTS"
+      },
+      {
+        "count": 4,
+        "text": "CORPUS CHBISTI."
+      },
+      {
+        "count": 4,
+        "text": "CORPUS OHRISTI."
+      },
+      {
+        "count": 4,
+        "text": "DEDICATION OF CHURCHES."
+      },
+      {
+        "count": 4,
+        "text": "EASTER SUNDAY : MASS"
+      },
+      {
+        "count": 4,
+        "text": "FEAST  OF  THE  PRECIOUS  BLOOD."
+      },
+      {
+        "count": 4,
+        "text": "JAN.  17.     ST.  ANTONY."
+      },
+      {
+        "count": 4,
+        "text": "JAN.  21.    ST.  AGNES."
+      },
+      {
+        "count": 4,
+        "text": "NOV. 1. FEAST OF ALL SAINTS."
+      },
+      {
+        "count": 4,
+        "text": "PASCHAL  TIMB."
+      },
+      {
+        "count": 4,
+        "text": "PASCHAL  TIME,"
+      },
+      {
+        "count": 4,
+        "text": "PASCHAL TIM*"
+      },
+      {
+        "count": 4,
+        "text": "PASCHAL TIMK"
+      },
+      {
+        "count": 4,
+        "text": "QUINQUAGESIMA SUNDAY"
+      },
+      {
+        "count": 4,
+        "text": "SS.  JOHN  AND  PAUL."
+      },
+      {
+        "count": 4,
+        "text": "ST.  ANNE."
+      },
+      {
+        "count": 4,
+        "text": "ST.  BERNARD."
+      },
+      {
+        "count": 4,
+        "text": "ST.  JOACHIM."
+      },
+      {
+        "count": 4,
+        "text": "ST.  LEO  THE  SECOND,  POPE."
+      },
+      {
+        "count": 4,
+        "text": "ST.  LEO  THE  THIRD."
+      },
+      {
+        "count": 4,
+        "text": "ST.  MARTHA."
+      },
+      {
+        "count": 4,
+        "text": "SUNDAY'S  VESPERS."
+      },
+      {
+        "count": 4,
+        "text": "THE  CANON  OF  THE  MASS"
+      },
+      {
+        "count": 4,
+        "text": "THE  ORDINARY  OP  THE  MASS"
+      },
+      {
+        "count": 4,
+        "text": "TIMS AFTER PENTECOST"
+      },
+      {
+        "count": 4,
+        "text": "TWENTY- SECOND  SUNDAY"
+      },
+      {
+        "count": 3,
+        "text": "APRIL  21.    ST.  ANSELM."
+      },
+      {
+        "count": 3,
+        "text": "CHRISTMAS*"
+      },
+      {
+        "count": 3,
+        "text": "CONTENTS."
+      },
+      {
+        "count": 3,
+        "text": "DEC.  6.     ST.  NICHOLAS."
+      },
+      {
+        "count": 3,
+        "text": "EASTER SUNDAY : MATINS"
+      },
+      {
+        "count": 3,
+        "text": "EASTER SUNDAY: LAUDS"
+      },
+      {
+        "count": 3,
+        "text": "EVE OF SEPTUAGESIMA"
+      },
+      {
+        "count": 3,
+        "text": "FEB.  2.    THE  PURIFICATION."
+      },
+      {
+        "count": 3,
+        "text": "FIRST  SUNDAY  OF  LENT"
+      },
+      {
+        "count": 3,
+        "text": "FIRST  SUNDAY  OP  LENT"
+      },
+      {
+        "count": 3,
+        "text": "GOOD  FRIDAY:  TENEBRJE"
+      },
+      {
+        "count": 3,
+        "text": "MYSTERY  OF  CHRISTMAS."
+      },
+      {
+        "count": 3,
+        "text": "NOV. 2. LAUDS OF THE DEAD."
+      },
+      {
+        "count": 3,
+        "text": "NOV. 4. SAINT CHARLES."
+      },
+      {
+        "count": 3,
+        "text": "OUR  LADY  OF  THE  SNOW."
+      },
+      {
+        "count": 3,
+        "text": "PA8CHAL TIME"
+      },
+      {
+        "count": 3,
+        "text": "PASCHAL  TIME*"
+      },
+      {
+        "count": 3,
+        "text": "PASOHAL  TIME."
+      },
+      {
+        "count": 3,
+        "text": "PASSIONTIDE  AND  HOLY  WEEK"
+      },
+      {
+        "count": 3,
+        "text": "SAINT FRANCIS"
+      },
+      {
+        "count": 3,
+        "text": "SAINT TERESA"
+      },
+      {
+        "count": 3,
+        "text": "SATURDAY  IN  EMBER  WEEK"
+      },
+      {
+        "count": 3,
+        "text": "SBPTUAGBSIMA"
+      },
+      {
+        "count": 3,
+        "text": "SEXAGESIMA SUNDAY"
+      },
+      {
+        "count": 3,
+        "text": "ST.  ALOYSIUS  GONZAGA."
+      },
+      {
+        "count": 3,
+        "text": "ST.  DOMINIC."
+      },
+      {
+        "count": 3,
+        "text": "ST.  IGNATIUS."
+      },
+      {
+        "count": 3,
+        "text": "ST.  JAMES  THE  GREAT."
+      },
+      {
+        "count": 3,
+        "text": "ST.  RADEGONDE."
+      },
+      {
+        "count": 3,
+        "text": "ST.  VINCENT  DE  PAUL."
+      },
+      {
+        "count": 3,
+        "text": "THE  SEVEN  BROTHERS,  MM."
+      },
+      {
+        "count": 3,
+        "text": "THE ORDINARY OP THE MASS"
+      },
+      {
+        "count": 3,
+        "text": "THIRD  SUNDAY  OF  LENT"
+      },
+      {
+        "count": 3,
+        "text": "TIME  AFTEB  PENTECOST"
+      },
+      {
+        "count": 3,
+        "text": "TRANSFIGURATION  OF  OUR  LORD."
+      },
+      {
+        "count": 2,
+        "text": "184  TIME  AFTE"
+      },
+      {
+        "count": 2,
+        "text": "66  PASSIONTIDE  AND  HOLT  WEEK"
+      },
+      {
+        "count": 2,
+        "text": "ADVENT,"
+      },
+      {
+        "count": 2,
+        "text": "APRIL  11.     ST.  LEO  THE  GREAT."
+      },
+      {
+        "count": 2,
+        "text": "APRIL  25.    ST.  MARK."
+      },
+      {
+        "count": 2,
+        "text": "CORPUS CHRI8TI."
+      },
+      {
+        "count": 2,
+        "text": "CORPUS CHRISTI"
+      },
+      {
+        "count": 2,
+        "text": "DEC.  13.    ST.  ODILIA."
+      },
+      {
+        "count": 2,
+        "text": "DEC.  16.     ST.  EUSEBIUS."
+      },
+      {
+        "count": 2,
+        "text": "DEC.  24.    CHRISTMAS  EVE."
+      },
+      {
+        "count": 2,
+        "text": "DEC.  3.     ST.  FRANCIS  XAVIER."
+      },
+      {
+        "count": 2,
+        "text": "DEC.  4.    ST.  BARBARA."
+      },
+      {
+        "count": 2,
+        "text": "DECEMBER  FIRST."
+      },
+      {
+        "count": 2,
+        "text": "EASTER TUESDAY"
+      },
+      {
+        "count": 2,
+        "text": "FEBRUARY 5. ST. AGATHA"
+      },
+      {
+        "count": 2,
+        "text": "FIRST  SUNDAY  OF  ADVENT."
+      },
+      {
+        "count": 2,
+        "text": "FIRST  THURSDAY  OF  ADVENT."
+      },
+      {
+        "count": 2,
+        "text": "FOURTH  SUNDAY  OP  LENT"
+      },
+      {
+        "count": 2,
+        "text": "FRIDAY,  FOURTH  WEEK  OF  LENT"
+      },
+      {
+        "count": 2,
+        "text": "HISTORY"
+      },
+      {
+        "count": 2,
+        "text": "HISTORY  OF  ADVENT."
+      },
+      {
+        "count": 2,
+        "text": "JAN.  27.     ST.  JOHN  CHRYSOSTOM."
+      },
+      {
+        "count": 2,
+        "text": "JAN.  28.     BLESSED  CHARLEMAGNE."
+      },
+      {
+        "count": 2,
+        "text": "LOW SUNDAY : MASS"
+      },
+      {
+        "count": 2,
+        "text": "MARCH  19.    ST.  JOSEPH"
+      },
+      {
+        "count": 2,
+        "text": "MARCH  21.     ST.  BENEDICT"
+      },
+      {
+        "count": 2,
+        "text": "MARCH  21.    ST.  BENEDICT"
+      },
+      {
+        "count": 2,
+        "text": "MAUNDY  THURSDAY  :  EVENING"
+      },
+      {
+        "count": 2,
+        "text": "MONDAY  IN  HOLY  WEEK"
+      },
+      {
+        "count": 2,
+        "text": "MONDAY  IN  PASSION  WEEK"
+      },
+      {
+        "count": 2,
+        "text": "MORNING  PRAYERS"
+      },
+      {
+        "count": 2,
+        "text": "MORNING  PRAYERS."
+      },
+      {
+        "count": 2,
+        "text": "MYSTERY  OF  ADVENT."
+      },
+      {
+        "count": 2,
+        "text": "NIGHT  PRAYERS"
+      },
+      {
+        "count": 2,
+        "text": "NOV.  30.     ST.  ANDREW,  APOSTLE."
+      },
+      {
+        "count": 2,
+        "text": "NOV. 1. FEAST OP ALL SAINTS."
+      },
+      {
+        "count": 2,
+        "text": "NOV. 1. VESPERS OP THE DEAD."
+      },
+      {
+        "count": 2,
+        "text": "NOV. 2. MATINS OF THE DEAD."
+      },
+      {
+        "count": 2,
+        "text": "NOV. 23. SAINT CLEMENT."
+      },
+      {
+        "count": 2,
+        "text": "NOV. 4. SAINT CHARLBS."
+      },
+      {
+        "count": 2,
+        "text": "ON  HEARING  MASS"
+      },
+      {
+        "count": 2,
+        "text": "ON HOLY COMMUNION"
+      },
+      {
+        "count": 2,
+        "text": "PASCHAL TIHB"
+      },
+      {
+        "count": 2,
+        "text": "PASCHAL TIMfi"
+      },
+      {
+        "count": 2,
+        "text": "PRACTICE"
+      },
+      {
+        "count": 2,
+        "text": "PRACTICE  DURING  ADVENT."
+      },
+      {
+        "count": 2,
+        "text": "PRACTICE  DURING  CHRISTMAS."
+      },
+      {
+        "count": 2,
+        "text": "QUINQUAGBSIMA SUNDAY"
+      },
+      {
+        "count": 2,
+        "text": "QUINQUAGESIMA  SUNDAY."
+      },
+      {
+        "count": 2,
+        "text": "SAINT  IRENiEUS."
+      },
+      {
+        "count": 2,
+        "text": "SAINT BRIDGET"
+      },
+      {
+        "count": 2,
+        "text": "SAINT LAURENCE JUSTINIAN"
+      },
+      {
+        "count": 2,
+        "text": "SATURDAY  IN  PASSION  WEEK"
+      },
+      {
+        "count": 2,
+        "text": "SATURDAY IN EASTER WEEK: MASS"
+      },
+      {
+        "count": 2,
+        "text": "SBPTU AGE SIM A"
+      },
+      {
+        "count": 2,
+        "text": "SBXAGESIMA SUNDAY"
+      },
+      {
+        "count": 2,
+        "text": "SECOND  SUNDAY  OF  ADVENT."
+      },
+      {
+        "count": 2,
+        "text": "SEPTUAGESIMA  SUNDAY."
+      },
+      {
+        "count": 2,
+        "text": "SEPTUAOESIMA"
+      },
+      {
+        "count": 2,
+        "text": "SIXTH  DAY  WITHIN  THE  OCTAVE."
+      },
+      {
+        "count": 2,
+        "text": "SS.  CYR  AND  JULITTA."
+      },
+      {
+        "count": 2,
+        "text": "SS.  CYRIL  AND  METHODIUS."
+      },
+      {
+        "count": 2,
+        "text": "SS.  GERVASE  AND  PROTASE."
+      },
+      {
+        "count": 2,
+        "text": "ST.  APOLLINARIS."
+      },
+      {
+        "count": 2,
+        "text": "ST.  BONAVENTURE."
+      },
+      {
+        "count": 2,
+        "text": "ST.  CLARE."
+      },
+      {
+        "count": 2,
+        "text": "ST.  HYACINTH."
+      },
+      {
+        "count": 2,
+        "text": "ST.  JOHN  GU ALBERT."
+      },
+      {
+        "count": 2,
+        "text": "ST.  JOHN  GUALBERT."
+      },
+      {
+        "count": 2,
+        "text": "ST.  WILLIAM."
+      },
+      {
+        "count": 2,
+        "text": "SUNDAY  S  VESPERS."
+      },
+      {
+        "count": 2,
+        "text": "THE  ORDINABY  OF  THE  MASS."
+      },
+      {
+        "count": 2,
+        "text": "THE  ORDINARY  OF  THB  MASS."
+      },
+      {
+        "count": 2,
+        "text": "THE  ORDINARY  OF  THE  MASS*"
+      },
+      {
+        "count": 2,
+        "text": "THE  ORDINARY  OF  THE  MASS,"
+      },
+      {
+        "count": 2,
+        "text": "THE  ORDINARY  OF  THE  MASS.  79"
+      },
+      {
+        "count": 2,
+        "text": "THE  ORDINARY  OP  THE  MASS."
+      },
+      {
+        "count": 2,
+        "text": "THE ASCENSION : MASS"
+      },
+      {
+        "count": 2,
+        "text": "THE ORDINARY 07 THE MASS"
+      },
+      {
+        "count": 2,
+        "text": "THE ORDINARY OF THE MASS. 65"
+      },
+      {
+        "count": 2,
+        "text": "THIRD  SUNDAY  AFTER  EPIPHANY."
+      },
+      {
+        "count": 2,
+        "text": "THIRD  SUNDAY  OF  ADVENT."
+      },
+      {
+        "count": 2,
+        "text": "THURSDAY IN EASTER WEEK"
+      },
+      {
+        "count": 2,
+        "text": "TIMB  AFTER  PENTECOST."
+      },
+      {
+        "count": 2,
+        "text": "TIME  AFTBB  PENTECOST"
+      },
+      {
+        "count": 2,
+        "text": "TIME  AFTER  PENTEC08T."
+      },
+      {
+        "count": 2,
+        "text": "TIME AFTER PBNTECOST."
+      },
+      {
+        "count": 2,
+        "text": "TIME AFTER PENTEC08T."
+      },
+      {
+        "count": 2,
+        "text": "TUESDAY  IN  HOLT  WEEK"
+      },
+      {
+        "count": 2,
+        "text": "TUESDAY WITHIN THE OCTAVE."
+      },
+      {
+        "count": 2,
+        "text": "WEDNESDAY  IN  HOLT  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "\"PASCHAL TIMS"
+      },
+      {
+        "count": 1,
+        "text": "\"WEDNESDAY IN WHITSUN WEEK 391"
+      },
+      {
+        "count": 1,
+        "text": ".  WEDNESDAY  IN  HOLY  WEEK  281"
+      },
+      {
+        "count": 1,
+        "text": "100  ADVENT."
+      },
+      {
+        "count": 1,
+        "text": "106  PASSIONTIDE  AND  HOLY  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "110  CHRISTMAS."
+      },
+      {
+        "count": 1,
+        "text": "110 TIME AFTBR PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "114  PASSIONTIDE  AND  HOLY  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "116 SEPTUAGBSIMA"
+      },
+      {
+        "count": 1,
+        "text": "118 SEPTUAGESIMA"
+      },
+      {
+        "count": 1,
+        "text": "12  PASSIONTIDfi  AND  HOLT  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "120  ADVENT."
+      },
+      {
+        "count": 1,
+        "text": "120  PASSIONTIDE  AND  HOLY  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "124  PASSIONTIDE  AND  HOLY  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "124  TIME  AFTER  PENTECOST"
+      },
+      {
+        "count": 1,
+        "text": "126  PASSIONTIDE  AND  HOLT  WBEK"
+      },
+      {
+        "count": 1,
+        "text": "128  TIME  AFTER  PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "132 TIME AFTER PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "134  TIME  AFTE"
+      },
+      {
+        "count": 1,
+        "text": "136  ADVENT."
+      },
+      {
+        "count": 1,
+        "text": "138  PASSIONTIDB  AND  HOLY  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "140 TIME AFTER PEHTECOST."
+      },
+      {
+        "count": 1,
+        "text": "146  CHRISTMAS."
+      },
+      {
+        "count": 1,
+        "text": "152  PASSIONTIDE  AND  HOLT  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "152  TIME  AFTER  PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "154  PA8SI0NT1DE  AND  HOLY  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "154  PASCHAL  TIME."
+      },
+      {
+        "count": 1,
+        "text": "156  PASSIONTIDE  AND  HOLT  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "156 TIMS AFTER PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "158  PASSIONTIDE  AND  HOLY  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "16  TIMS  AFTER  PENTECOST*"
+      },
+      {
+        "count": 1,
+        "text": "160  PA8SIONT1DE  AND  HOLY  WEEK."
+      },
+      {
+        "count": 1,
+        "text": "162  CHRISTMAS."
+      },
+      {
+        "count": 1,
+        "text": "162  TIME  AFTER  PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "164  CHRISTMAS."
+      },
+      {
+        "count": 1,
+        "text": "166  PA8SI0NT1DK  AND  HOLY  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "172  ADVENT."
+      },
+      {
+        "count": 1,
+        "text": "172  PASSIONTIDE  AND  HOLT  WBEX"
+      },
+      {
+        "count": 1,
+        "text": "174  ADVENT."
+      },
+      {
+        "count": 1,
+        "text": "176  TIME  AFTER  PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "18  GENERAL  PREFACE."
+      },
+      {
+        "count": 1,
+        "text": "180  ADVENT."
+      },
+      {
+        "count": 1,
+        "text": "188  PASSIONTIDE  AND  HOLY  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "190  PASSIONTIDE  AND  HOLY  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "192  PASSIONTIDB  AND  HOLT  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "194  TIME  AFTER  PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "198  PASCHAL  TIME."
+      },
+      {
+        "count": 1,
+        "text": "202  PASSION1TDE  AND  HOLT  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "206  PASSIONT1DB  AND  HOLY  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "206  TIME  AFTER  PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "212  TIME  .  AFTER  PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "214 TIME AFTER PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "222  PASCHAL  TIME."
+      },
+      {
+        "count": 1,
+        "text": "222  PASSIONTIDB  AND  HOLY  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "222 TIME AFTER PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "224  PASSIONTIDB  AND  HOLY  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "224 SEPTUAGESIMA"
+      },
+      {
+        "count": 1,
+        "text": "226 SEPTUAGESIMA"
+      },
+      {
+        "count": 1,
+        "text": "228 PASCHAL TIME"
+      },
+      {
+        "count": 1,
+        "text": "232 CORPUS CHRISTI."
+      },
+      {
+        "count": 1,
+        "text": "250  PASSIONTIDE  AND  HOLT  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "250  TIME  AFTER  PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "258  PASSIONTIDE  AND  HOLT  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "26  TIME  AFTER  PENTECOST;"
+      },
+      {
+        "count": 1,
+        "text": "260  TIME  AFTER  PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "262  TIME  AFTEK  PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "266  TIME  AFTER  PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "270  PASSIONTIDE  AND  HOLT  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "272  TIME  AFTER  PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "274  PASSIONTIDE  AND  HOLY  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "276  TIME  AFTER  PENTECOST"
+      },
+      {
+        "count": 1,
+        "text": "278  PASSIONTIDE  AND  HOLY  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "28 TIME AFTER PENTECOST"
+      },
+      {
+        "count": 1,
+        "text": "282  PASSIONTIDB  AND  HOLT  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "282  TIME  AFTER  PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "284  PASSIONTIDE  AND  HOLT  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "286  PASSIONTTDB  AND  HOLT  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "294  TIME  AFTER  PENTECOST"
+      },
+      {
+        "count": 1,
+        "text": "2ND  SUNDAY:    FEAST  OF  THE  HOLY  NAME.  267"
+      },
+      {
+        "count": 1,
+        "text": "2ND  SUNDAY:  FEAST  OF  THE  HOLY  NAME.  263"
+      },
+      {
+        "count": 1,
+        "text": "2ND  SUNDAY:  FEAST  OF  THE  HOLY  NAME.  271"
+      },
+      {
+        "count": 1,
+        "text": "2ND  SUNDAY:  FEAST  OF  THE  HOLY  NAME.  275"
+      },
+      {
+        "count": 1,
+        "text": "2ND  SUNDAY:  FEAST  OF  THE  HOLY  NAME.  277"
+      },
+      {
+        "count": 1,
+        "text": "2ND  SUNDAY:  FEAST  OF  THE  HOLY  NAME.  278"
+      },
+      {
+        "count": 1,
+        "text": "2ND  SUNDAY:  FEAST  OF  THE  HOLY  NAME.  2€1"
+      },
+      {
+        "count": 1,
+        "text": "30  PASCHAL  TIMS."
+      },
+      {
+        "count": 1,
+        "text": "30  „■  TIME  AFTER  PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "30 PASCHAL TIME."
+      },
+      {
+        "count": 1,
+        "text": "306  PAS8IONTIDE  AND  HOLY  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "312  PASSIONTIDB  AND  HOLT  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "314  PASSIONTIDE  AND  HOLT  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "316  PASCHAL  TIME."
+      },
+      {
+        "count": 1,
+        "text": "32 TIME AFTER PENTECOST"
+      },
+      {
+        "count": 1,
+        "text": "328  TIME  AFTER  PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "330  PASSIONTIDE  AND  HOLT  WEBS"
+      },
+      {
+        "count": 1,
+        "text": "332  TIME  AFTER  PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "340  PASSIOtfTIDE  AND  HOLY  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "344  TIME  AFTER  PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "344 SUNDAY WITHIN THE OOTAVK."
+      },
+      {
+        "count": 1,
+        "text": "346  TIME  AFTER  PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "348  TIME  AFTER  PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "350  PASSIONTIDB  AND  HOLY  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "350 SUNDAY WITHIN THE OCTAVE."
+      },
+      {
+        "count": 1,
+        "text": "352 SUNDAY WITHIN THE OCTAVE."
+      },
+      {
+        "count": 1,
+        "text": "356  TIME  AFTER  PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "356 TIME AFTER PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "360  TIME  AFTER  PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "366 SUNDAY WITHIN TUB OCTAVE."
+      },
+      {
+        "count": 1,
+        "text": "372 MONDAY WITHIN THB OCTAVE."
+      },
+      {
+        "count": 1,
+        "text": "374  PASSION  TIDE  AND  HOLY  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "38 TIME AFTER PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "380 MONDAY WITHIN TflE OCTAVE."
+      },
+      {
+        "count": 1,
+        "text": "384  TIME  AFTER  PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "384 TIME AFTER PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "386  TIME  AFTER  PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "390  PASSIONTIDB  AND  HOLT  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "398 TUESDAY WITHIN THE OCTAVE."
+      },
+      {
+        "count": 1,
+        "text": "3f& TUESDAY WITHIN, THE OCTAVB."
+      },
+      {
+        "count": 1,
+        "text": "404 WEDNESDAY, WITHIN THE OCTAVE."
+      },
+      {
+        "count": 1,
+        "text": "408  TIME  AFTER  PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "412 WEDNESDAY WITHIN THE OCTAVE."
+      },
+      {
+        "count": 1,
+        "text": "42  PASSIONTIDB  AND  HOLT  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "422  ADVENT."
+      },
+      {
+        "count": 1,
+        "text": "432 THURSDAY OCTAVB OF CORPUS CHRISTI."
+      },
+      {
+        "count": 1,
+        "text": "44  TIME  AFTER  PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "440  PASSIONT1DB  AND  HOLY  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "442 FEAST OF THE SACRED HEART OF JESUS."
+      },
+      {
+        "count": 1,
+        "text": "446  TIME  AFTER  PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "446 FEAST OF THE SACRED HEART OF JESU6."
+      },
+      {
+        "count": 1,
+        "text": "450  *  PASSIONTIDE  AND  HOLY  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "450  PASSIONTIBE  A.ND  HOLY  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "452  TIME  AFTER  PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "452 FKAST OF THE SACRED HEART OF JESUS."
+      },
+      {
+        "count": 1,
+        "text": "454  PASSIONTIDE  AND  HOLT  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "458  PASSIONTIDB  AND  HOLY  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "46  PASSIONTIDE  AND  HOLY  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "46 TIME AFTER PENTECOST"
+      },
+      {
+        "count": 1,
+        "text": "460  PASCHAL  TIME."
+      },
+      {
+        "count": 1,
+        "text": "462  PASCHAL  TIME."
+      },
+      {
+        "count": 1,
+        "text": "462  TIME  AFTER  PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "468  TIME  AFTER  PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "472  PABSIONTIDE  AND  HOLT  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "472 MASS."
+      },
+      {
+        "count": 1,
+        "text": "474  PASSIONTIDB  AND  HOLY  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "478  PASSIONTIDE  AND  EOLY  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "482  TIME  AFTER  PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "490  TIME  AFTER  PENTECOST.  •"
+      },
+      {
+        "count": 1,
+        "text": "498  TIME  AFTER  PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "50  ADVENT,"
+      },
+      {
+        "count": 1,
+        "text": "50  ADVENT."
+      },
+      {
+        "count": 1,
+        "text": "50  PASSIONTTDE  AND  HOLT  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "510  PASStONTtDE  AND  HOLY  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "510  TIME  AFTER  PENTECOST"
+      },
+      {
+        "count": 1,
+        "text": "518  PASSIONTtDE  AND  HOLT  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "52  ADVENT."
+      },
+      {
+        "count": 1,
+        "text": "520  TIME  AFTER  PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "522  TIME  AFTER  PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "532  TIME  AFTER  PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "534  PASCHAL  TIME."
+      },
+      {
+        "count": 1,
+        "text": "546  PASSIONTIDE  AND  HOLY  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "548  PASSIONTIDE  AND  HOLY  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "560  PASCHAL  TIME."
+      },
+      {
+        "count": 1,
+        "text": "572  CHRISTMAS."
+      },
+      {
+        "count": 1,
+        "text": "572  PASCH"
+      },
+      {
+        "count": 1,
+        "text": "58  PASSIONTIDE  AND  HOLT  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "582  CHRISTMAS."
+      },
+      {
+        "count": 1,
+        "text": "586  PASSION  1  IDE  AND  HOLY  WEKK."
+      },
+      {
+        "count": 1,
+        "text": "58S  CHRISTMAS."
+      },
+      {
+        "count": 1,
+        "text": "60 TIME AFTER PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "600  *ASSIONTIDE  AND  HOLY  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "602  PASSIONTIDE  AND  HOLY  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "604  PASSIONT1DE  AND  HOLY  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "608  FASSIONTIDB  AND  HOLT  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "612  CHRISTMAS."
+      },
+      {
+        "count": 1,
+        "text": "630  CHRISTMAS."
+      },
+      {
+        "count": 1,
+        "text": "638  PASCHAL  TIME."
+      },
+      {
+        "count": 1,
+        "text": "64  PASSIONTIDB  AND  HOLT  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "640  PA8SIONTIDE  AND  HOLT  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "644  PAS8IONTIDE  AND  HOLY  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "68  ADVENT."
+      },
+      {
+        "count": 1,
+        "text": "692  PASCHAL  TIME"
+      },
+      {
+        "count": 1,
+        "text": "70  TIME  AFTER  PENTECOST,"
+      },
+      {
+        "count": 1,
+        "text": "72 TIME AFTER PENTECOST"
+      },
+      {
+        "count": 1,
+        "text": "74  LENT"
+      },
+      {
+        "count": 1,
+        "text": "78  PASSIONTIDB  AND  HOLY  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "78  TIME  AFTER  PENTECOST"
+      },
+      {
+        "count": 1,
+        "text": "80  CHRISTMAS."
+      },
+      {
+        "count": 1,
+        "text": "800  PASSIONTIDB  AND  HOLT  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "804  PASCHAL  TIME."
+      },
+      {
+        "count": 1,
+        "text": "844  PAflSIONTIDE  AND  HOLT  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "848 SUNDAY WITHIN THE OCTAVB."
+      },
+      {
+        "count": 1,
+        "text": "86  TIME  AFTER  PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "88  PASSIONTIDE  AND  HOLY  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "88  TIME  AFTER  PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "88.   PETER  AND  PAUL,  APP."
+      },
+      {
+        "count": 1,
+        "text": "88.  CYRIL  AND  METHODIUS."
+      },
+      {
+        "count": 1,
+        "text": "882 TIME AFTER PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "890 TUESDAY WITHIN THB OCTAVE."
+      },
+      {
+        "count": 1,
+        "text": "8AIOT LUKE"
+      },
+      {
+        "count": 1,
+        "text": "8ATUKDAY WITHIN THE OCTAVE. 331"
+      },
+      {
+        "count": 1,
+        "text": "8T,  WILLIAM."
+      },
+      {
+        "count": 1,
+        "text": "8T.  BONIFACB,  AP.  OF  GERMANY."
+      },
+      {
+        "count": 1,
+        "text": "8T.  CLOTILDB."
+      },
+      {
+        "count": 1,
+        "text": "8T.  FRANCIS  CARACCIOLO."
+      },
+      {
+        "count": 1,
+        "text": "8T.  NORBERT."
+      },
+      {
+        "count": 1,
+        "text": "8T0 MONDAY WITHIN THE OCTAVE."
+      },
+      {
+        "count": 1,
+        "text": "8TJNDAY WITHIN THE OCTAVE. 855"
+      },
+      {
+        "count": 1,
+        "text": "8TTNDAY WITHIN THE OCTAVE. $59"
+      },
+      {
+        "count": 1,
+        "text": "90  PASSIONT1DE  AND  HOLY  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "98  PASSI0NT1DE  AND  HOLY  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "98 TIME AFTER PBNTECOST."
+      },
+      {
+        "count": 1,
+        "text": ";  VESPERS"
+      },
+      {
+        "count": 1,
+        "text": "<€0  TIMB  AFTER  PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "ADVENT"
+      },
+      {
+        "count": 1,
+        "text": "ADVENT.  4"
+      },
+      {
+        "count": 1,
+        "text": "AFTER  COMMUNION"
+      },
+      {
+        "count": 1,
+        "text": "APRIL  21.  1"
+      },
+      {
+        "count": 1,
+        "text": "APRIL  23.     ST.  GEORGE."
+      },
+      {
+        "count": 1,
+        "text": "APRIL  23.    ST.  GEORGE."
+      },
+      {
+        "count": 1,
+        "text": "APRIL  25."
+      },
+      {
+        "count": 1,
+        "text": "APRIL  29.     ST.  PETER  THE  MARTYR."
+      },
+      {
+        "count": 1,
+        "text": "APRIL  29.     ST.  PETER  THE  MARTYR.  417"
+      },
+      {
+        "count": 1,
+        "text": "APRIL  30.     ST.  CATHARINE  OF  SIENNA.  423"
+      },
+      {
+        "count": 1,
+        "text": "APRIL  30.    ST.  CATHARINE  OF  SIENNA.  421"
+      },
+      {
+        "count": 1,
+        "text": "APRIL  30.    ST.  CATHARINE  OF  SIENNA.  425"
+      },
+      {
+        "count": 1,
+        "text": "APRIL  30.    ST.  CATHARINE  OF  SIENNA.  427"
+      },
+      {
+        "count": 1,
+        "text": "APRIL  5.     ST.  VINCENT  FERRER  489"
+      },
+      {
+        "count": 1,
+        "text": "APRIL  5.     ST.  VINCENT  FERRER."
+      },
+      {
+        "count": 1,
+        "text": "APRIL  5.    ST.  VINCENT  FERRER"
+      },
+      {
+        "count": 1,
+        "text": "APRIL  5.    ST.  VINCENT  FERRER.  329"
+      },
+      {
+        "count": 1,
+        "text": "APRIL  9.     ST.  MARY  OP  EGYPT"
+      },
+      {
+        "count": 1,
+        "text": "ASSUMPTION  OF  THE  MOST  BLESSED  VIRGIN.  391"
+      },
+      {
+        "count": 1,
+        "text": "ASSUMPTION  OF  THE  MOST  BLESSED  VIRGIN.  393"
+      },
+      {
+        "count": 1,
+        "text": "ASSUMPTION  OF  THE  MOST  BLESSED  VIRGIN.  395"
+      },
+      {
+        "count": 1,
+        "text": "ASSUMPTION  OF  THE  MOST  BLESSED  VIRGIN.  397"
+      },
+      {
+        "count": 1,
+        "text": "ASSUMPTION  OF  THE  MOST  BLESSED  VIRGIN.  401"
+      },
+      {
+        "count": 1,
+        "text": "ASSUMPTION  OF  THE  MOST  BLESSED  VIRGIN.  403"
+      },
+      {
+        "count": 1,
+        "text": "ASSUMPTION  OF  THE  MOST  BLESSED  VIRGIN.  405"
+      },
+      {
+        "count": 1,
+        "text": "ASSUMPTION  OF  THE  MOST  BLESSED  VIRGIN.  407"
+      },
+      {
+        "count": 1,
+        "text": "ASSUMPTION  OF  THE  MOST  BLESSED  VIRGIN.  409"
+      },
+      {
+        "count": 1,
+        "text": "ASSUMPTION  OF  THE  MOST  BLESSED  VIRGIN.  411"
+      },
+      {
+        "count": 1,
+        "text": "ASSUMPTION  OF  THE  MOST  BLESSED  VIRGIN.  413"
+      },
+      {
+        "count": 1,
+        "text": "ASSUMPTION  OF  THE  MOST  BLESSED  VIRGIN.  415"
+      },
+      {
+        "count": 1,
+        "text": "ASSUMPTION  OF  THE  MOST  BLESSED  VIRGIN.  417"
+      },
+      {
+        "count": 1,
+        "text": "ASSUMPTION  OF  THE  MOST  BLESSED  VIRGIN.  41D"
+      },
+      {
+        "count": 1,
+        "text": "ASSUMPTION  OF  THE  MOST  BLESSED  VIRGIN.  421"
+      },
+      {
+        "count": 1,
+        "text": "ASSUMPTION  OF  THE  MOST  BLESSED  VIRGIN.  425"
+      },
+      {
+        "count": 1,
+        "text": "ASSUMPTION  OF  THE  MOST  BLESSED  VIRGIN.  427"
+      },
+      {
+        "count": 1,
+        "text": "ASSUMPTION  OF  THE  MOST  BLESSED  VIRGIN.  429"
+      },
+      {
+        "count": 1,
+        "text": "ASSUMPTION  OF  THE  MOST  BLESSED  VIRGIN.  431"
+      },
+      {
+        "count": 1,
+        "text": "ASSUMPTION  OF  THE  MOST  BLESSED  VIRGIN.  433"
+      },
+      {
+        "count": 1,
+        "text": "B ASTER SUNDAY: MATINS"
+      },
+      {
+        "count": 1,
+        "text": "BEFORE  COMMTTNION"
+      },
+      {
+        "count": 1,
+        "text": "BEFORE COMMUNION."
+      },
+      {
+        "count": 1,
+        "text": "BIGHTH  SUNDAY"
+      },
+      {
+        "count": 1,
+        "text": "BT.  BARNABAS,  AP."
+      },
+      {
+        "count": 1,
+        "text": "CHBISTMAS."
+      },
+      {
+        "count": 1,
+        "text": "CHHISTMAS."
+      },
+      {
+        "count": 1,
+        "text": "CHRISTMAS,"
+      },
+      {
+        "count": 1,
+        "text": "CHRTSTMAS."
+      },
+      {
+        "count": 1,
+        "text": "COKPUS CHBISTI."
+      },
+      {
+        "count": 1,
+        "text": "COMPLINB."
+      },
+      {
+        "count": 1,
+        "text": "COMPLINS."
+      },
+      {
+        "count": 1,
+        "text": "CONTENTS.  IX"
+      },
+      {
+        "count": 1,
+        "text": "CONTEXTS"
+      },
+      {
+        "count": 1,
+        "text": "CORPUS CHBI6TI."
+      },
+      {
+        "count": 1,
+        "text": "CORPUS CHBJSTI."
+      },
+      {
+        "count": 1,
+        "text": "CORPUS CHRI8TI"
+      },
+      {
+        "count": 1,
+        "text": "CORPUS CHRSTI,"
+      },
+      {
+        "count": 1,
+        "text": "CORPUS CHUISTI."
+      },
+      {
+        "count": 1,
+        "text": "CORPUS GHBISTI."
+      },
+      {
+        "count": 1,
+        "text": "CYR  AND  JULITTA."
+      },
+      {
+        "count": 1,
+        "text": "DEC   6.     ST.  NICHOLAS."
+      },
+      {
+        "count": 1,
+        "text": "DEC.  10.     THIRD  DAY  WITHIN  THE  OCTAVE.  439"
+      },
+      {
+        "count": 1,
+        "text": "DEC.  10.    ST.  EULALIA."
+      },
+      {
+        "count": 1,
+        "text": "DEC.  11.     ST.  DAM  ASUS."
+      },
+      {
+        "count": 1,
+        "text": "DEC.  11.    ST.  DAMASUS."
+      },
+      {
+        "count": 1,
+        "text": "DEC.  13.     ST.  ODILIA."
+      },
+      {
+        "count": 1,
+        "text": "DEC.  13.    ST.  LUCY."
+      },
+      {
+        "count": 1,
+        "text": "DEC.  14.     SEVENTH  DAY  WITHIN  THE  OCTAVE.  .491"
+      },
+      {
+        "count": 1,
+        "text": "DEC.  15.  OCTAVE  OF  THE  IMMACULATE  CONCEPTION.  497"
+      },
+      {
+        "count": 1,
+        "text": "DEC.  16.    ST.  EUSEBIUS."
+      },
+      {
+        "count": 1,
+        "text": "DEC.  18.     EXPECTATION  OF  THE  B.  VIRGIN.  515"
+      },
+      {
+        "count": 1,
+        "text": "DEC.  2.    ST.  BIBIANA."
+      },
+      {
+        "count": 1,
+        "text": "DEC.  21.     ST.  THOMAS."
+      },
+      {
+        "count": 1,
+        "text": "DEC.  21.    ST.  THOMAS."
+      },
+      {
+        "count": 1,
+        "text": "DEC.  24.     CHRISTMAS  EVE."
+      },
+      {
+        "count": 1,
+        "text": "DEC.  24.    CHEISTMAS  EVE."
+      },
+      {
+        "count": 1,
+        "text": "DEC.  3.    ST.  FRANCIS  XAVIER."
+      },
+      {
+        "count": 1,
+        "text": "DEC.  4.     ST.  PETER  CHRYSOLOGUS."
+      },
+      {
+        "count": 1,
+        "text": "DEC.  5.     COMMEMORATION  OF  ST.  SABAS.  353"
+      },
+      {
+        "count": 1,
+        "text": "DEC.  6.     ST.  NICHOLAS.  357"
+      },
+      {
+        "count": 1,
+        "text": "DEC.  6.    ST.  NICHOLAS."
+      },
+      {
+        "count": 1,
+        "text": "DEC.  7.    ST.  AMBROSE."
+      },
+      {
+        "count": 1,
+        "text": "DEC.  8.     THE  IMMACULATE  CONCEPTION."
+      },
+      {
+        "count": 1,
+        "text": "DEC.  8.     THE  IMMACULATE  CONCEPTION.  397"
+      },
+      {
+        "count": 1,
+        "text": "DEC.  8.     THE  IMMACULATE  CONCEPTION.  41*"
+      },
+      {
+        "count": 1,
+        "text": "DEC.  8.     THE  IMMACULATE  CONCEPTION.  415"
+      },
+      {
+        "count": 1,
+        "text": "DEC.  8.     THE  IMMACULATE  CONCEPTION.  417-"
+      },
+      {
+        "count": 1,
+        "text": "DEC.  8.     THE  IMMACULATE  CONCEPTION.  421"
+      },
+      {
+        "count": 1,
+        "text": "DEC.  8.     THE  IMMACULATE  CONCEPTION.  429"
+      },
+      {
+        "count": 1,
+        "text": "DEC.  8.    THE  IMMACULATE  CONCEPTION.  407"
+      },
+      {
+        "count": 1,
+        "text": "DEC.  8.    THE  IMMACULATE  CONCEPTION.  409"
+      },
+      {
+        "count": 1,
+        "text": "DEC.  8.    THE  IMMACULATE  CONCEPTION.  411"
+      },
+      {
+        "count": 1,
+        "text": "DEC.  H.    ST.  DAMASUS."
+      },
+      {
+        "count": 1,
+        "text": "DEC.  la    ST.  ODILIA.  481"
+      },
+      {
+        "count": 1,
+        "text": "DECOLLATION OF SAINT JOHN THE BAPTIST 115"
+      },
+      {
+        "count": 1,
+        "text": "DECOLLATION OP SAINT JOHN THE BAPTIST 113"
+      },
+      {
+        "count": 1,
+        "text": "DEDICATION OF CHURCH KS."
+      },
+      {
+        "count": 1,
+        "text": "DEDICATION OF CHURCHES,"
+      },
+      {
+        "count": 1,
+        "text": "DEDICATION OF CHURCHES. 231"
+      },
+      {
+        "count": 1,
+        "text": "DEDICATION OP CHURCHES. 253"
+      },
+      {
+        "count": 1,
+        "text": "EASTBR TUESDAY : MASS"
+      },
+      {
+        "count": 1,
+        "text": "EASTER 8T7NDAY! VESPERS"
+      },
+      {
+        "count": 1,
+        "text": "EASTER MONDAY"
+      },
+      {
+        "count": 1,
+        "text": "EASTER MONDAY."
+      },
+      {
+        "count": 1,
+        "text": "EASTER SUNDAY ! LAUDS"
+      },
+      {
+        "count": 1,
+        "text": "EASTER SUNDAY ! MORNING"
+      },
+      {
+        "count": 1,
+        "text": "EASTER SUNDAY : MASS 167"
+      },
+      {
+        "count": 1,
+        "text": "EASTER SUNDAY : MATINS 120"
+      },
+      {
+        "count": 1,
+        "text": "EASTER SUNDAY : VE8PER8"
+      },
+      {
+        "count": 1,
+        "text": "EASTER SUNDAY : VESPERS"
+      },
+      {
+        "count": 1,
+        "text": "EASTER SUNDAY Z MATINS"
+      },
+      {
+        "count": 1,
+        "text": "EASTER SUNDAY! MORNING"
+      },
+      {
+        "count": 1,
+        "text": "EASTER SUNDAY: EVENING"
+      },
+      {
+        "count": 1,
+        "text": "EASTER SUNDAY: MAS8"
+      },
+      {
+        "count": 1,
+        "text": "EASTER SUNDAY: MORNING"
+      },
+      {
+        "count": 1,
+        "text": "EASTER TUESDAY : MASS"
+      },
+      {
+        "count": 1,
+        "text": "EVE OP SEPTUAGESIMA"
+      },
+      {
+        "count": 1,
+        "text": "FASCHAL TIME"
+      },
+      {
+        "count": 1,
+        "text": "FASOHAL  TIME,"
+      },
+      {
+        "count": 1,
+        "text": "FEA8T  OF  THE  SEVBN  DOLOURS"
+      },
+      {
+        "count": 1,
+        "text": "FEAST  OF  THE  PRECIOUS  BLOOD.  471"
+      },
+      {
+        "count": 1,
+        "text": "FEAST  OF  THE  PRECIOUS  BLOOD.  473"
+      },
+      {
+        "count": 1,
+        "text": "FEAST  OF  THE  PRECIOUS  BLOOD.  475"
+      },
+      {
+        "count": 1,
+        "text": "FEAST  OF  THE  PRECIOUS  BLOOD.  481"
+      },
+      {
+        "count": 1,
+        "text": "FEAST OE THE SACKED HEART OF JESUS 443"
+      },
+      {
+        "count": 1,
+        "text": "FEAST OF THB SEVEN DOLOURS 215"
+      },
+      {
+        "count": 1,
+        "text": "FEAST OF THE SACKED HEART OF JESUS. 461"
+      },
+      {
+        "count": 1,
+        "text": "FEAST OF THE SACRED HEART OF JESUS. 449"
+      },
+      {
+        "count": 1,
+        "text": "FEAST OF THE SACRED HEART OF JESUS. 453"
+      },
+      {
+        "count": 1,
+        "text": "FEAST OP THE SACRED HEART OF JESUS. 456"
+      },
+      {
+        "count": 1,
+        "text": "FEAST OP THE SACRED HEART OP JESUS. 467"
+      },
+      {
+        "count": 1,
+        "text": "FEAST OP THE SEVEN DOLOURS 219"
+      },
+      {
+        "count": 1,
+        "text": "FEB,  2.    THE  PURIFICATION:  FIRST  VESPERS.  531"
+      },
+      {
+        "count": 1,
+        "text": "FEB.  2.     THE  PURIFICATION  :  ITS  MYSTERY.  525"
+      },
+      {
+        "count": 1,
+        "text": "FEB.  2.     THE  PURIFICATION:  MASS."
+      },
+      {
+        "count": 1,
+        "text": "FEB.  2.    THE  PUBIFICATION."
+      },
+      {
+        "count": 1,
+        "text": "FEB.  2.    THE  PURIFICATION.  565"
+      },
+      {
+        "count": 1,
+        "text": "FEB.  2.    THE  PURIFICATION.  567"
+      },
+      {
+        "count": 1,
+        "text": "FEB.  2.    THE  PURIFICATION:  2ND  VESPERS.  551"
+      },
+      {
+        "count": 1,
+        "text": "FEB.  2.    THE  PURIFICATION:  BLESSING.  537"
+      },
+      {
+        "count": 1,
+        "text": "FEB.  2.    THE  PURIFICATION:  BLESSING.  539"
+      },
+      {
+        "count": 1,
+        "text": "FEB.  2.    THE  PURIFICATION:  ITS  MYSTERY.  523"
+      },
+      {
+        "count": 1,
+        "text": "FEB.  2.    THE  PURIFICATION:  ITS  MYSTERY.  527"
+      },
+      {
+        "count": 1,
+        "text": "FEB.  2.    THE  PURIFICATION:  MASS.  547"
+      },
+      {
+        "count": 1,
+        "text": "FEBRUAKY 8. ST. JOHN OF MATHA 257"
+      },
+      {
+        "count": 1,
+        "text": "FEBRUARY 10. ST. SCHOLASTICA 267"
+      },
+      {
+        "count": 1,
+        "text": "FEBRUARY 10. ST. SCHOLASTICA 271"
+      },
+      {
+        "count": 1,
+        "text": "FEBRUARY 22. ST. PETER'S CHAIR AT ANTIOCH 285"
+      },
+      {
+        "count": 1,
+        "text": "FEBRUARY 22. ST. PETER'S CHAIR AT ANTIOCH 287"
+      },
+      {
+        "count": 1,
+        "text": "FEBRUARY 23. ST. PETER DAMIAN 291"
+      },
+      {
+        "count": 1,
+        "text": "FEBRUARY 23. ST. PETER DAMIAN 295"
+      },
+      {
+        "count": 1,
+        "text": "FEBRUARY 23. ST. PETER DAMIAN 298"
+      },
+      {
+        "count": 1,
+        "text": "FEBRUARY 26. ST. MARGARET OF CORTONA 301"
+      },
+      {
+        "count": 1,
+        "text": "FEBRUARY 2ft ST. MARGARET OF CORTONA 803"
+      },
+      {
+        "count": 1,
+        "text": "FEBRUARY 3. ST. BLASE"
+      },
+      {
+        "count": 1,
+        "text": "FEBRUARY 6. ST. DOROTHY"
+      },
+      {
+        "count": 1,
+        "text": "FEBRUARY 8. ST. JOHN OF MATHA 259"
+      },
+      {
+        "count": 1,
+        "text": "FIBST  SUNDAY  OF  ADVENT.  137"
+      },
+      {
+        "count": 1,
+        "text": "FIFTH  DAY  WITHIN  THE  OCTAVE."
+      },
+      {
+        "count": 1,
+        "text": "FIFTH  SUNDAY  AFTER  THE  EPIPHANY  505"
+      },
+      {
+        "count": 1,
+        "text": "FIFTH SUNDAY AFTER E ASTER 137"
+      },
+      {
+        "count": 1,
+        "text": "FIFTH SUNDAY AFTER EASTER 123"
+      },
+      {
+        "count": 1,
+        "text": "FIFTH SUNDAY AFTER EASTER 125"
+      },
+      {
+        "count": 1,
+        "text": "FIFTH SUNDAY AFTER EPIPHANY"
+      },
+      {
+        "count": 1,
+        "text": "FIFTH SUNDAY AFTER EPIPHANY 99"
+      },
+      {
+        "count": 1,
+        "text": "FIFTH SUNDAY AFTER, EASTER 121"
+      },
+      {
+        "count": 1,
+        "text": "FIRST  MONDAY  OF  ADVENT."
+      },
+      {
+        "count": 1,
+        "text": "FIRST  SATURDAY  OF  ADVENT."
+      },
+      {
+        "count": 1,
+        "text": "FIRST  SUNDAY  OF  ADVENT.  131"
+      },
+      {
+        "count": 1,
+        "text": "FIRST  SUNDAY  OP  ADVENT,"
+      },
+      {
+        "count": 1,
+        "text": "FIRST  WEDNESDAY  OF  ADVENT."
+      },
+      {
+        "count": 1,
+        "text": "FOUBTH  SUNDAY  AFTER  EASTER.  275"
+      },
+      {
+        "count": 1,
+        "text": "FOURTH  DAY  WIT&N  OCTAVE  OF  ASSUMPTION.  467"
+      },
+      {
+        "count": 1,
+        "text": "FOURTH  DAY  WITHIN  THE  OCTAVE.  361"
+      },
+      {
+        "count": 1,
+        "text": "FOURTH  FRIDAY  OF  ADVENT.  273"
+      },
+      {
+        "count": 1,
+        "text": "FOURTH  MONDAY  OF  ADVENT."
+      },
+      {
+        "count": 1,
+        "text": "FOURTH  MONDAY  OF  ADVENT.  2;>5"
+      },
+      {
+        "count": 1,
+        "text": "FOURTH  SUNDAY  01?  ADVENT."
+      },
+      {
+        "count": 1,
+        "text": "FOURTH  SUNDAY  AFTER  EASTER.  265"
+      },
+      {
+        "count": 1,
+        "text": "FOURTH  SUNDAY  AFTER  EASTER.  267"
+      },
+      {
+        "count": 1,
+        "text": "FOURTH  SUNDAY  AFTER  EASTER.  269"
+      },
+      {
+        "count": 1,
+        "text": "FOURTH  SUNDAY  AFTER  EASTER.  271"
+      },
+      {
+        "count": 1,
+        "text": "FOURTH  SUNDAY  OF  ADVENT."
+      },
+      {
+        "count": 1,
+        "text": "FOURTH  SUNDAY  OF  ADVENT.  251"
+      },
+      {
+        "count": 1,
+        "text": "FOURTH  THURSDAY  OF  ADVENT."
+      },
+      {
+        "count": 1,
+        "text": "FOURTH  THURSDAY  OF  ADVENT.  267"
+      },
+      {
+        "count": 1,
+        "text": "FOURTH  TUESDAY  OF  ADVENT."
+      },
+      {
+        "count": 1,
+        "text": "FOURTH  WEDNESDAY  OF  ADVENT.  263"
+      },
+      {
+        "count": 1,
+        "text": "FRIDAY  IN  EMBER  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "FRIDAY  IN  EMBER  WEEK."
+      },
+      {
+        "count": 1,
+        "text": "FRIDAY AFTER ASH WEDNESDAY 227"
+      },
+      {
+        "count": 1,
+        "text": "FRIDAY IN B ASTER WEBK: MASS"
+      },
+      {
+        "count": 1,
+        "text": "FRIDAY IN B ASTER WEEK: MASS"
+      },
+      {
+        "count": 1,
+        "text": "FRIDAY IN EASTER WEEK"
+      },
+      {
+        "count": 1,
+        "text": "FRIDAY IN WHITSUN WEEK"
+      },
+      {
+        "count": 1,
+        "text": "FRIDAY IN WHITSUN WEEK 427"
+      },
+      {
+        "count": 1,
+        "text": "FRIDAY WITHIN THB OCTAVB. 881"
+      },
+      {
+        "count": 1,
+        "text": "FRIDAY WITHIN THE OCTAVE. 309"
+      },
+      {
+        "count": 1,
+        "text": "FRIDAY WITHIN THE OCTAVE. 313"
+      },
+      {
+        "count": 1,
+        "text": "FRIDAY WITHIN THE OCTAVE. 317"
+      },
+      {
+        "count": 1,
+        "text": "FRIDAY,  4TH  WEEK  AFTER  EASTER.  249"
+      },
+      {
+        "count": 1,
+        "text": "FRIDAY,  4TH  WEEK  AFTER  EASTER.  253"
+      },
+      {
+        "count": 1,
+        "text": "FRIDAY,  SECOND  WEEK  OF  LENT"
+      },
+      {
+        "count": 1,
+        "text": "FRIDAY,  SECOND  WEEK  OF  LENT  233"
+      },
+      {
+        "count": 1,
+        "text": "FRIDAY,  THIRD  WEEK  OF  LENT"
+      },
+      {
+        "count": 1,
+        "text": "FRIDAY,  THIRD  WEEK  OF  LENT  297"
+      },
+      {
+        "count": 1,
+        "text": "FRIDAY,  THIRD  WEEK  OP  LENT  301"
+      },
+      {
+        "count": 1,
+        "text": "FlSCHAL TIME"
+      },
+      {
+        "count": 1,
+        "text": "GENERAL  PBEFACE."
+      },
+      {
+        "count": 1,
+        "text": "GENERAL  PREFACE.  3.7"
+      },
+      {
+        "count": 1,
+        "text": "GOOD  FKIDAY  :  MORNING  SERVICE  475"
+      },
+      {
+        "count": 1,
+        "text": "GOOD  FRIDAY  '.  TENBBRJ!"
+      },
+      {
+        "count": 1,
+        "text": "GOOD  FRIDAY  :    MORNING  SERVICE  495"
+      },
+      {
+        "count": 1,
+        "text": "GOOD  FRIDAY  :   MORNING  SERVICE  491"
+      },
+      {
+        "count": 1,
+        "text": "GOOD  FRIDAY  :  AFTERNOON"
+      },
+      {
+        "count": 1,
+        "text": "GOOD  FRIDAY  :  EVENING"
+      },
+      {
+        "count": 1,
+        "text": "GOOD  FRIDAY  :  MORNING"
+      },
+      {
+        "count": 1,
+        "text": "GOOD  FRIDAY  :  MORNING  SERVICE  471"
+      },
+      {
+        "count": 1,
+        "text": "GOOD  FRIDAY  :  TENBBRJI"
+      },
+      {
+        "count": 1,
+        "text": "GOOD  FRIDAY!  TBNBBRJB"
+      },
+      {
+        "count": 1,
+        "text": "GOOD  FRIDAY:   MORNING  SERVICE  487"
+      },
+      {
+        "count": 1,
+        "text": "GOOD  FRIDAY:   MORNING  SERVICE  489"
+      },
+      {
+        "count": 1,
+        "text": "GOOD  FRIDAY:   MORNING  SERVICE  495"
+      },
+      {
+        "count": 1,
+        "text": "GOOD  FRIDAY:  AFTERNOON"
+      },
+      {
+        "count": 1,
+        "text": "GOOD  FRIDAY:  EVENING"
+      },
+      {
+        "count": 1,
+        "text": "GOOD  FRIDAY:  MORNING"
+      },
+      {
+        "count": 1,
+        "text": "H  PASCHAL  TIME."
+      },
+      {
+        "count": 1,
+        "text": "H01T  SATURDAY  :  TENBBRJB"
+      },
+      {
+        "count": 1,
+        "text": "HASTES MONDAY: MASS"
+      },
+      {
+        "count": 1,
+        "text": "HISTORY  7"
+      },
+      {
+        "count": 1,
+        "text": "HISTORY  OF  CHRISTMAS."
+      },
+      {
+        "count": 1,
+        "text": "HOLT  SATURDAY  !   MOtlNING  SERVICE  675"
+      },
+      {
+        "count": 1,
+        "text": "HOLT  SATURDAY  :  TENBBRJB"
+      },
+      {
+        "count": 1,
+        "text": "HOLT  SATURDAY:   MORNING  88 R VICE  573"
+      },
+      {
+        "count": 1,
+        "text": "HOLT  SATURDAY:   MORNING  SERVICE  667"
+      },
+      {
+        "count": 1,
+        "text": "HOLT  SATURDAY:  MORNING  SERVICE  571"
+      },
+      {
+        "count": 1,
+        "text": "HOLT  SATURDAY:  MORNING  SERVICE  597"
+      },
+      {
+        "count": 1,
+        "text": "HOLY  SATURDAY !  TENEBRJB"
+      },
+      {
+        "count": 1,
+        "text": "HOLY  SATURDAY :   MOttNING  SERVICE  557"
+      },
+      {
+        "count": 1,
+        "text": "HOLY  SATURDAY:   MORNING  SERVICE  555"
+      },
+      {
+        "count": 1,
+        "text": "HOLY  SATURDAY:   MORNING  SERVICE  691"
+      },
+      {
+        "count": 1,
+        "text": "HOLY  SATURDAY:  MORN  ISO  SERVICE"
+      },
+      {
+        "count": 1,
+        "text": "HORNING  PRAYERS."
+      },
+      {
+        "count": 1,
+        "text": "HOV. 11. SAINT MARTIN OF TOURS. 281"
+      },
+      {
+        "count": 1,
+        "text": "HOV. 2. MATINS OF TH* DEAD."
+      },
+      {
+        "count": 1,
+        "text": "INVENTION  OF  ST.  STEPHEN."
+      },
+      {
+        "count": 1,
+        "text": "J  All.  23.     ST.  RAYMUND  OF  PEGNAFORT.  411"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  10.     FIFTH  DAY  WITHIN  THE  OCTAVE.  207"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  10.     FIFTH  DAY  WITHIN  THE  OCTAVE.  209"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  10.    FIFTH  DAY  WITHIN  THE  OCTAVE.  211"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  10.    FIFTH  DAY  WITHIN  THE  OCTAVE.  213-"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  11.      SIXTH  DAY  WITHIN  THE  OCTAVE.  225"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  11.     SIXTH  DAT  WITHIN  THE  OCTAVE.  219"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  11.     SIXTH  DAY  WITHIN  THE  OCTAVE.  217"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  11.    SIXTH  DAY  WITHIN  THE  OCTAVE.  221"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  11.    SIXTH  DAY  WITHIN  THE  OCTAVE.  223"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  12.     SEVENTH  DAY  WITHIN  THE  OCTAVE.  220"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  12.     SEVENTH  DAY  WITHIN  THE  OCTAVE.  231"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  12.     SEVENTH  DAY  WITHIN  THE  OCTAVE.  235"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  13.     THE  OCTAVE  OF  THE  EPIPHANY.  239"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  13.     THE  OCTAVE  OF  THE  EPIPHANY.  241"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  13.     THE  OCTAVE  OF  THE  EPIPHANY.  245"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  13.    THE  OCTAVE"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  13.    THE  OCTAVE  OF  THE  EPIPHANY.  247"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  13.    THE  OCTAVE  OF  THE  EPIPHANY.  249"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  13.    THE  OCTAVE  OP  THE  EPIPHANY.  243"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  13.    THE  OCTAVI"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  14.    ST.  HILARY.  J95"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  15.     ST.  MAUBUS."
+      },
+      {
+        "count": 1,
+        "text": "JAN.  15.     ST.  PAUL,  FIRST  HERMIT.  803"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  15.    ST.  MAUBUa"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  16.    ST.  MAKCELLUS."
+      },
+      {
+        "count": 1,
+        "text": "JAN.  18.     ST.  PETER'S  CHAIR  AT  ROME.  339"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  18.     ST.  PETER'S  CHAIR  AT  ROME.  345"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  18.     ST.  PETER'S  CHAIR  AT  ROME.  349"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  18.    ST.  PETEB'S  CHAIB  AT  ROME.  343"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  18.    ST.  PETEE'S  CHAIR  AT  ROME.  337"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  19.     ST.  CANUTE,  KING  AND  MARTYR.  353"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  19.    ST.  CANUTE,  KING  AND  MARTYR.  355"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  20.     SS.  FABIAN  AND  SEBASTIAN.  361"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  20.     SS.  FABIAN  AND  SEBASTIAN.  365"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  20.     SS.  FABIAN  AND  SEBASTIAN.  367"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  20.    SS.  FABIAN  AND  SEBASTIAN."
+      },
+      {
+        "count": 1,
+        "text": "JAN.  20.    SS.  FABIAN  AND  SEBASTIAN.  359"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  21.     Sr.  AGNES."
+      },
+      {
+        "count": 1,
+        "text": "JAN.  21.    8T.  AGNES."
+      },
+      {
+        "count": 1,
+        "text": "JAN.  21.  i"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  22.     SS.  VINCEN'"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  22.     SS.  VINCENT  AND  ANASTASIUS.  389."
+      },
+      {
+        "count": 1,
+        "text": "JAN.  22.    SS.  VINCENT"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  22.    SS.  VINCENT  AND  ANASTASIU&  891"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  22.    SS.  VINCENT  AND  ANASTASIUS.  401"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  23.     ST.  BAYMUND  OF  PEGNAFORT.  407"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  23.     ST.  ILDEPHONSUS."
+      },
+      {
+        "count": 1,
+        "text": "JAN.  23.     ST.  RAYMUND  OF  PEGNAFORT  405"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  23.    ST.  RAYMUND  OF  PEGNAFORT.  409"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  25.     CONVERSION  OF  ST.  PAUL.  425"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  25.     CONVERSION  OF  ST.  PAUL.  433"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  25.  C0NVEBS1"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  26.     ST.  PAULA,  WIDOW."
+      },
+      {
+        "count": 1,
+        "text": "JAN.  26.     ST.  PAULA,  WIDOW.  443"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  26.     ST.  POLYCARP."
+      },
+      {
+        "count": 1,
+        "text": "JAN.  26.    ST.  POLYCARP."
+      },
+      {
+        "count": 1,
+        "text": "JAN.  27.     ST.  JOHN  CHBYSOSTOM.  461"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  27.     ST.  JOHN  CHRYSOSTOM.  453"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  27.     ST.  JOHN  CHRYSOSTOM.  463"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  27.    ST.  JOHN  CHRYSOSTOM.  455"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  28.     BLESSED  CHARLEMAGNE.  471"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  28.    BLESSED  CH ARLEM A.GNE.  479"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  28.    BLESSED  CHARLEMAGNE,  481"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  28.    BLESSED  CHARLEMAGNE.  473"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  28.    BLESSED  CHARLEMAGNE.  483"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  29.    ST.  FRANCIS  OF  SALES.  487"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  29.    ST.  FRANCIS  OF  SALES.  489"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  29.    ST.  FRANCIS  OF  SALES.  495"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  31.    -ST.  PETER  NOLASCO.  507"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  31.    ST.  PETER  NOLASCO."
+      },
+      {
+        "count": 1,
+        "text": "JAN.  7.     SECOND  DAY  WITHIN  THE  OCTAVE.  167"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  7.     SECOND  DAY  WITHIN  THE  OCTAVE.  171"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  7.     SECOND  DAY  WITHIN  THE  OCTAVE.  I7S"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  7.    SECOND  DAY  WITHIN  THE  OCTAVE.  169"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  8.     THIRD  DAY  W"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  8.    THIRD  DAY  WITHIN  THE  OCTAVE.  177"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  8.    THIRD  DAY  WITHIN  THE  OCTAVE.  179"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  8.    THIRD  DAY  WITHIN  THE  OCTAVE.  181"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  9.     FOURTH  DAY  WITHIN  THE  OCTAVE.  197"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  9.     FOURTH  DAY  WITHIN  THE  OCTAVE.  199"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  9.     FOURTH  DAY  WITHIN  THE  OCTAVE.  201"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  9.    FOUBTH  DAT  WITHIN  THE  OCTAVE.  195"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  9.    FOURTH  DAY  WITHIN  THE  OC1AVE.  193"
+      },
+      {
+        "count": 1,
+        "text": "JAN.  a    THIRD  DAY  WITHIN  THE  OCTAVE.  185"
+      },
+      {
+        "count": 1,
+        "text": "JPASCHAL TIME"
+      },
+      {
+        "count": 1,
+        "text": "LOW SUNDAY"
+      },
+      {
+        "count": 1,
+        "text": "MAKCH 4. ST. CASIMIR"
+      },
+      {
+        "count": 1,
+        "text": "MARCH  12.     ST.  GREGORY  THE  GREAT  393"
+      },
+      {
+        "count": 1,
+        "text": "MARCH  12.     ST.  GREGORY  THE  GREAT  395"
+      },
+      {
+        "count": 1,
+        "text": "MARCH  12.     ST.  GREGORY  THE  GREAT  397"
+      },
+      {
+        "count": 1,
+        "text": "MARCH  12.     ST.  GREGORY  THE  GREAT  399"
+      },
+      {
+        "count": 1,
+        "text": "MARCH  17.     ST.  PATRICK"
+      },
+      {
+        "count": 1,
+        "text": "MARCH  25.     THE  ANNUNCIATION"
+      },
+      {
+        "count": 1,
+        "text": "MARCH  25.     THE  ANNUNCIATION  461"
+      },
+      {
+        "count": 1,
+        "text": "MARCH  25.     THE  ANNUNCIATION  463"
+      },
+      {
+        "count": 1,
+        "text": "MARCH  25.     THE  ANNUNCIATION  471"
+      },
+      {
+        "count": 1,
+        "text": "MARCH  25.    THE  ANNUNCIATION  453"
+      },
+      {
+        "count": 1,
+        "text": "MARCH  25.    THE  ANNUNCIATION  455"
+      },
+      {
+        "count": 1,
+        "text": "MARCH  25.    THE  ANNUNCIATION  459"
+      },
+      {
+        "count": 1,
+        "text": "MARCH  25.    THE  ANNUNCIATION  465"
+      },
+      {
+        "count": 1,
+        "text": "MARCH  25.    THE  ANNUNCIATION  467"
+      },
+      {
+        "count": 1,
+        "text": "MARCH  25.    THE  ANNUNCIATION  469"
+      },
+      {
+        "count": 1,
+        "text": "MARCH  jl9.    ST.  JOSEPH"
+      },
+      {
+        "count": 1,
+        "text": "MARCH 10. THE FORTY MARTYRS"
+      },
+      {
+        "count": 1,
+        "text": "MARCH 10. THE FORTY MARTYRS 347"
+      },
+      {
+        "count": 1,
+        "text": "MARCH 6. SS. PBRPETUA AND FELICITAS 319"
+      },
+      {
+        "count": 1,
+        "text": "MARCH 6. SS. PERPETUA AND FELICITAS 311"
+      },
+      {
+        "count": 1,
+        "text": "MARCH 6. SS. PERPETUA AND FELICITAS 313"
+      },
+      {
+        "count": 1,
+        "text": "MARCH 6. SS. PERPETUA AND FELICITAS 321"
+      },
+      {
+        "count": 1,
+        "text": "MARCH 6. SS. PERPETUA AND FELICITAS 815"
+      },
+      {
+        "count": 1,
+        "text": "MARCH 6. SS. PERPETUA AND PBLICITAS 817"
+      },
+      {
+        "count": 1,
+        "text": "MARCH 7. ST. THOMAS OF AQUIN 327"
+      },
+      {
+        "count": 1,
+        "text": "MARCH 7. ST. THOMAS OF AQUIN 329"
+      },
+      {
+        "count": 1,
+        "text": "MARCH 7. ST. THOMAS OF AQUIN 381"
+      },
+      {
+        "count": 1,
+        "text": "MARCH 9. ST. FRANCES OF ROME"
+      },
+      {
+        "count": 1,
+        "text": "MARCH 9. ST. FRANCES OF ROME 339"
+      },
+      {
+        "count": 1,
+        "text": "MATINS. 651"
+      },
+      {
+        "count": 1,
+        "text": "MATJNDt  THURSDAY :  TKNEBRA"
+      },
+      {
+        "count": 1,
+        "text": "MAUNDY  THUKSDAY:  MASS"
+      },
+      {
+        "count": 1,
+        "text": "MAUNDY  THURSDAY  :   TENEBRJE  313"
+      },
+      {
+        "count": 1,
+        "text": "MAUNDY  THURSDAY  :  TENEBBJE"
+      },
+      {
+        "count": 1,
+        "text": "MAUNDY  THURSDAY  :  TENEBRJE"
+      },
+      {
+        "count": 1,
+        "text": "MAUNDY  THURSDAY:  EVENING"
+      },
+      {
+        "count": 1,
+        "text": "MAUNDY  THURSDAY:  TENEBRjE"
+      },
+      {
+        "count": 1,
+        "text": "MAUNpY  THURSDAY:  ALTARS  STRIPPED  395"
+      },
+      {
+        "count": 1,
+        "text": "MAY  1.     SS.  PHILIP  AND  JAMES."
+      },
+      {
+        "count": 1,
+        "text": "MAY  1.     ST.  PIUS  THE  FIFTH."
+      },
+      {
+        "count": 1,
+        "text": "MAY  1.    SS.  PHILIP  AND  JAMES."
+      },
+      {
+        "count": 1,
+        "text": "MAY  12.     SS.  NBREUS  AND  ACHILLEUS,  ETC.  547"
+      },
+      {
+        "count": 1,
+        "text": "MAY  16.    ST.  JOHN  NEPOMUCEN."
+      },
+      {
+        "count": 1,
+        "text": "MAY  16.    ST.  UBALDTJS."
+      },
+      {
+        "count": 1,
+        "text": "MAY  17.    ST.  PASCHAL  BAYLON."
+      },
+      {
+        "count": 1,
+        "text": "MAY  18.     ST.  VENANTIUS."
+      },
+      {
+        "count": 1,
+        "text": "MAY  2.     ST.  ATHA.NASIUS."
+      },
+      {
+        "count": 1,
+        "text": "MAY  2.    ST.  ATHANASIUS."
+      },
+      {
+        "count": 1,
+        "text": "MAY  2.    ST.  ATHANASIUS.  453"
+      },
+      {
+        "count": 1,
+        "text": "MAY  20.     ST.  BERNARDIN  OF  SIENNA.  587"
+      },
+      {
+        "count": 1,
+        "text": "MAY  25.     ST.  GREGC"
+      },
+      {
+        "count": 1,
+        "text": "MAY  25.     ST.  GREGORY  THE  SEVENTH.  617"
+      },
+      {
+        "count": 1,
+        "text": "MAY  25.     ST.  GREGORY  THE  SEVENTH.  619"
+      },
+      {
+        "count": 1,
+        "text": "MAY  25.     ST.  GREGORY  THE  SEVENTH.  623"
+      },
+      {
+        "count": 1,
+        "text": "MAY  25.     ST.  GREGORY  THE  SEVENTH.  627"
+      },
+      {
+        "count": 1,
+        "text": "MAY  25.     ST.  GREGORY  THE  SEVENTH.  645"
+      },
+      {
+        "count": 1,
+        "text": "MAY  25.    ST.  GREGORY  THE  SEVENTH.  629"
+      },
+      {
+        "count": 1,
+        "text": "MAY  26.     ST.  AUGUSTINE,  AP.  OF  ENGLAND.  67$"
+      },
+      {
+        "count": 1,
+        "text": "MAY  26.    ST.  AUGUSTINE,  AP.  OF  ENGLAND.  675"
+      },
+      {
+        "count": 1,
+        "text": "MAY  3.     FINDING  OF  THE  HOLY  CROSS.  463"
+      },
+      {
+        "count": 1,
+        "text": "MAY  3.     FINDING  OF  TIIE  HOLY  CROSS.  467"
+      },
+      {
+        "count": 1,
+        "text": "MAY  3.     FINDING  OP  THE  HOLT  CROSS.  459"
+      },
+      {
+        "count": 1,
+        "text": "MAY  3.     ST.  ALEXANDER."
+      },
+      {
+        "count": 1,
+        "text": "MAY  3.    FINDING  OF  THE  HOLT  CROSS.  465"
+      },
+      {
+        "count": 1,
+        "text": "MAY  30.     ST.  FERDINAND  OF  CASTILE.  698"
+      },
+      {
+        "count": 1,
+        "text": "MAY  30.    ST.  FERDINAND  OF  CASTILE.  695"
+      },
+      {
+        "count": 1,
+        "text": "MAY  31.     ST.  ANGELA  DE  MERICI.  703"
+      },
+      {
+        "count": 1,
+        "text": "MAY  4.     ST.  MONICA."
+      },
+      {
+        "count": 1,
+        "text": "MAY  7.    ST.  STANISLAUS,  BISHOP  AND  MARTYR,  507"
+      },
+      {
+        "count": 1,
+        "text": "MAY  8.    APPARITION  OF  ST.  MICHAEL.  517"
+      },
+      {
+        "count": 1,
+        "text": "MAY  8.    APPARITION  OF  ST.  MICHAEL.  519"
+      },
+      {
+        "count": 1,
+        "text": "MAY  9.     ST.  GREGORY  NAZIANZEN.  531"
+      },
+      {
+        "count": 1,
+        "text": "MAtJNDY  THURSDAY:  BEFORB  MASS  869"
+      },
+      {
+        "count": 1,
+        "text": "MOKNING  AKD  NIGHT  PRATERS  33"
+      },
+      {
+        "count": 1,
+        "text": "MONDAY  IN  HOLT  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "MONDAY  IN  HOLT  WEEK,"
+      },
+      {
+        "count": 1,
+        "text": "MONDAY  IN  PASSION  WEEK  127"
+      },
+      {
+        "count": 1,
+        "text": "MONDAY AFTER TRINITY SUNDAY."
+      },
+      {
+        "count": 1,
+        "text": "MONDAY AFTER TRINITY SUNDAY. 153"
+      },
+      {
+        "count": 1,
+        "text": "MONDAY AFTER TRINITY SUNDAY. 155"
+      },
+      {
+        "count": 1,
+        "text": "MONDAY AFTER TRINITY SUNDAY. 157"
+      },
+      {
+        "count": 1,
+        "text": "MONDAY AFTER TRINITY SUNDAY. 161"
+      },
+      {
+        "count": 1,
+        "text": "MONDAY AFTER TRINITY SUNDAY. 165"
+      },
+      {
+        "count": 1,
+        "text": "MONDAY OP SEPTUAGESIMA WEEK 18S"
+      },
+      {
+        "count": 1,
+        "text": "MONDAY WITHIN THE OCTAVE."
+      },
+      {
+        "count": 1,
+        "text": "MONDAY WITHIN THE OCTAVE. 381"
+      },
+      {
+        "count": 1,
+        "text": "MONDAY WITHIN THE OOTAVB. 371"
+      },
+      {
+        "count": 1,
+        "text": "MONDAY,  2ND  WEEK  AFTER  EASTER.  119"
+      },
+      {
+        "count": 1,
+        "text": "MONDAY,  4TH  WEEK  AFTER  EASTEK.  227"
+      },
+      {
+        "count": 1,
+        "text": "MONDAY,  FIRST  WEEK  OF  LENT"
+      },
+      {
+        "count": 1,
+        "text": "MONDAY,  FOURTH  WEEK  OP  LENT  331"
+      },
+      {
+        "count": 1,
+        "text": "MONDAY,  SECOND  WEEK  OF  LENT"
+      },
+      {
+        "count": 1,
+        "text": "MONDAY,  SECOND  WEEK  OF  LENT  201"
+      },
+      {
+        "count": 1,
+        "text": "MONDAY,  SECOND  WEEK  OF  LENT  205"
+      },
+      {
+        "count": 1,
+        "text": "MONDAY,  THIRD  WEEK  OF  LENT"
+      },
+      {
+        "count": 1,
+        "text": "MORNING  AND  NIGHT  PRATERS  87"
+      },
+      {
+        "count": 1,
+        "text": "MORNING  AND  NIGHT  PRAYERS  47"
+      },
+      {
+        "count": 1,
+        "text": "MORNING  AND  NIGHT  PRAYERS  49"
+      },
+      {
+        "count": 1,
+        "text": "MORNING  AND  NIGHT  PRAYERS  53"
+      },
+      {
+        "count": 1,
+        "text": "MORNING  AND  NIGHT  PRAYERS  55"
+      },
+      {
+        "count": 1,
+        "text": "MORNING  PBAYEBS."
+      },
+      {
+        "count": 1,
+        "text": "MORNING  PRATERS."
+      },
+      {
+        "count": 1,
+        "text": "MORNING  PRAYERS.  37"
+      },
+      {
+        "count": 1,
+        "text": "MYSTERY  OF  PASOHAL  TIME."
+      },
+      {
+        "count": 1,
+        "text": "MYSTERY OF PASCHAL TIME."
+      },
+      {
+        "count": 1,
+        "text": "MYSTERY QF THE TIME AFTER PENTECOST. 7"
+      },
+      {
+        "count": 1,
+        "text": "NATIVITY OF THE BLESSED VIRGIN MART 153"
+      },
+      {
+        "count": 1,
+        "text": "NATIVITY OF THE BLESSED VIRGIN MARY 155"
+      },
+      {
+        "count": 1,
+        "text": "NATIVITY OF THE BLESSED VIRGIN MARY 168"
+      },
+      {
+        "count": 1,
+        "text": "NATIVITY OP THE BLESSED VIRGIN MART 157"
+      },
+      {
+        "count": 1,
+        "text": "NATIVITY OP THE BLESSED VIRGIN MART 159"
+      },
+      {
+        "count": 1,
+        "text": "NATIVITY OP THE BLESSED VIRGIN MARY 165"
+      },
+      {
+        "count": 1,
+        "text": "NATIVITY OP THE BLESSED VIRGIN MARY 167"
+      },
+      {
+        "count": 1,
+        "text": "NIGHT  PRAYERS.  4&"
+      },
+      {
+        "count": 1,
+        "text": "NIGHT  PRAYERS.  43"
+      },
+      {
+        "count": 1,
+        "text": "NIGHT  PRAtfERS.  55"
+      },
+      {
+        "count": 1,
+        "text": "NONB."
+      },
+      {
+        "count": 1,
+        "text": "NOT. 8. THIRD DAT WITHIN THE OCTAVE. 179"
+      },
+      {
+        "count": 1,
+        "text": "NOV 4. SAINT CHARLES."
+      },
+      {
+        "count": 1,
+        "text": "NOV 7. SEVENTH DAY WITHIN THE OCTAVE. 213"
+      },
+      {
+        "count": 1,
+        "text": "NOV, 1. VESPERS OF THE DEAD."
+      },
+      {
+        "count": 1,
+        "text": "NOV, 3. THIRD DAT WITHIN THE OCTAVE. 177"
+      },
+      {
+        "count": 1,
+        "text": "NOV.  30.     ST.  ANDREW,  APOSTLE.  303"
+      },
+      {
+        "count": 1,
+        "text": "NOV.  30.     ST.  ANDREW,  APOSTLE.  307"
+      },
+      {
+        "count": 1,
+        "text": "NOV.  30.     ST.  ANDREW,  APOSTLE.  309"
+      },
+      {
+        "count": 1,
+        "text": "NOV.  30.     ST.  Al"
+      },
+      {
+        "count": 1,
+        "text": "NOV.  30.    ST.  ANDREW,  APOSTLE.  293"
+      },
+      {
+        "count": 1,
+        "text": "NOV. 1. - FEAST OF ALL SAINTS."
+      },
+      {
+        "count": 1,
+        "text": "NOV. 1. FBAST OP ALL SAINTS."
+      },
+      {
+        "count": 1,
+        "text": "NOV. 1. FEA8T OF ALL SAINTS."
+      },
+      {
+        "count": 1,
+        "text": "NOV. 1. FEAST OF ALL SAINTS. 65"
+      },
+      {
+        "count": 1,
+        "text": "NOV. 1. VESPERS OF THE DEAD. 95"
+      },
+      {
+        "count": 1,
+        "text": "NOV. 1. VESPERS OP THE DEAD. 98"
+      },
+      {
+        "count": 1,
+        "text": "NOV. 10. SAINT ANDREW AVELLINO. 267"
+      },
+      {
+        "count": 1,
+        "text": "NOV. 10. SAINT ANDREW AVELLINO. 269"
+      },
+      {
+        "count": 1,
+        "text": "NOV. 11. SAINT MARTIN OF TOURS. 275"
+      },
+      {
+        "count": 1,
+        "text": "NOV. 11. SAINT MARTIN OF TOURS. 277"
+      },
+      {
+        "count": 1,
+        "text": "NOV. 11. SAINT MARTIN OP TOURS. 283"
+      },
+      {
+        "count": 1,
+        "text": "NOV. 12. ST. MARTIN POPE AND MARTYR. 291"
+      },
+      {
+        "count": 1,
+        "text": "NOV. 14. SAINT JOSAPHAT. 301"
+      },
+      {
+        "count": 1,
+        "text": "NOV. 14. SAINT JOSAPHAT. 305"
+      },
+      {
+        "count": 1,
+        "text": "NOV. 15. 8AINT GERTRUDE."
+      },
+      {
+        "count": 1,
+        "text": "NOV. 15. 8AINT GERTRUDE. 313"
+      },
+      {
+        "count": 1,
+        "text": "NOV. 15. SAINT GERTRUDE. 311"
+      },
+      {
+        "count": 1,
+        "text": "NOV. 18. DEDICATION OF ST. PETER'S. 331"
+      },
+      {
+        "count": 1,
+        "text": "NOV. 18. DEDICATION OF ST. PETERS. 329"
+      },
+      {
+        "count": 1,
+        "text": "NOV. 18. DEDICATION OF ST. PETERS. 827"
+      },
+      {
+        "count": 1,
+        "text": "NOV. 19. SAINT ELIZABETH. 337"
+      },
+      {
+        "count": 1,
+        "text": "NOV. 19. SAINT ELIZABETH. 339"
+      },
+      {
+        "count": 1,
+        "text": "NOV. 2. LAUDS OF THIS DEAD. 145"
+      },
+      {
+        "count": 1,
+        "text": "NOV. 2. LAUDS OP THB DEAD."
+      },
+      {
+        "count": 1,
+        "text": "NOV. 2. MASS OP THE DEAD."
+      },
+      {
+        "count": 1,
+        "text": "NOV. 2. MASS OP THE MAD."
+      },
+      {
+        "count": 1,
+        "text": "NOV. 2. MATINS OF THB DEAD. 121"
+      },
+      {
+        "count": 1,
+        "text": "NOV. 2. MATINS OF THE DEAD. 113"
+      },
+      {
+        "count": 1,
+        "text": "NOV. 2. MATINS OF THE DEAD. 123"
+      },
+      {
+        "count": 1,
+        "text": "NOV. 2. MATINS OF THE DEAD. 126"
+      },
+      {
+        "count": 1,
+        "text": "NOV. 2. MATINS OP THE DEAD."
+      },
+      {
+        "count": 1,
+        "text": "NOV. 21. THB PRESENTATION. 349"
+      },
+      {
+        "count": 1,
+        "text": "NOV. 21. THE PRESENTATION. 351"
+      },
+      {
+        "count": 1,
+        "text": "NOV. 21. THE PRESENTATION. 353"
+      },
+      {
+        "count": 1,
+        "text": "NOV. 21. THE PRESENTATION. 355"
+      },
+      {
+        "count": 1,
+        "text": "NOV. 22. SAINT CECILIA."
+      },
+      {
+        "count": 1,
+        "text": "NOV. 22. SAINT CJECILIA."
+      },
+      {
+        "count": 1,
+        "text": "NOV. 22. SAINT CL2BCILIA."
+      },
+      {
+        "count": 1,
+        "text": "NOV. 22. SAINT CLECILIA."
+      },
+      {
+        "count": 1,
+        "text": "NOV. 22. SAINT CiECILIA."
+      },
+      {
+        "count": 1,
+        "text": "NOV. 23. SAINT CLBM&NT."
+      },
+      {
+        "count": 1,
+        "text": "NOV. 23. SAINT CLEMENT. * 381"
+      },
+      {
+        "count": 1,
+        "text": "NOV. 24. SAINT JOHN OF THB CROSS. 391"
+      },
+      {
+        "count": 1,
+        "text": "NOV. 24. SAINT JOHN OF THE CROSS."
+      },
+      {
+        "count": 1,
+        "text": "NOV. 25. SAINT CATHARINE. 408"
+      },
+      {
+        "count": 1,
+        "text": "NOV. 26. SAINT SYLVESTER. 407"
+      },
+      {
+        "count": 1,
+        "text": "NOV. 3. THIRD DAT WITHIN THB OCTAVE. 181"
+      },
+      {
+        "count": 1,
+        "text": "NOV. 3. THIRD DAY WITHIN THE OCTAVE. 169"
+      },
+      {
+        "count": 1,
+        "text": "NOV. 3. THIRD DAY WITHIN THE OCTAVE. 16§"
+      },
+      {
+        "count": 1,
+        "text": "NOV. 3. THIRD DAY WITHIN THE OCTAVE. 171"
+      },
+      {
+        "count": 1,
+        "text": "NOV. 3. THIRD DAY WITHIN THE OCTAVE. 175"
+      },
+      {
+        "count": 1,
+        "text": "NOV. 3. THIRD DAY WITHIN THK OCTAVB. 167"
+      },
+      {
+        "count": 1,
+        "text": "NOV. 30. SAINT ANDREW."
+      },
+      {
+        "count": 1,
+        "text": "NOV. 6. SIXTH DAY WITHIN THE OCTAVE. 207"
+      },
+      {
+        "count": 1,
+        "text": "NOV. 6. SIXTH DAY WITHIN THE OCTAVE. 209"
+      },
+      {
+        "count": 1,
+        "text": "NOV. 7. SEVENTH DAY WITHIN THE OCTAVE. 215"
+      },
+      {
+        "count": 1,
+        "text": "NOV. 7. SEVENTH DAY WITHIN THE OCTAVE. 5l7"
+      },
+      {
+        "count": 1,
+        "text": "NOV. 8. OCTAVE DAY OF ALL SAINTS. 225"
+      },
+      {
+        "count": 1,
+        "text": "NOV. 80. SAINT ANDREW."
+      },
+      {
+        "count": 1,
+        "text": "NOV. 9. DEDICATION OF ST. SAVIOURS. 281"
+      },
+      {
+        "count": 1,
+        "text": "NOV. 9. DEDICATION OP ST. SAVIOUR'S. 263"
+      },
+      {
+        "count": 1,
+        "text": "NOV. It. SAINT MARTIN OF TOURS. 279"
+      },
+      {
+        "count": 1,
+        "text": "OCTAVE  OF  ST.  LAURENCE.  461"
+      },
+      {
+        "count": 1,
+        "text": "OCTAVE OF THE ASCENSION"
+      },
+      {
+        "count": 1,
+        "text": "OHBISTMAS."
+      },
+      {
+        "count": 1,
+        "text": "OUK  LADY  OF  MOUNT  CARMEL."
+      },
+      {
+        "count": 1,
+        "text": "OUR  LADV  OF  MOUNT  CARMEL."
+      },
+      {
+        "count": 1,
+        "text": "OUR  LADY  OF  MOUNT  CARMEL."
+      },
+      {
+        "count": 1,
+        "text": "OUR  LADY  OF  MOUNT  CARMEL.  123"
+      },
+      {
+        "count": 1,
+        "text": "PA80HAL TIME"
+      },
+      {
+        "count": 1,
+        "text": "PA8CHAL TIKE"
+      },
+      {
+        "count": 1,
+        "text": "PA8CHAL TIMB"
+      },
+      {
+        "count": 1,
+        "text": "PA8CHAL TIMH"
+      },
+      {
+        "count": 1,
+        "text": "PA8SIONT1DE  AND  HOLT  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "PABCHAL TIME"
+      },
+      {
+        "count": 1,
+        "text": "PAKCHAL TIME."
+      },
+      {
+        "count": 1,
+        "text": "PALM  SUNDAY  :  HISTORY"
+      },
+      {
+        "count": 1,
+        "text": "PALM  SUNDAY :  BLESSING  OF  PALMS"
+      },
+      {
+        "count": 1,
+        "text": "PALM  SUNDAY :  BLESSING  OP  PALMS"
+      },
+      {
+        "count": 1,
+        "text": "PALM  SUNDAY:  BLESSING  0*  PALMS  209"
+      },
+      {
+        "count": 1,
+        "text": "PALM  SUNDAY:  BLESSING  OF  PALMS"
+      },
+      {
+        "count": 1,
+        "text": "PALM  SUNDAY:  HISTORY"
+      },
+      {
+        "count": 1,
+        "text": "PAS8IONTIDB  AND  HOLT  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "PASC.fi AL  TIME."
+      },
+      {
+        "count": 1,
+        "text": "PASCFTAL  TIME."
+      },
+      {
+        "count": 1,
+        "text": "PASCHA.L  TIME."
+      },
+      {
+        "count": 1,
+        "text": "PASCHAI*  TIME."
+      },
+      {
+        "count": 1,
+        "text": "PASCHAL  T7ME."
+      },
+      {
+        "count": 1,
+        "text": "PASCHAL  TIME.."
+      },
+      {
+        "count": 1,
+        "text": "PASCHAL  TIMEi"
+      },
+      {
+        "count": 1,
+        "text": "PASCHAL  TIMS."
+      },
+      {
+        "count": 1,
+        "text": "PASCHAL  TJMB."
+      },
+      {
+        "count": 1,
+        "text": "PASCHAL TIKE"
+      },
+      {
+        "count": 1,
+        "text": "PASCHAL TIKI"
+      },
+      {
+        "count": 1,
+        "text": "PASCHAL TIM'S"
+      },
+      {
+        "count": 1,
+        "text": "PASCHAL TIMB."
+      },
+      {
+        "count": 1,
+        "text": "PASCHAL TIME '"
+      },
+      {
+        "count": 1,
+        "text": "PASCHAL TIMI"
+      },
+      {
+        "count": 1,
+        "text": "PASCHAL TIMK."
+      },
+      {
+        "count": 1,
+        "text": "PASCHAL TIMR"
+      },
+      {
+        "count": 1,
+        "text": "PASCHAL TIMS."
+      },
+      {
+        "count": 1,
+        "text": "PASCHAL TIW&"
+      },
+      {
+        "count": 1,
+        "text": "PASCHAL TIXX"
+      },
+      {
+        "count": 1,
+        "text": "PASCHAL TtMK"
+      },
+      {
+        "count": 1,
+        "text": "PASCHAt TIME"
+      },
+      {
+        "count": 1,
+        "text": "PASCIIAL  TIME."
+      },
+      {
+        "count": 1,
+        "text": "PASOHAL  TIME*"
+      },
+      {
+        "count": 1,
+        "text": "PASSIOKTIDB  AND  HOLT  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "PASSIONTIDB  AND  HOLT  \"WEEK"
+      },
+      {
+        "count": 1,
+        "text": "PASSIONTIDB  AND  HOLT  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "PASSIONTIDE  A.ND  HOLY  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "PASSIONTTDE  AND  HOLT  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "PASSTONTTDE  AND  HOLT  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "PASStONTIDE  AND  HOLY  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "PATRONAGE  OF  ST.  JOSEPH."
+      },
+      {
+        "count": 1,
+        "text": "PATRONAGE  OF  ST.  JOSEPH.  209"
+      },
+      {
+        "count": 1,
+        "text": "PATRONAGE  OF  ST.  JOSEPH.  211"
+      },
+      {
+        "count": 1,
+        "text": "PATRONAGE  OF  ST.  JOSEPH.  215"
+      },
+      {
+        "count": 1,
+        "text": "PATRONAGE  OF  ST.  JOSEPH.  217"
+      },
+      {
+        "count": 1,
+        "text": "PATRONAGE  OP  ST.  JOSEPH.  205"
+      },
+      {
+        "count": 1,
+        "text": "PEOPEE  OF  THE  TIME"
+      },
+      {
+        "count": 1,
+        "text": "PRACTICE  DURING  CHRISTMAS.  21"
+      },
+      {
+        "count": 1,
+        "text": "PRACTICE  DURING  CHRISTMAS.  23"
+      },
+      {
+        "count": 1,
+        "text": "PRACTICE  DURING  CHRISTMAS.  25"
+      },
+      {
+        "count": 1,
+        "text": "PRACTICE  DURING  CHRISTMAS.  31"
+      },
+      {
+        "count": 1,
+        "text": "PRACTICE  DURING  CHRISTMAS.  33"
+      },
+      {
+        "count": 1,
+        "text": "PRACTICE  DURING  PASCHAL  TIMB.  27"
+      },
+      {
+        "count": 1,
+        "text": "PRACTICE DURING PASCHAL TIME. 25"
+      },
+      {
+        "count": 1,
+        "text": "PREFACE."
+      },
+      {
+        "count": 1,
+        "text": "PROCESSION."
+      },
+      {
+        "count": 1,
+        "text": "PROPER   OF  SAINTS."
+      },
+      {
+        "count": 1,
+        "text": "PROPER  OF  SAINTS."
+      },
+      {
+        "count": 1,
+        "text": "PROPER  OF  THE  TIME  97"
+      },
+      {
+        "count": 1,
+        "text": "PROPER Otf THE TIME"
+      },
+      {
+        "count": 1,
+        "text": "Paschal TiMrt"
+      },
+      {
+        "count": 1,
+        "text": "Paschal tim£"
+      },
+      {
+        "count": 1,
+        "text": "QUINQUAGESIMA  SUNDAY.  601"
+      },
+      {
+        "count": 1,
+        "text": "QtJINQUAGESIMA SUNDAY"
+      },
+      {
+        "count": 1,
+        "text": "ROGATION DATS"
+      },
+      {
+        "count": 1,
+        "text": "ROGATION DATS: MONDAY"
+      },
+      {
+        "count": 1,
+        "text": "ROGATION DAYS : WEDNESDAY"
+      },
+      {
+        "count": 1,
+        "text": "ROGATION DAYS! MONDAY"
+      },
+      {
+        "count": 1,
+        "text": "S16  PASCHAL  TIME."
+      },
+      {
+        "count": 1,
+        "text": "SAINT  IREN^US."
+      },
+      {
+        "count": 1,
+        "text": "SAINT  IRENjEUS."
+      },
+      {
+        "count": 1,
+        "text": "SAINT DI0NY8ITT8 AND COMPANIONS MM $73"
+      },
+      {
+        "count": 1,
+        "text": "SAINT DIONYSIUS AND COMPANIONS MM 375"
+      },
+      {
+        "count": 1,
+        "text": "SAINT EUSTACE AND COMPANIONS MM 247"
+      },
+      {
+        "count": 1,
+        "text": "SAINT FRANCIS BORGIA"
+      },
+      {
+        "count": 1,
+        "text": "SAINT JOHN CANTIU8"
+      },
+      {
+        "count": 1,
+        "text": "SAINT JOSEPH CAtASANCTIUS"
+      },
+      {
+        "count": 1,
+        "text": "SAINT JOSEPH CUPKRT1NO"
+      },
+      {
+        "count": 1,
+        "text": "SAINT LAURENCE JUSTINIAN 141"
+      },
+      {
+        "count": 1,
+        "text": "SAINT LOUIS"
+      },
+      {
+        "count": 1,
+        "text": "SAINT LOtJIS"
+      },
+      {
+        "count": 1,
+        "text": "SAINT PETER OP ALCANTARA 427"
+      },
+      {
+        "count": 1,
+        "text": "SAINT PHILIP BENIZI"
+      },
+      {
+        "count": 1,
+        "text": "SAINT ROSE OF LIMA"
+      },
+      {
+        "count": 1,
+        "text": "SAINT STEPHEN"
+      },
+      {
+        "count": 1,
+        "text": "SAINT TERE8A"
+      },
+      {
+        "count": 1,
+        "text": "SAINT TERESA 897"
+      },
+      {
+        "count": 1,
+        "text": "SAINTS CORNELIUS AND CYPRIAN MM 227"
+      },
+      {
+        "count": 1,
+        "text": "SAINTS COSMAS AND DAMIAN 271"
+      },
+      {
+        "count": 1,
+        "text": "SATUKDAY OF SEXAGESIMA WEEK 175"
+      },
+      {
+        "count": 1,
+        "text": "SATURDAY  IN  PASSION  WEEK  185"
+      },
+      {
+        "count": 1,
+        "text": "SATURDAY  IN  PASSION  WEEK  187"
+      },
+      {
+        "count": 1,
+        "text": "SATURDAY  IN  PASSION  WEEK  189"
+      },
+      {
+        "count": 1,
+        "text": "SATURDAY AFTER ASH WEDNESDAY 233"
+      },
+      {
+        "count": 1,
+        "text": "SATURDAY IK EASTER WEEK: MASS 321"
+      },
+      {
+        "count": 1,
+        "text": "SATURDAY IK WHIT8UN WEEK 436"
+      },
+      {
+        "count": 1,
+        "text": "SATURDAY IN EASTER WEEK 311"
+      },
+      {
+        "count": 1,
+        "text": "SATURDAY IN EASTER WEEK 315"
+      },
+      {
+        "count": 1,
+        "text": "SATURDAY OF SEPTUAGESIMA WEEK 147"
+      },
+      {
+        "count": 1,
+        "text": "SATURDAY OF SEXAGESIMA WEEK 177"
+      },
+      {
+        "count": 1,
+        "text": "SATURDAY WITHIN OCTAVE OF THE ASCENSION 205"
+      },
+      {
+        "count": 1,
+        "text": "SATURDAY WITHIN OCTAVE OP THE ASCENSION 203"
+      },
+      {
+        "count": 1,
+        "text": "SATURDAY WITHIN THB OCTAVE. 885"
+      },
+      {
+        "count": 1,
+        "text": "SATURDAY WITHIN THB OOTAVB."
+      },
+      {
+        "count": 1,
+        "text": "SATURDAY WITHIN THE OCTAVB. 339"
+      },
+      {
+        "count": 1,
+        "text": "SATURDAY WITHIN THE OCTAVE 888"
+      },
+      {
+        "count": 1,
+        "text": "SATURDAY*  5TH  WEEK  AFTER  EASTER.  313"
+      },
+      {
+        "count": 1,
+        "text": "SATURDAY* WITHIN THB OCTAVB. 88T"
+      },
+      {
+        "count": 1,
+        "text": "SATURDAY,  2ND  WE"
+      },
+      {
+        "count": 1,
+        "text": "SATURDAY,  2ND  WEEK  AFTER  EASTER  143"
+      },
+      {
+        "count": 1,
+        "text": "SATURDAY,  5TH  WEEK  AFTER  EASTER.  307"
+      },
+      {
+        "count": 1,
+        "text": "SATURDAY,  5TH  WEEK  AFTER  EASTER.  311"
+      },
+      {
+        "count": 1,
+        "text": "SATURDAY,  5TH  WEEK  AFTER  EASTER.  315"
+      },
+      {
+        "count": 1,
+        "text": "SATURDAY,  FOURTH  WEEK  OF  LENT"
+      },
+      {
+        "count": 1,
+        "text": "SATURDAY,  FOURTH  WEEK  OF  LENT  383"
+      },
+      {
+        "count": 1,
+        "text": "SATURDAY,  SECOND  WEEK  OF  LENT  239"
+      },
+      {
+        "count": 1,
+        "text": "SATURDAY,  SECOND  WEEK  OF  LENT  241"
+      },
+      {
+        "count": 1,
+        "text": "SATURDAY,  SECOND  WEEK  OF  LENT  243"
+      },
+      {
+        "count": 1,
+        "text": "SATURDAY,  THIRD  WEEK  OF  LENT  307"
+      },
+      {
+        "count": 1,
+        "text": "SATURDAY,  THIRD  WEEK  OF  LENT  309"
+      },
+      {
+        "count": 1,
+        "text": "SATURDAY,  THIRD  WEEK  OF  LENT  311"
+      },
+      {
+        "count": 1,
+        "text": "SATURDAY,  THIRD  WEEK  OP  LENT  305"
+      },
+      {
+        "count": 1,
+        "text": "SAtNT MICHAEL"
+      },
+      {
+        "count": 1,
+        "text": "SB.  CYFIL  AND  METHODIUS."
+      },
+      {
+        "count": 1,
+        "text": "SBPTTJ AGE SIM A"
+      },
+      {
+        "count": 1,
+        "text": "SEBTUAGESIMA"
+      },
+      {
+        "count": 1,
+        "text": "SECOND  FRIDAY  OF  ADVENT."
+      },
+      {
+        "count": 1,
+        "text": "SECOND  MONDAY  OF  ADVENT."
+      },
+      {
+        "count": 1,
+        "text": "SECOND  MONDAY  OF  ADVENT.  177"
+      },
+      {
+        "count": 1,
+        "text": "SECOND  SATURDAY  OF  ADVENT."
+      },
+      {
+        "count": 1,
+        "text": "SECOND  SUNDAY  AFTER  EASTER.  155"
+      },
+      {
+        "count": 1,
+        "text": "SECOND  SUNDAY  AFTER  EASTER.  161"
+      },
+      {
+        "count": 1,
+        "text": "SECOND  SUNDAY  OF  ADVENT.  173"
+      },
+      {
+        "count": 1,
+        "text": "SECOND  SUNDAY  OF  LENT"
+      },
+      {
+        "count": 1,
+        "text": "SECOND  SUNDAY  OP  LENT"
+      },
+      {
+        "count": 1,
+        "text": "SECOND  THURSDAY  OF  ADVENT."
+      },
+      {
+        "count": 1,
+        "text": "SECOND  TUESDAY  OF  ADVENT."
+      },
+      {
+        "count": 1,
+        "text": "SECOND  TUESDAY  OF  ADVENT.  185"
+      },
+      {
+        "count": 1,
+        "text": "SEPTTJAGESIMA"
+      },
+      {
+        "count": 1,
+        "text": "SEPTU AGE SIMA"
+      },
+      {
+        "count": 1,
+        "text": "SEPTUAG-ESIMA"
+      },
+      {
+        "count": 1,
+        "text": "SEPTUAGBSIMA SUNDAY"
+      },
+      {
+        "count": 1,
+        "text": "SEPTUAGRSIMA"
+      },
+      {
+        "count": 1,
+        "text": "SI&TH  SUNDAY"
+      },
+      {
+        "count": 1,
+        "text": "SIXTH  DAY  WITHIN  THE  OCTAVE.  537"
+      },
+      {
+        "count": 1,
+        "text": "SIXTH  SUNDAY  153"
+      },
+      {
+        "count": 1,
+        "text": "SIXTH  SUNDAY  AFTBB  THE  EPIPHANY  509"
+      },
+      {
+        "count": 1,
+        "text": "SIXTH  SUNDAY  AFTER  THE  EPIPHANY  507"
+      },
+      {
+        "count": 1,
+        "text": "SIXTH  SUNDAY  AFTER  THE  EPIPHANY  511"
+      },
+      {
+        "count": 1,
+        "text": "SIXTH SUNDAY AFTER EPIPHANY 101"
+      },
+      {
+        "count": 1,
+        "text": "SS,  NAZARIUS,  CELSUS,  AND  VICTOR,  MM.  221"
+      },
+      {
+        "count": 1,
+        "text": "SS.  CYK  AND  JULITTA."
+      },
+      {
+        "count": 1,
+        "text": "SS.  GERVASE  AND  PROTASE.  247"
+      },
+      {
+        "count": 1,
+        "text": "SS.  MARK  AND  MARCELLIAN.  227"
+      },
+      {
+        "count": 1,
+        "text": "SS.  NAZARIUS,  CELSUS,  AND  VICTOR,  MM.  219"
+      },
+      {
+        "count": 1,
+        "text": "SS.  PETER  AND  PAUL,  APP.  423"
+      },
+      {
+        "count": 1,
+        "text": "SS.  PETER  AND  PAUL,  APP.  429"
+      },
+      {
+        "count": 1,
+        "text": "ST  ANTHONY  OF  PADUA."
+      },
+      {
+        "count": 1,
+        "text": "ST,  ANNE.  213"
+      },
+      {
+        "count": 1,
+        "text": "ST.  ALBAN,  PHOTO-MARTYR  OF  ENGLAND.  269"
+      },
+      {
+        "count": 1,
+        "text": "ST.  ALBAN,  PROTO- MARTYR  OF  ENGLAND.  26?"
+      },
+      {
+        "count": 1,
+        "text": "ST.  ALBAN,  PROTO-MARTYR  OF  ENGLAND.  265"
+      },
+      {
+        "count": 1,
+        "text": "ST.  ALEXIUS."
+      },
+      {
+        "count": 1,
+        "text": "ST.  ALOYSIUS  GONZAGA.  261"
+      },
+      {
+        "count": 1,
+        "text": "ST.  ALPHONSUS"
+      },
+      {
+        "count": 1,
+        "text": "ST.  ALPHONSUS  MARY  LIGUORI.  265"
+      },
+      {
+        "count": 1,
+        "text": "ST.  ANNE,"
+      },
+      {
+        "count": 1,
+        "text": "ST.  ANTHONY  OF  PADUA."
+      },
+      {
+        "count": 1,
+        "text": "ST.  ANTHONY  OP  PADUA."
+      },
+      {
+        "count": 1,
+        "text": "ST.  BARNABAS,  AP."
+      },
+      {
+        "count": 1,
+        "text": "ST.  BON  A  VEN  T  CJRE."
+      },
+      {
+        "count": 1,
+        "text": "ST.  BON  A  VENTURE."
+      },
+      {
+        "count": 1,
+        "text": "ST.  BONAVENTURE.  103"
+      },
+      {
+        "count": 1,
+        "text": "ST.  BONIFACE,  AP.  OF  GERMANY.  117"
+      },
+      {
+        "count": 1,
+        "text": "ST.  BONIPACE,  AP.  OP  GERMANY.  109"
+      },
+      {
+        "count": 1,
+        "text": "ST.  CAJETAN  OF  THIENNA."
+      },
+      {
+        "count": 1,
+        "text": "ST.  CAM1LLUS  OF  LELLIS."
+      },
+      {
+        "count": 1,
+        "text": "ST.  CAMILLUS  OF  LELLIS."
+      },
+      {
+        "count": 1,
+        "text": "ST.  CLABE.  367"
+      },
+      {
+        "count": 1,
+        "text": "ST.  CLOTILDE."
+      },
+      {
+        "count": 1,
+        "text": "ST.  ELIZABETH,  QUEEN  OF  PORTUGAL.  61"
+      },
+      {
+        "count": 1,
+        "text": "ST.  FRANCIS  CARACCIOLO"
+      },
+      {
+        "count": 1,
+        "text": "ST.  FRANCIS  OARACCIOLO."
+      },
+      {
+        "count": 1,
+        "text": "ST.  HENRY."
+      },
+      {
+        "count": 1,
+        "text": "ST.  JAKE  FRANCES  FREMIOT  DE  CHANTAL.  495"
+      },
+      {
+        "count": 1,
+        "text": "ST.  JANE  FRANCES  FREMIOT  DE  CHANTAL.  493"
+      },
+      {
+        "count": 1,
+        "text": "ST.  JANE  FRANCES  FREMIOT  DE  CHANTAL.  499^"
+      },
+      {
+        "count": 1,
+        "text": "ST.  JEROME  JSMILIAN.  159"
+      },
+      {
+        "count": 1,
+        "text": "ST.  JOACHIM.  439"
+      },
+      {
+        "count": 1,
+        "text": "ST.  JOACHIM.  443"
+      },
+      {
+        "count": 1,
+        "text": "ST.  JOHN  A  8.  FACUNDO."
+      },
+      {
+        "count": 1,
+        "text": "ST.  JOHN  A.  S.  FACUNDO."
+      },
+      {
+        "count": 1,
+        "text": "ST.  JULIANA  FALCON IERI."
+      },
+      {
+        "count": 1,
+        "text": "ST.  JULIANA  FALCONIERJ."
+      },
+      {
+        "count": 1,
+        "text": "ST.  LAURENCE.  345"
+      },
+      {
+        "count": 1,
+        "text": "ST.  MABY  MAGDALENE.  181"
+      },
+      {
+        "count": 1,
+        "text": "ST.  MARGARET,  QUBBN."
+      },
+      {
+        "count": 1,
+        "text": "ST.  MARGARET,  QUEEN."
+      },
+      {
+        "count": 1,
+        "text": "ST.  NORBBRT."
+      },
+      {
+        "count": 1,
+        "text": "ST.  OLOTILDB."
+      },
+      {
+        "count": 1,
+        "text": "ST.  PAULINCJS."
+      },
+      {
+        "count": 1,
+        "text": "ST.  SIXTUS  II.     >  313"
+      },
+      {
+        "count": 1,
+        "text": "ST.  SYMPHOROSA  AND  HER  SEVEN  SONS.  141"
+      },
+      {
+        "count": 1,
+        "text": "ST.  VINCENT  BE  PAUL."
+      },
+      {
+        "count": 1,
+        "text": "ST»  IGNATIUS."
+      },
+      {
+        "count": 1,
+        "text": "SUNDAY  WITHIN  OCTAVE  OF  THE  EPIPHANY.  161"
+      },
+      {
+        "count": 1,
+        "text": "SUNDAY  WITHIN  OCTAVE  OF  THE  EPIPHANY.  163"
+      },
+      {
+        "count": 1,
+        "text": "SUNDAY WITH** THE OCTAVE, #57"
+      },
+      {
+        "count": 1,
+        "text": "SUNDAY WITHIN THB OCTAVE OF THE ASCENSION 211"
+      },
+      {
+        "count": 1,
+        "text": "SUNDAY WITHIN THE OCTAVE OF THE ASCENSION 215"
+      },
+      {
+        "count": 1,
+        "text": "SUNDAY WITHIN THE OCTAVE."
+      },
+      {
+        "count": 1,
+        "text": "SUNDAY WITHIN THE OCTAVE. 347"
+      },
+      {
+        "count": 1,
+        "text": "SUNDAY WITHIN THE OCTAVE. 361"
+      },
+      {
+        "count": 1,
+        "text": "SUNDAY WITHIN THE OCTAVE. 363"
+      },
+      {
+        "count": 1,
+        "text": "SUNDAY WITHIN THE OCTAVE. 808"
+      },
+      {
+        "count": 1,
+        "text": "SUNDAY WITHIN THE OCTAVJS. 346"
+      },
+      {
+        "count": 1,
+        "text": "SUNDAY'S  VESPERS,"
+      },
+      {
+        "count": 1,
+        "text": "SUNDAY'S  VESPERS.  107"
+      },
+      {
+        "count": 1,
+        "text": "SUNDAYS  VESPERS."
+      },
+      {
+        "count": 1,
+        "text": "T1MH AFTER PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "TBURSDA*  IN  PASSION  WEEK  159"
+      },
+      {
+        "count": 1,
+        "text": "TEE HOLY GUARDIAN ANGELS 328"
+      },
+      {
+        "count": 1,
+        "text": "THB  NATIVITY  OF  ST.  JOHN  THB  BAPTIST.  295"
+      },
+      {
+        "count": 1,
+        "text": "THB  ORDINARY  OF  THE  MASS."
+      },
+      {
+        "count": 1,
+        "text": "THB ORDINARY OF THE MASS"
+      },
+      {
+        "count": 1,
+        "text": "THE  COMMEMORATION  OF  ST.  PAUL,  AP."
+      },
+      {
+        "count": 1,
+        "text": "THE  COMMEMORATION  OF  ST.  PAUL,  AP.  451"
+      },
+      {
+        "count": 1,
+        "text": "THE  COMMEMORATION  OF  ST.  PAUL,  AP.  453"
+      },
+      {
+        "count": 1,
+        "text": "THE  COMMEMORATION  OF  ST.  PAUL,  AP.  455"
+      },
+      {
+        "count": 1,
+        "text": "THE  COMMEMORATION  OF  ST.  PAUL,  AP.  457"
+      },
+      {
+        "count": 1,
+        "text": "THE  COMMEMORATION  OF  ST.  PAUL,  AP.  461"
+      },
+      {
+        "count": 1,
+        "text": "THE  COMMEMORATION  OF  ST.  PAUL,  AP.  463"
+      },
+      {
+        "count": 1,
+        "text": "THE  COMMEMORATION  OF  ST.  PAUL,  AP.  465"
+      },
+      {
+        "count": 1,
+        "text": "THE  EMBER-DAYS  OF  SEPTEMBER  891"
+      },
+      {
+        "count": 1,
+        "text": "THE  EMBER-DAYS  OP  SEPTEMBER"
+      },
+      {
+        "count": 1,
+        "text": "THE  EPIPHANY.  129"
+      },
+      {
+        "count": 1,
+        "text": "THE  EPIPHANY.  135"
+      },
+      {
+        "count": 1,
+        "text": "THE  MYSTERY  OF  THE  TIME  AFTER  PENTECOST  5"
+      },
+      {
+        "count": 1,
+        "text": "THE  MYSTERY  OF  THE  TIME  AFTER  PENTECOST  7"
+      },
+      {
+        "count": 1,
+        "text": "THE  NATIVITY  OF  ST."
+      },
+      {
+        "count": 1,
+        "text": "THE  NATIVITY  OF  ST.  JOHN  THE  BAPTIST.  ,317"
+      },
+      {
+        "count": 1,
+        "text": "THE  NATIVITY  OF  ST.  JOHN  THE  BAPTIST.  297"
+      },
+      {
+        "count": 1,
+        "text": "THE  NATIVITY  OF  ST.  JOHN  THE  BAPTIST.  305"
+      },
+      {
+        "count": 1,
+        "text": "THE  NATIVITY  OF  ST.  JOHN  THE  BAPTIST.  307"
+      },
+      {
+        "count": 1,
+        "text": "THE  NATIVITY  OF  ST.  JOHN  THE  BAPTIST.  309"
+      },
+      {
+        "count": 1,
+        "text": "THE  NATIVITY  OF  ST.  JOHN  THE  BAPTIST.  311"
+      },
+      {
+        "count": 1,
+        "text": "THE  NATIVITY  OF  ST.  JOHN  THE  BAPTIST.  313"
+      },
+      {
+        "count": 1,
+        "text": "THE  NATIVITY  OF  ST.  JOHN  THE  BAPTIST.  319"
+      },
+      {
+        "count": 1,
+        "text": "THE  NATIVITY  OF  ST.  JOHN  THE  BAPTIST.  321"
+      },
+      {
+        "count": 1,
+        "text": "THE  NATIVITY  OF  ST.  JOHN  THE  BAPTIST.  323"
+      },
+      {
+        "count": 1,
+        "text": "THE  NATIVITY  OF  ST.  JOHN  THE  BAPTIST.  325"
+      },
+      {
+        "count": 1,
+        "text": "THE  NATIVITY  OF  ST.  JOHN  THE  BAPTIST.  329"
+      },
+      {
+        "count": 1,
+        "text": "THE  NATIVITY  OF  ST.  JOHN  THE  BAPTIST.  331"
+      },
+      {
+        "count": 1,
+        "text": "THE  NATIVITY  OF  ST.  JOHN  THE  BAPTIST.  333"
+      },
+      {
+        "count": 1,
+        "text": "THE  NATIVITY  OF  ST.  JOHN  THE  BAPTIST.  827"
+      },
+      {
+        "count": 1,
+        "text": "THE  OCTAVE  OF  88.  PETER  AND  PAUL.  46S"
+      },
+      {
+        "count": 1,
+        "text": "THE  OCTAVE  OF  88.  PETER  AND  PAUL.  559"
+      },
+      {
+        "count": 1,
+        "text": "THE  OCTAVE  OF  SS.  PETER  AND  PAUL.  561"
+      },
+      {
+        "count": 1,
+        "text": "THE  OCTAVE  OF  ST.  J"
+      },
+      {
+        "count": 1,
+        "text": "THE  OCTAVE  OF  ST.  JOHN  THE  BAPTIST.  491"
+      },
+      {
+        "count": 1,
+        "text": "THE  OCTAVE  OF  THE  ASSUMPTION.  505"
+      },
+      {
+        "count": 1,
+        "text": "THE  OCTAVE  OF  r."
+      },
+      {
+        "count": 1,
+        "text": "THE  ORDINABY  OF  THE  MASS"
+      },
+      {
+        "count": 1,
+        "text": "THE  ORDINAKY  OF  THE  MASS."
+      },
+      {
+        "count": 1,
+        "text": "THE  ORDINARY  OF  THB  MASS.  27"
+      },
+      {
+        "count": 1,
+        "text": "THE  ORDINARY  OF  THB  MASS.  57"
+      },
+      {
+        "count": 1,
+        "text": "THE  ORDINARY  OF  THE  MASS.  13"
+      },
+      {
+        "count": 1,
+        "text": "THE  ORDINARY  OF  THE  MASS.  17"
+      },
+      {
+        "count": 1,
+        "text": "THE  ORDINARY  OF  THE  MASS.  19"
+      },
+      {
+        "count": 1,
+        "text": "THE  ORDINARY  OF  THE  MASS.  31"
+      },
+      {
+        "count": 1,
+        "text": "THE  ORDINARY  OF  THE  MASS.  7"
+      },
+      {
+        "count": 1,
+        "text": "THE  ORDINARY  OF  THE  MASS.  71"
+      },
+      {
+        "count": 1,
+        "text": "THE  ORDINARY  OF  THE  MASS.  83"
+      },
+      {
+        "count": 1,
+        "text": "THE  ORDINARY  OF  THE  MASS.  85"
+      },
+      {
+        "count": 1,
+        "text": "THE  ORDINARY  OF  THE  MASS.  87"
+      },
+      {
+        "count": 1,
+        "text": "THE  ORDINARY  OF  THfi  MASS."
+      },
+      {
+        "count": 1,
+        "text": "THE  ORDINARY  OF  TUB  MASS*"
+      },
+      {
+        "count": 1,
+        "text": "THE  ORDINARY  OP  THE  MASS,"
+      },
+      {
+        "count": 1,
+        "text": "THE  VIGIL  OF  ST.  JOHN  THE  BAPTIST.  289"
+      },
+      {
+        "count": 1,
+        "text": "THE  VISITATION  OF  6.  M.  V."
+      },
+      {
+        "count": 1,
+        "text": "THE  VISITATION  OF  B.  M.  V.  527"
+      },
+      {
+        "count": 1,
+        "text": "THE ASCENSION"
+      },
+      {
+        "count": 1,
+        "text": "THE ASCENSION : EVENING"
+      },
+      {
+        "count": 1,
+        "text": "THE DEVOTIONS FOR THE FORTY HOURS 365"
+      },
+      {
+        "count": 1,
+        "text": "THE DEVOTIONS FOR THE FORTY HOURS 369"
+      },
+      {
+        "count": 1,
+        "text": "THE DEVOTIONS FOR THE FORTY HOURS 371"
+      },
+      {
+        "count": 1,
+        "text": "THE DEVOTIONS FOR THE FORTY HOURS 867"
+      },
+      {
+        "count": 1,
+        "text": "THE HISTORY OF SEPTUAGESIMA"
+      },
+      {
+        "count": 1,
+        "text": "THE MYSTERY OF SEPTUAGESIMA"
+      },
+      {
+        "count": 1,
+        "text": "THE ORDINAKY OF THE MASS"
+      },
+      {
+        "count": 1,
+        "text": "THE ORDINARY OF THB MASS"
+      },
+      {
+        "count": 1,
+        "text": "THE ORDINARY OF THE MASS * 15"
+      },
+      {
+        "count": 1,
+        "text": "THE ORDINARY OF THE MASS 17"
+      },
+      {
+        "count": 1,
+        "text": "THE ORDINARY OF THE MASS 29"
+      },
+      {
+        "count": 1,
+        "text": "THE ORDINARY OF THE MASS 47"
+      },
+      {
+        "count": 1,
+        "text": "THE ORDINARY OF THE MASS,"
+      },
+      {
+        "count": 1,
+        "text": "THE ORDINARY OF THE MASS. 37"
+      },
+      {
+        "count": 1,
+        "text": "THE ORDINARY OF THE MASS. 4&"
+      },
+      {
+        "count": 1,
+        "text": "THE ORDINARY OF THE MASS. 47"
+      },
+      {
+        "count": 1,
+        "text": "THE ORDINARY OF THE MASS. 61"
+      },
+      {
+        "count": 1,
+        "text": "THE ORDINARY OF THE MASS. 79"
+      },
+      {
+        "count": 1,
+        "text": "THE ORDINARY OF THE MASS. 81"
+      },
+      {
+        "count": 1,
+        "text": "THE ORDINATY OF THE MASS"
+      },
+      {
+        "count": 1,
+        "text": "THE- ORDINARY OF THE MASS. 41"
+      },
+      {
+        "count": 1,
+        "text": "THIBTEENTH  SUNDAY"
+      },
+      {
+        "count": 1,
+        "text": "THIRD  MONDAY  OF  ADVENT."
+      },
+      {
+        "count": 1,
+        "text": "THIRD  SUNDAY  AFTER  THE  EPIPHANY  499"
+      },
+      {
+        "count": 1,
+        "text": "THIRD  SUNDAY  OF  ADVENT.  209"
+      },
+      {
+        "count": 1,
+        "text": "THIRD  SUNDAY  OF  ADVENT.  213"
+      },
+      {
+        "count": 1,
+        "text": "THIRD  THURSDAY  OF  ADVENT.  235"
+      },
+      {
+        "count": 1,
+        "text": "THIRD  TUESDAY  OF  ADVENT."
+      },
+      {
+        "count": 1,
+        "text": "THS HOLT GUARDIAN ANGELS 321"
+      },
+      {
+        "count": 1,
+        "text": "THURSDAY  IN  PASSION  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "THURSDAY  IN  PASSION  WEEK  155"
+      },
+      {
+        "count": 1,
+        "text": "THURSDAY  IN  PASSION  WEEK  157"
+      },
+      {
+        "count": 1,
+        "text": "THURSDAY AFTER ASH WEDNESDAY 221"
+      },
+      {
+        "count": 1,
+        "text": "THURSDAY AFTER ASH WEDNESDAY 223"
+      },
+      {
+        "count": 1,
+        "text": "THURSDAY IN EASTER WEEK 287"
+      },
+      {
+        "count": 1,
+        "text": "THURSDAY IN EASTER WEEK : MASS"
+      },
+      {
+        "count": 1,
+        "text": "THURSDAY IN EASTER WEEK : MASS 283"
+      },
+      {
+        "count": 1,
+        "text": "THURSDAY IN EASTER WEEK I MASS"
+      },
+      {
+        "count": 1,
+        "text": "THURSDAY,  4TH  WEEK  AFTER  EASTER.  243"
+      },
+      {
+        "count": 1,
+        "text": "THURSDAY,  4TH  WEEK  AFTER  EASTER.  245"
+      },
+      {
+        "count": 1,
+        "text": "THURSDAY,  FOURTH  WEEK  OF  LENT  367"
+      },
+      {
+        "count": 1,
+        "text": "THURSDAY,  FOURTH  WEEK  OF  LENT  369"
+      },
+      {
+        "count": 1,
+        "text": "THURSDAY,  FOURTH  WEEK  OP  LENT  365"
+      },
+      {
+        "count": 1,
+        "text": "THURSDAY,  SECOND  WEEK  OF  LENT  225"
+      },
+      {
+        "count": 1,
+        "text": "THURSDAY,  SECOND  WE£K  OP  LENT  227"
+      },
+      {
+        "count": 1,
+        "text": "THURSDAY,  THIRD  WEEK  OF  LENT  287"
+      },
+      {
+        "count": 1,
+        "text": "THURSDAY,  THIRD  WEEK  OF  LENT  289"
+      },
+      {
+        "count": 1,
+        "text": "THURSDAY, OCTAVE OF CORPUS CHRISTI. 435"
+      },
+      {
+        "count": 1,
+        "text": "TH£ STIGMATA OF SAINT FRANCIS 231"
+      },
+      {
+        "count": 1,
+        "text": "TIERCE"
+      },
+      {
+        "count": 1,
+        "text": "TIERCE."
+      },
+      {
+        "count": 1,
+        "text": "TIKE AFTER PENTECOST"
+      },
+      {
+        "count": 1,
+        "text": "TIKI AFTER PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "TIM'S AFTER PENTECOST"
+      },
+      {
+        "count": 1,
+        "text": "TIM* AFTER PBNTECOST."
+      },
+      {
+        "count": 1,
+        "text": "TIMB  AFTER  PBNTECOST."
+      },
+      {
+        "count": 1,
+        "text": "TIMB  AFTER  PENTBCOST."
+      },
+      {
+        "count": 1,
+        "text": "TIMB  AFTER  PENTECOST"
+      },
+      {
+        "count": 1,
+        "text": "TIMB AFTBR PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "TIMB AFTER PBNTECOST"
+      },
+      {
+        "count": 1,
+        "text": "TIMB AFTER PENTBCOST."
+      },
+      {
+        "count": 1,
+        "text": "TIME  .  AFTER  PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "TIME  AFTEB  PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "TIME  AFTEK  PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "TIME  AFTER  PBNtECOST."
+      },
+      {
+        "count": 1,
+        "text": "TIME  AFTER  PENTBCOST."
+      },
+      {
+        "count": 1,
+        "text": "TIME  AFTER  PENTECOST*"
+      },
+      {
+        "count": 1,
+        "text": "TIME  AFTER  PENTEOOST."
+      },
+      {
+        "count": 1,
+        "text": "TIME  AFTER  PENTRCOST."
+      },
+      {
+        "count": 1,
+        "text": "TIME  AFTXB  PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "TIME AFT BR PBNTE008T"
+      },
+      {
+        "count": 1,
+        "text": "TIME AFT EE PENTECOST"
+      },
+      {
+        "count": 1,
+        "text": "TIME AFT&B PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "TIME AFTBB PENTECOST"
+      },
+      {
+        "count": 1,
+        "text": "TIME AFTBB. PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "TIME AFTBR PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "TIME AFTEB PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "TIME AFTEE PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "TIME AFTEH PBNTECOST."
+      },
+      {
+        "count": 1,
+        "text": "TIME AFTEK PENTECOST"
+      },
+      {
+        "count": 1,
+        "text": "TIME AFTER , PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "TIME AFTER PBNTB008T"
+      },
+      {
+        "count": 1,
+        "text": "TIME AFTER PBNTSCOST"
+      },
+      {
+        "count": 1,
+        "text": "TIME AFTER PEHTECOST"
+      },
+      {
+        "count": 1,
+        "text": "TIME AFTER PENT/BOOST."
+      },
+      {
+        "count": 1,
+        "text": "TIME AFTER PENTBCOST."
+      },
+      {
+        "count": 1,
+        "text": "TIME AFTER PENTBOOST"
+      },
+      {
+        "count": 1,
+        "text": "TIME AFTER PENTBOOST."
+      },
+      {
+        "count": 1,
+        "text": "TIME AFTER PENTEC08T"
+      },
+      {
+        "count": 1,
+        "text": "TIME AFTER PENTECOST*"
+      },
+      {
+        "count": 1,
+        "text": "TIME AFTER PENTECOST,"
+      },
+      {
+        "count": 1,
+        "text": "TIME AFTER PENTECObT"
+      },
+      {
+        "count": 1,
+        "text": "TIME AFTSB PENTECOST"
+      },
+      {
+        "count": 1,
+        "text": "TIMH AFTEH PENTECOST"
+      },
+      {
+        "count": 1,
+        "text": "TIMK  AFTER  PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "TIMK AFTKR PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "TIMS  AFTER  PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "TIMS AFTBR PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "TIMS AFTEB PENTECOST"
+      },
+      {
+        "count": 1,
+        "text": "TIMS AFTER PENTBCOST."
+      },
+      {
+        "count": 1,
+        "text": "TIMS AFTER. PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "TIXX AFTER PENTECOST"
+      },
+      {
+        "count": 1,
+        "text": "TRANSFIGURATION  OF  OUR  LORD.  297"
+      },
+      {
+        "count": 1,
+        "text": "TRANSFIGURATION  OF  OUR  LORD.  299"
+      },
+      {
+        "count": 1,
+        "text": "TRANSFIGURATION  OF  OUR  LORD.  301"
+      },
+      {
+        "count": 1,
+        "text": "TRANSFIGURATION  OF  OUR  LORD.  309"
+      },
+      {
+        "count": 1,
+        "text": "TRINITY 8UNDAT."
+      },
+      {
+        "count": 1,
+        "text": "TTMB AFTER PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "TTMH AFTER PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "TUESDAY  IK  HOLT  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "TUESDAY  IN  HOLY  WEEK"
+      },
+      {
+        "count": 1,
+        "text": "TUESDAY  IN  PA8SI0N  WEEK  137"
+      },
+      {
+        "count": 1,
+        "text": "TUESDAY  IN  PASSION  \"WEEK  139"
+      },
+      {
+        "count": 1,
+        "text": "TUESDAY  IN  PASSION  WBBK."
+      },
+      {
+        "count": 1,
+        "text": "TUESDAY AFTER TRINITY SUNDAY."
+      },
+      {
+        "count": 1,
+        "text": "TUESDAY AFTER TRINITY SUNDAY. 171"
+      },
+      {
+        "count": 1,
+        "text": "TUESDAY AFTER TRINITY SUNDAY. 179"
+      },
+      {
+        "count": 1,
+        "text": "TUESDAY OF QUINQUAGESIMA WEEK 201"
+      },
+      {
+        "count": 1,
+        "text": "TUESDAY OF SEPTUAGBSIMA WEEK"
+      },
+      {
+        "count": 1,
+        "text": "TUESDAY WITHIN THE OCTAVE OF THE ASCENSION 233"
+      },
+      {
+        "count": 1,
+        "text": "TUESDAY WITHIN THE OCTAVE. 391"
+      },
+      {
+        "count": 1,
+        "text": "TUESDAY WITHIN THE OCTAVE. 895"
+      },
+      {
+        "count": 1,
+        "text": "TUESDAY WITHIN THE OOTAVB. 401"
+      },
+      {
+        "count": 1,
+        "text": "TUESDAY,  FIRST  WEEK  OF  LENT"
+      },
+      {
+        "count": 1,
+        "text": "TUESDAY,  FIRST  WEEK  OF  LENT  151"
+      },
+      {
+        "count": 1,
+        "text": "TUESDAY,  FIRST  WEEK  OF  LENT  155"
+      },
+      {
+        "count": 1,
+        "text": "TUESDAY,  FOURTH  WEEK  OF  LENT  337"
+      },
+      {
+        "count": 1,
+        "text": "TUESDAY,  FOURTH  WEEK  OF  LENT  339"
+      },
+      {
+        "count": 1,
+        "text": "TUESDAY,  SECOND  WEEK  OF  LENT  213"
+      },
+      {
+        "count": 1,
+        "text": "TUESDAY,  THIRD  WEEK  OF  LENT"
+      },
+      {
+        "count": 1,
+        "text": "TWENTY  FIRST  SUNDAY"
+      },
+      {
+        "count": 1,
+        "text": "TWENTY-  FIRST  SUNDAY"
+      },
+      {
+        "count": 1,
+        "text": "TWENTY- FIRST  SUNDAY"
+      },
+      {
+        "count": 1,
+        "text": "TWENTY- THIRD  SUNDAY"
+      },
+      {
+        "count": 1,
+        "text": "TWENTY-SECOND  SUNDAY"
+      },
+      {
+        "count": 1,
+        "text": "TXMB AFTER PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "Tim AFTER PENTECOST"
+      },
+      {
+        "count": 1,
+        "text": "VBSPERS"
+      },
+      {
+        "count": 1,
+        "text": "VESPEBS"
+      },
+      {
+        "count": 1,
+        "text": "VI  CONTENTS,"
+      },
+      {
+        "count": 1,
+        "text": "VIGIL  OF  THE  ASSUMPTION."
+      },
+      {
+        "count": 1,
+        "text": "WEBNE8DAY  IN  PASSION  WEEK  143"
+      },
+      {
+        "count": 1,
+        "text": "WEDITESDAY IN EASTER WEEK : MASS 249"
+      },
+      {
+        "count": 1,
+        "text": "WEDNESDAY  IN  EMBER  WEEK  163"
+      },
+      {
+        "count": 1,
+        "text": "WEDNESDAY  IN  EMBER  WEEK."
+      },
+      {
+        "count": 1,
+        "text": "WEDNESDAY  IN  HOLT  WEEK  283"
+      },
+      {
+        "count": 1,
+        "text": "WEDNESDAY  IN  HOLY  WEEK  285"
+      },
+      {
+        "count": 1,
+        "text": "WEDNESDAY  IN  HOLY  WEEK  287"
+      },
+      {
+        "count": 1,
+        "text": "WEDNESDAY  IN  HOLY  WEEK  299"
+      },
+      {
+        "count": 1,
+        "text": "WEDNESDAY  IS  EMBER  WEEK  161"
+      },
+      {
+        "count": 1,
+        "text": "WEDNESDAY AFTER TRINITY SUNDAY. 18/"
+      },
+      {
+        "count": 1,
+        "text": "WEDNESDAY AFTER TRINITY SUNDAY. 185"
+      },
+      {
+        "count": 1,
+        "text": "WEDNESDAY AFTER TRINITY SUNDAY. 191"
+      },
+      {
+        "count": 1,
+        "text": "WEDNESDAY AFTER TRINITY SUNDAY. 193"
+      },
+      {
+        "count": 1,
+        "text": "WEDNESDAY AFTER TRINITY SUNDAY. 197"
+      },
+      {
+        "count": 1,
+        "text": "WEDNESDAY AFTER TRINITY SUNDAY. 198"
+      },
+      {
+        "count": 1,
+        "text": "WEDNESDAY AFTER TRINITY SUNDAY. 201"
+      },
+      {
+        "count": 1,
+        "text": "WEDNESDAY IN EASTER WEBK 265"
+      },
+      {
+        "count": 1,
+        "text": "WEDNESDAY IN EASTER WEEK 261"
+      },
+      {
+        "count": 1,
+        "text": "WEDNESDAY IN EASTER WEEK 263"
+      },
+      {
+        "count": 1,
+        "text": "WEDNESDAY IN WHITSUN WEEK 389"
+      },
+      {
+        "count": 1,
+        "text": "WEDNESDAY IN WHITSUN WEEK S93"
+      },
+      {
+        "count": 1,
+        "text": "WEDNESDAY WITHIN THE OCTAVE. 409"
+      },
+      {
+        "count": 1,
+        "text": "WEDNESDAY WITHIN THE OCTAVE. 411"
+      },
+      {
+        "count": 1,
+        "text": "WEDNESDAY WITHIN THE OCTAVE. 415"
+      },
+      {
+        "count": 1,
+        "text": "WEDNESDAY WITHIN THE OCTAVE. 417"
+      },
+      {
+        "count": 1,
+        "text": "WEDNESDAY,  2ND  WEEK  AFTER  EASTER.  127"
+      },
+      {
+        "count": 1,
+        "text": "WEDNESDAY,  2ND  WEEK  AFTER  EASTER.  129"
+      },
+      {
+        "count": 1,
+        "text": "WEDNESDAY,  3RD  WEEK  AFTER  EASTER.  177"
+      },
+      {
+        "count": 1,
+        "text": "WEDNESDAY,  5TH  WEEK  AFTER  EASTER.  289"
+      },
+      {
+        "count": 1,
+        "text": "WEDNESDAY,  FOUBTH  WEEK  OF  LENT  357"
+      },
+      {
+        "count": 1,
+        "text": "WEDNESDAY,  FOURTH  WEEK  OF  LENT  345"
+      },
+      {
+        "count": 1,
+        "text": "WEDNESDAY,  FOURTH  WEEK  OF  LENT  351"
+      },
+      {
+        "count": 1,
+        "text": "WEDNESDAY,  FOURTH  WEEK  OF  LENT  353"
+      },
+      {
+        "count": 1,
+        "text": "WEDNESDAY,  FOURTH  WEEK  OF  LENT  355"
+      },
+      {
+        "count": 1,
+        "text": "WEDNESDAY,  FOURTH  WEEK  OF  LENT  361"
+      },
+      {
+        "count": 1,
+        "text": "WEDNESDAY,  SECOND  WEEK  OF  LENT  217"
+      },
+      {
+        "count": 1,
+        "text": "WEDNESDAY,  THIRD  WEEK  OF  LENT  279"
+      },
+      {
+        "count": 1,
+        "text": "WEDNESDAY,  THIRD  WEEK  OP  LENT  281"
+      },
+      {
+        "count": 1,
+        "text": "WEDNESDAY,  THIRD  WEEK  OP  LENT  283"
+      },
+      {
+        "count": 1,
+        "text": "WEDNESDAY, WITHIN THE OCTAVE. 407"
+      },
+      {
+        "count": 1,
+        "text": "WHIT MONDAY"
+      },
+      {
+        "count": 1,
+        "text": "WHIT MONDAY! MASS"
+      },
+      {
+        "count": 1,
+        "text": "WHIT MONDAY: MASS"
+      },
+      {
+        "count": 1,
+        "text": "WHIT SUNDAY: TIERCE"
+      },
+      {
+        "count": 1,
+        "text": "WHIT SUNDAY: VESPERS"
+      },
+      {
+        "count": 1,
+        "text": "Whit Sunday"
+      },
+      {
+        "count": 1,
+        "text": "Whit Tuesday."
+      },
+      {
+        "count": 1,
+        "text": "XIME AFTER PENTECOST."
+      },
+      {
+        "count": 1,
+        "text": "Yl CONTENTS."
+      },
+      {
+        "count": 1,
+        "text": "feOLY  SATURDAY:   MORNING  SERVICE  627"
+      },
+      {
+        "count": 1,
+        "text": "• CORPUS CHRISTI."
+      },
+      {
+        "count": 1,
+        "text": "•WEDNESDAY IN EASTER WEEK : MASS"
+      }
+    ],
+    "rules": {
+      "R1": {
+        "lines": 392,
+        "words": 7056
+      },
+      "R2": {
+        "lines": 6802,
+        "words": 15448
+      },
+      "R3": {
+        "lines": 4638,
+        "words": 4638
+      },
+      "R4": {
+        "lines": 4525,
+        "words": 13482
+      }
+    },
+    "wordsInCleanedFiles": 2541961
+  },
+  "phaseSeconds": 7.968,
+  "archive": {
+    "format": "zstd",
+    "bytes": 25250353,
+    "sha256": "458a46a5e9ae6c9a285818a8d242f37bf22b877655fa8f7da16bf6343b3ab215",
+    "rawSha256": "ba450531f0d0f3565cb065b80fe0a09bd2bb484963658f50d16db990778a43fb",
+    "parts": [
+      {
+        "filename": "book.sqlite.zst.part000",
+        "bytes": 3000000,
+        "sha256": "826da14c3feb011cdcbc70724e4539ccf90efcec4da226b1cecc107a15b5df6c"
+      },
+      {
+        "filename": "book.sqlite.zst.part001",
+        "bytes": 3000000,
+        "sha256": "a7a6ca776e815d490769ebdc744b05e3b3f17cde2405904beac07d44ce5e75bb"
+      },
+      {
+        "filename": "book.sqlite.zst.part002",
+        "bytes": 3000000,
+        "sha256": "ec753e00d9375bd4f66e1a6e661aa0061d08c41abc890fa96a89be474d23a702"
+      },
+      {
+        "filename": "book.sqlite.zst.part003",
+        "bytes": 3000000,
+        "sha256": "b85e6b2a3253b9f6215a11592f2ba5c0f071f3fc338b8b5bb17f1ed58277b603"
+      },
+      {
+        "filename": "book.sqlite.zst.part004",
+        "bytes": 3000000,
+        "sha256": "605db4409c118c78f73cd465c0239a7212a296fdf2e37a3814562312d7a0f215"
+      },
+      {
+        "filename": "book.sqlite.zst.part005",
+        "bytes": 3000000,
+        "sha256": "cfc042cf628ad424d19ba3c533bc0b119f681292fd2a9fadd266dbad5e7fd2ae"
+      },
+      {
+        "filename": "book.sqlite.zst.part006",
+        "bytes": 3000000,
+        "sha256": "36f3632eda7db4e8e0c736271c2184a39493f9f6fca9893392ce8257835e8c8a"
+      },
+      {
+        "filename": "book.sqlite.zst.part007",
+        "bytes": 3000000,
+        "sha256": "5c9e933aa5b9bdf9fa0fa2118ac58783e47b2791f99d1bf53e0d5e12c1147b18"
+      },
+      {
+        "filename": "book.sqlite.zst.part008",
+        "bytes": 1250353,
+        "sha256": "2394c3fb0951ce336d19cd8c627a72796ecb21addfcc5c1e5ff4ef30a2083710"
+      }
+    ],
+    "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length."
+  }
+}

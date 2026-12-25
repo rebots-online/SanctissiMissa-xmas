@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.1.0",
+  "catalogueId": "C023",
+  "title": "The Faith of Our Fathers",
+  "sourceStatus": "acquired",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "author": "James Gibbons",
+    "catalogueId": "C023",
+    "rights": "No complete rights clearance recorded; internal acquisition only, publication hold.",
+    "rightsEvidence": [
+      {
+        "checkedDate": "2026-12-23",
+        "evidenceUrl": "https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/blob/05d0029395cee697416d1634d2d9a8c2adeb44d1/services/bookstore/acquisition/inbox/C023/pg-27435/metadata.yaml",
+        "licencePolicyUrl": "https://www.gutenberg.org/policy/license.html",
+        "metadataBlobSha": "bda8fa46430d8f0e8b3ac1b14ac18f31ececa61b",
+        "originalCatalogueUrl": "https://www.gutenberg.org/ebooks/27435",
+        "scope": "Source assertion only; US public domain, not territorial clearance or publication approval",
+        "sourceId": "27435",
+        "sourceSha256": "52a1b91199366aab3163ae3939b7556e028c97ecfe18f5ccb5cbb92f6397f785",
+        "statement": "Public domain in the USA."
+      }
+    ],
+    "sourceCompleteness": "exact acquisition batch source(s) verified; edition completeness and publication rights not yet verified",
+    "sourceUrls": [
+      "https://www.gutenberg.org/ebooks/27435"
+    ],
+    "status": "acquired",
+    "title": "The Faith of Our Fathers"
+  },
+  "sources": [
+    {
+      "source_identity": "C023:source:0:52a1b91199366aab3163ae3939b7556e028c97ecfe18f5ccb5cbb92f6397f785",
+      "sha256": "52a1b91199366aab3163ae3939b7556e028c97ecfe18f5ccb5cbb92f6397f785",
+      "byte_length": 769261,
+      "source_url": "https://github.com/GITenberg/The-Faith-of-Our-Fathers_27435/blob/master/27435-0.txt"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 1,
+    "nodes": 2506,
+    "edges": 2505,
+    "text_blocks": 2504,
+    "reader_order": 2504,
+    "search": 2504,
+    "embedding_inputs": 2511,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "HAS_SECTION": 2505
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 2511,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 5636096,
+    "sha256": "2eca36b144dab13b0da7666d07d01886c8c6f7e3c4f10c90d90e537b300fd83c",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-24T16:12:37Z",
+  "readerExclusions": {
+    "frontMatterBlocks": 0,
+    "linkParagraphs": 0
+  },
+  "phaseSeconds": 0.256,
+  "archive": {
+    "format": "zstd",
+    "bytes": 938555,
+    "sha256": "2d574024117dc0518ce5642d127cba104d3f8b57733f47b36cbff046b5adc82e",
+    "rawSha256": "2eca36b144dab13b0da7666d07d01886c8c6f7e3c4f10c90d90e537b300fd83c",
+    "repositoryPath": "services/bookstore/acquisition/processed/C023/snapshots/2eca36b144dab13b0da7666d07d01886c8c6f7e3c4f10c90d90e537b300fd83c/book.sqlite.zst"
+  }
+}

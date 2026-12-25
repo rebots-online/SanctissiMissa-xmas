@@ -1,0 +1,9 @@
+{
+  "disposition": "verified-build-only",
+  "inventory_sha256": "bbdaf06452fcca1bf20e18927237ad53aaacc587243d2201b2752d686de3a2b2",
+  "product": "sanctissimissa",
+  "reserved_revision": "d447e12357a80c1ff8257817a4703e9514c34baf",
+  "schema": 1,
+  "source_run_id": 51676039961,
+  "version": "3.32.69172"
+}

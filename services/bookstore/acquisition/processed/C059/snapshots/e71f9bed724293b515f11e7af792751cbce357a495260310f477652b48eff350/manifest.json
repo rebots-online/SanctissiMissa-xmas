@@ -1,0 +1,699 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.1.0",
+  "catalogueId": "C059",
+  "title": "Holy Sacrifice of the Mass",
+  "sourceStatus": "acquired",
+  "publication": "Private intake and QA; exact source evidence and complete-source hash verified, no public promotion.",
+  "sourceAssessment": {
+    "acquisitionBatch": "services/bookstore/acquisition/inbox/batch-2026-12-23-exact-archive-originals.json",
+    "author": "Nicholas Gihr",
+    "catalogueId": "C059",
+    "priorRegisteredAuthor": "Nikolaus Gihr",
+    "priorRegisteredTitle": "Holy Sacrifice of the Mass: dogmatically, liturgically and ascetically explained",
+    "priorRights": "No complete rights clearance recorded; internal acquisition only, publication hold.",
+    "priorSourceCompleteness": "not acquired",
+    "priorSourceStatus": "missing",
+    "rights": "Private intake and QA; exact source evidence and complete-source hash verified, no public promotion.",
+    "sourceCompleteness": "Full archive OCR includes title/imprimatur, contents, whole work and alphabetical index through Z. Complete provider OCR byte set; scan-level collation (OCR legibility) pending, not an excerpt product.",
+    "sourceScopeAudit": {
+      "completePrintedEditionAttested": false,
+      "exactRequestedEdition": true,
+      "independentLineByLineComparison": false,
+      "providerSha1AndMD5Verified": true,
+      "selectedWorkContentAcquired": true,
+      "sourceSetCoverageVerified": true
+    },
+    "sourceUrls": [
+      "https://archive.org/details/holysacrificeofm00gihriala",
+      "https://archive.org/details/TheHolySacrificeOfTheMass1902",
+      "https://archive.org/download/TheHolySacrificeOfTheMass1902/TheHolySacrificeOfTheMass1902_djvu.txt",
+      "https://openlibrary.org/books/OL26325098M/The_Holy_Sacrifice_Of_The_Mass"
+    ],
+    "status": "acquired",
+    "title": "Holy Sacrifice of the Mass"
+  },
+  "sources": [
+    {
+      "source_identity": "C059:source:0:08f27c737526e27507ce332dc9f25b3f6e4526630be0b655de3c9b13cf9f1c0f",
+      "sha256": "08f27c737526e27507ce332dc9f25b3f6e4526630be0b655de3c9b13cf9f1c0f",
+      "byte_length": 3010783,
+      "source_url": "https://archive.org/download/TheHolySacrificeOfTheMass1902/TheHolySacrificeOfTheMass1902_djvu.txt"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 1,
+    "nodes": 5540,
+    "edges": 5539,
+    "text_blocks": 5538,
+    "reader_order": 5538,
+    "search": 5538,
+    "embedding_inputs": 5842,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "HAS_SECTION": 5539
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 5842,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 19824640,
+    "sha256": "e71f9bed724293b515f11e7af792751cbce357a495260310f477652b48eff350",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-24T16:48:12Z",
+  "readerExclusions": {
+    "frontMatterBlocks": 0,
+    "linkParagraphs": 0
+  },
+  "cleaning": {
+    "checks": "passed",
+    "filesCleaned": 1,
+    "removedHeadings": [
+      {
+        "count": 136,
+        "text": "II.  Liturgical  and  Ascetical  Part."
+      },
+      {
+        "count": 40,
+        "text": "II.  Liturgical  and  Ascetical  Part ."
+      },
+      {
+        "count": 26,
+        "text": "I.  Dogmatical  and  Ascetical  Part."
+      },
+      {
+        "count": 23,
+        "text": "J.  Dogmatical  and  Ascetical  Part ."
+      },
+      {
+        "count": 19,
+        "text": "I.  Dogmatical  and  Ascetical  Part ."
+      },
+      {
+        "count": 12,
+        "text": "29.  The  Sacerdotal  Vestments."
+      },
+      {
+        "count": 9,
+        "text": "II.  Liturgical  and  Aacetical  Part."
+      },
+      {
+        "count": 8,
+        "text": "/.  Dogmatical  and  Ascetical  Part ."
+      },
+      {
+        "count": 8,
+        "text": "II.  Liturgical  and  Ascctical  Part."
+      },
+      {
+        "count": 6,
+        "text": "41.  The  Intermediate  Chant."
+      },
+      {
+        "count": 6,
+        "text": "60.  The  Consecration."
+      },
+      {
+        "count": 6,
+        "text": "84.  Introductory  Prayers."
+      },
+      {
+        "count": 5,
+        "text": "39.  The  Collect."
+      },
+      {
+        "count": 5,
+        "text": "66.  The  Preface."
+      },
+      {
+        "count": 5,
+        "text": "88.  The  Gloria."
+      },
+      {
+        "count": 5,
+        "text": "II.  Liturgical  and  Atcetical  Part."
+      },
+      {
+        "count": 4,
+        "text": "26.  The  Christian  Altar."
+      },
+      {
+        "count": 4,
+        "text": "55.  The  Preface."
+      },
+      {
+        "count": 4,
+        "text": "72.  The  Conclusion."
+      },
+      {
+        "count": 4,
+        "text": "II . Liturgical  and  Ascetical  Part ."
+      },
+      {
+        "count": 4,
+        "text": "IL  Liturgical  and  Ascetical  Part ."
+      },
+      {
+        "count": 4,
+        "text": "SO.  The  Liturgical  Colors."
+      },
+      {
+        "count": 3,
+        "text": "42.  The  Gospel."
+      },
+      {
+        "count": 3,
+        "text": "46.  The  Sacrificial  Elements."
+      },
+      {
+        "count": 3,
+        "text": "69.  The  Last  Preparatory  Prayers  for  Communion."
+      },
+      {
+        "count": 3,
+        "text": "70.  The  Communion  of  the  Celebrant."
+      },
+      {
+        "count": 3,
+        "text": "86.  The  Introit."
+      },
+      {
+        "count": 3,
+        "text": "89.  The  Collect."
+      },
+      {
+        "count": 3,
+        "text": "II.  Liturgical  and  A&cetical  Part."
+      },
+      {
+        "count": 3,
+        "text": "II.  Liturgical  and  AsceticaX  Part."
+      },
+      {
+        "count": 3,
+        "text": "II.  Liturgical  and  AsceticcU  Part."
+      },
+      {
+        "count": 3,
+        "text": "II.  Liturgical  and  Asceticcd  Part."
+      },
+      {
+        "count": 3,
+        "text": "S3.  Preliminary  Remarks."
+      },
+      {
+        "count": 2,
+        "text": "/.  Dogmatical  and  Ascetical  Part."
+      },
+      {
+        "count": 2,
+        "text": "25.  Preliminary  Remarks."
+      },
+      {
+        "count": 2,
+        "text": "28.  The  Chalice  and  Appurtenances ."
+      },
+      {
+        "count": 2,
+        "text": "33.  Preliminary  Remarks."
+      },
+      {
+        "count": 2,
+        "text": "36.  The  Introit."
+      },
+      {
+        "count": 2,
+        "text": "39.  The  Collect ."
+      },
+      {
+        "count": 2,
+        "text": "48.  The  Creed ."
+      },
+      {
+        "count": 2,
+        "text": "48.  The  Offering  of  the  Chalice."
+      },
+      {
+        "count": 2,
+        "text": "54.  The  Orate  Fratres  and  the  Secreta."
+      },
+      {
+        "count": 2,
+        "text": "7.  Dogmatical  and  Ascetical  Part ."
+      },
+      {
+        "count": 2,
+        "text": "70 . The  Communion  of  the  Celebrant ."
+      },
+      {
+        "count": 2,
+        "text": "71.  The  Thanksgiving ."
+      },
+      {
+        "count": 2,
+        "text": "84.  Introductory  Prayers ."
+      },
+      {
+        "count": 2,
+        "text": "Alphabetical  Index ."
+      },
+      {
+        "count": 2,
+        "text": "I . Dogmatical  and  Ascetical  Part."
+      },
+      {
+        "count": 2,
+        "text": "I.  Dogmatical  and  Aicetical  Part."
+      },
+      {
+        "count": 2,
+        "text": "I.  Dogmatical  and  Atcetical  Part."
+      },
+      {
+        "count": 2,
+        "text": "II,  Liturgical  and  Ascetical  Part ."
+      },
+      {
+        "count": 2,
+        "text": "II.  Liturgical  and  Aicetical  Part."
+      },
+      {
+        "count": 2,
+        "text": "L Dogmatical  and  Ascetical  Part ."
+      },
+      {
+        "count": 1,
+        "text": "$9.  The  Collect ."
+      },
+      {
+        "count": 1,
+        "text": "/.  Dogmatical  and  Aicetical  Part."
+      },
+      {
+        "count": 1,
+        "text": "/.  Dogmatical  and  Ascctical  Part ."
+      },
+      {
+        "count": 1,
+        "text": "/.  Dogmatical  and  Ascetical  Dart."
+      },
+      {
+        "count": 1,
+        "text": "//.  Liturgical  and  Ascetical  Part ."
+      },
+      {
+        "count": 1,
+        "text": "1 . On  the  Virtue  of  Religion ."
+      },
+      {
+        "count": 1,
+        "text": "1.  On  the  Virtue  of  Religion ."
+      },
+      {
+        "count": 1,
+        "text": "118  I.  Dogmatical  and  Ascetical  Part."
+      },
+      {
+        "count": 1,
+        "text": "168  J.  Dogmatical  and  Ascetical  Part ."
+      },
+      {
+        "count": 1,
+        "text": "2.  On  the  Virtue  of  Religion ."
+      },
+      {
+        "count": 1,
+        "text": "2.  Sacrifice  in  its  Proper  Sense ."
+      },
+      {
+        "count": 1,
+        "text": "210  I.  Dogmatical  and  Ascetical  Part."
+      },
+      {
+        "count": 1,
+        "text": "24  I.  Dogmatical  and  Aacetical  Part."
+      },
+      {
+        "count": 1,
+        "text": "258  II.  Liturgical  and  Ascetical  Part ."
+      },
+      {
+        "count": 1,
+        "text": "28.  The  Chalice  and  Appurtenances."
+      },
+      {
+        "count": 1,
+        "text": "29*  The  .Sacerdotal  Vestments ."
+      },
+      {
+        "count": 1,
+        "text": "29.  The  Sacerdotal  Vestments ."
+      },
+      {
+        "count": 1,
+        "text": "30.  The  Liturgical  Colors ."
+      },
+      {
+        "count": 1,
+        "text": "30.  The  Liturgical  Colors."
+      },
+      {
+        "count": 1,
+        "text": "33.  Preliminary  Remarks ."
+      },
+      {
+        "count": 1,
+        "text": "34.  Introductory  Prayers ."
+      },
+      {
+        "count": 1,
+        "text": "34.  Introductory  Prayers."
+      },
+      {
+        "count": 1,
+        "text": "35.  The  Incensing  of  the  Altar."
+      },
+      {
+        "count": 1,
+        "text": "39.  The  Collecl."
+      },
+      {
+        "count": 1,
+        "text": "41 . The  Intermediate  Chant ."
+      },
+      {
+        "count": 1,
+        "text": "41.  The  Intermediate  Chant ."
+      },
+      {
+        "count": 1,
+        "text": "41.  The  Intermediate  Chant.  449"
+      },
+      {
+        "count": 1,
+        "text": "42.  The  Goepel."
+      },
+      {
+        "count": 1,
+        "text": "42.  The  Oospel."
+      },
+      {
+        "count": 1,
+        "text": "424  II.  Liturgical  and  Ascetical  Part ."
+      },
+      {
+        "count": 1,
+        "text": "428  II . Liturgical  and  Ascetical  Part ."
+      },
+      {
+        "count": 1,
+        "text": "434  II.  Liturgical  and  Ascetical  Part."
+      },
+      {
+        "count": 1,
+        "text": "45.  The  Offertory  Chant."
+      },
+      {
+        "count": 1,
+        "text": "46.  The  Offertory  Chant ."
+      },
+      {
+        "count": 1,
+        "text": "46.  The  Offertory  Chant."
+      },
+      {
+        "count": 1,
+        "text": "46.  The  Sacrificial  Elements ."
+      },
+      {
+        "count": 1,
+        "text": "47.  The  Offering  of  the  Host."
+      },
+      {
+        "count": 1,
+        "text": "47.  The  Offering  of  the  Ho»t."
+      },
+      {
+        "count": 1,
+        "text": "472  II.  Liturgical  and  Ascetical  Part."
+      },
+      {
+        "count": 1,
+        "text": "48.  The  Creed."
+      },
+      {
+        "count": 1,
+        "text": "512  II.  Liturgical  and  Ascetical  Part."
+      },
+      {
+        "count": 1,
+        "text": "55.  The  Preface ."
+      },
+      {
+        "count": 1,
+        "text": "584  II.  Liturgical  and  Ascetical  Part."
+      },
+      {
+        "count": 1,
+        "text": "592  II.  Liturgical  and  Ascetical  Part."
+      },
+      {
+        "count": 1,
+        "text": "598  II.  Liturgical  and  Ascetical  Part ."
+      },
+      {
+        "count": 1,
+        "text": "6.  The  Highpriesthood  of  Jems  Christ ."
+      },
+      {
+        "count": 1,
+        "text": "60 . The  Consecration ."
+      },
+      {
+        "count": 1,
+        "text": "60.  The  Oblation  Invocation."
+      },
+      {
+        "count": 1,
+        "text": "618  II.  Liturgical  and  Ascetical  Pari."
+      },
+      {
+        "count": 1,
+        "text": "62.  The  Washing  of  the  Hands."
+      },
+      {
+        "count": 1,
+        "text": "64.  The  Conclusion  of  the  Canon."
+      },
+      {
+        "count": 1,
+        "text": "646  II.  Liturgical  and  Ascetical  Part."
+      },
+      {
+        "count": 1,
+        "text": "66.  The  Pater  Nosier  and  its  Appendix."
+      },
+      {
+        "count": 1,
+        "text": "66.  The  Pater  Noster  and  its  Appendix."
+      },
+      {
+        "count": 1,
+        "text": "660  II.  Liturgical  and  Ascetical  Part ."
+      },
+      {
+        "count": 1,
+        "text": "678  II.  Liturgical  and  Ascetical  Part."
+      },
+      {
+        "count": 1,
+        "text": "71.  The  Thanksgiving."
+      },
+      {
+        "count": 1,
+        "text": "71.  The  Thanksgiving.  751"
+      },
+      {
+        "count": 1,
+        "text": "72.  The  Conclusion ."
+      },
+      {
+        "count": 1,
+        "text": "726  II.  Liturgical  and  Ascetical  Part."
+      },
+      {
+        "count": 1,
+        "text": "764  II.  Liturgical  and  Ascetical  Part."
+      },
+      {
+        "count": 1,
+        "text": "78.  The  Conclusion ."
+      },
+      {
+        "count": 1,
+        "text": "87.  The  Kyrie."
+      },
+      {
+        "count": 1,
+        "text": "88.  The  Gloria ."
+      },
+      {
+        "count": 1,
+        "text": "89.  The  Collect ."
+      },
+      {
+        "count": 1,
+        "text": "Alphabetical  Index.  775"
+      },
+      {
+        "count": 1,
+        "text": "I . Dogmatical  and  Ascetical  Part ."
+      },
+      {
+        "count": 1,
+        "text": "I.  Dogmatical  and  Ascctical  Part."
+      },
+      {
+        "count": 1,
+        "text": "I.  Dogmatical  and  Asceticai  Part ."
+      },
+      {
+        "count": 1,
+        "text": "I.  Dogmatical  and  Asceticai  Part."
+      },
+      {
+        "count": 1,
+        "text": "I.  Dogmatical  and  Ascetical  Part •"
+      },
+      {
+        "count": 1,
+        "text": "I.  Dogmatical  and  Asceticcd  Part ."
+      },
+      {
+        "count": 1,
+        "text": "I.  Dogmatical  and  AsceticdL  Part."
+      },
+      {
+        "count": 1,
+        "text": "I.  Dogmatical  and  Atcelical  Part."
+      },
+      {
+        "count": 1,
+        "text": "II.  Liturgical  and  A&cetical  Part ."
+      },
+      {
+        "count": 1,
+        "text": "II.  Liturgical  and  Accetical  Part."
+      },
+      {
+        "count": 1,
+        "text": "II.  Liturgical  and  Aecetical  Part."
+      },
+      {
+        "count": 1,
+        "text": "II.  Liturgical  and  Ascctical  Part ."
+      },
+      {
+        "count": 1,
+        "text": "II.  Liturgical  and  Ascetical  Part"
+      },
+      {
+        "count": 1,
+        "text": "II.  Liturgical  and  Ascetical  Part.  ."
+      },
+      {
+        "count": 1,
+        "text": "II.  Liturgical  and  Awetical  Part."
+      },
+      {
+        "count": 1,
+        "text": "IP  Liturgical  and  Ascetical  Part ."
+      },
+      {
+        "count": 1,
+        "text": "J.  Dogmatical  and  Aecetical  Part ."
+      },
+      {
+        "count": 1,
+        "text": "SO . The  Liturgical  Colors ."
+      },
+      {
+        "count": 1,
+        "text": "SU.  Introductory  Prayers."
+      },
+      {
+        "count": 1,
+        "text": "The  Preparatory  Divine  Service.  345"
+      },
+      {
+        "count": 1,
+        "text": "US.  The  Creed.  489"
+      },
+      {
+        "count": 1,
+        "text": "£.  Sacrifice  in  its  Proper  Sense."
+      },
+      {
+        "count": 1,
+        "text": "£6.  The  Christian  Altar."
+      },
+      {
+        "count": 1,
+        "text": "£9.  The  Sacerdotal  Vestments."
+      }
+    ],
+    "rules": {
+      "R2": {
+        "lines": 858,
+        "words": 2322
+      },
+      "R3": {
+        "lines": 586,
+        "words": 586
+      },
+      "R4": {
+        "lines": 506,
+        "words": 2543
+      }
+    },
+    "wordsInCleanedFiles": 440925
+  },
+  "phaseSeconds": 1.395,
+  "archive": {
+    "format": "zstd",
+    "bytes": 3465465,
+    "sha256": "b3effcd74307a3422c44eed3396cc865c22d5c3f3c46251208d3e7b482c79c37",
+    "rawSha256": "e71f9bed724293b515f11e7af792751cbce357a495260310f477652b48eff350",
+    "parts": [
+      {
+        "filename": "book.sqlite.zst.part000",
+        "bytes": 3000000,
+        "sha256": "37d25e8bcbd6afa0a686bd8696bf908e5fd6df8dd0d1421a60916699f9e1e07a"
+      },
+      {
+        "filename": "book.sqlite.zst.part001",
+        "bytes": 465465,
+        "sha256": "9caafc2658dc9fd0e0eeb8a74ee650a5b76afec2ebafe9e0d562e1a5e38aa353"
+      }
+    ],
+    "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length."
+  }
+}

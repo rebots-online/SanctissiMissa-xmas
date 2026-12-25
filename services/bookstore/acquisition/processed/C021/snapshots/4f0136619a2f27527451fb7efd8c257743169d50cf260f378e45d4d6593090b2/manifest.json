@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.0.0",
+  "catalogueId": "C021",
+  "title": "Catechism of the Council of Trent",
+  "sourceStatus": "acquired",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "author": "Catholic Church; Jeremiah Donovan",
+    "catalogueId": "C021",
+    "rights": "Private processing only; clickable source evidence per file. No commercial release authorized.",
+    "sourceCompleteness": "Complete English catechism proper through Amen; Lucas Brothers Baltimore 1829 Donovan translation, not the registered 1833 J. Myres printing. Alternate source expressly omits Latin Praxis Catechismi and general index; these must be recovered from the full facsimile before claiming a complete printed edition. No release.",
+    "sourceScopeAudit": {
+      "completePrintedEditionAttested": false,
+      "exactRequestedEdition": false,
+      "independentLineByLineComparison": false,
+      "selectedWorkContentAcquired": true,
+      "sourceSetCoverageVerified": true
+    },
+    "sourceUrls": [
+      "https://archive.org/details/thecatechismofth00donouoft"
+    ],
+    "status": "acquired",
+    "title": "Catechism of the Council of Trent"
+  },
+  "sources": [
+    {
+      "source_identity": "C021:source:0:80f527f856ffbf290f6f0885b0ffe0d2dff989cb4697db28eb19b64efd94c51e",
+      "sha256": "80f527f856ffbf290f6f0885b0ffe0d2dff989cb4697db28eb19b64efd94c51e",
+      "byte_length": 1180581,
+      "source_url": "https://github.com/BibliothecaCatholica/bibliotheca-catholica/blob/e311a178511681c32a30358ee6b57222cc45ed76/data/texts/ia-thecatechismofth00donouoft-r2.txt"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 1,
+    "nodes": 2372,
+    "edges": 2371,
+    "text_blocks": 2370,
+    "reader_order": 2370,
+    "search": 2370,
+    "embedding_inputs": 2491,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "HAS_SECTION": 2371
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 2491,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 8126464,
+    "sha256": "4f0136619a2f27527451fb7efd8c257743169d50cf260f378e45d4d6593090b2",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-23T20:26:27Z",
+  "archive": {
+    "format": "zstd",
+    "bytes": 2126715,
+    "sha256": "b7e8c6a389b9872bac053a59289782ed85978ed17d19dd2bd32a2a31ed8d56a9",
+    "rawSha256": "4f0136619a2f27527451fb7efd8c257743169d50cf260f378e45d4d6593090b2",
+    "parts": [
+      {
+        "filename": "book.sqlite.zst",
+        "bytes": 2126715,
+        "sha256": "b7e8c6a389b9872bac053a59289782ed85978ed17d19dd2bd32a2a31ed8d56a9"
+      }
+    ],
+    "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length.",
+    "verifiedBy": "Local compressed/decompressed digest, SQLite quick_check, foreign_key_check and all table counts checked against manifest."
+  }
+}
