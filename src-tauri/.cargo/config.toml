@@ -1,0 +1,14 @@
+# Android release libraries must load on both 4 KB and 16 KB page devices.
+[target.aarch64-linux-android]
+rustflags = [
+  "-C", "link-arg=-Wl,-z,max-page-size=16384",
+  "-C", "link-arg=-Wl,-z,common-page-size=16384",
+  "-C", "link-arg=-Wl,--build-id",
+]
+
+[target.armv7-linux-androideabi]
+rustflags = [
+  "-C", "link-arg=-Wl,-z,max-page-size=16384",
+  "-C", "link-arg=-Wl,-z,common-page-size=16384",
+  "-C", "link-arg=-Wl,--build-id",
+]

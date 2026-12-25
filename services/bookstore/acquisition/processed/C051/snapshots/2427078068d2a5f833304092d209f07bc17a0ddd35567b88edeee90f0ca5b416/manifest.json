@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.1.0",
+  "catalogueId": "C051",
+  "title": "Glories of Mary",
+  "sourceStatus": "acquired",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "author": "Alphonsus Liguori",
+    "catalogueId": "C051",
+    "rights": "No complete rights clearance recorded; internal acquisition only, publication hold.",
+    "rightsEvidence": [
+      {
+        "checkedDate": "2026-12-23",
+        "evidenceUrl": "https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/blob/05d0029395cee697416d1634d2d9a8c2adeb44d1/services/bookstore/acquisition/inbox/C051/pg-72411/metadata.yaml",
+        "licencePolicyUrl": "https://www.gutenberg.org/policy/license.html",
+        "metadataBlobSha": "bd26657126c1dac28524703e787d5a88cc7162d0",
+        "originalCatalogueUrl": "https://www.gutenberg.org/ebooks/72411",
+        "scope": "Source assertion only; US public domain, not territorial clearance or publication approval",
+        "sourceId": "72411",
+        "sourceSha256": "aaae0e3e8a98174d0d5e65d86e6e3f2d601429515c95744a3b3f6dad598ef556",
+        "statement": "Public domain in the USA."
+      }
+    ],
+    "sourceCompleteness": "exact acquisition batch source(s) verified; edition completeness and publication rights not yet verified",
+    "sourceUrls": [
+      "https://www.gutenberg.org/ebooks/72411",
+      "https://www.gutenberg.org/files/72411/72411-h/72411-h.htm"
+    ],
+    "status": "acquired",
+    "title": "Glories of Mary"
+  },
+  "sources": [
+    {
+      "source_identity": "C051:source:0:aaae0e3e8a98174d0d5e65d86e6e3f2d601429515c95744a3b3f6dad598ef556",
+      "sha256": "aaae0e3e8a98174d0d5e65d86e6e3f2d601429515c95744a3b3f6dad598ef556",
+      "byte_length": 1212329,
+      "source_url": "https://github.com/GITenberg/The-glories-of-Mary_72411/blob/master/72411-0.txt"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 1,
+    "nodes": 3257,
+    "edges": 3256,
+    "text_blocks": 3255,
+    "reader_order": 3255,
+    "search": 3255,
+    "embedding_inputs": 3393,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "HAS_SECTION": 3256
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 3393,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 8708096,
+    "sha256": "2427078068d2a5f833304092d209f07bc17a0ddd35567b88edeee90f0ca5b416",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-24T16:12:46Z",
+  "readerExclusions": {
+    "frontMatterBlocks": 0,
+    "linkParagraphs": 0
+  },
+  "phaseSeconds": 0.399,
+  "archive": {
+    "format": "zstd",
+    "bytes": 1367622,
+    "sha256": "15fb7f781bb39749482f3170da58041778244b48497325dbd4766ec63c6d418e",
+    "rawSha256": "2427078068d2a5f833304092d209f07bc17a0ddd35567b88edeee90f0ca5b416",
+    "repositoryPath": "services/bookstore/acquisition/processed/C051/snapshots/2427078068d2a5f833304092d209f07bc17a0ddd35567b88edeee90f0ca5b416/book.sqlite.zst"
+  }
+}

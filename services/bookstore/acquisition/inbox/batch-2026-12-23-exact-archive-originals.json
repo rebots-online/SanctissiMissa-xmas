@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-23",
+  "stage": "inbox",
+  "purpose": "Exact original full-source OCR from Internet Archive; private graph and reader, not a release claim.",
+  "workCount": 5,
+  "sourceCount": 5,
+  "sourceBytes": 8269449,
+  "works": [
+    {
+      "catalogueId": "C021",
+      "title": "Catechism of the Council of Trent",
+      "author": "Catholic Church; Jeremiah Donovan",
+      "status": "acquired",
+      "rights": "Private intake and QA; exact source evidence and complete-source hash verified, no public promotion.",
+      "sourceUrls": [
+        "https://archive.org/details/catechismofcounc00cath",
+        "https://archive.org/download/catechismofcounc00cath/catechismofcounc00cath_djvu.txt",
+        "https://www.loc.gov/resource/gdcmassbookdig.catechismofcounc00cath/?st=gallery"
+      ],
+      "sourceCompleteness": "Title page identifies Donovan and James Myres; OCR has Latin Praxis Catechismi beginning on printed p.520 and rear general index, advertisements and LOC scan closure. Full derivative replaces 1829 body-only alternate. Complete provider OCR byte set; scan-level collation (OCR legibility) pending, not an excerpt product.",
+      "sourceScopeAudit": {
+        "selectedWorkContentAcquired": true,
+        "sourceSetCoverageVerified": true,
+        "independentLineByLineComparison": false,
+        "exactRequestedEdition": true,
+        "completePrintedEditionAttested": false,
+        "providerSha1AndMD5Verified": true
+      },
+      "sources": [
+        {
+          "path": "services/bookstore/acquisition/inbox/C021/internet-archive-original-20261223/catechismofcounc00cath_djvu.txt",
+          "repositoryPath": "services/bookstore/acquisition/inbox/C021/internet-archive-original-20261223/catechismofcounc00cath_djvu.txt",
+          "sha256": "ec61712559ce7714fa6cd45886fe631005824596b5e551192026981ce98ea518",
+          "bytes": 1562912,
+          "sourceUrl": "https://archive.org/download/catechismofcounc00cath/catechismofcounc00cath_djvu.txt",
+          "retrievedUrl": "https://archive.org/download/catechismofcounc00cath/catechismofcounc00cath_djvu.txt",
+          "primarySourceUrl": "https://archive.org/details/catechismofcounc00cath",
+          "rightsEvidenceUrl": "https://www.loc.gov/resource/gdcmassbookdig.catechismofcounc00cath/?st=gallery",
+          "rightsEvidenceAlternateUrl": "https://www.loc.gov/resource/gdcmassbookdig.catechismofcounc00cath/?st=gallery",
+          "sourceProviderMetadataUrl": "https://archive.org/metadata/catechismofcounc00cath",
+          "sourceProviderSha1": "a1e051a65932b03488f56934de4d087458b3e8fd",
+          "sourceProviderMD5": "b2f30ca248fa27432889c7ad87bc9cd3",
+          "sourceId": "catechismofcounc00cath:catechismofcounc00cath_djvu.txt",
+          "format": "text",
+          "role": "selected-source-for-private-graph",
+          "verified": true,
+          "completeSourceArchive": true,
+          "edition": "1833 J. Myres Baltimore, first American edition from Dublin",
+          "rightsStatus": "Historical source metadata and edition evidence recorded. Private processing only; public sale pending edition collation and rights review."
+        }
+      ]
+    },
+    {
+      "catalogueId": "C056",
+      "title": "Golden Manual",
+      "author": "Catholic Church",
+      "status": "acquired",
+      "rights": "Private intake and QA; exact source evidence and complete-source hash verified, no public promotion.",
+      "sourceUrls": [
+        "https://archive.org/details/TheGoldenManual1850",
+        "https://archive.org/download/TheGoldenManual1850/TheGoldenManual1850_djvu.txt",
+        "https://archive.org/details/TheGoldenManual1850"
+      ],
+      "sourceCompleteness": "Full imprint and historical approbation through alphabetical index and printer colophon, source scan as published. Complete provider OCR byte set; scan-level collation (OCR legibility) pending, not an excerpt product.",
+      "sourceScopeAudit": {
+        "selectedWorkContentAcquired": true,
+        "sourceSetCoverageVerified": true,
+        "independentLineByLineComparison": false,
+        "exactRequestedEdition": true,
+        "completePrintedEditionAttested": false,
+        "providerSha1AndMD5Verified": true
+      },
+      "sources": [
+        {
+          "path": "services/bookstore/acquisition/inbox/C056/internet-archive-original-20261223/TheGoldenManual1850_djvu.txt",
+          "repositoryPath": "services/bookstore/acquisition/inbox/C056/internet-archive-original-20261223/TheGoldenManual1850_djvu.txt",
+          "sha256": "946322e4dcc8965a2b5f013efd91a0bb8e9038c982e41d1c0ab275fcd8b0d806",
+          "bytes": 1714437,
+          "sourceUrl": "https://archive.org/download/TheGoldenManual1850/TheGoldenManual1850_djvu.txt",
+          "retrievedUrl": "https://archive.org/download/TheGoldenManual1850/TheGoldenManual1850_djvu.txt",
+          "primarySourceUrl": "https://archive.org/details/TheGoldenManual1850",
+          "rightsEvidenceUrl": "http://creativecommons.org/publicdomain/mark/1.0/",
+          "rightsEvidenceAlternateUrl": "https://archive.org/details/TheGoldenManual1850",
+          "sourceProviderMetadataUrl": "https://archive.org/metadata/TheGoldenManual1850",
+          "sourceProviderSha1": "bea9384d16672af2cc52c998f754bc89b0bce3ed",
+          "sourceProviderMD5": "2e3378fad9fba171f5f140482cfba46d",
+          "sourceId": "TheGoldenManual1850:TheGoldenManual1850_djvu.txt",
+          "format": "text",
+          "role": "selected-source-for-private-graph",
+          "verified": true,
+          "completeSourceArchive": true,
+          "edition": "1850 Burns and Lambert, London",
+          "rightsStatus": "Historical source metadata and edition evidence recorded. Private processing only; public sale pending edition collation and rights review. Public Domain Mark claimed by Internet Archive item; Google digitization notice may request non-commercial use, recorded separately; do not conflate with historical print rights."
+        }
+      ]
+    },
+    {
+      "catalogueId": "C057",
+      "title": "Raccolta",
+      "author": "Ambrose St John; Catholic Church",
+      "status": "acquired",
+      "rights": "Private intake and QA; exact source evidence and complete-source hash verified, no public promotion.",
+      "sourceUrls": [
+        "https://archive.org/details/theraccoltaorcol00unknuoft",
+        "https://archive.org/download/theraccoltaorcol00unknuoft/theraccoltaorcol00unknuoft_djvu.txt",
+        "https://commons.wikimedia.org/wiki/File:Theraccoltaorcol00unknuoft.djvu"
+      ],
+      "sourceCompleteness": "Full imprint, approbation, prayers, appendix, contents and Notification; source scan closing endpapers. Complete provider OCR byte set; scan-level collation (OCR legibility) pending, not an excerpt product.",
+      "sourceScopeAudit": {
+        "selectedWorkContentAcquired": true,
+        "sourceSetCoverageVerified": true,
+        "independentLineByLineComparison": false,
+        "exactRequestedEdition": true,
+        "completePrintedEditionAttested": false,
+        "providerSha1AndMD5Verified": true
+      },
+      "sources": [
+        {
+          "path": "services/bookstore/acquisition/inbox/C057/internet-archive-original-20261223/theraccoltaorcol00unknuoft_djvu.txt",
+          "repositoryPath": "services/bookstore/acquisition/inbox/C057/internet-archive-original-20261223/theraccoltaorcol00unknuoft_djvu.txt",
+          "sha256": "5d6f8c594e1266b941020c510dd8e71d778655833c495f5b3268866fea138e85",
+          "bytes": 728786,
+          "sourceUrl": "https://archive.org/download/theraccoltaorcol00unknuoft/theraccoltaorcol00unknuoft_djvu.txt",
+          "retrievedUrl": "https://archive.org/download/theraccoltaorcol00unknuoft/theraccoltaorcol00unknuoft_djvu.txt",
+          "primarySourceUrl": "https://archive.org/details/theraccoltaorcol00unknuoft",
+          "rightsEvidenceUrl": "https://commons.wikimedia.org/wiki/File:Theraccoltaorcol00unknuoft.djvu",
+          "rightsEvidenceAlternateUrl": "https://en.wikisource.org/wiki/The_Raccolta_(1910)",
+          "sourceProviderMetadataUrl": "https://archive.org/metadata/theraccoltaorcol00unknuoft",
+          "sourceProviderSha1": "d8ea4e096fc8eacb47381583fe4ae353236f5443",
+          "sourceProviderMD5": "1b25b541876000a6fba11e626ab60886",
+          "sourceId": "theraccoltaorcol00unknuoft:theraccoltaorcol00unknuoft_djvu.txt",
+          "format": "text",
+          "role": "selected-source-for-private-graph",
+          "verified": true,
+          "completeSourceArchive": true,
+          "edition": "1910 Burns & Oates/Benziger, Edinburgh/London/New York",
+          "rightsStatus": "Historical source metadata and edition evidence recorded. Private processing only; public sale pending edition collation and rights review. Wikipedia sister project confirms 1910 historical work in public domain; its transcription incomplete and not selected."
+        }
+      ]
+    },
+    {
+      "catalogueId": "C058",
+      "title": "My Prayer Book: Happiness in Goodness",
+      "author": "Francis Xavier Lasance",
+      "status": "acquired",
+      "rights": "Private intake and QA; exact source evidence and complete-source hash verified, no public promotion.",
+      "sourceUrls": [
+        "https://archive.org/details/MyPrayerBookHappinessInGoodness",
+        "https://archive.org/download/MyPrayerBookHappinessInGoodness/MyPrayerBookHappinessInGoodness_djvu.txt",
+        "https://en.wikisource.org/wiki/My_Prayer-Book"
+      ],
+      "sourceCompleteness": "Full archive OCR includes original copyright/approval, text, index and publication advertisements. Also acquired complete separate 738-page historical scan PDF for independent collation. Complete provider OCR byte set; scan-level collation (OCR legibility) pending, not an excerpt product.",
+      "sourceScopeAudit": {
+        "selectedWorkContentAcquired": true,
+        "sourceSetCoverageVerified": true,
+        "independentLineByLineComparison": false,
+        "exactRequestedEdition": true,
+        "completePrintedEditionAttested": false,
+        "providerSha1AndMD5Verified": true
+      },
+      "sources": [
+        {
+          "path": "services/bookstore/acquisition/inbox/C058/internet-archive-original-20261223/MyPrayerBookHappinessInGoodness_djvu.txt",
+          "repositoryPath": "services/bookstore/acquisition/inbox/C058/internet-archive-original-20261223/MyPrayerBookHappinessInGoodness_djvu.txt",
+          "sha256": "4219a51a11076b057b9bc59f5226e6cf8cd08e93ecb20e5a5371584761338aee",
+          "bytes": 1252531,
+          "sourceUrl": "https://archive.org/download/MyPrayerBookHappinessInGoodness/MyPrayerBookHappinessInGoodness_djvu.txt",
+          "retrievedUrl": "https://archive.org/download/MyPrayerBookHappinessInGoodness/MyPrayerBookHappinessInGoodness_djvu.txt",
+          "primarySourceUrl": "https://archive.org/details/MyPrayerBookHappinessInGoodness",
+          "rightsEvidenceUrl": "http://creativecommons.org/publicdomain/mark/1.0/",
+          "rightsEvidenceAlternateUrl": "https://en.wikisource.org/wiki/My_Prayer-Book",
+          "sourceProviderMetadataUrl": "https://archive.org/metadata/MyPrayerBookHappinessInGoodness",
+          "sourceProviderSha1": "393877bdfd30c7e4aeb05e9648fd092cf4bef09b",
+          "sourceProviderMD5": "0fcf454bdbfeb4b152abcd391a0130fe",
+          "sourceId": "MyPrayerBookHappinessInGoodness:MyPrayerBookHappinessInGoodness_djvu.txt",
+          "format": "text",
+          "role": "selected-source-for-private-graph",
+          "verified": true,
+          "completeSourceArchive": true,
+          "edition": "1908 Benziger Brothers, New York/Cincinnati/Chicago",
+          "rightsStatus": "Historical source metadata and edition evidence recorded. Private processing only; public sale pending edition collation and rights review. Public Domain Mark claimed by Internet Archive item; Google digitization notice may request non-commercial use, recorded separately; do not conflate with historical print rights."
+        }
+      ]
+    },
+    {
+      "catalogueId": "C059",
+      "title": "Holy Sacrifice of the Mass",
+      "author": "Nicholas Gihr",
+      "status": "acquired",
+      "rights": "Private intake and QA; exact source evidence and complete-source hash verified, no public promotion.",
+      "sourceUrls": [
+        "https://archive.org/details/TheHolySacrificeOfTheMass1902",
+        "https://archive.org/download/TheHolySacrificeOfTheMass1902/TheHolySacrificeOfTheMass1902_djvu.txt",
+        "https://openlibrary.org/books/OL26325098M/The_Holy_Sacrifice_Of_The_Mass"
+      ],
+      "sourceCompleteness": "Full archive OCR includes title/imprimatur, contents, whole work and alphabetical index through Z. Complete provider OCR byte set; scan-level collation (OCR legibility) pending, not an excerpt product.",
+      "sourceScopeAudit": {
+        "selectedWorkContentAcquired": true,
+        "sourceSetCoverageVerified": true,
+        "independentLineByLineComparison": false,
+        "exactRequestedEdition": true,
+        "completePrintedEditionAttested": false,
+        "providerSha1AndMD5Verified": true
+      },
+      "sources": [
+        {
+          "path": "services/bookstore/acquisition/inbox/C059/internet-archive-original-20261223/TheHolySacrificeOfTheMass1902_djvu.txt",
+          "repositoryPath": "services/bookstore/acquisition/inbox/C059/internet-archive-original-20261223/TheHolySacrificeOfTheMass1902_djvu.txt",
+          "sha256": "08f27c737526e27507ce332dc9f25b3f6e4526630be0b655de3c9b13cf9f1c0f",
+          "bytes": 3010783,
+          "sourceUrl": "https://archive.org/download/TheHolySacrificeOfTheMass1902/TheHolySacrificeOfTheMass1902_djvu.txt",
+          "retrievedUrl": "https://archive.org/download/TheHolySacrificeOfTheMass1902/TheHolySacrificeOfTheMass1902_djvu.txt",
+          "primarySourceUrl": "https://archive.org/details/TheHolySacrificeOfTheMass1902",
+          "rightsEvidenceUrl": "http://creativecommons.org/publicdomain/mark/1.0/",
+          "rightsEvidenceAlternateUrl": "https://openlibrary.org/books/OL26325098M/The_Holy_Sacrifice_Of_The_Mass",
+          "sourceProviderMetadataUrl": "https://archive.org/metadata/TheHolySacrificeOfTheMass1902",
+          "sourceProviderSha1": "18c86145ff01d45e1adc1f8eac7a4c13ddd2d49e",
+          "sourceProviderMD5": "230d1354f3f0180471851dbc41a89ee0",
+          "sourceId": "TheHolySacrificeOfTheMass1902:TheHolySacrificeOfTheMass1902_djvu.txt",
+          "format": "text",
+          "role": "selected-source-for-private-graph",
+          "verified": true,
+          "completeSourceArchive": true,
+          "edition": "1902 B. Herder, St Louis, sixth German edition translation",
+          "rightsStatus": "Historical source metadata and edition evidence recorded. Private processing only; public sale pending edition collation and rights review. Public Domain Mark claimed by Internet Archive item; Google digitization notice may request non-commercial use, recorded separately; do not conflate with historical print rights."
+        }
+      ]
+    }
+  ]
+}

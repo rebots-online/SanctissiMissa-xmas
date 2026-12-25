@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.0.0",
+  "catalogueId": "C047",
+  "title": "Autobiography of St. Ignatius",
+  "sourceStatus": "acquired",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "author": "Ignatius of Loyola; J. F. X. O'Conor, editor",
+    "catalogueId": "C047",
+    "rights": "No complete rights clearance recorded; internal acquisition only, publication hold.",
+    "rightsEvidence": [
+      {
+        "checkedDate": "2026-12-23",
+        "evidenceUrl": "https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/blob/05d0029395cee697416d1634d2d9a8c2adeb44d1/services/bookstore/acquisition/inbox/C047/pg-24534/metadata.yaml",
+        "licencePolicyUrl": "https://www.gutenberg.org/policy/license.html",
+        "metadataBlobSha": "f45b2ff4837311c80ee9792cf101edbd3a7bb983",
+        "originalCatalogueUrl": "https://www.gutenberg.org/ebooks/24534",
+        "scope": "Source assertion only; US public domain, not territorial clearance or publication approval",
+        "sourceId": "24534",
+        "sourceSha256": "bcb626f235e3eb8513288d84f0586cc35be224e3835b7fe05901223ef80b668f",
+        "statement": "Public domain in the USA."
+      }
+    ],
+    "sourceCompleteness": "exact acquisition batch source(s) verified; edition completeness and publication rights not yet verified",
+    "sourceUrls": [
+      "https://www.gutenberg.org/ebooks/24534"
+    ],
+    "status": "acquired",
+    "title": "Autobiography of St. Ignatius"
+  },
+  "sources": [
+    {
+      "source_identity": "C047:source:0:bcb626f235e3eb8513288d84f0586cc35be224e3835b7fe05901223ef80b668f",
+      "sha256": "bcb626f235e3eb8513288d84f0586cc35be224e3835b7fe05901223ef80b668f",
+      "byte_length": 153616,
+      "source_url": "https://github.com/GITenberg/The-Autobiography-of-St.-Ignatius_24534/blob/master/24534.txt"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 1,
+    "nodes": 327,
+    "edges": 326,
+    "text_blocks": 325,
+    "reader_order": 325,
+    "search": 325,
+    "embedding_inputs": 332,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "HAS_SECTION": 326
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 332,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 1044480,
+    "sha256": "7260355e2c174d781a23e3b8802969f2efbc3b4804d69b46c7bec313ae4d8f54",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-23T20:19:33Z",
+  "archive": {
+    "format": "zstd",
+    "bytes": 182052,
+    "sha256": "101e2b09cddb3a6051042c5fd8dc1f95924e851b8773bd6dfb61dd7ea78ad1a8",
+    "rawSha256": "7260355e2c174d781a23e3b8802969f2efbc3b4804d69b46c7bec313ae4d8f54",
+    "parts": [
+      {
+        "filename": "book.sqlite.zst",
+        "bytes": 182052,
+        "sha256": "101e2b09cddb3a6051042c5fd8dc1f95924e851b8773bd6dfb61dd7ea78ad1a8"
+      }
+    ],
+    "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length.",
+    "verifiedBy": "Local compressed/decompressed digest, SQLite quick_check, foreign_key_check and all table counts checked against manifest."
+  }
+}

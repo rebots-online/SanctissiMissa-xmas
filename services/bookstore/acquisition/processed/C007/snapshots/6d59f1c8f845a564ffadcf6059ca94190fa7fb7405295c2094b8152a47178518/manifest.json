@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.1.0",
+  "catalogueId": "C007",
+  "title": "Epistles of Ignatius",
+  "sourceStatus": "acquired",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "acquisitionBatch": "services/bookstore/acquisition/inbox/batch-2026-12-23-anf-npnf.json",
+    "author": "Ignatius of Antioch",
+    "catalogueId": "C007",
+    "rights": "No complete rights clearance recorded; internal acquisition only, publication hold. Private processing only; exact clickable evidence linked in per-file records.",
+    "sourceCompleteness": "All seven epistles, each shorter and longer ANF recension, separate Syriac and explicitly spurious historical apparatus.",
+    "sourceScopeAudit": {
+      "facsimileFrontMatterAndIndexCoverage": null,
+      "independentLineByLineComparison": false,
+      "independentlyCorroboratedHeadingCoverage": true
+    },
+    "sourceUrls": [
+      "https://www.ccel.org/ccel/schaff/anf01.html",
+      "https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_I"
+    ],
+    "status": "acquired",
+    "title": "Epistles of Ignatius"
+  },
+  "sources": [
+    {
+      "source_identity": "C007:source:0:9a822cbd66ce402ea0c854d9b1b14c36208b4d3f739503597279d33815304ac7",
+      "sha256": "9a822cbd66ce402ea0c854d9b1b14c36208b4d3f739503597279d33815304ac7",
+      "byte_length": 64349,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/apostolic/ignatius-to-the-ephesians.md"
+    },
+    {
+      "source_identity": "C007:source:1:148afa57a6b83e09dd242f1a104f21787a294d02781e4fd6658d1ceba175cb9e",
+      "sha256": "148afa57a6b83e09dd242f1a104f21787a294d02781e4fd6658d1ceba175cb9e",
+      "byte_length": 31672,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/apostolic/ignatius-to-the-magnesians.md"
+    },
+    {
+      "source_identity": "C007:source:2:42f0f70b4bb31fb0be4893c918ac8ae018b18df180a7f76ceed9adcea8d22df7",
+      "sha256": "42f0f70b4bb31fb0be4893c918ac8ae018b18df180a7f76ceed9adcea8d22df7",
+      "byte_length": 32983,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/apostolic/ignatius-to-the-trallians.md"
+    },
+    {
+      "source_identity": "C007:source:3:dbcb650b17e5945538378bcb76ae4c3dc17396640d49076b6338163c596514e5",
+      "sha256": "dbcb650b17e5945538378bcb76ae4c3dc17396640d49076b6338163c596514e5",
+      "byte_length": 24800,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/apostolic/ignatius-to-the-romans.md"
+    },
+    {
+      "source_identity": "C007:source:4:0fac534332f7eaf5b9c6376031d7465ebb336c405894542637b0b291e6475688",
+      "sha256": "0fac534332f7eaf5b9c6376031d7465ebb336c405894542637b0b291e6475688",
+      "byte_length": 32990,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/apostolic/ignatius-to-the-philadelphians.md"
+    },
+    {
+      "source_identity": "C007:source:5:e46ddef8e606158ccd86e17945c5e581ce2d68c39493653fbe8132378ab5b94a",
+      "sha256": "e46ddef8e606158ccd86e17945c5e581ce2d68c39493653fbe8132378ab5b94a",
+      "byte_length": 31593,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/apostolic/ignatius-to-the-smyrnaeans.md"
+    },
+    {
+      "source_identity": "C007:source:6:81072fb7c6512e07df75bb015008f542de67fcd30076da530dd938cadba8575f",
+      "sha256": "81072fb7c6512e07df75bb015008f542de67fcd30076da530dd938cadba8575f",
+      "byte_length": 20804,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/apostolic/ignatius-to-polycarp.md"
+    },
+    {
+      "source_identity": "C007:source:7:e1bb2314c4a7ab244959fb14dc269f96c1231c459a99a3782b2f12bc37a45bc8",
+      "sha256": "e1bb2314c4a7ab244959fb14dc269f96c1231c459a99a3782b2f12bc37a45bc8",
+      "byte_length": 27821,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/apostolic/ignatian-epistles-syriac-version.md"
+    },
+    {
+      "source_identity": "C007:source:8:a405f2ad0bf94b2aa9606cfe0f7b69c9319964e0128840137bba178b6372d4c3",
+      "sha256": "a405f2ad0bf94b2aa9606cfe0f7b69c9319964e0128840137bba178b6372d4c3",
+      "byte_length": 88257,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/apostolic/spurious-epistles-of-ignatius.md"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 9,
+    "nodes": 672,
+    "edges": 671,
+    "text_blocks": 662,
+    "reader_order": 662,
+    "search": 662,
+    "embedding_inputs": 686,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "HAS_SECTION": 671
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 686,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 2428928,
+    "sha256": "6d59f1c8f845a564ffadcf6059ca94190fa7fb7405295c2094b8152a47178518",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-24T16:12:31Z",
+  "readerExclusions": {
+    "frontMatterBlocks": 9,
+    "linkParagraphs": 0
+  },
+  "phaseSeconds": 0.121,
+  "archive": {
+    "format": "zstd",
+    "bytes": 351662,
+    "sha256": "28a0fbdda314632ac88b15b230e4d881830d8abf770d0f502c08e4db18158af2",
+    "rawSha256": "6d59f1c8f845a564ffadcf6059ca94190fa7fb7405295c2094b8152a47178518",
+    "repositoryPath": "services/bookstore/acquisition/processed/C007/snapshots/6d59f1c8f845a564ffadcf6059ca94190fa7fb7405295c2094b8152a47178518/book.sqlite.zst"
+  }
+}

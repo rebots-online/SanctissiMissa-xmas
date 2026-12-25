@@ -1,0 +1,34 @@
+{
+  "catalogueId": "C043",
+  "title": "Practice of the Presence of God",
+  "author": "Brother Lawrence",
+  "status": "acquired",
+  "rights": "Gutenberg US public-domain source; attribution conditions and territory review pending.",
+  "sourceUrls": [
+    "https://www.ccel.org/ccel/lawrence/practice.html"
+  ],
+  "sources": [
+    {
+      "path": "inbox/C043/2026-12-23/selected.txt",
+      "repositoryPath": "services/bookstore/acquisition/inbox/C043/2026-12-23/selected.txt",
+      "sha256": "d7d66981e6360e0ad150b08afdfea743ebc9dd88b78b9a44344a0889ab8e7b3d",
+      "bytes": 80391,
+      "sourceUrl": "https://www.gutenberg.org/cache/epub/5657/pg5657.txt",
+      "retrievedUrl": "https://www.gutenberg.org/cache/epub/5657/pg5657.txt",
+      "format": "text",
+      "rightsStatus": "Gutenberg US public-domain source; attribution conditions and territory review pending.",
+      "rightsEvidence": [
+        "https://www.gutenberg.org/ebooks/5657",
+        "https://www.gutenberg.org/policy/license.html"
+      ],
+      "sourceGitBlobSha": null,
+      "notes": "Whole source download; no deliberate excerpts. CCEL full text includes source apparatus where present; printed-page completeness not independently certified."
+    }
+  ],
+  "sourceCompleteness": "Whole source download; no deliberate excerpts. CCEL full text includes source apparatus where present; printed-page completeness not independently certified.",
+  "rightsEvidence": [
+    "https://www.gutenberg.org/ebooks/5657",
+    "https://www.gutenberg.org/policy/license.html"
+  ],
+  "archivedSources": []
+}

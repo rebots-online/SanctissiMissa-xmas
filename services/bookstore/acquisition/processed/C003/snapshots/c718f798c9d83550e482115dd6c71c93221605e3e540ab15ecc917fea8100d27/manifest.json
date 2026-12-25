@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.0.0",
+  "catalogueId": "C003",
+  "title": "Catena Aurea, commentary on the four Gospels",
+  "sourceStatus": "corpus",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "author": "Thomas Aquinas; English edition associated with John Henry Newman and contributors",
+    "catalogueId": "C003",
+    "rights": "Existing bundled corpus provenance; publication/edition scope not reassessed.",
+    "sourceCompleteness": "existing canonical corpus coverage; edition completeness separately unverified",
+    "sourceUrls": [
+      "https://openlibrary.org/books/OL7029827M/Catena_aurea"
+    ],
+    "status": "corpus",
+    "title": "Catena Aurea, commentary on the four Gospels"
+  },
+  "sources": [
+    {
+      "source_identity": "approved-corpus:C003",
+      "sha256": "9c35b030e7c228660d77acc1e82d7dbac2e4ba0e03e54ac9b0265d11ee05f57b",
+      "byte_length": 197292032,
+      "source_url": null
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 1,
+    "nodes": 4582,
+    "edges": 4599,
+    "text_blocks": 815,
+    "reader_order": 815,
+    "search": 815,
+    "embedding_inputs": 3724,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "COMMENTS_ON": 3784,
+    "HAS_SECTION": 815
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 3724,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 25337856,
+    "sha256": "c718f798c9d83550e482115dd6c71c93221605e3e540ab15ecc917fea8100d27",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-23T20:19:27Z",
+  "archive": {
+    "format": "zstd",
+    "bytes": 4792655,
+    "sha256": "612dff7ec362eb5a9ef99cdc6b97b98d8df8025073b10c9ceb9e83dce1fc039e",
+    "rawSha256": "c718f798c9d83550e482115dd6c71c93221605e3e540ab15ecc917fea8100d27",
+    "parts": [
+      {
+        "filename": "book.sqlite.zst.part000",
+        "bytes": 3000000,
+        "sha256": "30c48529894b8c60db25b9b1d14307e29147ac2bbabd9dd76b8612375d35355e"
+      },
+      {
+        "filename": "book.sqlite.zst.part001",
+        "bytes": 1792655,
+        "sha256": "fbbcaee01e6c57819386967f6a319f84e73263685a0667f0f1a51c153a4b89e4"
+      }
+    ],
+    "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length.",
+    "verifiedBy": "Local compressed/decompressed digest, SQLite quick_check, foreign_key_check and all table counts checked against manifest."
+  }
+}
