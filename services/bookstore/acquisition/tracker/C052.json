@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "catalogueId": "C052",
+  "revision": 1,
+  "operator": {
+    "description": {
+      "value": "Louis de Montfort’s classic work on devotion and consecration to Mary.",
+      "at": "2026-12-20T00:00:00Z",
+      "by": "workbook-import"
+    },
+    "licensingRationale": {
+      "value": "Specific historical edition/scan identified. Publication history is evidence, not a commercial reuse grant. Verify all contributors, source terms and territories. Existing package provenance: Public domain — Fr. Frederick William Faber translation (1863).",
+      "at": "2026-12-20T00:00:00Z",
+      "by": "workbook-import"
+    },
+    "rightsStatus": {
+      "value": "Existing selection reviewed; full edition pending",
+      "at": "2026-12-20T00:00:00Z",
+      "by": "workbook-import"
+    },
+    "editionNotes": {
+      "value": "Public domain — Fr. Frederick William Faber translation (1863). Current package: 3 sections, 5 text blocks, 4,212 bytes. Paid title; incomplete selections. Issue #13.",
+      "at": "2026-12-20T00:00:00Z",
+      "by": "workbook-import"
+    },
+    "contentStatus": {
+      "value": "Partial selections",
+      "at": "2026-12-20T00:00:00Z",
+      "by": "workbook-import"
+    },
+    "downloadVerification": {
+      "value": "Not verified",
+      "at": "2026-12-20T00:00:00Z",
+      "by": "workbook-import"
+    },
+    "publicationDecision": {
+      "value": "Hold",
+      "at": "2026-12-20T00:00:00Z",
+      "by": "workbook-import"
+    }
+  },
+  "sources": {},
+  "package": {
+    "textCompleteness": {
+      "value": "Partial selections",
+      "at": "2026-12-20T00:00:00Z",
+      "by": "workbook-import"
+    },
+    "liveDelivery": {
+      "value": "Not verified",
+      "at": "2026-12-20T00:00:00Z",
+      "by": "workbook-import"
+    }
+  },
+  "pipeline": {
+    "claim": null,
+    "lastRun": null,
+    "progress": null
+  },
+  "studio": {
+    "working": null,
+    "lastFetch": null,
+    "lastStage": null
+  }
+}

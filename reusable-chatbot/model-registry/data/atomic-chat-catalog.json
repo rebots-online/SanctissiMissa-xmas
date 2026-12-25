@@ -1,0 +1,49 @@
+{
+  "models": [
+    {
+      "model_name": "unsloth/Qwen3.5-2B-GGUF",
+      "developer": "unsloth",
+      "downloads": 10000,
+      "likes": 100,
+      "description": "Qwen 3.5 2B GGUF license:apache-2.0",
+      "num_quants": 1,
+      "quants": [
+        {
+          "model_id": "unsloth/Qwen3.5-2B-GGUF",
+          "path": "https://huggingface.co/unsloth/Qwen3.5-2B-GGUF/resolve/main/Qwen3.5-2B-Q4_K_M.gguf",
+          "file_size": "1.5 GB"
+        }
+      ]
+    },
+    {
+      "model_name": "AtomicChat/Qwen3.5-4B-GGUF",
+      "developer": "AtomicChat",
+      "downloads": 5000,
+      "likes": 50,
+      "description": "Qwen 3.5 4B GGUF license:apache-2.0",
+      "num_quants": 1,
+      "quants": [
+        {
+          "model_id": "AtomicChat/Qwen3.5-4B-GGUF",
+          "path": "https://huggingface.co/AtomicChat/Qwen3.5-4B-GGUF/resolve/main/Qwen3.5-4B-Q4_K_M.gguf",
+          "file_size": "2.6 GB"
+        }
+      ]
+    },
+    {
+      "model_name": "AtomicChat/gemma-4-E2B-it-GGUF",
+      "developer": "AtomicChat",
+      "downloads": 5000,
+      "likes": 50,
+      "description": "Gemma 4 E2B Instruct GGUF license:gemma",
+      "num_quants": 1,
+      "quants": [
+        {
+          "model_id": "AtomicChat/gemma-4-E2B-it-GGUF",
+          "path": "https://huggingface.co/AtomicChat/gemma-4-E2B-it-GGUF/resolve/main/gemma-4-E2B-it-Q4_K_M.gguf",
+          "file_size": "1.9 GB"
+        }
+      ]
+    }
+  ]
+}

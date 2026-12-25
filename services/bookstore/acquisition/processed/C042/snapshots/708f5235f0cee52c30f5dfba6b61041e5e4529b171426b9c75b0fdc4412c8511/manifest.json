@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.1.0",
+  "catalogueId": "C042",
+  "title": "Spiritual Combat, with supplement and Path of Paradise",
+  "sourceStatus": "acquired",
+  "publication": "Historical 1875 edition source; territory and redistribution review pending; internal only.",
+  "sourceAssessment": {
+    "archivedSources": [],
+    "author": "Lorenzo Scupoli",
+    "catalogueId": "C042",
+    "previousSourceCandidates": [],
+    "rights": "Historical 1875 edition source; territory and redistribution review pending; internal only.",
+    "rightsEvidence": [
+      "https://archive.org/details/spiritualcombat00scupgoog",
+      "https://en.wikisource.org/wiki/File:Spiritualcombat.djvu"
+    ],
+    "sourceCompleteness": "1875 Rivingtons scan OCR; title and contents identify Spiritual Combat (66 chapters), Supplement (38 chapters), Path of Paradise and appendices. Whole retrieved OCR; errors and possible scan omissions not independently corrected.",
+    "sourceUrls": [
+      "https://en.wikisource.org/wiki/The_Spiritual_Combat",
+      "https://en.wikisource.org/wiki/Index:Spiritualcombat.djvu"
+    ],
+    "status": "acquired",
+    "title": "Spiritual Combat, with supplement and Path of Paradise"
+  },
+  "sources": [
+    {
+      "source_identity": "C042:source:0:ed62a2efaf122f0d6b594a51dc75fb517ccde12d816777886c0c969540b4d985",
+      "sha256": "ed62a2efaf122f0d6b594a51dc75fb517ccde12d816777886c0c969540b4d985",
+      "byte_length": 402348,
+      "source_url": "https://archive.org/download/spiritualcombat00scupgoog/spiritualcombat00scupgoog_djvu.txt"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 1,
+    "nodes": 2479,
+    "edges": 2478,
+    "text_blocks": 2477,
+    "reader_order": 2477,
+    "search": 2477,
+    "embedding_inputs": 2477,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "HAS_SECTION": 2478
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 2477,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 4030464,
+    "sha256": "708f5235f0cee52c30f5dfba6b61041e5e4529b171426b9c75b0fdc4412c8511",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-24T16:48:11Z",
+  "readerExclusions": {
+    "frontMatterBlocks": 0,
+    "linkParagraphs": 0
+  },
+  "cleaning": {
+    "checks": "passed",
+    "filesCleaned": 1,
+    "removedHeadings": [],
+    "rules": {
+      "R1": {
+        "lines": 28,
+        "words": 502
+      }
+    },
+    "wordsInCleanedFiles": 71889
+  },
+  "phaseSeconds": 0.24,
+  "archive": {
+    "format": "zstd",
+    "bytes": 680192,
+    "sha256": "d5768234e1d2ea8aeeb8abdf883e60d11e343415ee17cb41191d1a9faa492d26",
+    "rawSha256": "708f5235f0cee52c30f5dfba6b61041e5e4529b171426b9c75b0fdc4412c8511",
+    "repositoryPath": "services/bookstore/acquisition/processed/C042/snapshots/708f5235f0cee52c30f5dfba6b61041e5e4529b171426b9c75b0fdc4412c8511/book.sqlite.zst"
+  }
+}
