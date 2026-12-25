@@ -1,0 +1,184 @@
+{
+  "id": "gueranger-liturgical-year-07-paschal-1",
+  "name": {
+    "en-US": "The Liturgical Year: Paschal Time, Book I",
+    "pt-BR": "O Ano Litúrgico: Tempo pascal, I"
+  },
+  "author": {
+    "en-US": "Dom Prosper Guéranger",
+    "pt-BR": "Dom Prosper Guéranger"
+  },
+  "description": {
+    "en-US": "Volume 7 of the English Liturgical Year (Paschal Time, Book I), translated from L’Année liturgique: one chapter per day or feast, with the Latin liturgical texts beside their English. Made from the Internet Archive scan of the 1900 printing; the two-column Latin and English text is separated by script, so some lines may be misassigned.",
+    "pt-BR": "Volume 7 de O Ano Litúrgico em inglês (Tempo pascal, I), traduzido de L’Année liturgique: um capítulo por dia ou festa, com os textos litúrgicos em latim ao lado de sua tradução inglesa. Preparado a partir da digitalização da impressão de 1900 disponível no Internet Archive; o texto em latim e inglês, disposto em duas colunas, foi separado por um script, de modo que algumas linhas podem ter sido atribuídas à língua errada."
+  },
+  "composed": "1864",
+  "languages": [
+    "en-US",
+    "pt-BR"
+  ],
+  "work": "gueranger/annee-liturgique",
+  "editions": {
+    "en-US": {
+      "translator": "Rev. Dom Laurence Shepherd (Stanbrook Abbey)",
+      "year": 1900
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
+    }
+  },
+  "sources": [
+    {
+      "language": "en-US",
+      "url": "https://archive.org/details/V07TheLiturgicalYear",
+      "edition": "The Liturgical Year, Paschal Time, Book I, translated from the French of Dom Prosper Guéranger; printing of 1900 (Stanbrook Abbey / Duffy). Internet Archive scan, OCR text.",
+      "description": "Split at each day or feast heading detected in the running text; running heads and page numbers removed; the Latin and English columns of the liturgical texts, interleaved line by line in the OCR, were separated by language and set as a Latin paragraph followed by its English.",
+      "tier": "A",
+      "tierEvidence": "Guéranger (d. 1875) and the translation printed 1870-1912: public domain."
+    }
+  ],
+  "toc": [
+    {
+      "id": "001-easter-sunday",
+      "title": {
+        "en-US": "Easter Sunday",
+        "pt-BR": "Domingo de Páscoa"
+      }
+    },
+    {
+      "id": "002-chapter-the-first-the-history-of-paschal-time",
+      "title": {
+        "en-US": "Chapter the First. the History of Paschal Time",
+        "pt-BR": "Capítulo primeiro. A história do Tempo Pascal"
+      }
+    },
+    {
+      "id": "003-chapter-the-second-the-mystery-of-paschal-time",
+      "title": {
+        "en-US": "Chapter the Second. the Mystery of Paschal Time",
+        "pt-BR": "Capítulo segundo. O mistério do Tempo Pascal"
+      }
+    },
+    {
+      "id": "004-chapter-the-third-practice-during-paschal-time",
+      "title": {
+        "en-US": "Chapter the Third. Practice During Paschal Time",
+        "pt-BR": "Capítulo terceiro. A prática durante o Tempo Pascal"
+      }
+    },
+    {
+      "id": "005-chapter-the-fourth-morning-and-night-prayers-for",
+      "title": {
+        "en-US": "Chapter the Fourth. Morning and Night Prayers for Paschal Time",
+        "pt-BR": "Capítulo quarto. Orações da manhã e da noite para o Tempo Pascal"
+      }
+    },
+    {
+      "id": "006-chapter-the-fifth-on-hearing-mass-during-paschal",
+      "title": {
+        "en-US": "Chapter the Fifth. on Hearing Mass During Paschal Time",
+        "pt-BR": "Capítulo quinto. Como assistir à Missa durante o Tempo Pascal"
+      }
+    },
+    {
+      "id": "007-chapter-the-sixth-on-holy-communion-during-pasch",
+      "title": {
+        "en-US": "Chapter the Sixth. on Holy Communion During Paschal Time",
+        "pt-BR": "Capítulo sexto. A Santa Comunhão durante o Tempo Pascal"
+      }
+    },
+    {
+      "id": "008-chapter-the-seventh-of-the-office-of-vespers-for",
+      "title": {
+        "en-US": "Chapter the Seventh. of the Office of Vespers for Sundays and Feasts During Paschal Time",
+        "pt-BR": "Capítulo sétimo. O Ofício de Vésperas dos domingos e festas durante o Tempo Pascal"
+      }
+    },
+    {
+      "id": "009-chapter-the-eighth-of-the-office-of-compline-dur",
+      "title": {
+        "en-US": "Chapter the Eighth. of the Office of Compline, During Paschal Time",
+        "pt-BR": "Capítulo oitavo. O Ofício de Completas durante o Tempo Pascal"
+      }
+    },
+    {
+      "id": "010-easter-sunday-morning",
+      "title": {
+        "en-US": "Easter Sunday: Morning",
+        "pt-BR": "Domingo de Páscoa: manhã"
+      }
+    },
+    {
+      "id": "011-easter-sunday-lauds",
+      "title": {
+        "en-US": "Easter Sunday: Lauds",
+        "pt-BR": "Domingo de Páscoa: Laudes"
+      }
+    },
+    {
+      "id": "012-easter-song",
+      "title": {
+        "en-US": "Easter Song",
+        "pt-BR": "Canto pascal"
+      }
+    },
+    {
+      "id": "013-easter-sunday-i-afternoon",
+      "title": {
+        "en-US": "Easter Sunday I Afternoon",
+        "pt-BR": "Domingo de Páscoa: tarde"
+      }
+    },
+    {
+      "id": "014-b-aster-monday",
+      "title": {
+        "en-US": "B Aster Monday",
+        "pt-BR": "Segunda-feira da Oitava da Páscoa"
+      }
+    },
+    {
+      "id": "015-easter-tuesday",
+      "title": {
+        "en-US": "Easter Tuesday",
+        "pt-BR": "Terça-feira da Oitava da Páscoa"
+      }
+    },
+    {
+      "id": "016-wednesday-in-easter-week",
+      "title": {
+        "en-US": "Wednesday in Easter Week",
+        "pt-BR": "Quarta-feira da Oitava da Páscoa"
+      }
+    },
+    {
+      "id": "017-thursday-in-easter-week",
+      "title": {
+        "en-US": "Thursday in Easter Week",
+        "pt-BR": "Quinta-feira da Oitava da Páscoa"
+      }
+    },
+    {
+      "id": "018-friday-in-easter-week",
+      "title": {
+        "en-US": "Friday in Easter Week",
+        "pt-BR": "Sexta-feira da Oitava da Páscoa"
+      }
+    },
+    {
+      "id": "019-saturday-in-easter-week",
+      "title": {
+        "en-US": "Saturday in Easter Week",
+        "pt-BR": "Sábado da Oitava da Páscoa"
+      }
+    },
+    {
+      "id": "020-the-annunciation-of-the-ever-blessed-virgin",
+      "title": {
+        "en-US": "The Annunciation of the Ever Blessed Virgin",
+        "pt-BR": "A Anunciação da sempre bem-aventurada Virgem"
+      }
+    }
+  ]
+}

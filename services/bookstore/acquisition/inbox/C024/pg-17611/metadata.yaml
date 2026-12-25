@@ -1,0 +1,36 @@
+_repo: Summa-Theologica-Part-I--Prima-Pars-From-the-Complete-American-Edition_17611
+_version: 0.1.0
+covers:
+- cover_type: generated
+  image_path: cover.png
+creator:
+  author:
+    agent_name: Thomas, Aquinas, Saint
+    alias: Aquinas, Thomas, Saint
+    deathdate: 1274
+    gutenberg_agent_id: '7489'
+    url: http://www.gutenberg.org/2009/agents/7489
+    wikipedia: http://en.wikipedia.org/wiki/Thomas_Aquinas
+description: ''
+edition_identifiers:
+  edition_id: http://www.gutenberg.org/ebooks/17611#Summa-Theologica-Part-I--Prima-Pars-From-the-Complete-American-Edition
+gutenberg_bookshelf: Christianity
+gutenberg_issued: '2006-01-26'
+gutenberg_type: Text
+identifiers:
+  gutenberg: '17611'
+language: en
+publisher: Project Gutenberg
+rights: Public domain in the USA.
+rights_url: http://creativecommons.org/about/pdm
+subjects:
+- !lcc 'BX'
+- !lcsh 'Catholic Church -- Doctrines -- Early works to 1800'
+- !lcsh 'Theology, Doctrinal -- Early works to 1800'
+- !lcsh 'God -- Omnipresence -- Early works to 1800'
+- !lcsh 'God -- Attributes -- Early works to 1800'
+- GITenberg
+title: 'Summa Theologica, Part I (Prima Pars)
+
+  From the Complete American Edition'
+url: http://www.gutenberg.org/ebooks/17611

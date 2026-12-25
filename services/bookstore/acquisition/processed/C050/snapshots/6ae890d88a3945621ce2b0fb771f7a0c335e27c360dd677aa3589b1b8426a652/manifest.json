@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.0.0",
+  "catalogueId": "C050",
+  "title": "Little Flowers of St. Francis",
+  "sourceStatus": "acquired",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "archivedSources": [],
+    "author": "Traditional Franciscan collection, associated with Ugolino",
+    "catalogueId": "C050",
+    "rights": "CCEL source internally acquired; source metadata explicitly says Public Domain; publication rights not adjudicated; CCEL terms recorded.",
+    "rightsEvidence": [
+      "https://www.ccel.org/ccel/ugolino/flowers/cache/flowers.txt",
+      "https://www.ccel.org/about/copyright.html"
+    ],
+    "sourceCompleteness": "Whole source download; no deliberate excerpts. CCEL full text includes source apparatus where present; printed-page completeness not independently certified.",
+    "sourceUrls": [
+      "https://www.ccel.org/ccel/ugolino/flowers.html"
+    ],
+    "status": "acquired",
+    "title": "Little Flowers of St. Francis"
+  },
+  "sources": [
+    {
+      "source_identity": "C050:source:0:19f468ddc6d2ebc2f6ceab91262cb0d4dd9690f6d606b72ee66349155469acf0",
+      "sha256": "19f468ddc6d2ebc2f6ceab91262cb0d4dd9690f6d606b72ee66349155469acf0",
+      "byte_length": 472221,
+      "source_url": "https://www.ccel.org/ccel/ugolino/flowers/cache/flowers.txt"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 1,
+    "nodes": 544,
+    "edges": 543,
+    "text_blocks": 542,
+    "reader_order": 542,
+    "search": 542,
+    "embedding_inputs": 675,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "HAS_SECTION": 543
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 675,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 2998272,
+    "sha256": "6ae890d88a3945621ce2b0fb771f7a0c335e27c360dd677aa3589b1b8426a652",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-23T20:26:28Z",
+  "archive": {
+    "format": "zstd",
+    "bytes": 740361,
+    "sha256": "33d488572cca1f7a20234609c5c26b2e491c889be76cc5967c12be44a8112729",
+    "rawSha256": "6ae890d88a3945621ce2b0fb771f7a0c335e27c360dd677aa3589b1b8426a652",
+    "parts": [
+      {
+        "filename": "book.sqlite.zst",
+        "bytes": 740361,
+        "sha256": "33d488572cca1f7a20234609c5c26b2e491c889be76cc5967c12be44a8112729"
+      }
+    ],
+    "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length.",
+    "verifiedBy": "Local compressed/decompressed digest, SQLite quick_check, foreign_key_check and all table counts checked against manifest."
+  }
+}
