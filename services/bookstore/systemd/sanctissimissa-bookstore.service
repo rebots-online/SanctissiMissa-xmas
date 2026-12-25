@@ -1,0 +1,19 @@
+[Unit]
+Description=SanctissiMissa Bookstore Entitlement & Signed Edition Service
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/srv/sanctissimissa-bookstore
+EnvironmentFile=/etc/sanctissimissa/bookstore.env
+ExecStart=/usr/bin/node /srv/sanctissimissa-bookstore/dist/main.js
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ReadWritePaths=/var/lib/sanctissimissa-bookstore
+
+[Install]
+WantedBy=multi-user.target

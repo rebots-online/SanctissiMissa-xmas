@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.0.0",
+  "catalogueId": "C052",
+  "title": "True Devotion to the Blessed Virgin",
+  "sourceStatus": "acquired",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "author": "Louis-Marie Grignion de Montfort; Frederick William Faber, translator",
+    "catalogueId": "C052",
+    "rights": "Historic Faber translation (1863 or early reprint); IA source metadata and OCR verified; OCR/edition completeness and jurisdictional release rights HOLD.",
+    "sampleDescriptor": {
+      "access": "paid",
+      "byteLength": 4212,
+      "editionId": "true-devotion-to-the-blessed-virgin-en",
+      "provenance": "Public domain — Fr. Frederick William Faber translation (1863).",
+      "sha256": "7429097e04cd7d9a264d904355ab96e3b74b4d998e424fd9d6ff74201f9c239a"
+    },
+    "sourceCompleteness": "Complete staged source body preserved and normalized text coverage verified; exact editorial/rights evidence retained.",
+    "sourceUrls": [
+      "https://www.sdbv.org/TD_E-BOOK.pdf"
+    ],
+    "status": "acquired",
+    "title": "True Devotion to the Blessed Virgin"
+  },
+  "sources": [
+    {
+      "source_identity": "C052:source:0:255613f606ee7cc612c23759451b890941b152072fb6d170f260aeaf81baf452",
+      "sha256": "255613f606ee7cc612c23759451b890941b152072fb6d170f260aeaf81baf452",
+      "byte_length": 243170,
+      "source_url": "https://github.com/ajmc/montfort-true-devotion"
+    }
+  ],
+  "processing": "embedding-partial",
+  "counts": {
+    "sources": 1,
+    "nodes": 363,
+    "edges": 362,
+    "text_blocks": 361,
+    "reader_order": 361,
+    "search": 361,
+    "embedding_inputs": 378,
+    "embeddings": 275
+  },
+  "edgeTypes": {
+    "HAS_SECTION": 362
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 275,
+    "expectedRows": 378,
+    "batches": 37,
+    "batchRows": 275,
+    "tokens": 40524,
+    "wallApiSeconds": 131.627,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": [
+      {
+        "context": 4096,
+        "cpu_threads": 7,
+        "gpu_layers": 0,
+        "identity": {
+          "alias": "sanctissimissa-qwen3-embedding-0.6b-q8_0",
+          "dimensions": 512,
+          "input_format": "plain_text",
+          "model_bytes": 639150592,
+          "model_file": "Qwen3-Embedding-0.6B-Q8_0.gguf",
+          "model_repo": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+          "model_revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+          "model_sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+          "native_dimensions": 1024,
+          "normalization": "prefix_512_then_l2",
+          "pooling": "last",
+          "quantization": "Q8_0"
+        },
+        "model_path": "/home/agent/.local/share/mba.robin/models/sha256/06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439/Qwen3-Embedding-0.6B-Q8_0.gguf",
+        "parallel": 2,
+        "runtime_archive_sha256": "62c807f09f4450e346cbd288115e13950ff49f4ff8ad6bf86650ed4eb7aa09e4",
+        "runtime_binary": "/home/agent/.local/share/mba.robin/runtime/llama.cpp/b13638/llama-b13638/llama-server",
+        "runtime_binary_sha256": "70ed81e32ded506c82d4a8681719333684382f4cc65d6d5c8a459663d8871357",
+        "runtime_commit": "cbe12fcef",
+        "runtime_tag": "b13638",
+        "server": "http://127.0.0.1:39119"
+      }
+    ]
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 2838528,
+    "sha256": "09fb61af29b5a064e1ff119c3f31df634ee6a828fe965eb2c2af796879f8ce66",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-23T20:19:34Z",
+  "archive": {
+    "format": "zstd",
+    "bytes": 795523,
+    "sha256": "9226e1a8a528c71585d7b88348d6628aa72a51dab054c0e35dbd4f57646df2e5",
+    "rawSha256": "09fb61af29b5a064e1ff119c3f31df634ee6a828fe965eb2c2af796879f8ce66",
+    "repositoryPath": "services/bookstore/acquisition/processed/C052/snapshots/09fb61af29b5a064e1ff119c3f31df634ee6a828fe965eb2c2af796879f8ce66/book.sqlite.zst",
+    "gitBlobSha": "b331b6f82f3e139dd040d71cc95b1d5790c9df9a"
+  }
+}

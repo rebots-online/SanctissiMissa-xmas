@@ -1,0 +1,36 @@
+HTTP/1.1 200 OK
+date: Wed, 23 Dec 2026 20:32:26 GMT
+
+HTTP/2 302 
+server: envoy
+date: Wed, 23 Dec 2026 20:32:33 GMT
+content-type: text/html; charset=UTF-8
+access-control-allow-origin: *
+accept-ranges: bytes
+location: https://ia800706.us.archive.org/9/items/TheHolySacrificeOfTheMass1902/TheHolySacrificeOfTheMass1902_djvu.txt
+strict-transport-security: max-age=15724800
+onion-location: https://archivep75mbjunhxc6x4j5mwjmomyxb573v42baldlqu56ruil2oiad.onion/download/TheHolySacrificeOfTheMass1902/TheHolySacrificeOfTheMass1902_djvu.txt
+content-security-policy: report-uri https://archive.org/services/csp-report; default-src *; img-src * data: blob:; object-src 'none'; media-src * blob:; connect-src * data:; style-src 'unsafe-inline' https://archive.org/ https://archive.org https://esm.archive.org/ https://esm.ext.archive.org/ https://offshoot.prod.archive.org/ https://av.archive.org/css/ https://av.dev.archive.org/css/ https://accounts.google.com/gsi/ https://synerg.adp.com/; script-src 'nonce-a5f9c1a17dbcf0ed6d915da1c22974c8' https://archive.org/includes/ https://archive.org/includes/ https://archive.org/components/ https://archive.org/components/ https://archive.org/v/ https://archive.org/v/ https://archive.org/upload/app/ https://archive.org/offshoot_assets/ https://archive.org/offshoot_assets/ https://esm.archive.org/ https://esm.ext.archive.org/ https://polyfill.archive.org/v3/polyfill.min.js https://offshoot.prod.archive.org/ https://av.archive.org/ https://av.dev.archive.org/ https://openlibrary.org/query.json https://emularity-engine.ux-b.archive.org/ https://emularity-config.ux-b.archive.org/ https://emularity-bios.ux-b.archive.org/ https://archive.org/services/emularity/ https://archive.org/services/emularity/ 'wasm-unsafe-eval' 'sha256-CoX53XgCdkM1zegYEEpMUeYIZnv663inNm8bQv2VRbM=' https://accounts.google.com/gsi/ https://www.google.com/recaptcha/ https://www.recaptcha.net/recaptcha/ https://www.gstatic.com/recaptcha/ https://workforcenow.adp.com/ https://synerg.adp.com/ https://apollo.archive.org
+x-fastcgi-cache: MISS
+x-envoy-upstream-service-time: 7056
+
+HTTP/1.1 200 OK
+date: Wed, 23 Dec 2026 20:32:39 GMT
+
+HTTP/2 200 
+server: envoy
+date: Wed, 23 Dec 2026 20:32:39 GMT
+content-type: text/plain; charset=utf-8
+content-length: 3010783
+last-modified: Sun, 31 Oct 2021 18:17:03 GMT
+etag: "617edd9f-2df0df"
+strict-transport-security: max-age=15724800
+content-security-policy-report-only: report-uri https://archive.org/services/csp-report; default-src *; img-src * data: blob:; object-src 'none'; media-src * blob:; connect-src * data:; style-src 'unsafe-inline' https://archive.org/ https://ia800706.us.archive.org https://esm.archive.org/ https://esm.ext.archive.org/ https://offshoot.prod.archive.org/ https://av.archive.org/css/ https://av.dev.archive.org/css/ https://accounts.google.com/gsi/ https://synerg.adp.com/; script-src 'nonce-f8be5d6dc1a670faa613310ceb43f0da' https://archive.org/includes/ https://ia800706.us.archive.org/includes/ https://archive.org/components/ https://ia800706.us.archive.org/components/ https://archive.org/v/ https://ia800706.us.archive.org/v/ https://ia800706.us.archive.org/upload/app/ https://archive.org/offshoot_assets/ https://ia800706.us.archive.org/offshoot_assets/ https://esm.archive.org/ https://esm.ext.archive.org/ https://polyfill.archive.org/v3/polyfill.min.js https://offshoot.prod.archive.org/ https://av.archive.org/ https://av.dev.archive.org/ https://openlibrary.org/query.json https://emularity-engine.ux-b.archive.org/ https://emularity-config.ux-b.archive.org/ https://emularity-bios.ux-b.archive.org/ https://archive.org/services/emularity/ https://ia800706.us.archive.org/services/emularity/ 'wasm-unsafe-eval' 'sha256-CoX53XgCdkM1zegYEEpMUeYIZnv663inNm8bQv2VRbM=' https://accounts.google.com/gsi/ https://www.google.com/recaptcha/ https://www.recaptcha.net/recaptcha/ https://www.gstatic.com/recaptcha/ https://workforcenow.adp.com/ https://synerg.adp.com/ https://apollo.archive.org
+expires: Thu, 24 Dec 2026 02:32:39 GMT
+cache-control: max-age=21600
+access-control-allow-origin: *
+access-control-allow-headers: Accept-Encoding,Accept-Language,Authorization,Baggage,Cache-Control,Content-Length,Content-Range,DNT,Pragma,Range,Sentry-Trace,X-Requested-With
+access-control-allow-credentials: true
+accept-ranges: bytes
+x-envoy-upstream-service-time: 600
+

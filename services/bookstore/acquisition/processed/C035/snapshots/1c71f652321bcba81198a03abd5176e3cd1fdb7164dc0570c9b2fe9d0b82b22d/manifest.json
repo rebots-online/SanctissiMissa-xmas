@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.0.0",
+  "catalogueId": "C035",
+  "title": "Way of Perfection",
+  "sourceStatus": "acquired",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "archivedSources": [
+      {
+        "bytes": 470303,
+        "format": "text",
+        "notes": null,
+        "path": "inbox/C035/2026-12-23/alternate-original.txt",
+        "repositoryPath": "services/bookstore/acquisition/inbox/C035/2026-12-23/alternate-original.txt",
+        "retrievedUrl": "https://www.ccel.org/ccel/teresa/way/cache/way.txt",
+        "rightsEvidence": [],
+        "rightsStatus": "Alternative source archived only; not used for this selected edition. Rights review outstanding.",
+        "sha256": "9782c50f5c9530a96f199229cbd8e427bdd45e4de50d7496e1ca61a15ed60c99",
+        "sourceGitBlobSha": null,
+        "sourceUrl": "https://www.ccel.org/ccel/teresa/way/cache/way.txt"
+      }
+    ],
+    "author": "Teresa of Ávila",
+    "catalogueId": "C035",
+    "rights": "Upstream explicit CC BY 4.0 including commercial use, with attribution to Andrew McAlorum and disclosure of changes; source identifies historical edition as public domain. Independent printed-page proofreading outstanding.",
+    "rightsEvidence": [
+      "https://github.com/ajmc/teresa-way-of-perfection/blob/main/README.md#licence",
+      "https://github.com/ajmc/teresa-way-of-perfection/blob/main/LICENSE"
+    ],
+    "sourceCompleteness": "1911 Stanbrook, all 42 chapters; corrected OCR",
+    "sourceUrls": [
+      "https://ccel.org/ccel/teresa/way/way"
+    ],
+    "status": "acquired",
+    "title": "Way of Perfection"
+  },
+  "sources": [
+    {
+      "source_identity": "C035:source:0:9fe760ae13bde00b105e3c982cff55dab04280ee97325d3445732cf57780f0c4",
+      "sha256": "9fe760ae13bde00b105e3c982cff55dab04280ee97325d3445732cf57780f0c4",
+      "byte_length": 376206,
+      "source_url": "https://github.com/ajmc/teresa-way-of-perfection/blob/main/book.txt"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 1,
+    "nodes": 502,
+    "edges": 501,
+    "text_blocks": 500,
+    "reader_order": 500,
+    "search": 500,
+    "embedding_inputs": 518,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "HAS_SECTION": 501
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 518,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 2465792,
+    "sha256": "1c71f652321bcba81198a03abd5176e3cd1fdb7164dc0570c9b2fe9d0b82b22d",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-23T20:26:27Z",
+  "archive": {
+    "format": "zstd",
+    "bytes": 653531,
+    "sha256": "eb56d1d0abfe81ce3d293966e0e50fed0b5685e964e54708a5a8157b2e815356",
+    "rawSha256": "1c71f652321bcba81198a03abd5176e3cd1fdb7164dc0570c9b2fe9d0b82b22d",
+    "parts": [
+      {
+        "filename": "book.sqlite.zst",
+        "bytes": 653531,
+        "sha256": "eb56d1d0abfe81ce3d293966e0e50fed0b5685e964e54708a5a8157b2e815356"
+      }
+    ],
+    "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length.",
+    "verifiedBy": "Local compressed/decompressed digest, SQLite quick_check, foreign_key_check and all table counts checked against manifest."
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "catalogueId": "C057",
+  "title": "Raccolta",
+  "author": "Ambrose St John; Catholic Church",
+  "status": "acquired",
+  "rights": "Private intake and QA; exact source evidence and complete-source hash verified, no public promotion.",
+  "sourceUrls": [
+    "https://archive.org/details/theraccoltaorcol00unknuoft",
+    "https://archive.org/download/theraccoltaorcol00unknuoft/theraccoltaorcol00unknuoft_djvu.txt",
+    "https://commons.wikimedia.org/wiki/File:Theraccoltaorcol00unknuoft.djvu"
+  ],
+  "sourceCompleteness": "Full imprint, approbation, prayers, appendix, contents and Notification; source scan closing endpapers. Complete provider OCR byte set; scan-level collation (OCR legibility) pending, not an excerpt product.",
+  "sourceScopeAudit": {
+    "selectedWorkContentAcquired": true,
+    "sourceSetCoverageVerified": true,
+    "independentLineByLineComparison": false,
+    "exactRequestedEdition": true,
+    "completePrintedEditionAttested": false,
+    "providerSha1AndMD5Verified": true
+  },
+  "sources": [
+    {
+      "path": "services/bookstore/acquisition/inbox/C057/internet-archive-original-20261223/theraccoltaorcol00unknuoft_djvu.txt",
+      "repositoryPath": "services/bookstore/acquisition/inbox/C057/internet-archive-original-20261223/theraccoltaorcol00unknuoft_djvu.txt",
+      "sha256": "5d6f8c594e1266b941020c510dd8e71d778655833c495f5b3268866fea138e85",
+      "bytes": 728786,
+      "sourceUrl": "https://archive.org/download/theraccoltaorcol00unknuoft/theraccoltaorcol00unknuoft_djvu.txt",
+      "retrievedUrl": "https://archive.org/download/theraccoltaorcol00unknuoft/theraccoltaorcol00unknuoft_djvu.txt",
+      "primarySourceUrl": "https://archive.org/details/theraccoltaorcol00unknuoft",
+      "rightsEvidenceUrl": "https://commons.wikimedia.org/wiki/File:Theraccoltaorcol00unknuoft.djvu",
+      "rightsEvidenceAlternateUrl": "https://en.wikisource.org/wiki/The_Raccolta_(1910)",
+      "sourceProviderMetadataUrl": "https://archive.org/metadata/theraccoltaorcol00unknuoft",
+      "sourceProviderSha1": "d8ea4e096fc8eacb47381583fe4ae353236f5443",
+      "sourceProviderMD5": "1b25b541876000a6fba11e626ab60886",
+      "sourceId": "theraccoltaorcol00unknuoft:theraccoltaorcol00unknuoft_djvu.txt",
+      "format": "text",
+      "role": "selected-source-for-private-graph",
+      "verified": true,
+      "completeSourceArchive": true,
+      "edition": "1910 Burns & Oates/Benziger, Edinburgh/London/New York",
+      "rightsStatus": "Historical source metadata and edition evidence recorded. Private processing only; public sale pending edition collation and rights review. Wikipedia sister project confirms 1910 historical work in public domain; its transcription incomplete and not selected."
+    }
+  ]
+}

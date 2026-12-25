@@ -1,0 +1,44 @@
+{
+  "catalogueId": "C012",
+  "title": "Second Apology",
+  "author": "Justin Martyr",
+  "status": "acquired",
+  "rights": "Private processing only; exact clickable evidence linked in per-file records.",
+  "sourceUrls": [
+    "https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_I"
+  ],
+  "sourceCompleteness": "Chapters I–XV.",
+  "sourceScopeAudit": {
+    "independentlyCorroboratedHeadingCoverage": true,
+    "independentLineByLineComparison": false,
+    "facsimileFrontMatterAndIndexCoverage": null
+  },
+  "sources": [
+    {
+      "path": "services/bookstore/acquisition/inbox/C012/helives-b55ba6108b91/second-apology.md",
+      "repositoryPath": "services/bookstore/acquisition/inbox/C012/helives-b55ba6108b91/second-apology.md",
+      "sha256": "2aa94b7758938809243b2f4e1e33bcfa1e4991fa256b83d60c925dac164e4e57",
+      "bytes": 30110,
+      "sourceUrl": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/ante-nicene/justin-martyr/second-apology.md",
+      "retrievedUrl": "https://raw.githubusercontent.com/baney75/helives/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/ante-nicene/justin-martyr/second-apology.md",
+      "primarySourceUrl": "https://www.ccel.org/ccel/schaff/anf01.xml",
+      "sourceGitBlobSha": "6f4b74b596f95c3f2546742e5ec879e44ed63e44",
+      "sourceId": "b55ba6108b916653c09605efa7a2b9ef85b0ab36:library/ante-nicene/justin-martyr/second-apology.md",
+      "format": "text",
+      "title": "The Second Apology",
+      "author": "justin-martyr",
+      "edition": "Ante-Nicene Fathers, Vol. 1 (1885), ed. Roberts, Donaldson and Coxe",
+      "translator": "Marcus Dods and George Reith",
+      "licenseClaim": "Public domain",
+      "licenseBasis": "Published 1885 in the United States; ThML edition from the Christian Classics Ethereal Library",
+      "rightsEvidenceUrl": "https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_I",
+      "rightsEvidenceMirrorUrl": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/LICENSE",
+      "ccelCommercialReusePolicy": "https://www.ccel.org/about/copyright.html",
+      "rightsStatus": "Historical text provenance and public-domain claim recorded; mirror derived from CCEL which asks permission for commercial use; independent Wikisource historical edition TOC provides alternate source route; private processing only while publication rights unresolved.",
+      "headings": 16,
+      "verified": true,
+      "role": "selected-source-for-private-graph",
+      "completeSourceArchive": true
+    }
+  ]
+}

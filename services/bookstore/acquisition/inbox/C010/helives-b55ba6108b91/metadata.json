@@ -1,0 +1,45 @@
+{
+  "catalogueId": "C010",
+  "title": "Epistle to Diognetus",
+  "author": "Mathetes (anonymous)",
+  "status": "acquired",
+  "rights": "Private processing only; exact clickable evidence linked in per-file records.",
+  "sourceUrls": [
+    "https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_I"
+  ],
+  "sourceCompleteness": "Chapters I–XII.",
+  "sourceScopeAudit": {
+    "independentlyCorroboratedHeadingCoverage": true,
+    "independentLineByLineComparison": false,
+    "facsimileFrontMatterAndIndexCoverage": null
+  },
+  "sources": [
+    {
+      "path": "services/bookstore/acquisition/inbox/C010/helives-b55ba6108b91/epistle-to-diognetus.md",
+      "repositoryPath": "services/bookstore/acquisition/inbox/C010/helives-b55ba6108b91/epistle-to-diognetus.md",
+      "sha256": "90db6812a320687db2d9eccd480bc0461daf600117e8a127712670be07692aa4",
+      "bytes": 36606,
+      "sourceUrl": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/apostolic/epistle-to-diognetus.md",
+      "retrievedUrl": "https://raw.githubusercontent.com/baney75/helives/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/apostolic/epistle-to-diognetus.md",
+      "primarySourceUrl": "https://www.ccel.org/ccel/schaff/anf01.xml",
+      "sourceGitBlobSha": "e40cc74d589581ff61c46498cf6d5e15982b5c61",
+      "sourceId": "b55ba6108b916653c09605efa7a2b9ef85b0ab36:library/apostolic/epistle-to-diognetus.md",
+      "format": "text",
+      "title": "The Epistle of Mathetes to Diognetus",
+      "author": "mathetes",
+      "edition": "Ante-Nicene Fathers, Vol. 1 (1885), ed. Roberts, Donaldson and Coxe",
+      "translator": "Alexander Roberts and James Donaldson",
+      "licenseClaim": "Public domain",
+      "licenseBasis": "Published 1885 in the United States; ThML edition from the Christian Classics Ethereal Library",
+      "rightsEvidenceUrl": "https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_I",
+      "rightsEvidenceMirrorUrl": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/LICENSE",
+      "ccelCommercialReusePolicy": "https://www.ccel.org/about/copyright.html",
+      "rightsStatus": "Historical text provenance and public-domain claim recorded; mirror derived from CCEL which asks permission for commercial use; independent Wikisource historical edition TOC provides alternate source route; private processing only while publication rights unresolved.",
+      "headings": 14,
+      "verified": true,
+      "role": "selected-source-for-private-graph",
+      "completeSourceArchive": true,
+      "rightsEvidenceAlternateUrl": "https://www.gutenberg.org/ebooks/77576"
+    }
+  ]
+}
