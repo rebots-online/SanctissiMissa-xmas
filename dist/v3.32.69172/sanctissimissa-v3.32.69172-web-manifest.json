@@ -1,0 +1,18 @@
+{
+  "product": "sanctissimissa",
+  "platform": "web",
+  "version": "3.32.69172",
+  "versionCode": 3000032,
+  "revision": "d447e12357a80c1ff8257817a4703e9514c34baf",
+  "builtAt": 1798150400,
+  "status": "built",
+  "artifacts": [
+    {
+      "name": "sanctissimissa-v3.32.69172-web-release.zip",
+      "bytes": 91106168,
+      "sha256": "22d8a574d77ee669e6ced0f4fa677c87845fabcccc38c92b83a280eb5d8eb1f1"
+    }
+  ],
+  "acceptance": "pending",
+  "dirty": false
+}

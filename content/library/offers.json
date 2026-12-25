@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-06",
+  "note": "Prices are NEVER stored here; live localized prices are fetched strictly from Google Play Billing / RevenueCat at runtime.",
+  "offers": [
+    {
+      "offerId": "offer-confessions",
+      "kind": "edition",
+      "targetId": "confessions-en",
+      "entitlementKey": "reference_confessions-en",
+      "productId": "mba.robin.sanctissimissa.iap.book.confessions-en",
+      "channel": "play"
+    },
+    {
+      "offerId": "offer-imitation",
+      "kind": "edition",
+      "targetId": "imitation-of-christ-en",
+      "entitlementKey": "reference_imitation-of-christ-en",
+      "productId": "mba.robin.sanctissimissa.iap.book.imitation-of-christ-en",
+      "channel": "play"
+    },
+    {
+      "offerId": "offer-devout-life",
+      "kind": "edition",
+      "targetId": "introduction-to-the-devout-life-en",
+      "entitlementKey": "reference_introduction-to-the-devout-life-en",
+      "productId": "mba.robin.sanctissimissa.iap.book.introduction-to-the-devout-life-en",
+      "channel": "play"
+    },
+    {
+      "offerId": "offer-true-devotion",
+      "kind": "edition",
+      "targetId": "true-devotion-to-the-blessed-virgin-en",
+      "entitlementKey": "reference_true-devotion-to-the-blessed-virgin-en",
+      "productId": "mba.robin.sanctissimissa.iap.book.true-devotion-to-the-blessed-virgin-en",
+      "channel": "play"
+    },
+    {
+      "offerId": "offer-bundle-spiritual-classics",
+      "kind": "bundle",
+      "targetId": "bundle-spiritual-classics-starter",
+      "entitlementKey": "bundle_doctors-and-spiritual-classics",
+      "productId": "mba.robin.sanctissimissa.iap.bundle.doctors-and-spiritual-classics",
+      "channel": "play"
+    }
+  ]
+}
