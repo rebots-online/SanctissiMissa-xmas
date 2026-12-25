@@ -1,0 +1,502 @@
+{
+ "ruth": {
+  "2:1": {
+   "latin": "Erat autem viro Elimelech consanguineus, homo potens, et magnarum opum, nomine Booz.",
+   "english": "Now her husband Elimelech had a kinsman, a powerful man, and very rich, whose name was Booz.",
+   "phrases": [
+    [
+     "Erat autem viro Elimelech consanguineus",
+     "Now her husband Elimelech had a kinsman"
+    ],
+    [
+     "homo potens",
+     "a powerful man"
+    ],
+    [
+     "et magnarum opum",
+     "and very rich"
+    ],
+    [
+     "nomine Booz",
+     "whose name was Booz"
+    ]
+   ],
+   "strongWords": [
+    [
+     "viro",
+     "husband"
+    ],
+    [
+     "Elimelech",
+     "Elimelech"
+    ],
+    [
+     "homo",
+     "man"
+    ],
+    [
+     "et",
+     "and"
+    ],
+    [
+     "nomine",
+     "name"
+    ],
+    [
+     "Booz",
+     "Booz"
+    ]
+   ]
+  },
+  "2:2": {
+   "latin": "Dixitque Ruth Moabitis ad socrum suam : Si jubes, vadam in agrum, et colligam spicas quae fugerint manus metentium, ubicumque clementis in me patrisfamilias reperero gratiam. Cui illa respondit : Vade, filia mea.",
+   "english": "And Ruth, the Moabitess, said to her mother in law: If thou wilt, I will go into the field, and glean the ears of corn that escape the hands of the reapers, wheresoever I shall find grace with a householder, that will be favourable to me. And she answered her: Go, my daughter.",
+   "phrases": [
+    [
+     "Dixitque Ruth Moabitis ad socrum suam",
+     "And Ruth, the Moabitess, said to her mother in law"
+    ],
+    [
+     "Si jubes",
+     "If thou wilt"
+    ],
+    [
+     "vadam in agrum",
+     "I will go into the field"
+    ],
+    [
+     "et colligam spicas quae fugerint manus metentium",
+     "and glean the ears of corn that escape the hands of the reapers"
+    ],
+    [
+     "ubicumque clementis in me patrisfamilias reperero gratiam",
+     "wheresoever I shall find grace with a householder, that will be favourable to me"
+    ],
+    [
+     "Cui illa respondit",
+     "And she answered her"
+    ],
+    [
+     "Vade",
+     "Go"
+    ],
+    [
+     "filia mea",
+     "my daughter"
+    ]
+   ],
+   "strongWords": [
+    [
+     "Dixitque",
+     "said"
+    ],
+    [
+     "Ruth",
+     "Ruth"
+    ],
+    [
+     "ad",
+     "to"
+    ],
+    [
+     "Si",
+     "If"
+    ],
+    [
+     "agrum",
+     "field"
+    ],
+    [
+     "et",
+     "and"
+    ],
+    [
+     "manus",
+     "hands"
+    ],
+    [
+     "ubicumque",
+     "wheresoever"
+    ],
+    [
+     "me",
+     "me"
+    ],
+    [
+     "gratiam",
+     "grace"
+    ],
+    [
+     "respondit",
+     "answered"
+    ],
+    [
+     "Vade",
+     "Go"
+    ],
+    [
+     "filia",
+     "daughter"
+    ],
+    [
+     "mea",
+     "my"
+    ]
+   ]
+  },
+  "2:3": {
+   "latin": "Abiit itaque et colligebat spicas post terga metentium. Accidit autem ut ager ille haberet dominum nomine Booz, qui erat de cognatione Elimelech.",
+   "english": "She went, therefore, and gleaned the ears of corn after the reapers. And it happened that the owner of that field was Booz, who was of the kindred of Elimelech.",
+   "phrases": [
+    [
+     "Abiit itaque et colligebat spicas post terga metentium",
+     "She went, therefore, and gleaned the ears of corn after the reapers"
+    ],
+    [
+     "Accidit autem ut ager ille",
+     "And it happened that the owner"
+    ],
+    [
+     "haberet dominum nomine Booz",
+     "of that field was Booz"
+    ],
+    [
+     "qui erat de cognatione Elimelech",
+     "who was of the kindred of Elimelech"
+    ]
+   ],
+   "strongWords": [
+    [
+     "Abiit",
+     "went"
+    ],
+    [
+     "et",
+     "and"
+    ],
+    [
+     "post",
+     "after"
+    ],
+    [
+     "Accidit",
+     "happened"
+    ],
+    [
+     "Booz",
+     "Booz"
+    ],
+    [
+     "qui",
+     "who"
+    ],
+    [
+     "cognatione",
+     "kindred"
+    ],
+    [
+     "Elimelech",
+     "Elimelech"
+    ]
+   ]
+  },
+  "2:4": {
+   "latin": "Et ecce, ipse veniebat de Bethlehem, dixitque messoribus : Dominus vobiscum. Qui responderunt ei : Benedicat tibi Dominus.",
+   "english": "And behold, he came out of Bethlehem, and said to the reapers: The Lord be with you. And they answered him: The Lord bless thee.",
+   "phrases": [
+    [
+     "Et ecce",
+     "And behold"
+    ],
+    [
+     "ipse veniebat de Bethlehem",
+     "he came out of Bethlehem"
+    ],
+    [
+     "dixitque messoribus",
+     "and said to the reapers"
+    ],
+    [
+     "Dominus vobiscum",
+     "The Lord be with you"
+    ],
+    [
+     "Qui responderunt ei",
+     "And they answered him"
+    ],
+    [
+     "Benedicat tibi Dominus",
+     "The Lord bless thee"
+    ]
+   ],
+   "strongWords": [
+    [
+     "Et",
+     "And"
+    ],
+    [
+     "ecce",
+     "behold"
+    ],
+    [
+     "ipse",
+     "he"
+    ],
+    [
+     "de",
+     "out"
+    ],
+    [
+     "Bethlehem",
+     "Bethlehem"
+    ],
+    [
+     "dixitque",
+     "said"
+    ],
+    [
+     "messoribus",
+     "reapers"
+    ],
+    [
+     "Dominus",
+     "Lord"
+    ],
+    [
+     "Dominus",
+     "Lord"
+    ],
+    [
+     "responderunt",
+     "answered"
+    ],
+    [
+     "ei",
+     "him"
+    ],
+    [
+     "Benedicat",
+     "bless"
+    ],
+    [
+     "tibi",
+     "thee"
+    ]
+   ]
+  }
+ },
+ "intro": {
+  "1": {
+   "latin": "Hódie sciétis, quia véniet Dóminus et salvábit nos: et mane vidébitis glóriam ejus.",
+   "english": "This day you shall know that the Lord will come, and save us: and in the morning you shall see His glory.",
+   "phrases": [
+    [
+     "Hódie sciétis, quia véniet Dóminus et salvábit nos",
+     "This day you shall know that the Lord will come, and save us"
+    ],
+    [
+     "et mane vidébitis glóriam ejus",
+     "and in the morning you shall see His glory"
+    ]
+   ],
+   "strongWords": [
+    [
+     "Hódie",
+     "day"
+    ],
+    [
+     "sciétis",
+     "know"
+    ],
+    [
+     "véniet",
+     "come"
+    ],
+    [
+     "Dóminus",
+     "Lord"
+    ],
+    [
+     "et",
+     "and"
+    ],
+    [
+     "et",
+     "and"
+    ],
+    [
+     "salvábit",
+     "save"
+    ],
+    [
+     "nos",
+     "us"
+    ],
+    [
+     "mane",
+     "morning"
+    ],
+    [
+     "vidébitis",
+     "see"
+    ],
+    [
+     "glóriam",
+     "glory"
+    ],
+    [
+     "ejus",
+     "His"
+    ]
+   ]
+  },
+  "3": {
+   "latin": "Dómini est terra, et plenitúdo ejus: orbis terrárum, et univérsi, qui hábitant in eo.",
+   "english": "The Lord’s are the earth and its fullness; the world and those who dwell in it.",
+   "phrases": [
+    [
+     "Dómini est terra, et plenitúdo ejus",
+     "The Lord’s are the earth and its fullness"
+    ],
+    [
+     "orbis terrárum, et univérsi, qui hábitant in eo",
+     "the world and those who dwell in it"
+    ]
+   ],
+   "strongWords": [
+    [
+     "Dómini",
+     "Lord’s"
+    ],
+    [
+     "terra",
+     "earth"
+    ],
+    [
+     "et",
+     "and"
+    ],
+    [
+     "et",
+     "and"
+    ],
+    [
+     "orbis",
+     "world"
+    ],
+    [
+     "qui",
+     "who"
+    ],
+    [
+     "hábitant",
+     "dwell"
+    ],
+    [
+     "in",
+     "in"
+    ]
+   ]
+  },
+  "4": {
+   "latin": "Glória Patri, et Fílio, et Spirítui Sancto.",
+   "english": "Glory be to the Father, and to the Son, and to the Holy Ghost.",
+   "phrases": [
+    [
+     "Glória Patri",
+     "Glory be to the Father"
+    ],
+    [
+     "et Fílio",
+     "and to the Son"
+    ],
+    [
+     "et Spirítui Sancto",
+     "and to the Holy Ghost"
+    ]
+   ],
+   "strongWords": [
+    [
+     "Glória",
+     "Glory"
+    ],
+    [
+     "Patri",
+     "Father"
+    ],
+    [
+     "et",
+     "and"
+    ],
+    [
+     "et",
+     "and"
+    ],
+    [
+     "Fílio",
+     "Son"
+    ],
+    [
+     "Spirítui",
+     "Ghost"
+    ],
+    [
+     "Sancto",
+     "Holy"
+    ]
+   ]
+  },
+  "5": {
+   "latin": "Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.",
+   "english": "As it was in the beginning, is now, and ever shall be, world without end. Amen.",
+   "phrases": [
+    [
+     "Sicut erat in princípio",
+     "As it was in the beginning"
+    ],
+    [
+     "et nunc",
+     "is now"
+    ],
+    [
+     "et semper, et in sǽcula sæculórum",
+     "and ever shall be, world without end"
+    ],
+    [
+     "Amen",
+     "Amen"
+    ]
+   ],
+   "strongWords": [
+    [
+     "Sicut",
+     "As"
+    ],
+    [
+     "erat",
+     "was"
+    ],
+    [
+     "in",
+     "in"
+    ],
+    [
+     "princípio",
+     "beginning"
+    ],
+    [
+     "nunc",
+     "now"
+    ],
+    [
+     "sǽcula",
+     "ever"
+    ],
+    [
+     "Amen",
+     "Amen"
+    ]
+   ]
+  }
+ }
+}

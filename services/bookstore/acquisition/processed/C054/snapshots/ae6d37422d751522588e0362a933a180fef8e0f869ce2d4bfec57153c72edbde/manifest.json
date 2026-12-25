@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.0.0",
+  "catalogueId": "C054",
+  "title": "General Catholic Devotions",
+  "sourceStatus": "acquired",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "author": "Bonaventure Hammer, compiler",
+    "catalogueId": "C054",
+    "rights": "No complete rights clearance recorded; internal acquisition only, publication hold.",
+    "rightsEvidence": [
+      {
+        "checkedDate": "2026-12-23",
+        "evidenceUrl": "https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/blob/05d0029395cee697416d1634d2d9a8c2adeb44d1/services/bookstore/acquisition/inbox/C054/pg-33676/metadata.yaml",
+        "licencePolicyUrl": "https://www.gutenberg.org/policy/license.html",
+        "metadataBlobSha": "61c2fd930e21d2dd71ecf3c8088a75d27a73da88",
+        "originalCatalogueUrl": "https://www.gutenberg.org/ebooks/33676",
+        "scope": "Source assertion only; US public domain, not territorial clearance or publication approval",
+        "sourceId": "33676",
+        "sourceSha256": "6bffae9ab1c4bed41e9adfe00d33ab3fa691e043e2676c9ff3992e661d85a7ba",
+        "statement": "Public domain in the USA."
+      }
+    ],
+    "sourceCompleteness": "exact acquisition batch source(s) verified; edition completeness and publication rights not yet verified",
+    "sourceUrls": [
+      "https://www.gutenberg.org/ebooks/33676"
+    ],
+    "status": "acquired",
+    "title": "General Catholic Devotions"
+  },
+  "sources": [
+    {
+      "source_identity": "C054:source:0:6bffae9ab1c4bed41e9adfe00d33ab3fa691e043e2676c9ff3992e661d85a7ba",
+      "sha256": "6bffae9ab1c4bed41e9adfe00d33ab3fa691e043e2676c9ff3992e661d85a7ba",
+      "byte_length": 99972,
+      "source_url": "https://github.com/GITenberg/General-Catholic-Devotions_33676/blob/master/33676.txt"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 1,
+    "nodes": 329,
+    "edges": 328,
+    "text_blocks": 327,
+    "reader_order": 327,
+    "search": 327,
+    "embedding_inputs": 334,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "HAS_SECTION": 328
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 334,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 753664,
+    "sha256": "ae6d37422d751522588e0362a933a180fef8e0f869ce2d4bfec57153c72edbde",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-23T20:19:34Z",
+  "archive": {
+    "format": "zstd",
+    "bytes": 130105,
+    "sha256": "11101fd71b3e3455c88baad8f7f2641e004233c3c4a8176b314aca0612a1d621",
+    "rawSha256": "ae6d37422d751522588e0362a933a180fef8e0f869ce2d4bfec57153c72edbde",
+    "parts": [
+      {
+        "filename": "book.sqlite.zst",
+        "bytes": 130105,
+        "sha256": "11101fd71b3e3455c88baad8f7f2641e004233c3c4a8176b314aca0612a1d621"
+      }
+    ],
+    "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length.",
+    "verifiedBy": "Local compressed/decompressed digest, SQLite quick_check, foreign_key_check and all table counts checked against manifest."
+  }
+}

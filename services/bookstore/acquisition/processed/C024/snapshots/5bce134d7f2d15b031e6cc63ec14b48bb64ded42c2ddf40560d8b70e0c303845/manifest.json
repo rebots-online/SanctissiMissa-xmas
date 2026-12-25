@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.0.0",
+  "catalogueId": "C024",
+  "title": "Summa Theologica: Prima Pars",
+  "sourceStatus": "acquired",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "author": "Thomas Aquinas; English Dominican translation lineage",
+    "catalogueId": "C024",
+    "rights": "No complete rights clearance recorded; internal acquisition only, publication hold.",
+    "rightsEvidence": [
+      {
+        "checkedDate": "2026-12-23",
+        "evidenceUrl": "https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/blob/05d0029395cee697416d1634d2d9a8c2adeb44d1/services/bookstore/acquisition/inbox/C024/pg-17611/metadata.yaml",
+        "licencePolicyUrl": "https://www.gutenberg.org/policy/license.html",
+        "metadataBlobSha": "62161a798979879c8239a3419202208824c6d455",
+        "originalCatalogueUrl": "https://www.gutenberg.org/ebooks/17611",
+        "scope": "Source assertion only; US public domain, not territorial clearance or publication approval",
+        "sourceId": "17611",
+        "sourceSha256": "42c63460f754e61caeaf551d15142064fdafa597f682f220f3835f350ecf9630",
+        "statement": "Public domain in the USA."
+      }
+    ],
+    "sourceCompleteness": "exact acquisition batch source(s) verified; edition completeness and publication rights not yet verified",
+    "sourceUrls": [
+      "https://www.gutenberg.org/ebooks/17611"
+    ],
+    "status": "acquired",
+    "title": "Summa Theologica: Prima Pars"
+  },
+  "sources": [
+    {
+      "source_identity": "C024:source:0:42c63460f754e61caeaf551d15142064fdafa597f682f220f3835f350ecf9630",
+      "sha256": "42c63460f754e61caeaf551d15142064fdafa597f682f220f3835f350ecf9630",
+      "byte_length": 2911896,
+      "source_url": "https://github.com/GITenberg/Summa-Theologica-Part-I--Prima-Pars-From-the-Complete-American-Edition_17611/blob/master/17611.txt"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 1,
+    "nodes": 8252,
+    "edges": 8398,
+    "text_blocks": 7859,
+    "reader_order": 7859,
+    "search": 7859,
+    "embedding_inputs": 7953,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "CITES": 538,
+    "HAS_SECTION": 7860
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 7953,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 20226048,
+    "sha256": "5bce134d7f2d15b031e6cc63ec14b48bb64ded42c2ddf40560d8b70e0c303845",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-23T20:19:30Z",
+  "archive": {
+    "format": "zstd",
+    "bytes": 4025555,
+    "sha256": "1d81506c2a097e865bd1d608efaab911f43f04d207ecefdacf12e38217ccc51c",
+    "rawSha256": "5bce134d7f2d15b031e6cc63ec14b48bb64ded42c2ddf40560d8b70e0c303845",
+    "parts": [
+      {
+        "filename": "book.sqlite.zst.part000",
+        "bytes": 3000000,
+        "sha256": "383307c71e7116201cb7d9b08fc99fb6cb20ce2443054c452b399cf743f36465"
+      },
+      {
+        "filename": "book.sqlite.zst.part001",
+        "bytes": 1025555,
+        "sha256": "eb20877484f97dbc893cb19766c43b2b9f51d48b2cb662cff1776f1f3ffe94e5"
+      }
+    ],
+    "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length.",
+    "verifiedBy": "Local compressed/decompressed digest, SQLite quick_check, foreign_key_check and all table counts checked against manifest."
+  }
+}

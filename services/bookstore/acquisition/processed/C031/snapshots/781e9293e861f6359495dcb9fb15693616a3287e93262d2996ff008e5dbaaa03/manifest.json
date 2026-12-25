@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.1.0",
+  "catalogueId": "C031",
+  "title": "Imitation of Christ",
+  "sourceStatus": "acquired",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "author": "Thomas à Kempis; William Benham, translator",
+    "catalogueId": "C031",
+    "rights": "No complete rights clearance recorded; internal acquisition only, publication hold.",
+    "rightsEvidence": [
+      {
+        "checkedDate": "2026-12-23",
+        "evidenceUrl": "https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/blob/05d0029395cee697416d1634d2d9a8c2adeb44d1/services/bookstore/acquisition/inbox/C031/pg-1653/metadata.yaml",
+        "licencePolicyUrl": "https://www.gutenberg.org/policy/license.html",
+        "metadataBlobSha": "c6ab20f75d330e6b7a95aaa6330997d9d6e03f21",
+        "originalCatalogueUrl": "https://www.gutenberg.org/ebooks/1653",
+        "scope": "Source assertion only; US public domain, not territorial clearance or publication approval",
+        "sourceId": "1653",
+        "sourceSha256": "8c711d890bd5dff3a675ec31b193e9f5a1bde9328464099b487e33c792f64ade",
+        "statement": "Public domain in the USA."
+      }
+    ],
+    "sampleDescriptor": {
+      "access": "paid",
+      "byteLength": 5811,
+      "editionId": "imitation-of-christ-en",
+      "provenance": "Public domain — William Benham classic English text (Project Gutenberg #1653).",
+      "sha256": "32e792dda435dbcf99f0ef33b17842b09d4124e32e97a34068ad270421d57eaa"
+    },
+    "selectedIngestSource": {
+      "archivedSourcePath": "services/bookstore/acquisition/outbox/imitation-of-christ-en/6ab6f5a6d9450b4ca8339737394ad5f910085719903051fe0ea792cf58378268/source.txt",
+      "archivedSourceSha256": "8c711d890bd5dff3a675ec31b193e9f5a1bde9328464099b487e33c792f64ade",
+      "bytes": 341121,
+      "format": "text",
+      "note": "Reader-body digest is normalized derived input; original archived source is a separate exact digest; actual SQLite raw source retained in snapshot.",
+      "path": "services/bookstore/acquisition/outbox/imitation-of-christ-en/6ab6f5a6d9450b4ca8339737394ad5f910085719903051fe0ea792cf58378268/source.txt",
+      "resolvedUrl": "https://raw.githubusercontent.com/GITenberg/The-Imitation-of-Christ_1653/master/1653.txt",
+      "rightsAndCoverageEvidencePath": "services/bookstore/acquisition/outbox/imitation-of-christ-en/6ab6f5a6d9450b4ca8339737394ad5f910085719903051fe0ea792cf58378268/rights-and-coverage-evidence.json",
+      "rightsStatus": "Source-specific evidence recorded; internal ingestion explicitly authorized; no publication approval inferred.",
+      "sha256": "f0a3235d14e6760a60659ef80580d383c8ef94dd32d5758045d3b59bf39d8ca5",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/1653",
+      "stagedPackageSha256": "6ab6f5a6d9450b4ca8339737394ad5f910085719903051fe0ea792cf58378268"
+    },
+    "sourceCompleteness": "exact acquisition batch source(s) verified; edition completeness and publication rights not yet verified",
+    "sourceUrls": [
+      "https://www.gutenberg.org/ebooks/1653"
+    ],
+    "status": "acquired",
+    "title": "Imitation of Christ"
+  },
+  "sources": [
+    {
+      "source_identity": "C031:source:0:8c711d890bd5dff3a675ec31b193e9f5a1bde9328464099b487e33c792f64ade",
+      "sha256": "8c711d890bd5dff3a675ec31b193e9f5a1bde9328464099b487e33c792f64ade",
+      "byte_length": 359002,
+      "source_url": "https://github.com/GITenberg/The-Imitation-of-Christ_1653/blob/master/1653.txt"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 1,
+    "nodes": 947,
+    "edges": 946,
+    "text_blocks": 945,
+    "reader_order": 945,
+    "search": 945,
+    "embedding_inputs": 945,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "HAS_SECTION": 946
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 945,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 2560000,
+    "sha256": "781e9293e861f6359495dcb9fb15693616a3287e93262d2996ff008e5dbaaa03",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-24T16:12:42Z",
+  "readerExclusions": {
+    "frontMatterBlocks": 0,
+    "linkParagraphs": 0
+  },
+  "phaseSeconds": 0.119,
+  "archive": {
+    "format": "zstd",
+    "bytes": 415826,
+    "sha256": "8d5619232d964fb9b8b3dccb002c14df4f46f7f76fcf0bdcd8ced1445950e259",
+    "rawSha256": "781e9293e861f6359495dcb9fb15693616a3287e93262d2996ff008e5dbaaa03",
+    "repositoryPath": "services/bookstore/acquisition/processed/C031/snapshots/781e9293e861f6359495dcb9fb15693616a3287e93262d2996ff008e5dbaaa03/book.sqlite.zst"
+  }
+}

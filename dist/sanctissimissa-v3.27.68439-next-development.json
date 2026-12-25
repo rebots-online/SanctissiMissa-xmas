@@ -1,0 +1,9 @@
+{
+  "artifactVersion": "3.27.68439",
+  "artifactRevision": "40aaeb26d6bf2329d827b569b2f0916db016b364",
+  "verifiedBuildCommit": "f4e2ab7249d5fe3b535696ebf83bdafac311748e",
+  "priorSourceCommit": "f4e2ab7249d5fe3b535696ebf83bdafac311748e",
+  "nextSourceVersion": "3.28.68477",
+  "nextSourceVersionCode": 3000028,
+  "disposition": "next-development-only"
+}
