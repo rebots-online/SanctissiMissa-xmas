@@ -1,0 +1,72 @@
+{
+  "catalogueId": "C006",
+  "title": "First Epistle to the Corinthians",
+  "author": "Clement of Rome",
+  "status": "acquired",
+  "rights": "Private processing only; exact clickable evidence linked in per-file records.",
+  "sourceUrls": [
+    "https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_IX"
+  ],
+  "sourceCompleteness": "Menzies supplementary ANF IX complete text including restored text, chapters I–LXV; ANF I historical form with only 59 chapters preserved separately as archival alternate, not substituted for complete 65 chapters.",
+  "sourceScopeAudit": {
+    "independentlyCorroboratedHeadingCoverage": true,
+    "independentLineByLineComparison": false,
+    "facsimileFrontMatterAndIndexCoverage": null
+  },
+  "sources": [
+    {
+      "path": "services/bookstore/acquisition/inbox/C006/helives-b55ba6108b91/first-clement-keith.md",
+      "repositoryPath": "services/bookstore/acquisition/inbox/C006/helives-b55ba6108b91/first-clement-keith.md",
+      "sha256": "53ba8762579e0f91ca1459e009dea5c1bbcaa811b87f80e4e1d40993e0a15cc3",
+      "bytes": 118986,
+      "sourceUrl": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/apostolic/first-clement-keith.md",
+      "retrievedUrl": "https://raw.githubusercontent.com/baney75/helives/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/apostolic/first-clement-keith.md",
+      "primarySourceUrl": "https://www.ccel.org/ccel/schaff/anf09.xml",
+      "sourceGitBlobSha": "4cc316e52445116d39e64b6c86c2867221245c36",
+      "sourceId": "b55ba6108b916653c09605efa7a2b9ef85b0ab36:library/apostolic/first-clement-keith.md",
+      "format": "text",
+      "title": "The First Epistle of Clement to the Corinthians (Menzies Supplement)",
+      "author": "clement-of-rome",
+      "edition": "Ante-Nicene Fathers, Vol. 9 (1896), ed. Allan Menzies",
+      "translator": null,
+      "licenseClaim": "Public domain",
+      "licenseBasis": "Published 1896 in the United States; ThML edition from the Christian Classics Ethereal Library",
+      "rightsEvidenceUrl": "https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_IX",
+      "rightsEvidenceMirrorUrl": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/LICENSE",
+      "ccelCommercialReusePolicy": "https://www.ccel.org/about/copyright.html",
+      "rightsStatus": "Historical text provenance and public-domain claim recorded; mirror derived from CCEL which asks permission for commercial use; independent Wikisource historical edition TOC provides alternate source route; private processing only while publication rights unresolved.",
+      "headings": 69,
+      "verified": true,
+      "role": "selected-source-for-private-graph",
+      "completeSourceArchive": true,
+      "rightsEvidenceAlternateUrl": "https://www.gutenberg.org/ebooks/77576"
+    },
+    {
+      "path": "services/bookstore/acquisition/inbox/C006/helives-b55ba6108b91/first-clement.md",
+      "repositoryPath": "services/bookstore/acquisition/inbox/C006/helives-b55ba6108b91/first-clement.md",
+      "sha256": "065ee0a79a9c9d6fa49f8e449269d91d458d49f42874a63cbeffa2b242ea780e",
+      "bytes": 104853,
+      "sourceUrl": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/apostolic/first-clement.md",
+      "retrievedUrl": "https://raw.githubusercontent.com/baney75/helives/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/apostolic/first-clement.md",
+      "primarySourceUrl": "https://www.ccel.org/ccel/schaff/anf01.xml",
+      "sourceGitBlobSha": "91703a02d4d3bdd594b3dbc9698b74044c7541b9",
+      "sourceId": "b55ba6108b916653c09605efa7a2b9ef85b0ab36:library/apostolic/first-clement.md",
+      "format": "text",
+      "title": "The First Epistle of Clement to the Corinthians",
+      "author": "clement-of-rome",
+      "edition": "Ante-Nicene Fathers, Vol. 1 (1885), ed. Roberts, Donaldson and Coxe",
+      "translator": "Alexander Roberts and James Donaldson",
+      "licenseClaim": "Public domain",
+      "licenseBasis": "Published 1885 in the United States; ThML edition from the Christian Classics Ethereal Library",
+      "rightsEvidenceUrl": "https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_IX",
+      "rightsEvidenceMirrorUrl": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/LICENSE",
+      "ccelCommercialReusePolicy": "https://www.ccel.org/about/copyright.html",
+      "rightsStatus": "Historical text provenance and public-domain claim recorded; mirror derived from CCEL which asks permission for commercial use; independent Wikisource historical edition TOC provides alternate source route; private processing only while publication rights unresolved.",
+      "headings": 62,
+      "verified": false,
+      "role": "archival-alternative-historical-incomplete-59-chapters",
+      "completeSourceArchive": true,
+      "rightsEvidenceAlternateUrl": "https://www.gutenberg.org/ebooks/77576"
+    }
+  ]
+}
