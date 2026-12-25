@@ -1,0 +1,130 @@
+import { isFreePermanentWork } from './catalogue.ts';
+import type { CatalogueWork, LibraryWorkAction, PublishedEditionDescriptor } from './types.ts';
+
+export interface LibraryRouteDestination {
+  kind: 'library-home' | 'bookstore' | 'reader' | 'reference';
+  editionId?: string;
+  sectionId?: string;
+  blockId?: string;
+  articleId?: string;
+}
+
+export interface RuntimeOfferPrice {
+  productId: string;
+  priceString: string;
+}
+
+/**
+ * Pure 4-state action resolver for every catalogue work:
+ *  1. `free-included` — Free permanent editions (Haydock C002) with bundled/downloadable edition
+ *  2. `owned`         — Active verified entitlement (`reference_<editionId>` or `study_library_all`)
+ *  3. `buy`           — Published paid edition WITH a live runtime store price string (never hardcoded!)
+ *  4. `coming-soon`   — Candidate work, unreviewed work, or commerce channel not configured
+ */
+export function libraryActionState(opts: {
+  work: CatalogueWork;
+  edition: PublishedEditionDescriptor | null;
+  installedEditionIds: ReadonlySet<string>;
+  activeEntitlements: ReadonlySet<string>;
+  runtimeOffer: RuntimeOfferPrice | null;
+}): LibraryWorkAction {
+  const { work, edition, installedEditionIds, activeEntitlements, runtimeOffer } = opts;
+
+  if (isFreePermanentWork(work.catalogueId) && edition && edition.rightsReviewed) {
+    return {
+      kind: 'free-included',
+      label: 'Free · included',
+      editionId: edition.editionId,
+      installed: installedEditionIds.has(edition.editionId),
+    };
+  }
+
+  if (!edition || !edition.rightsReviewed) {
+    return {
+      kind: 'coming-soon',
+      label: 'Coming soon',
+      reason: 'Source rights verification and edition preparation in progress',
+    };
+  }
+
+  if (edition.access === 'free') {
+    return {
+      kind: 'free-included',
+      label: 'Free · included',
+      editionId: edition.editionId,
+      installed: installedEditionIds.has(edition.editionId),
+    };
+  }
+
+  const owned =
+    activeEntitlements.has('study_library_all') ||
+    (edition.entitlementKey !== null && activeEntitlements.has(edition.entitlementKey));
+
+  if (owned) {
+    return {
+      kind: 'owned',
+      label: 'Owned',
+      editionId: edition.editionId,
+      installed: installedEditionIds.has(edition.editionId),
+    };
+  }
+
+  if (edition.productId && edition.entitlementKey && runtimeOffer && runtimeOffer.priceString.trim()) {
+    return {
+      kind: 'buy',
+      label: `Buy · ${runtimeOffer.priceString.trim()}`,
+      editionId: edition.editionId,
+      productId: edition.productId,
+      entitlementKey: edition.entitlementKey,
+      priceString: runtimeOffer.priceString.trim(),
+    };
+  }
+
+  return {
+    kind: 'coming-soon',
+    label: 'Coming soon',
+    reason: 'Prepared edition awaits live store activation on this channel',
+  };
+}
+
+const SAFE_SEGMENT = /^[a-zA-Z0-9][a-zA-Z0-9._-]{0,119}$/;
+
+function isSafeSegment(seg: string | undefined): seg is string {
+  return Boolean(seg && SAFE_SEGMENT.test(seg) && !seg.includes('..'));
+}
+
+export function parseLibraryDestination(hash: string): LibraryRouteDestination | null {
+  const clean = hash.replace(/^#/, '');
+  if (clean === '/bookstore') return { kind: 'bookstore' };
+  if (clean === '/library') return { kind: 'library-home' };
+  if (clean.startsWith('/library/')) {
+    const parts = clean.slice('/library/'.length).split('/').filter(Boolean);
+    if (parts.length === 0 || !parts.every(isSafeSegment)) return null;
+    const editionId = decodeURIComponent(parts[0]);
+    const sectionId = parts[1] ? decodeURIComponent(parts[1]) : undefined;
+    const blockId = parts[2] ? decodeURIComponent(parts[2]) : undefined;
+    return { kind: 'reader', editionId, sectionId, blockId };
+  }
+  if (clean === '/reference') return { kind: 'reference' };
+  if (clean.startsWith('/reference/')) {
+    const parts = clean.slice('/reference/'.length).split('/').filter(Boolean);
+    if (parts.length === 0 || !parts.every(isSafeSegment)) return null;
+    const articleId = decodeURIComponent(parts[0]);
+    const blockId = parts[1] ? decodeURIComponent(parts[1]) : undefined;
+    return { kind: 'reference', articleId, blockId };
+  }
+  return null;
+}
+
+export function formatLibraryHash(editionId: string, sectionId?: string, blockId?: string): string {
+  const parts = ['#/library', encodeURIComponent(editionId)];
+  if (sectionId) parts.push(encodeURIComponent(sectionId));
+  if (blockId) parts.push(encodeURIComponent(blockId));
+  return parts.join('/');
+}
+
+export function formatReferenceHash(articleId: string, blockId?: string): string {
+  const parts = ['#/reference', encodeURIComponent(articleId)];
+  if (blockId) parts.push(encodeURIComponent(blockId));
+  return parts.join('/');
+}

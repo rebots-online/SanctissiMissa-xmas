@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-06",
+  "editions": [
+    {
+      "editionId": "haydock-commentary-en",
+      "workId": "work-c002",
+      "catalogueId": "C002",
+      "title": "Haydock Catholic Bible Commentary",
+      "author": "George Leo Haydock and contributors",
+      "version": "1.0.0",
+      "access": "free",
+      "entitlementKey": null,
+      "productId": null,
+      "packageFile": "haydock-commentary-en.json",
+      "sha256": "bd46fdae31ed8f6b253d7ea486b0bfddf68139a0a404d22e51700019267f2e85",
+      "byteLength": 6172,
+      "rightsReviewedAt": "2026-12-06",
+      "provenance": "1859 public-domain Douay-Haydock Catholic Bible Commentary (curated liturgical study selections bundled offline).",
+      "releasedAt": "2026-12-06"
+    },
+    {
+      "editionId": "confessions-en",
+      "workId": "work-c004",
+      "catalogueId": "C004",
+      "title": "Confessions",
+      "author": "St. Augustine (E. B. Pusey translation)",
+      "version": "1.0.0",
+      "access": "paid",
+      "entitlementKey": "reference_confessions-en",
+      "productId": "prod_confessions",
+      "packageFile": "confessions-en.json",
+      "sha256": "5e1a8d00426ff8e82cf350c661e3301fc4d5201596a8033cc953bf4912a719a2",
+      "byteLength": 7725,
+      "rightsReviewedAt": "2026-12-06",
+      "provenance": "Public domain — E. B. Pusey translation (1838), Project Gutenberg #3296.",
+      "releasedAt": "2026-12-06"
+    },
+    {
+      "editionId": "imitation-of-christ-en",
+      "workId": "work-c031",
+      "catalogueId": "C031",
+      "title": "Imitation of Christ",
+      "author": "Thomas à Kempis; William Benham, translator",
+      "version": "1.0.0",
+      "access": "paid",
+      "entitlementKey": "reference_imitation-of-christ-en",
+      "productId": "prod_imitation_of_christ",
+      "packageFile": "imitation-of-christ-en.json",
+      "sha256": "32e792dda435dbcf99f0ef33b17842b09d4124e32e97a34068ad270421d57eaa",
+      "byteLength": 5811,
+      "rightsReviewedAt": "2026-12-06",
+      "provenance": "Public domain — William Benham classic English text (Project Gutenberg #1653).",
+      "releasedAt": "2026-12-06"
+    },
+    {
+      "editionId": "introduction-to-the-devout-life-en",
+      "workId": "work-c032",
+      "catalogueId": "C032",
+      "title": "Introduction to the Devout Life",
+      "author": "Francis de Sales",
+      "version": "1.0.0",
+      "access": "paid",
+      "entitlementKey": "reference_introduction-to-the-devout-life-en",
+      "productId": "prod_devout_life",
+      "packageFile": "introduction-to-the-devout-life-en.json",
+      "sha256": "e616858b1358bb0ac367d26dfc9c10e8d2afdb65ef0b011c89ff75cf5a0b94e1",
+      "byteLength": 4534,
+      "rightsReviewedAt": "2026-12-06",
+      "provenance": "Public domain — classic pre-1923 English translation.",
+      "releasedAt": "2026-12-06"
+    },
+    {
+      "editionId": "true-devotion-to-the-blessed-virgin-en",
+      "workId": "work-c052",
+      "catalogueId": "C052",
+      "title": "True Devotion to the Blessed Virgin",
+      "author": "Louis-Marie Grignion de Montfort; Frederick William Faber, translator",
+      "version": "1.0.0",
+      "access": "paid",
+      "entitlementKey": "reference_true-devotion-to-the-blessed-virgin-en",
+      "productId": "prod_true_devotion",
+      "packageFile": "true-devotion-to-the-blessed-virgin-en.json",
+      "sha256": "7429097e04cd7d9a264d904355ab96e3b74b4d998e424fd9d6ff74201f9c239a",
+      "byteLength": 4212,
+      "rightsReviewedAt": "2026-12-06",
+      "provenance": "Public domain — Fr. Frederick William Faber translation (1863).",
+      "releasedAt": "2026-12-06"
+    }
+  ],
+  "bundles": [
+    {
+      "bundleId": "bundle-spiritual-classics-starter",
+      "title": "Spiritual Classics Launch Pack",
+      "workIds": [
+        "work-c004",
+        "work-c031",
+        "work-c032",
+        "work-c052"
+      ],
+      "editionIds": [
+        "confessions-en",
+        "imitation-of-christ-en",
+        "introduction-to-the-devout-life-en",
+        "true-devotion-to-the-blessed-virgin-en"
+      ],
+      "entitlementKey": "bundle_doctors-and-spiritual-classics",
+      "productId": "prod_bundle_spiritual_classics"
+    }
+  ],
+  "offers": [
+    {
+      "offerId": "offer-confessions",
+      "kind": "edition",
+      "targetId": "confessions-en",
+      "entitlementKey": "reference_confessions-en",
+      "productId": "prod_confessions",
+      "channel": "play"
+    },
+    {
+      "offerId": "offer-imitation",
+      "kind": "edition",
+      "targetId": "imitation-of-christ-en",
+      "entitlementKey": "reference_imitation-of-christ-en",
+      "productId": "prod_imitation_of_christ",
+      "channel": "play"
+    },
+    {
+      "offerId": "offer-devout-life",
+      "kind": "edition",
+      "targetId": "introduction-to-the-devout-life-en",
+      "entitlementKey": "reference_introduction-to-the-devout-life-en",
+      "productId": "prod_devout_life",
+      "channel": "play"
+    },
+    {
+      "offerId": "offer-true-devotion",
+      "kind": "edition",
+      "targetId": "true-devotion-to-the-blessed-virgin-en",
+      "entitlementKey": "reference_true-devotion-to-the-blessed-virgin-en",
+      "productId": "prod_true_devotion",
+      "channel": "play"
+    },
+    {
+      "offerId": "offer-bundle-spiritual-classics",
+      "kind": "bundle",
+      "targetId": "bundle-spiritual-classics-starter",
+      "entitlementKey": "bundle_doctors-and-spiritual-classics",
+      "productId": "prod_bundle_spiritual_classics",
+      "channel": "play"
+    }
+  ]
+}

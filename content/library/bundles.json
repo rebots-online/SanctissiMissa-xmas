@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-06",
+  "bundles": [
+    {
+      "bundleId": "bundle-spiritual-classics-starter",
+      "title": "Spiritual Classics Launch Pack",
+      "workIds": ["work-c004", "work-c031", "work-c032", "work-c052"],
+      "editionIds": [
+        "confessions-en",
+        "imitation-of-christ-en",
+        "introduction-to-the-devout-life-en",
+        "true-devotion-to-the-blessed-virgin-en"
+      ],
+      "entitlementKey": "bundle_doctors-and-spiritual-classics",
+      "productId": "prod_bundle_spiritual_classics",
+      "description": "Four flagship Catholic spiritual classics (St. Augustine, Thomas à Kempis, St. Francis de Sales, St. Louis de Montfort). Haydock Commentary (C002) is always free and never charged inside any bundle."
+    }
+  ]
+}
