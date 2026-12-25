@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.0.0",
+  "catalogueId": "C033",
+  "title": "Treatise on the Love of God",
+  "sourceStatus": "acquired",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "archivedSources": [],
+    "author": "Francis de Sales",
+    "catalogueId": "C033",
+    "rights": "CCEL source internally acquired; source metadata explicitly says Public Domain; publication rights not adjudicated; CCEL terms recorded.",
+    "rightsEvidence": [
+      "https://www.ccel.org/ccel/desales/love/cache/love.txt",
+      "https://www.ccel.org/about/copyright.html"
+    ],
+    "sourceCompleteness": "Whole source download; no deliberate excerpts. CCEL full text includes source apparatus where present; printed-page completeness not independently certified.",
+    "sourceUrls": [
+      "https://www.ccel.org/ccel/desales/love.html"
+    ],
+    "status": "acquired",
+    "title": "Treatise on the Love of God"
+  },
+  "sources": [
+    {
+      "source_identity": "C033:source:0:79d74fc31586f1360892c0b5f4da62354e2e66c5c09f76e350210b9c6d691acf",
+      "sha256": "79d74fc31586f1360892c0b5f4da62354e2e66c5c09f76e350210b9c6d691acf",
+      "byte_length": 1531233,
+      "source_url": "https://www.ccel.org/ccel/desales/love/cache/love.txt"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 1,
+    "nodes": 2856,
+    "edges": 2855,
+    "text_blocks": 2854,
+    "reader_order": 2854,
+    "search": 2854,
+    "embedding_inputs": 3090,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "HAS_SECTION": 2855
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 3090,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 10104832,
+    "sha256": "e472b722574d89dd6e149cf825869a7599fa74f65a4bec3b2a6a783f50d4734f",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-23T20:26:27Z",
+  "archive": {
+    "format": "zstd",
+    "bytes": 2454740,
+    "sha256": "67cae4af94430828186dfd9ab633c6eb3659642e0eb535311ca013eaf777f0cf",
+    "rawSha256": "e472b722574d89dd6e149cf825869a7599fa74f65a4bec3b2a6a783f50d4734f",
+    "parts": [
+      {
+        "filename": "book.sqlite.zst",
+        "bytes": 2454740,
+        "sha256": "67cae4af94430828186dfd9ab633c6eb3659642e0eb535311ca013eaf777f0cf"
+      }
+    ],
+    "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length.",
+    "verifiedBy": "Local compressed/decompressed digest, SQLite quick_check, foreign_key_check and all table counts checked against manifest."
+  }
+}

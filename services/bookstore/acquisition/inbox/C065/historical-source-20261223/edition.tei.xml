@@ -1,0 +1,1313 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="la">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>The Rule of Saint Benedict — Latin source transcription</title>
+        <author>Benedict of Nursia</author>
+        <respStmt>
+          <resp>Translator and editor of the source edition</resp>
+          <name>Brian Junyor</name>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition>Version 1.0</edition>
+      </editionStmt>
+      <publicationStmt>
+        <publisher>Regula Benedicti Trust</publisher>
+        <date when="2026-12-02">2026-12-02</date>
+        <idno type="URI">https://regulabenedicti.org/library/rule/v1.0/</idno>
+        <idno type="DOI">10.5281/zenodo.24736077</idno>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/">© 2026 Brian Junyor. CC BY 4.0 applies to the editorial transcription. Underlying historical Latin is in the public domain.</licence>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Published passage-level Latin working transcriptions. Principal witness Oxford, Bodleian Library, MS Hatton 48; BSB Clm 19408 and selected comparison material where identified. This file is not a diplomatic transcription of each entire witness.</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="chapter" n="0" xml:id="chapter-0">
+        <head>Prologue</head>
+        <div type="verse-group" n="1–3">
+          <p>[1] Ausculta, o fili, praecepta magistri, et inclina aurem cordis tui, et admonitionem pii patris libenter excipe et efficaciter conple, [2] ut ad eum per oboedientiae laborem redeas, a quo per inoboedientiae desidiam recesseras. [3] Ad te ergo nunc mihi sermo dirigitur, quisquis abrenuntians propriis voluntatibus domino Christo vero regi militaturus fortissima atque praeclara arma adsumis.</p>
+        </div>
+        <div type="verse-group" n="4–7">
+          <p>[4] In primis ut quidquid agendum inchoas bonum ab eo perfici instantissima oratione deposcas, [5] ut qui nos iam in filiorum dignatus est numero conputare non debeat aliquando de malis actibus nostris contristari. [6] Ita enim ei omni tempore de bonis suis in nobis parendum est, ut non solum iratus pater suos non aliquando filios exheredet, [7] sed nec ut metuendus dominus inritatus a malis nostris ut nequissimos servos perpetuam tradat ad poenam qui eum sequi noluerint ad gloriam.</p>
+        </div>
+        <div type="verse-group" n="8–13">
+          <p>[8] Exsurgamus ergo tandem aliquando excitante nos scriptura ac dicente: Hora est iam nos de somno surgere. [9] Et apertis oculis nostris ad deificum lumen adtonitis auribus audiamus divina cotidie clamans qui nos admonet vox dicens: [10] Hodie si vocem eius audieritis nolite obdurare corda vestra. [11] Et iterum dicit: Qui habet aures audiendi audiat quid spiritus dicat ecclesiis. [12] Et quid dicit? Venite filii audite me; timorem domini docebo vos. [13] Currite dum lumen vitae habetis, ne tenebrae mortis vos conpraehendant.</p>
+        </div>
+        <div type="verse-group" n="14–21">
+          <p>[14] Et quaerens dominus in multitudine populi cui haec exclamat operarium suum iterum dicit: [15] Quis est homo qui vult vitam et cupit videre dies bonos? [16] Quod si tu audiens respondeas: Ego, dicit tibi deus: [17] Si vis habere veram et perpetuam vitam, prohibe linguam a malo et labia tua ne loqu[a?]ntur dolum; deverte a malo et fac bonum, inquire pacem et sequere eam. [18] Et cum haec feceritis oculi mei super vos et aures meas ad preces vestras; et antequam me invocetis dicam vobis: Ecce adsum. [19] Quid dulcius nobis ab hac voce domini invitantis nos, fratres karissimi? [20] Ecce pietate sua demonstrat nobis dominus viam vitae. [21] Succinctis ergo fide vel observantiae bonorum actuum lumbis nostris et calciatis in praeparatione evangelii pacis pedibus pergamus itinera eius, ut mereamur eum qui nos vocavit in regno suo videre.</p>
+        </div>
+        <div type="verse-group" n="22–27">
+          <p>[22] In cuius regni tabernaculis si volumus habitare, nisi illuc bonis actibus curratur minime pervenitur. [23] Sed interrogamus cum propheta dominum dicentes ei: Domine quis habitabit in tabernaculo tuo, aut quis requiescit in monte sancto tuo? [24] Post hanc interrogationem, fratres karissimi, audiamus dominum respondentem et ostendentem nobis viam ipsius tabernaculi dicens: [25] Qui ingreditur sine macula et operatur iustitiam, [26] qui loquitur veritatem in corde suo et non egit dolum in lingua sua, [27] qui non fecit proximo suo malum et obproprium non accepit adversus proximum suum.</p>
+        </div>
+        <div type="verse-group" n="28–32">
+          <p>[28] Qui malignum diabulum suadentem aliqua sibi cum ipsa suasione sua a conspectibus cordis sui respuens deduxit ad nihilum, et parvulos cogitatus eius tenuit et adlisit ad Christum. [29] Qui timentes dominum de bona observantia sua non se reddunt elatos, sed ipsa in se bona non a [se: correction] posse sed a domino fieri existimant[es: correction], [30] operante[m?: corrected ending uncertain] in se domino[dominum?: reading/syntax uncertain] magnificant illum cum propheta dicentes: Non nobis domine non nobis sed nomini tuo da gloriam. [31] Sicut nec Paulus apostolus de praedicatione sua sibi aliquid imputavit dicens: Gratia dei sum id quod sum. [32] Et iterum ipse dicit: Qui gloriatur in domino glorietur.</p>
+        </div>
+        <div type="verse-group" n="33–38">
+          <p>[33] Unde et dominus in evangelio ait: Qui audit verba mea haec et facit ea, similabo eum viro sapienti qui aedificavit domum suam super petram. [34] Venerunt flumina, flaverunt venti et inpegerunt in domum illam et non cecidit quia fundata erat super petram. [35] Haec conplens dominus expectat nos cotidie his suis sanctis monitis factis nos respondere debere. [36] Ideo nobis propter emendationem malorum huius vitae dies ad indutias relaxantur, [37] dicente apos[tolo: dark patch]: An nescis quia patientia di[=dei; abbreviation partly obscured] ad poenitentiam te adducit? [38] Nam pius dominus dicit: Nolo mortem [end of 3v affected by patch] peccatoris sed ut convertatur et vivat.</p>
+          <p>[39] Cum ergo interrogassemus dominum, fratres, de habitatore tabernaculi eius, audivimus habitantis praeceptum. Sed si conpleamus habitatoris officium, erimus heredes regni caelorum.</p>
+        </div>
+        <div type="verse-group" n="39–44">
+          <p>[39] Cum ergo interrogassemus dominum, fratres, de habitatore tabernaculi eius, audivimus habitandi praeceptum. Sed si compleamus habitatoris officium. [40] Ergo praeparanda sunt corda et corpora nostra sanctae praeceptorum oboedientiae militanda. [41] Et quod minus habet in nos natura possibile, rogemus dominum ut gratiae suae iubeat nobis adiutorium ministrare. [42] Et si fugientes gehennae poenas ad vitam volumus pervenire perpetuam, [43] dum adhuc vacat et in hoc corpore sumus et haec omnia per hanc lucis vitam vacat implere, [44] currendum et agendum est modo quod in perpetuum nobis expediat.</p>
+        </div>
+        <div type="verse-group" n="45–50">
+          <p>[45] Constituenda est ergo nobis dominici scola servitii, [46] in qua institutione nihil asperum nihil grave nos constituturos speramus. [47] Sed et si quid paululum restrictius dictante aequitatis ratione propter emendationem vitiorum vel conservationem caritatis processerit, [48] non ilico pavore perterritus refugias viam salutis, quae non est nisi angusto initio incipienda. [49] Processu vero conversationis et fidei, dilatato corde, inenarrabili dilectionis dulcedine curritur via mandatorum dei, [50] ut ab ipsius numquam magisterio discedentes, in eius doctrina usque ad mortem in monasterio perseverantes, passionibus Christi per patientiam participemur, ut regno eius mereamur esse consortes.</p>
+        </div>
+      </div>
+      <div type="chapter" n="1" xml:id="chapter-1">
+        <head>Chapter 1 The Kinds of Monks</head>
+        <div type="verse-group" n="1–7">
+          <p>[1] Monachorum quattuor esse genera manifestum est. [2] Primum coenobitarum, hoc est monasteriale militans sub regula vel abbate. [3] Deinde secundum genus est anchoritarum, id est heremitarum. [4] Horum qui non conversationis fervore novitio, sed monasterii probatione diuturna didicerint contra diabulum multorum solacio iam docti pugnare, [5] et bene exstructi fraterna ex acie ad singularem pugnam heremi, securi iam sine consolatione alterius, sola manu vel brachio contra vitia carnis vel cogitationum, Deo auxiliante, sufficiunt pugnare. [6] Tertium vero monachorum teterrimum genus est saraitarum, qui nulla regula adprobati, experientia magistra, sicut aurum fornacis, sed in plumbi naturam molliti, [7] adhuc operibus servantes saeculo fidem, mentiri Deo per tonsuram noscuntur.</p>
+        </div>
+        <div type="verse-group" n="8–9">
+          <p>[8] Qui bini aut terni aut certe singuli sine pastore, non dominicis sed suis inclusi ovilibus, [9] pro lege eis est desideriorum voluptas, cum quidquid putaverint vel elegerint, hoc dicunt sanctum, et quod noluerint, hoc putant non licere.</p>
+        </div>
+        <div type="verse-group" n="10–13">
+          <p>[10] Quartum vero genus est monachorum quod nominatur girovagum, qui totam vitam suam per diversas provincias ternis aut quaternis diebus per diversorum cellas hospitantur, [11] semper vagi et numquam stabiles, et propriis voluntatibus et inlecebris gulae servientes, et per omnia deteriores sarabaitis. [12] De quorum omnium miserrima conversatione melius est silere quam loqui. [13] His ergo omissis, ad coenobitarum fortissimum genus disponendum, adiuvante Domino, veniamus.</p>
+        </div>
+      </div>
+      <div type="chapter" n="2" xml:id="chapter-2">
+        <head>Chapter 2 What the Abbot Should Be Like</head>
+        <div type="verse-group" n="1–5">
+          <p>[1] Abbas qui praeesse dignus est monasterio semper meminere debet quod dicitur, et nomen maioris factis implere. [2] Christi enim agere vices in monasterio creditur, quando ipsius vocatur pronomine, [3] dicente apostulo: Accepistis spiritum filiorum adoptionis, in quo clamamus: Abba, pater. [4] Ideoque abbas nihil extra praeceptum Domini quod sit debeat aut docere aut constituere vel iubere, [5] sed iussio eius vel doctrina fermentum divinae iustitiae in discipulorum mentibus conspargatur.</p>
+        </div>
+        <div type="verse-group" n="6–10">
+          <p>[6] Memor semper abbas quia doctrinae suae vel discipulorum oboedientiae, utrarumque rerum, in tremendo iudicio Dei facienda erit discussio. [7] Sciatque abbas culpae pastoris incumbere quidquid in ovibus pater familias utilitatis minus potuerit invenire. [8] Tantum iterum [liber: smaller supply] erit ut, si inquieto vel inoboedienti gregi pastoris fuerit omnis diligentia adtributa et morbidis earum actibus universa fuerit cura exhibita, [9] pastor eorum in iudicio Domini absolutus dicat cum profeta Domino: Iustitiam tuam non abscondi in corde meo, veritatem tuam et salutare tuum dixi; ipsi autem contemnentes spreverunt me. [10] Et tunc demum inoboedientibus curae suae ovibus poena sit eis praevalens ipsa mors.</p>
+        </div>
+        <div type="verse-group" n="11–15">
+          <p>[11] Ergo cum aliquis suscipit nomen abbatis, duplici debet doctrina suis praeesse discipulis, [12] id est omnia bona et sancta factis amplius quam verbis ostendat, ut capacibus discipulis mandata Domini verbis proponere, duris vero corde et simplicioribus factis suis divina praecepta monstrare. [13] Omnia vero quae discipulis docuerit esse contraria in suis factis indicet non agenda, ne aliis praedicans ipse reprobus inveniatur, [14] ne quando illi dicat Deus peccanti: Quare tu enarras iustitias meas et adsumis testamentum meum per os tuum? Tu vero odisti disciplinam et proiecisti sermones meos post te. [15] Et qui in fratris tui oculum festucam videbas, in tuo trabem non vidisti.</p>
+        </div>
+        <div type="verse-group" n="16–22">
+          <p>[16] Non ab eo persona in monasterio discernatur. [17] Non unus plus ametur quam alius, nisi quem in bonis actibus aut oboedientia invenerit meliorem. [18] Non praeponatur ingenuus ex servitio convertenti, nisi alia rationabilis causa existat. [19] Quod si ita iustitia dictante abbati visum fuerit, et de cuiuslibet ordine id faciet. Sin alias propria teneant loca. [20] Quia sive servus sive liber, omnes in Christo unum sumus, et sub uno Domino aequalem servitutis militiam baiulamus, quia non est apud Dominum personarum acceptio. [21] Solummodo in hac parte apud illum discernimur, si meliores ab aliis in bonis operibus et humiles inveniamur. [22] Ergo aequalis sit ab eo omnibus caritas, una praebeatur in omnibus secundum merita disciplinae.</p>
+        </div>
+        <div type="verse-group" n="23–29">
+          <p>[23] In doctrina sua namque abbas apostolicam debet illam semper formam servare in qua dicit: Argue, obsecra, increpa, [24] id est miscens temporibus tempora, terroribus blandimenta, dirum magistri, pium patris ostendat affectum, [25] id est indisciplinatos et inquietos debet durius arguere, oboedientes autem et mites et patientes ut in melius proficiant obsecrare; neglegentes et contemnentes ut increpet et corripiat admonemus. [26] Neque dissimulet peccata delinquentium, sed mox ut coeperint oriri radicitus ea ut praevalet amputet, memor periculi Heli sacerdotis de Silo. [27] Et honestiores quidem et intellegibiles animos prima vel secunda admonitione verbis corripiat, [28] inprobos autem et duros ac superbos vel inoboedientes verberum vel corporis castigatione in ipso initio peccati coerceat, [29] sciens scriptum: Stultus verbis non corrigitur. Et iterum: Percute filium tuum virga, et liberabis animam eius a morte.</p>
+        </div>
+        <div type="verse-group" n="30–32">
+          <p>[30] Meminere debet semper abbas quod est, meminere quod dicitur, et scire quia cui plus committitur, plus ab eo exigitur. [31] Sciatque quam difficilem et arduam rem [suscipit]: regere animas et multorum servire moribus, [32] et alium quidem blandimentis, alium vero increpationibus, alium suasionibus; et secundum uniuscuiusque [qualitatem] vel [intellegentiam] [ita] se omnibus [conformet] [et] aptet, ut non solum detrimenta [gregis] sibi [commissi] non patiatur, verum in augmentatione boni gregis gaudeat.</p>
+        </div>
+        <div type="verse-group" n="33–36">
+          <p>[33] Ante omnia ne dissimulans aut parvi pendens salutem animarum sibi commissarum plus gerat sollicitudinem de rebus [transitoriis] et terrenis [atque] caducis, [34] [sed] semper [cogitet] quia animas suscepit regendas, de quibus rationem redditurus est. [35] Et ne causetur de minore forte substantia, meminerit scriptum: Primum quaerite regnum Dei et iustitiam eius, et haec omnia adicientur vobis. [36] Et iterum: Nihil deest timentibus eum.</p>
+        </div>
+        <div type="verse-group" n="37–40">
+          <p>[37] Sciatque quia qui suscipit animas regendas paret se ad rationem reddendam. [38] Et quantum sub cura sua fratrum se habere scierit numerum, agnoscat pro certo quia in die iudicii ipsarum omnium animarum est Domino redditurus rationem, sine dubio addita et sua anima. [39] Et ita timens semper futuram discussionem pastoris de creditis ovibus, cum de alienis ratiociniis cavet, redditur de suis sollicitus, [40] et cum de monitionibus suis emendationem aliis subministrat, ipse [efficitur] a vitiis [emendatus].</p>
+        </div>
+      </div>
+      <div type="chapter" n="3" xml:id="chapter-3">
+        <head>Chapter 3 Calling the Brothers to Give Counsel</head>
+        <div type="verse-group" n="1–6">
+          <p>[1] Quotiens aliqua praecipua agenda sunt in [monasterio], [convocet] abbas omnem congregationem et dicat ipse unde [agitur], [2] et audiens [consilium] fratrum tractet apud se et quod utilius iudicaverit faciat. [3] Ideo autem omnes ad [consilium] [vocari] diximus quia saepe iuniori Dominus revelat quod melius est. [4] Sic autem dent fratres consilium cum omni humilitatis subiectione, et non praesumant procaciter defendere quod eis visum fuerit, [5] sed magis in abbatis pend⟨e⟩at arbitrio, ut quod salubrius esse iudicaverit ei cuncti oboediant. [6] Sed sicut discipulis convenit oboedire magistro, ita et ipsum provide et iuste condecet cuncta disponere.</p>
+        </div>
+        <div type="verse-group" n="7–13">
+          <p>[7] In omnibus igitur omnes magistram sequantur regulam, neque ab ea temere declinetur a quoquam. [8] Nullus in monasterio proprii cordis sequatur voluntatem. [9] Neque [praesumat] quisquam cum abbate suo proterve aut foris monasterium contendere. [10] Quod si praesumpserit, regulari disciplinae subiaceat. [11] Ipse tamen abba cum timore Dei et observatione regulae omnia faciat, sciens se procul dubio de omnibus iudiciis suis aequissimo iudici Deo rationem redditurum. [12] Si qua vero minora agenda sunt in monasterii utilitatibus, seniorum tantum utatur consilio, [13] sicut scriptum est: Omnia fac cum consilio, et post factum non peneteberis.</p>
+        </div>
+      </div>
+      <div type="chapter" n="4" xml:id="chapter-4">
+        <head>Chapter 4 The Tools for Good Works</head>
+        <div type="verse-group" n="1–9">
+          <p>[1] In primis Dominum Deum diligere ex toto corde, tota anima, tota virtute. [2] Deinde proximum tamquam seipsum. [3] Deinde non occidere. [4] Non [adulterare]. [5] [Non] facere [furtum]. [6] Non [concupiscere]. [7] [Non] [falsum] testimonium dicere. [8] Honorare omnes homines. [9] Et quod sibi quis fieri non vult, alio ne faciat.</p>
+        </div>
+        <div type="verse-group" n="10–21">
+          <p>[10] Abnegare semetipsum sibi ut sequatur Christum. [11] Corpus castigare. [12] Dilicias non amplecti. [13] Ieiunium amare. [14] Pauperes recreare. [15] Nudum [vestire]. [16] Infirmum [visitare]. [17] [Mortuum] sepelire. [18] In [tribulatione] [subvenire]. [19] Dolentem consolare. [20] Saeculi actibus se facere alienum. [21] Nihil amori Christi praeponere.</p>
+        </div>
+        <div type="verse-group" n="22–33">
+          <p>[22] Iram non perficere. [23] Iracundiae tempus non reservare. [24] Dolum in corde non tenere. [25] Pacem falsam non dare. [26] Caritatem non derelinquere. [27] Non iurare ne forte perierit†. [28] Veritatem ex corde et ore proferre. [29] Malum pro malo non reddere. [30] Iniuriam non facere, sed et factam patienter sufferre. [31] Inimicos diligere. [32] Maledicentes se non remaledicere, sed magis benedicere. [33] Persecutionem pro iustitia sustinere.</p>
+        </div>
+        <div type="verse-group" n="34–43">
+          <p>[34] Non esse superbum. [35] Non vinolentum. [36] Non multum edacem. [37] Non somnolentum. [38] Non pigrum. [39] Non murmoriosum. [40] Non detractorem. [41] Spem suam Deo committere. [42] Bonum aliquid in se cum viderit, Deo adplicet, non sibi. [43] Malum vero semper a se factum sciat et sibi reputet.</p>
+        </div>
+        <div type="verse-group" n="44–50">
+          <p>[44] Diem iudicii timere. [45] Gehennam expavescere. [46] Vitam aeternam omni concupiscentia spiritali desiderare. [47] Mortem cotidie ante oculos suspectam habere. [48] Actus vitae suae omni hora custodire. [49] In omni loco Deum se respicere pro certo scire. [50] Cogitationes malas corde suo advenientes mox ad Christum allidat, et seniori spiritali patefacere.</p>
+        </div>
+        <div type="verse-group" n="51–60">
+          <p>[51] Os suum a pravo vel malo eloquio custodire. [52] Multum loqui non amare. [53] Verba vana aut risui apta non loqui. [54] Risum multum aut excussum non amare. [55] Lectiones sanctas libenter audire. [56] Orationi frequenter incumbere. [57] Mala sua praeterita cum lacrimis vel gemitu cotidie in orationem Deo confiteri. [58] De ipsis malis de cetero emendare. [59] Desideria carnis non efficere. [60] Voluntatem propriam odire.</p>
+        </div>
+        <div type="verse-group" n="61–69">
+          <p>[61] Praeceptis abbatis in omnibus oboedire, etiam si ipse aliter, quod absit, agat, memores illud dominicum praeceptum: Quae dicunt facite, quae autem faciunt facere nolite. [62] Non velle dici sanctum antequam [sit], sed prius esse quod verius dicatur. [63] Praecepta Dei factis cotidie adimplere. [64] Castitatem amare. [65] Nullum odire. [66–67] Zelum vel invidiam non habere. [68] Contentionem non amare. [69] Elationem fugere.</p>
+        </div>
+        <div type="verse-group" n="70–74">
+          <p>[70] Et seniores venerari. [71] Iuniores diligere. [72] In Christi amore pro inimicis orare. [73] Cum discordante ante solis occasum in pacem redire. [74] Et de Dei misericordia numquam desperare.</p>
+        </div>
+        <div type="verse-group" n="75–78">
+          <p>[75] Ecce haec sunt instrumenta artis spiritalis. [76] Quae cum fuerint a nobis die noctuque [incessabiliter] adimpleta et in die iudicii reconsignata, illa merces nobis a Domino reconpensabitur quam ipse promisit: [77] Quod oculus non vidit, nec auris audivit, nec in cor hominis ascendit, quae praeparabit Deus his qui diligunt eum. [78] Officina vero ubi haec omnia diligenter operemur, [claustra] sunt monasterii et stabilitas in congregatione.</p>
+        </div>
+      </div>
+      <div type="chapter" n="5" xml:id="chapter-5">
+        <head>Chapter 5 On Obedience</head>
+        <div type="verse-group" n="1–5">
+          <p>[1] Primus humilitatis gradus est oboedientia sine mora. [2] Haec convenit his qui nihil sibi a Christo carius aliquid existimant. [3] Propter servitium sanctum quod professi sunt seu propter metum gehennae vel gloriam vitae aeternae, [4] mox ut aliquid a maiore imperatum fuerit, ac si divinitus imperetur, moram pati nesciant in faciendo. [5] De quibus Dominus dicit: Ob auditu auris oboedivit mihi.</p>
+        </div>
+        <div type="verse-group" n="6–9">
+          <p>[6] Et idem dicit doctoribus: Qui vos audit me audit. [7] Ergo hii tales relinquentes statim quae sua sunt et voluntatem propriam deserentes, [8] mox exoccupatis manibus et quod agebant inperfectum relinquentes, vicino oboedientiae pede iubentis vocem factis sequuntur. [9] Et veluti uno momento praedicta magistri iussio et perfecta discipuli opera in velocitate timoris Dei ambae res communiter citius explicantur.</p>
+        </div>
+        <div type="verse-group" n="10–13">
+          <p>[10] Quibus ad vitam aeternam gradiendi amor incumbit, [11] ideo angustam viam arripiunt, unde Dominus dicit: Angusta via est quae ducit ad vitam. [12] Ut non suo arbitrio viventes vel desideriis suis et voluntatibus oboedientes, sed ambulantes alieno iudicio et imperio, in coenobiis degentes abbatem sibi praeesse desiderant. [13] Sine dubio hii tales illam Domini imitantur sententiam qua dicit: Non veni facere voluntatem meam sed eius qui misit me.</p>
+        </div>
+        <div type="verse-group" n="14–19">
+          <p>[14] Sed haec ipsa oboedientia tunc acceptabilis erit Deo et dulcis hominibus, si quod iubetur non trepide, non tarde, non tepide, aut cum murmurio vel cum responso nolentis efficiatur. [15] Quia oboedientia quae maioribus praebetur Deo exhibetur. Ipse enim dixit: Qui vos audit me audit. [16] Et cum bono animo praeberi a discipulis oportet, quia hilarem datorem diligit Deus. [17] Nam cum malo animo si oboedit discipulus et non solum ore sed etiam in corde si murmuraverit, [18] etiam si impleat iussionem, tamen acceptum iam non erit Deo qui cor eius respicit murmurantem. [19] Et pro tali facto nullam consequatur gratiam; immo poenam murmurantium incurrit, si non cum satisfactione emendaverit.</p>
+        </div>
+      </div>
+      <div type="chapter" n="6" xml:id="chapter-6">
+        <head>Chapter 6 Restraint in Speech</head>
+        <div type="verse-group" n="1–5">
+          <p>[1] Faciamus quod ait profeta: Dixi custodiam vias meas ut non delinquam in lingua mea. Posui ori meo custodiam, obmutui et humiliatus sum et silui a bonis. [2] Hic ostendit propheta si a bonis eloquiis interdum propter taciturnitatem debet taceri, quanto magis a malis verbis propter poenam peccati debet cessari. [3] Ergo quamvis de bonis et sanctis aedificationum eloquiis, perfectis discipulis propter taciturnitatis gravitatem rara loquendi concedatur licentia, [4] quia scriptum est: In multiloquio non effugies peccatum. [5] Et alibi: Mors et vita in manibus linguae.</p>
+        </div>
+        <div type="verse-group" n="6–8">
+          <p>[6] Nam et loqui et docere magistrum condecet, tacere et audire discipulum convenit. [7] Et ideo si qua requirenda sunt a priore cum summa reverentia ne videatur plus loqui quam expedit. [8] Scurrilitates vero vel verba otiosa et risum moventia aeterna clusura in omnibus locis damnamus et ad talia eloquia discipulum aperire os non permittimus.</p>
+        </div>
+      </div>
+      <div type="chapter" n="7" xml:id="chapter-7">
+        <head>Chapter 7 On Humility</head>
+        <div type="verse-group" n="1–9">
+          <p>[1] Clamat nobis scriptura divina fratres dicens: Omnis qui se exaltat humiliabitur et qui se humiliat exaltabitur. [2] Cum haec ergo dicit ostendit nobis omnem exaltationem genus esse superbiae. [3] Quod se cavere profeta indicat dicens: Domine non est exaltatum cor meum neque elati sunt oculi mei neque ambulavi in magnis neque in mirabilibus super me. [4] Sed quid si non humiliter sentiebam sed exaltavi animam meam, sicut ablactatus super matrem suam ita retribues in animam meam. [5] Unde fratres si summae humilitatis volumus culmen attingere et ad exaltationem illam caelestem ad quam per praesentis vitae humilitatem ascenditur volumus velociter pervenire, [6] actibus ascendentibus nostris scala illa erigenda est quae in somnio Iacob apparuit, per quam ei descendentes et ascendentes angeli monstrabantur. [7] Non aliud sine dubio descensus ille et ascensus a nobis intellegitur nisi exaltatione descendere et humilitate ascendere. [8] Scala vero ipsa erecta nostra est vita in saeculo, quae humiliato corde a Domino erigatur ad caelum. [9] Latera enim eius scalae dicimus nostrum esse corpus et animam, in qua latera diversos gradus humilitatis vel disciplinae evocatio divina ascendendos inseruit.</p>
+        </div>
+        <div type="verse-group" n="10–18">
+          <p>[10] Primus itaque humilitatis gradus est si timorem Dei sibi ante oculos semper ponens oblivionem omnino fugiat et semper sit memor omnia quae praecepit Deus, [11] ut qualiter contemnentes Deum gehennam de peccatis incedunt et vitam aeternam quae timentibus Deum praeparata est animo suo semper revolvat, [12] et custodiens se omni hora a peccatis et vitiis, id est cogitationum linguae oculorum manuum pedum vel voluntates proprias, sed et desideria carnis amputare festinet. [13] Aestimet se homo de caelis a Deo semper respici omni hora et facta sua omni loco ab aspectu divinitatis videri et ab angelis omni hora renuntiari. [14] Demonstrans nobis hoc profeta cum in cogitationibus nostris ita Deum semper praesentem ostendit dicens: Scrutans corda et renes Deus. [15] Et iterum Dominus novit cogitationes hominum. [16] Et iterum dicit: Intellexisti cogitationes meas a longe. [17] Et quia cogitatio hominis confitebitur tibi. [18] Nam ut sollicitus sit circa cogitationes suas perversas dicat semper utilis frater in corde suo: Tunc ero inmaculatus coram eo si observavero me ab iniquitate mea.</p>
+        </div>
+        <div type="verse-group" n="19–30">
+          <p>Source transcription: Hatton 48. [19] Voluntatem vero propriam ita facere prohibemur cum dicit scriptura nobis: Et a voluntatibus tuis avertere. [20] Et item rogamus Deum in oratione ut fiat illius voluntas in nobis. [21] Docemur ergo merito nostram non facere voluntatem cum cavemus illud quod dicit sancta scriptura: Sunt viae quae putantur ab hominibus rectae quarum finis usque ad profundum inferni demergit. [22] Et cum item cavemus illud quod de neglegentibus scriptum est: Corrupti sunt et abhominabiles facti sunt in voluntatibus suis. [23] In desideriis vero carnis ita nobis Deum credamus semper esse praesentem cum dicit profeta Domino: Ante te est omne desiderium meum. [24] Cavendum ergo ideo malum desiderium quia mors secus introitum dilectationis posita est. [25] Unde scriptura praecipit dicens: Post concupiscentias tuas non eas. [26] Ergo si oculi Domini speculantur bonos et malos, [27] et Dominus de caelo semper respicit super filios hominum ut videat si est intellegens aut requirens Deum, [28] et si ab angelis nobis deputatis cotidie die noctuque Domino factori nostro opera nostra nuntiantur, [29] cavendum est ergo omni hora fratres sicut dicit in psalmo profeta ne nos declinantes in malo et inutiles factos aliqua hora aspiciat Deus, [30] et parcendo nobis in hoc tempore quia pius est et exspectat nos converti in melius, ne dicat nobis in futuro: Haec fecisti et tacui.</p>
+        </div>
+        <div type="verse-group" n="31–33">
+          <p>[31] Secundus humilitatis gradus est si propriam quis non amans voluntatem desideria sua non delectetur implere, [32] sed vocem illam Domini factis imitetur dicentis: Non veni facere voluntatem meam sed eius qui me misit. [33] Item dicit scriptura: Voluntas habet poenam et necessitas parit coronam.</p>
+        </div>
+        <div type="verse-group" n="34">
+          <p>[34] Tertius humilitatis gradus est ut quis pro Dei amore omni oboedientia se subdat maiori imitans Deum de quo dicit apostolus: Factus oboediens patri usque ad mortem.</p>
+        </div>
+        <div type="verse-group" n="35–43">
+          <p>[35] Quartus humilitatis gradus est si in ipsa oboedientia duris et contrariis rebus vel etiam quibuslibet inrogatis iniuriis tacete conscientiam amplectatur, [36] sustinens non lassescat vel discedat, dicente scriptura: Qui perseveraverit usque in finem hic salvus erit. [37] Item confortetur cor tuum et sustine Dominum. [38] Et ostendens fidelem pro Domino etiam universa contraria sustinere debere dicit ex persona sufferentium: Propter te morte adficimur tota die aestimati sumus ut oves occisionis. [39] Et securi de spe retributionis divinae subsequuntur gaudentes et dicentes: Sed in his omnibus superamus propter eum qui dilexit nos. [40] Et item alio loco scriptura dicit: Probasti nos Deus igne nos examinasti sicut igne examinatur argentum, induxisti nos in laqueum posuisti tribulationes in dorso nostro. [41] Et ut ostendat sub priore debere nos esse subsequitur dicens: Inposuisti homines super capita nostra. [42] Sed et praeceptum Domini in adversis et iniuriis per patientiam adimplentes, qui percussi in maxillam praebent et aliam, auferenti tunicam dimittunt et pallium, angariati miliario vadunt et duo, [43] cum Paulo apostolo falsos fratres sustinent et persecutionem sustinent et maledicentes se benedicen[t].</p>
+        </div>
+        <div type="verse-group" n="44–48">
+          <p>[44] Quintus humilitatis gradus est si omnes cogitationes malas cordi suo advenientes vel mala a se absconse commissa per humilem confessionem abbati non celaverit suo. [45] Hortans nos de hac re scriptura dicens: Revela ad Dominum viam tuam et spera in eum. [46] Et item dicit: Confitemini Domino quoniam bonus quoniam in saeculum misericordia eius. [47] Et item profeta: Delictum meum cognitum tibi feci et iniustitias meas non operui. [48] Dixi pronuntiabo adversum me iniustitias meas Domino et tu remisisti impietatem cordis mei.</p>
+        </div>
+        <div type="verse-group" n="49–50">
+          <p>[49] Sextus humilitatis gradus est si omni vilitate vel extremitate contentus sit monachus et ad omnia quae sibi iniunguntur velut operarium malum se iudicet et indignum, [50] dicens sibi cum profeta: Ad nihilum redactus sum et nescivi, ut iumentum factus sum apud te et ego semper tecum.</p>
+        </div>
+        <div type="verse-group" n="51–54">
+          <p>[51] Septimus humilitatis gradus est si omnibus se inferiorem et viliorem non solum sua lingua pronuntiet sed etiam intimo cordis credat affectu, [52] humilians se et dicens cum profeta: Ego autem sum vermis et non homo obproprium hominum et abiectio plebis, [53] exaltatus autem humiliatus sum et confusus. [54] Et item bonum mihi quod humiliasti me ut discam mandata tua.</p>
+        </div>
+        <div type="verse-group" n="55">
+          <p>[55] Octavus humilitatis gradus est si nihil agat monachus nisi quod communis monasterii regula vel maiorum cohortantur exempla.</p>
+        </div>
+        <div type="verse-group" n="56–58">
+          <p>[56] Nonus humilitatis gradus est si linguam ad loquendum prohibeat monachus et taciturnitatem habens usque ad interrogationem non loquatur, [57] monstrante scriptura quia in multiloquio non effugitur peccatum, [58] et quia vir linguosus non dirigitur super terram.</p>
+        </div>
+        <div type="verse-group" n="59">
+          <p>[59] Decimus humilitatis gradus est si non sit facilis ac promptus in risum quia scriptum est: Stultus in risu exaltat vocem suam.</p>
+        </div>
+        <div type="verse-group" n="60–61">
+          <p>[60] Undecimus humilitatis gradus est cum loquitur monachus leniter et sine risu humiliter cum gravitate vel pauca et rationabilia loquatur et non sit clamosus in vocem. [61] Sicut scriptum est: Sapiens in verbis innotescit paucis.</p>
+        </div>
+        <div type="verse-group" n="62–66">
+          <p>[62] Duodecimus humilitatis gradus est si non solum corde monachus sed etiam ipso corpore humilitatem videntibus se semper indicet, [63] id est in opere in oratorio in monasterio in horto in via in agro vel ubicumque sedens ambulans vel stans inclinato sit semper capite defixis in terram aspectibus, [64] reum se omni hora de peccatis suis existimans iam se tremendo iudicio repraesentari aestimet, [65] dicens sibi in corde semper illud quod publicanus ille evangelicus fixis in terram oculis dixit: Domine non sum dignus ego peccator levare oculos meos ad caelos. [66] Et item cum profeta: Incurvatus sum et humiliatus sum usquequaque.</p>
+        </div>
+        <div type="verse-group" n="67–70">
+          <p>[67] Ergo his omnibus humilitatis gradibus ascensis monachus mox ad caritatem Domini perveniet illa quae perfecta foris mittit timorem, [68] per quam universa quae prius non sine formidine observabat absque ullo labore velut naturaliter ex consuetudine incipiet custodire, [69] non iam timore gehennae sed amore Christi et consuetudine ipsa bona et dilectatione virtutum. [70] Quae Dominus iam in operarium suum mundum a vitiis et peccatis Spiritu Sancto dignabitur demonstrare.</p>
+        </div>
+      </div>
+      <div type="chapter" n="8" xml:id="chapter-8">
+        <head>Chapter 8 The Divine Office at Night</head>
+        <div type="verse-group" n="1–3">
+          <p>[1] Hiemis tempore id est a kalendas Novembris usque in pasca iuxta considerationem rationis octava hora noctis surgendum est, [2] ut modice amplius de media nocte pausetur et iam degesti surgant. [3] Quod vero restat ⟨post⟩ vigiliis a fratribus qui psaltyrii vel lectionum aliquid indigent meditatione inserviatur.</p>
+        </div>
+        <div type="verse-group" n="4">
+          <p>[4] A pasca autem usque ad supradictas kalendas Novembris sic temperetur hora vigiliarum agenda parvissimo intervallo ⟨quo⟩ fratres ad necessaria ⟨naturae⟩ exeant, mox matutini qui incipiente luce agendi sunt subsequantur.</p>
+        </div>
+      </div>
+      <div type="chapter" n="9" xml:id="chapter-9">
+        <head>Chapter 9 How Many Psalms Are to Be Said at Night</head>
+        <div type="verse-group" n="1–4">
+          <p>[1] Hiemis tempore S̅C̅O̅ in primis versum in secundum dicendum: Domine labia mea aperies et os meum adnuntiabit laudem tuam. [2] Cui subiungendus est tertius psalmus et gloria. [3] Post hunc psalmum XCIIII: Venite exultemus in Domino. Cum antefana aut certe decantandum. [4] Inde sequitur ambrosianum.</p>
+        </div>
+        <div type="verse-group" n="5–8">
+          <p>[5] Deinde sex psalmi cum antefonis. Quibus dictis dicto verso benedic⟨at⟩ abbas et sedentibus omnibus in scamnis legantur vicissim a fratribus super analogium tres lectiones, inter quas et trea responsoria. [6] [Instruction absent in Hatton; see source note.] [7] Post tertiam vero lectionem qui cantat dicat gloriam. Quam dum incipit cantor dicere mox omnes de sedila sua surgant ob honorem et reverentiam sanctae trinitatis. [8] Codices autem legantur in vigiliis tam veteris testamenti quam novi divinae auctoritatis, sed et expositiones earum quae a nominatis doctorum orthodoxis catholicis patribus factae sunt.</p>
+        </div>
+        <div type="verse-group" n="9–11">
+          <p>[9] Post has vero tres lectiones cum responsori⟨is⟩ su⟨b⟩sequantur qui psalmi cum alleluia canendi. [10] Post hos lectio apostoli sequatur, exinde(?) recitanda et versus et supplicatio laetanie id est cyria eleison. [11] Et sic fiant vigiliae noctur[nae].</p>
+        </div>
+      </div>
+      <div type="chapter" n="10" xml:id="chapter-10">
+        <head>Chapter 10 How Night Praise Is to Be Offered in Summer</head>
+        <div type="verse-group" n="1–3">
+          <p>[1] A pascha autem usque ad kalendas Novembris omnis ut supra dictum est psalmodiae quantitas teneatur, excepto quod lectiones in codicem propter brevitatem noctium minime legantur. [2] Sed pro ipsis tribus lectionibus una de veteri testamento memoria legatur, qua breve responsorium subsequatur. [3] Et reliqua omnia ut dictum est impleantur, id est ut numquam minus a duodecim psalmorum quantitate ad vigilias noctis dicatur, exceptis tertio et nonagesimo quarto psalmo.</p>
+        </div>
+      </div>
+      <div type="chapter" n="11" xml:id="chapter-11">
+        <head>Chapter 11 How Sunday Vigils Are to Be Celebrated</head>
+        <div type="verse-group" n="1–3">
+          <p>[11.1] Dominicis diebus temporius surgatur ad vigilias.</p>
+          <p>[11.2] In quibus vigiliis teneatur mensura, id est modulatis ut supra disposuimus sex psalmis et verso, residentibus cunctis disposite et per ordinem in subsellis, legantur in codicem ut supra diximus quattuor lectiones cum responsoriis suis.</p>
+          <p>[11.3] Ubi tantum in qua⟨rto⟩ responsori⟨o⟩ dicatur a cantante gloria, quam dum incipit mox omnes cum reverentia surgant.</p>
+        </div>
+        <div type="verse-group" n="4–7">
+          <p>[11.4] Post qui[bu]s lectioni[bu]s sequantur ex ordine alii psalmi cum antefan[is] sicuti anteriores et versus.</p>
+          <p>[11.5] [Instruction absent from the Hatton sequence; see note.]</p>
+          <p>[11.6] Post qui[bu]s iterum dicantur trea cant⟨ica⟩ de profet⟨is⟩ qua[e?] instituerit abbas, quae cantica cum alleluia psall[a]ntur.</p>
+          <p>[11.7] Dicto etiam verso et benedicente abbate, legantur aliae quattuor lectiones de novo testamento ordine quo superius.</p>
+        </div>
+        <div type="verse-group" n="8–10">
+          <p>[11.8] Post quartum autem responsorium incipi⟨at⟩ abbas ymnum Te Deum laudamus.</p>
+          <p>[11.9] Quo perdicto legat abbas lectionem de evangelio cum honore et tremore stantibus omnibus.</p>
+          <p>[11.10] Qua perlecta respondeant omnes Amen, et subsequatur mox abbas hymnum Te decet laus, et data benedictione incipiant matutinos.</p>
+        </div>
+        <div type="verse-group" n="11–13">
+          <p>[11.11] Qui ordo vigiliarum omni ⟨tempore⟩ tam aestatis quam hiemis aequaliter in die dominico teneatur,</p>
+          <p>[11.12] nisi forte, quod non sit, tardius surgant, aliquid de lectionibus aut responsoriis breviandum est.</p>
+          <p>[11.13] Quod tamen omnino caveatur ne proveniat. Quod si contigerit, digne inde satisfaciat Deo in oraturio per cuius evenerit neglectum.</p>
+        </div>
+      </div>
+      <div type="chapter" n="12" xml:id="chapter-12">
+        <head>Chapter 12 How Lauds Is to Be Celebrated</head>
+        <div type="verse-group" n="1–4">
+          <p>[12.1] In matutinis dominic⟨is⟩ die⟨bus⟩ in primis dicatur LXVI psalmus sine antefana in directum.</p>
+          <p>[12.2] Post quem dicatur quinquagessimus cum alleluia.</p>
+          <p>[12.3] Post quem dicatur CXVI et LXII, inde benedictiones et laudes.</p>
+          <p>[12.4] Lectio de apocalipsi una ex corde et responsorium ⟨et⟩ Ambrosianum, versum, canticum de evangelio ⟨et laetania⟩ et conpletum est.</p>
+        </div>
+      </div>
+      <div type="chapter" n="13" xml:id="chapter-13">
+        <head>Chapter 13 How Lauds Is to Be Celebrated on Ordinary Days</head>
+        <div type="verse-group" n="1–2">
+          <p>[13.1] Diebus autem privatis matutinorum sollemnitas ita agatur,</p>
+          <p>[13.2] id est LXII psalmus dicatur sine antefana subtrahendo modice sicut dominica, ut omnes occurrant ad quinquagessimum qui cum antefana dicatur.</p>
+        </div>
+        <div type="verse-group" n="3–9">
+          <p>[13.3] Post quem alii duo psalmi dicantur secundum consuetudinem,</p>
+          <p>[13.4] id est secunda feria quintus ⟦et sextu[s?]⟧ et XXXV;</p>
+          <p>[13.5] tertia feria XLII et LVI;</p>
+          <p>[13.6] quarta feria LXIII et LXIIII;</p>
+          <p>[13.7] quinta feria LXXXVII et LXXXVIIII;</p>
+          <p>[13.8] sexta feria LXXVI et XCI.</p>
+          <p>[13.9] Sabbato autem CXLII et canticum Deuteronomii qui dividatur in duas glorias.</p>
+        </div>
+        <div type="verse-group" n="10–11">
+          <p>[13.10] Nam ceteris diebus unumqu⟨od⟩que die suo ex profetis sicut psallit aecclesia Romana dicatur. [In margine: canticum.]</p>
+          <p>[13.11] Post haec sequantur laudes, deinde lectio una apostoli memoriter recitanda, responsorium, Ambrosianum, versum, canticum de evangelio, laetania et conpletum est.</p>
+        </div>
+        <div type="verse-group" n="12–14">
+          <p>[13.12] Plane agenda matutina vel vespera non transeat aliquando nisi in ultimo or[atio]ne(?) dominica omnibus audientibus dicatur a priore propter scandalorum spinas quae oriri solent,</p>
+          <p>[13.13] ut conventi per ipsius orationis sponsionem qua dicunt Demitte nobis sicut et nos demittimus purgent se ab huiusmodi vitio.</p>
+          <p>[13.14] Ceteris vero agendis ultima pars eius orationis dicatur ut ab omnibus respondeantur Sed libera nos a malo.</p>
+        </div>
+      </div>
+      <div type="chapter" n="14" xml:id="chapter-14">
+        <head>Chapter 14 How Vigils Are to Be Celebrated on Feast Days of the Saints</head>
+        <div type="verse-group" n="1–2">
+          <p>[14.1] In sanctorum vero festivitatibus vel omnibus sollemnitatibus, sicut diximus dominico die agendum, ita agatur,</p>
+          <p>[14.2] excepto quod psalmi aut antefanae vel lectiones ad ipsum diem pertinentes dicantur. Modus autem suprascriptum teneatur.</p>
+        </div>
+      </div>
+      <div type="chapter" n="15" xml:id="chapter-15">
+        <head>Chapter 15 When Alleluia Is to Be Said</head>
+        <div type="verse-group" n="1–4">
+          <p>[15.1] A [CO̅?] pascha usque Pentecosten sine intermissione dicatur alleluia tam in psalmis quam in responsoriis.</p>
+          <p>[15.2] A Pesticosten(?) autem usque in capud quadragensimae omnibus noctibus cum sex posterioribus psalmis tantum ad nocturnas dicatur.</p>
+          <p>[15.3] Omni vero dominica extra quadragensimam cantica a matutinis prima tertia sexta nona qu[a]e cum alleluia dicantur; vesperam antefana. [In margine: vero.]</p>
+          <p>[15.4] Responsoria vero numquam dicantur cum alleluia nisi a pasca usque ad Penticusten.</p>
+        </div>
+      </div>
+      <div type="chapter" n="16" xml:id="chapter-16">
+        <head>Chapter 16 How the Divine Office Is to Be Celebrated During the Day</head>
+        <div type="verse-group" n="1–5">
+          <p>[16.1] Ut ait profeta: Septies in die laudem dixi tibi.</p>
+          <p>[16.2] Qui septinarius sacratu⟨s⟩ numerus a nobis sic implebitur, si matutini[?] primae tertia sextae nonae vesperae conpleturiique tempore nostrae servitutis officia persolvamus,</p>
+          <p>[16.3] quia de his horis dixit: Septies in die laudem dixi tibi.</p>
+          <p>[16.4] Nam de nocturnis vigiliis idem ipse profeta ait: Media nocte surgebam ad confitendum tibi.</p>
+          <p>[16.5] Ergo his temporibus referamus laudes creatori nostro super iudicia iustitiae suae, id est matutinis prima tertia sexta nona vespera conpleturio, nocte surgamus ad confitendum ei.</p>
+        </div>
+      </div>
+      <div type="chapter" n="17" xml:id="chapter-17">
+        <head>Chapter 17 How Many Psalms Are to Be Sung at These Hours</head>
+        <div type="verse-group" n="1–4">
+          <p>[17.1] Iam de nocturnis vel matutinis degessimus ordinem psalmodiae; nunc de sequentibus horis videamus.</p>
+          <p>[17.2] Prima hora dicantur psalmi tres singillatim et non sub una gloria.</p>
+          <p>[17.3] ⟨hym⟩nu⟨s⟩ eius horae post versum Deus in adiutorium meum, antequam psalmi incipiantur.</p>
+          <p>[17.4] Post expletionem trium psalmorum recitetur lectio una, verso et cyria eleison et misas.</p>
+        </div>
+        <div type="verse-group" n="5–6">
+          <p>[17.5] Tertia vero sexta et nona idem eo ordine celebretur oratio, id est versum, hymnus earundem horarum, tern⟨i⟩ psalm⟨i⟩, lectio[?] et versu⟨s⟩, kyriae leison et misam(?).</p>
+          <p>[17.6] Si maior congregatio fuerit cum antefan[is]; si vero minor in directum psallantur.</p>
+        </div>
+        <div type="verse-group" n="7–8">
+          <p>[17.7] Vespertina autem synaxis quattuor psalmis cum antefanis terminetur.</p>
+          <p>[17.8] Post quibus psalmis lectio recitanda est, inde responsori⟨um⟩, Ambrosian⟨um⟩, versum, canticum de evangelio, laetania⟨e⟩ et oratio[?] dominica et fiant mi⟨s⟩sae.</p>
+        </div>
+        <div type="verse-group" n="9–10">
+          <p>[17.9] Conpleturius autem trium psalmorum dictione terminetur, qui psalmi directane sine antefan⟨is⟩ dicendi sunt.</p>
+          <p>[17.10] Post quos hymnu⟨s⟩ eiusdem horae, lectio[?] una, vers⟨um⟩, cyria eleison, benedictio[?] et mi⟨s⟩sae fiant.</p>
+        </div>
+      </div>
+      <div type="chapter" n="18" xml:id="chapter-18">
+        <head>Chapter 18 The Order in Which the Psalms Are to Be Said</head>
+        <div type="verse-group" n="1–3">
+          <p>[18.1] In primis semper diurnis horis dicatur versum Deus in adiutorium meum intende, Domine ad adiuvandum me festina, gloria, inde hymnu[?] uniuscuiusque(?) horae.</p>
+          <p>[18.2] Deinde prima hora dominica dicenda quattuor capitula psalmi CXVIII.</p>
+          <p>[18.3] Reliquis vero horis tertia sexta vel nona terna capitula suprascripti psalmi CXVIII dicantur.</p>
+        </div>
+        <div type="verse-group" n="4–7">
+          <p>[18.4] Ad primam autem secundae feriae dicantur tres psalmi, id est primus secundus et sextus.</p>
+          <p>[18.5] Et ita per singulos dies ad primam usque ad dominicam dicantur per ordinem terni psalmi usque ad nonum decimum psalmum, ita sane ut nonus psalmus et XVII dividantur in binas glorias.</p>
+          <p>[18.6] Et sic fiat ut ad vigilias dominicae semper a vicissimo incipiatur.</p>
+          <p>[18.7] Ad tertiam vero sextam nonamque secundae feriae novem capitula quae residua sunt de CXVIII psalmo ipsa terna per easdem horas dicantur.</p>
+        </div>
+        <div type="verse-group" n="8–11">
+          <p>[18.8] Expenso ergo psalmo CXVIII duobus diebus, id est dominico et secunda feria,</p>
+          <p>[18.9] tertia feria iam ad tertiam sextam vel nonam psallantur terni psalmi a CXVIIII usque CXXVII, psalmi novem.</p>
+          <p>[18.10] Quique psalmi semper usque dominica per easdem horas itidem repetantur, hymnorum nihilo minus lectionum vel versuum dispositione uniform[?] cunctis diebus servata.</p>
+          <p>[18.11] Et ita scilicet semper dominica a CXVIII incipietur.</p>
+        </div>
+        <div type="verse-group" n="12–18">
+          <p>[18.12] Vespera autem cottidie IIII psalmorum modulatione cantantur.</p>
+          <p>[18.13] Qui psalmi incipiantur a CVIIII usque CXLVII,</p>
+          <p>[18.14] exceptis his qui in diversis horis ex eis sequestrantur, id est a CXVII usque CXXVII et CXXXIII et CXLII.</p>
+          <p>[18.15] Reliqui omnes in vespera dicendi sunt.</p>
+          <p>[18.16] Et quia minus veniunt tres psalmi, ideo dividendi sunt qui in numero suprascripto potiores inveniuntur, id est CXXXVIII, CXLIII et CXLIIII.</p>
+          <p>[18.17] Centisimus vero sextus decimus quia parvus est CXV coniungatur.</p>
+          <p>[18.18] Degesto ergo ordine psalmorum vespertinorum, reliqua, id est lectio[?], responsum, hymnu[?], versu⟨s⟩ vel canticum, sicut supra taxavimus implea⟨n⟩tur.</p>
+        </div>
+        <div type="verse-group" n="19–21">
+          <p>[18.19] Ad completorium vero idem psalmi repetantur cottidie, id est quartus, XC et CXXXIII.</p>
+          <p>[18.20] Disposito ordine psalmodiae diurnae, reliqui omnes psalmi qui supersunt aequaliter dividantur septem noctium vigilias,</p>
+          <p>[18.21] partiendo scilicet qui inter eos prolixiores sunt psalmi et XII per unamquamque constituens noctem.</p>
+        </div>
+        <div type="verse-group" n="22–25">
+          <p>[18.22] Hoc praecipue commonentes: si cui forte haec distributio psalmorum displicuerit, ordinet si melius aliter iudicaverit,</p>
+          <p>[18.23] dum omnimodis adtendatur ut omni ebdomada psalterium ex integro numero CL psalmorum psallatur et dominico die semper a caput repetatur et vigilias. [Smaller d-like marks above a and at repetatur/et.]</p>
+          <p>[18.24] Quia nimis inertem devotionis suae servitium ostendunt monachi qui minus a psalterio cum canticis consuetudinariis per septimanae circulum psallunt,</p>
+          <p>[18.25] dum legamus sanctos patres nostros uno die hoc strenue implesse, utinam septimana integra persolvamus. [In margine: quando.]</p>
+        </div>
+      </div>
+      <div type="chapter" n="19" xml:id="chapter-19">
+        <head>Chapter 19 On the Discipline of Psalm Singing</head>
+        <div type="verse-group" n="1–7">
+          <p>[19.1] Ubique credimus divinam esse praesentiam et oculos Domini speculari bonos et malos.</p>
+          <p>[19.2] Maxime tamen hoc sine dubitatione ⟨aliqua⟩ credamus quando opus divinum adsistimus.</p>
+          <p>[19.3] Ideo semper memores simus quod ait profeta: Servite Domino in timore.</p>
+          <p>[19.4] Et iterum: Psallite sapienter.</p>
+          <p>[19.5] Et: In conspectu angelorum ⟨psallam tibi⟩.</p>
+          <p>[19.6] Ergo consideremus qualiter oportet in conspectu divinitatis et angelorum eius esse,</p>
+          <p>[19.7] et sic stemus ad psallendum ut mens nostra concordet voci nostrae.</p>
+        </div>
+      </div>
+      <div type="chapter" n="20" xml:id="chapter-20">
+        <head>Chapter 20 On Reverence in Prayer</head>
+        <div type="verse-group" n="1–5">
+          <p>[20.1] Si cum hominibus potentibus volumus aliqua suggerere, non praesumimus nisi cum humilitate et reverentia.</p>
+          <p>[20.2] Quanto magis Domino Deo universorum cum omni humilitate et puritatis devotione supplicandum est.</p>
+          <p>[20.3] Et non in multiloquio sed in puritate cordis et conpunctione lacrimarum nos exaudiri sciamus.</p>
+          <p>[20.4] Et ideo brevis debet esse et pura oratio, si forte ex affectu inspirationis divinae gratiae protendatur.</p>
+          <p>[20.5] In conventu tamen omnino brevietur oratio, et facto signo a priore omnes pariter surgant.</p>
+        </div>
+      </div>
+      <div type="chapter" n="21" xml:id="chapter-21">
+        <head>Chapter 21 On the Deans of the Monastery</head>
+        <div type="verse-group" n="1–4">
+          <p>[21.1] Si maior fuerit congregatio, eligantur de ipsis fratribus boni testimonii et sanctae conversationis et constituantur decani,</p>
+          <p>[21.2] qui sollicitudinem gerant super decanias in omnibus secundum mandata Dei et praecepta abbatis sui.</p>
+          <p>[21.3] Qui decani tales eligantur in quibus securus abbas partiat onera sua,</p>
+          <p>[21.4] et non eligantur per ordinem, sed secundum vitae meritum et sapientiae doctrinam.</p>
+        </div>
+        <div type="verse-group" n="5–7">
+          <p>[21.5] Quique decani si ex eis aliqua forte quis inflatus superbia repertus fuerit repraehensibilis, correctus semel et iterum ac tertio, si emendare noluerit deiciatur. [Smaller p beside correctus.]</p>
+          <p>[21.6] Et alter in loco eius qui dignus est succedat.</p>
+          <p>[21.7] Et de praeposito eadem constituimus.</p>
+        </div>
+      </div>
+      <div type="chapter" n="22" xml:id="chapter-22">
+        <head>Chapter 22 How Monks Are to Sleep</head>
+        <div type="verse-group" n="1–5">
+          <p>[22.1] Singuli per singula lectula dormiant.</p>
+          <p>[22.2] Lectisternia pro modo conversationis secundum dispensationem abbatis sui accipiant.</p>
+          <p>[22.3] Si potest fieri, omnes in uno loco dormiant. Si autem multitudo non sinet, deni aut viceni cum senioribus qui super eos solliciti sint pausent.</p>
+          <p>[22.4] Candela iugiter ardeat in eadem cella usque mane.</p>
+          <p>[22.5] Vestiti dormiant et cincti cingellis aut funibus, ut cultellos suos ad latus eorum ⟨non habeant⟩ dum dormiunt, ne forte per somnium vulneret dormientem.</p>
+        </div>
+        <div type="verse-group" n="6–8">
+          <p>[22.6] Et ut parati sint monachi semper et facto signo absque mora surgentes festinent invicem se praevenire ad opus Dei, cum omni tamen gravitate et modestia.</p>
+          <p>[22.7] Adoliscentiores autem fratres iuxta se non habeant lectos, sed permixti cum senioribus.</p>
+          <p>[22.8] Surgentes vero ad opus Dei invicem se moderate cohortentur propter somn⟨o⟩le⟨n⟩torum excusationes.</p>
+        </div>
+      </div>
+      <div type="chapter" n="23" xml:id="chapter-23">
+        <head>Chapter 23 On Excommunication for Faults</head>
+        <div type="verse-group" n="1–5">
+          <p>[23.1] Si quis frater contumax aut inoboediens aut superbus aut murmurans aut in aliquo contrario consistens sanctae regulae et praeceptis seniorum suorum contemptor repertus fuerit,</p>
+          <p>[23.2] hic secundum Domini nostri praeceptum admoneatur semel et secundo secreto a senioribus suis.</p>
+          <p>[23.3] Si non emendaverit, obiurgetur publice coram omnibus.</p>
+          <p>[23.4] Si vero neque sic correxerit, si intellegit qualis poena sit, excommunicationi[s?] subiaceat. [Smaller tamen at the top between columns; attachment uncertain.]</p>
+          <p>[23.5] Sin autem inprobus est, vindictae corporali subdatur.</p>
+        </div>
+      </div>
+      <div type="chapter" n="24" xml:id="chapter-24">
+        <head>Chapter 24 The Measure of Excommunication</head>
+        <div type="verse-group" n="1–4">
+          <p>[24.1] Secundum modum culpae excommunicationis vel disciplinae debet extendi mensura.</p>
+          <p>[24.2] Qui [rasura] culparum modus in abbatis pendat iudicio.</p>
+          <p>[24.3] Si quis frater in levioribus culpis invenitur, a mensae participatione privetur. [Smaller tamen between columns may belong here; see note at 23.4.]</p>
+          <p>[24.4] Privati autem a mensae consortio ista erit ratio: ut in oratorio psalmum aut antefanam non inponat neque lectionem recitet usque ad satisfactionem.</p>
+        </div>
+        <div type="verse-group" n="5–7">
+          <p>[24.5] Refectionem autem cibi post refectionem fratrum solus accipiat,</p>
+          <p>[24.6] ut si verbi gratia fratres reficiunt sexta hora, ille nona; si fratres nona, ille vespera,</p>
+          <p>[24.7] usque dum satisfactione congrua veniam consequatur.</p>
+        </div>
+      </div>
+      <div type="chapter" n="25" xml:id="chapter-25">
+        <head>Chapter 25 On More Serious Faults</head>
+        <div type="verse-group" n="1–4">
+          <p>[25.1] Is autem frater qui gravioris culpae noxa tenetur suspendatur a mensa simul ⟨et⟩ ab oratorio.</p>
+          <p>[25.2] Nullus ei fratrum in nullo iungatur consortio neque in conloquio.</p>
+          <p>[25.3] Solus sit ad opus sibi iniunctum persistens in paenitentiae luctu, sciens illam terribilem apostoli sententiam dicentis:</p>
+          <p>[25.4] Traditum eiusmodi hominem ⟨Satanae⟩ in interitum carnis, ut spiritus salvus sit in die Domini.</p>
+        </div>
+        <div type="verse-group" n="5–6">
+          <p>[25.5] Cibi autem perceptione solus percipiat mensura vel hora quia praeviderit abbas ei competere.</p>
+          <p>[25.6] Nec a quoquam benedicatur transeunte, nec cibus qui [rasura] ei datur. [Smaller que-like supply at the opening nec a quo… junction.]</p>
+        </div>
+      </div>
+      <div type="chapter" n="26" xml:id="chapter-26">
+        <head>Chapter 26 On Those Who Associate with the Excommunicated without Permission</head>
+        <div type="verse-group" n="1–2">
+          <p>[26.1] Si quis frater praesumpserit sine iussione abbatis fratri excommunicato quolibet modo se iungere aut loqui cum eo vel mandatum ei dirigere,</p>
+          <p>[26.2] similem sortiatur excommunicationis vindictam.</p>
+        </div>
+      </div>
+      <div type="chapter" n="27" xml:id="chapter-27">
+        <head>Chapter 27 How the Abbot Must Care for the Excommunicated</head>
+        <div type="verse-group" n="1–4">
+          <p>[27.1] Omni sollicitudine curam gerat abbas circa delinquentes fratres, quia non est opus sanis medicus sed male habentibus.</p>
+          <p>[27.2] Et ideo uti debet omni modo ut sapiens medicus: immittere quasi occultos consolatores, senpectas, id est seniores sapientes fratres,</p>
+          <p>[27.3] qui quasi secrete consolentur fratrem fluctuantem et provocent ad humilitatis satisfactionem, et consolentur eum ne habundantiori tristitia absorbeatur.</p>
+          <p>[27.4] Sed sicut ait item apostolus: Confirmetur in eo caritas, et oretur pro eo ab omnibus.</p>
+        </div>
+        <div type="verse-group" n="5–9">
+          <p>[27.5] Magnopere enim debet sollicitudinem gerere abbas et omni sagacitate et industria currere, ne aliquam de quibus sibi creditis perdat. [Sagacitate: working reading; altered/smaller middle letters, exact division unresolved.]</p>
+          <p>[27.6] Noverit se enim infirmarum curam suscepisse animarum, non super sanas tyrannide⟨m⟩. [Smaller marginal adsumat-like word; attachment qualified.]</p>
+          <p>[27.7] Et metuat prophetae comminationem per quam dicit Deus: Quod crassum videbatis adsumebatis, et quod debile erat proiciebatis.</p>
+          <p>[27.8] Et pastoris boni pium imitetur exemplum, qui relictis XCVIIII ovibus in montibus abiit unam ovem quae erraverat quaerere,</p>
+          <p>[27.9] cuius infirmitati in tantum conpassus est, ut eam in sacris umeris suis dignaretur inponere et sic reportare ad gregem.</p>
+        </div>
+      </div>
+      <div type="chapter" n="28" xml:id="chapter-28">
+        <head>Chapter 28 On Those Who Refuse to Amend after Repeated Correction</head>
+        <div type="verse-group" n="1–5">
+          <p>[28.1] Si quis frater frequenter correptus pro qualibet culpa, si etiam excommunicatus non emendaverit, acrior ei accedat correptio, id est ut verberum vindictae in eum procedant.</p>
+          <p>[28.2] Quod si nec ita correxerit aut forte, quod absit, in superbiam elatus etiam defendere voluerit opera sua, tunc abbas faciat quod sapiens medicus:</p>
+          <p>[28.3] si exhibuit fomenta, si unguenta adhortationum, si medicamina scripturarum divinarum, si ad ultimum ultionem excommunicationis vel plagarum virgae,</p>
+          <p>[28.4] etiam si viderit nihil suam praevalere industriam, adhibeat etiam quod maius est, suam et omnium fratrum pro eo orationem,</p>
+          <p>[28.5] ut Dominus qui omnipotens est operetur salutem circa infirmum fratrem.</p>
+        </div>
+        <div type="verse-group" n="6–8">
+          <p>[28.6] Quod si nec isto modo sanatus fuerit, tunc ⟨iam⟩ abbas utatur ferro abscisionis, ut ait apostolus: Auferte malum ex vobis.</p>
+          <p>[28.7] Et iterum: Infidelis si discedit, discedat,</p>
+          <p>[28.8] ne una ovis morbida omnem gregem contaget.</p>
+        </div>
+      </div>
+      <div type="chapter" n="29" xml:id="chapter-29">
+        <head>Chapter 29 Whether Brothers Who Leave the Monastery Should Be Received Back</head>
+        <div type="verse-group" n="1–3">
+          <p>[29.1] Frater qui proprio vitio egreditur aut proicitur de monasterio, si reverti voluerit, spondeat prius omnem emendationem vitii pro quo egressus est.</p>
+          <p>[29.2] Sic in ultimo gradu recipiatur, ut ex hoc eius humilitas conprobetur.</p>
+          <p>[29.3] Quod si denuo exierit, usque tertio recipiatur, iam postea sciens omnem sibi reversionis aditum denegari. [Smaller ita-like writing beside tertio; not inserted into the main sequence.]</p>
+        </div>
+      </div>
+      <div type="chapter" n="30" xml:id="chapter-30">
+        <head>Chapter 30 How Younger Boys Are to Be Corrected</head>
+        <div type="verse-group" n="1–3">
+          <p>[30.1] Omnis aetas vel intellectus proprias debet habere mensuras.</p>
+          <p>[30.2] Ideoque quotiens pueri vel adoliscentiores aetate, aut qui minus intellegere possunt quanta poena sit excommunicationis,</p>
+          <p>[30.3] hi tales dum delinquint aut ieiuniis nimis affligantur aut acris verberibus coerceantur, ut sanentur.</p>
+        </div>
+      </div>
+      <div type="chapter" n="31" xml:id="chapter-31">
+        <head>Chapter 31 What the Cellarer of the Monastery Should Be Like</head>
+        <div type="verse-group" n="1–7">
+          <p>[31.1] Cellararius monasterii eligatur de congregatione sapiens, maturis moribus, sobrius, non multum edax, non elatus, non turbulentus, non iniuriosus, non tardus, non prodigus,</p>
+          <p>[31.2] sed timens Deum, qui omni congregationi sit sicut pater.</p>
+          <p>[31.3] Curat gerat de omnibus. [Curat: provisional reading of the t-like final graph.]</p>
+          <p>[31.4] Sine iussione abbatis nihil faciat.</p>
+          <p>[31.5] Quae iubentur custodiat.</p>
+          <p>[31.6] Fratres non contristet.</p>
+          <p>[31.7] Si quis frater ab eo forte aliqua inrationabiliter postulet, non spernendo eum contristet, sed rationabiliter ⟨cum humilitate⟩ male petenti deneget.</p>
+        </div>
+        <div type="verse-group" n="8–12">
+          <p>[31.8] Animam suam custodiat, memor semper illud apostolicum: quia qui bene ministraverit gradum bonum sibi adquirit.</p>
+          <p>[31.9] Infirmorum, infantum, hospitum pauperumque cum sollicitudine curam gerat, sciens sine dubio quia pro his omnibus in die iudicii rationem redditurus est.</p>
+          <p>[31.10] Omnia vasa monasterii cunctamque substantiam ac si altaris vasa sacrata conspiciat.</p>
+          <p>[31.11] Nihil ducat neglegendum.</p>
+          <p>[31.12] Neque avaritiae studeat neque prodigus sit, stirpator substantiae monasterii, sed omnia mensurate faciat et secundum iussionem abbatis.</p>
+        </div>
+        <div type="verse-group" n="13–16">
+          <p>[31.13] Humilitatem ante omnia habeat, et cui substantia non est quod tribuatur, sermo responsionis porrigatur bonus,</p>
+          <p>[31.14] ut scriptum est: Sermo bonus super datum optimum.</p>
+          <p>[31.15] Omnia quae ei iniunxerit abbas ipsa habeat sub cura sua; a quibus eum prohibuerit non praesumat. [Smaller p-like mark beside ipsa; exact function unresolved.]</p>
+          <p>[31.16] Fratribus constitutam annonam sine aliquo typo vel mora offerat, ut non scandalizentur, memor divini eloquii quid mereatur qui scandalizaverit unum de pusillis.</p>
+        </div>
+        <div type="verse-group" n="17–19">
+          <p>[31.17] Si congregatio maior fuerit, solacia ei dentur, a quibus adiutus et ipse aequo animo impleat officium sibi commissum.</p>
+          <p>[31.18] Horis conpetentibus et dentur quae danda sunt et petantur quae petenda sunt,</p>
+          <p>[31.19] ut nemo perturbetur neque contristetur in domo Dei.</p>
+        </div>
+      </div>
+      <div type="chapter" n="32" xml:id="chapter-32">
+        <head>Chapter 32 On the Tools and Other Property of the Monastery</head>
+        <div type="verse-group" n="1–5">
+          <p>[32.1] Substantia monasterii in ferramentis vel vestibus seu quibuslibet rebus praevideat abbas fratres de quorum vita et moribus securus sit,</p>
+          <p>[32.2] et eis singula ut utile iudicaverit consignet custodienda atque recolligenda.</p>
+          <p>[32.3] Ex quibus abbas brevem teneat, ut dum sibi in ipsa adsignata fratres vicibus succedunt, sciat quid dat et quid recipit.</p>
+          <p>[32.4] Si quis aut sordide aut neglegenter res monasterii tractaverit, corripiatur.</p>
+          <p>[32.5] Si non emendaverit, disciplinae regulari subiaceat.</p>
+        </div>
+      </div>
+      <div type="chapter" n="33" xml:id="chapter-33">
+        <head>Chapter 33 Whether Monks Should Have Anything of Their Own</head>
+        <div type="verse-group" n="1–4">
+          <p>[33.1] Praecipue hoc vitium radicitus amputandum est de monasterio.</p>
+          <p>[33.2] Ne quis praesumat aliquid dare aut accipere sine iussione abbatis.</p>
+          <p>[33.3] Neque aliquid habere proprium, nullam omnino rem, neque codicem neque tabulas neque graffium, sed nihil.</p>
+          <p>[33.4] Quippe quibus nec corpora sua nec voluntates licet habere in propria voluntate.</p>
+        </div>
+        <div type="verse-group" n="5–8">
+          <p>[33.5] Omnia vero necessaria a patre sperare monasterii, nec quicquam liceat habere quod abbas aut non dederit aut permiserit.</p>
+          <p>[33.6] Omniaque omnibus sint communia, ut scriptum est, nec quisquam suum aliquid dicat vel praesumat.</p>
+          <p>[33.7] Quod si quisquam huic nequissimo vitio deprehensus fuerit dilectari, ammoni…tus semel et iterum. [Hole interrupts the junction in ammoni…tus; full form not certified.]</p>
+          <p>[33.8] Si non emendaverit, correptioni subiaceat.</p>
+        </div>
+      </div>
+      <div type="chapter" n="34" xml:id="chapter-34">
+        <head>Chapter 34 Whether All Should Receive Necessities Equally</head>
+        <div type="verse-group" n="1–7">
+          <p>[34.1] Sicut scriptum est: Dividebatur singulis prout cuique opus erat.</p>
+          <p>[34.2] Ubi non dicimus ut personarum, quod absit, acceptio sit, sed infirmitatum consideratio.</p>
+          <p>[34.3] Ubi qui minus indiget agat Deo gratias et non contristetur.</p>
+          <p>[34.4] Qui vero plus humilietur pro infirmitate, non extollatur pro misericordia. [No indiget after plus in the main sequence.]</p>
+          <p>[34.5] Et ita omnia membra erunt in pace.</p>
+          <p>[34.6] Ante omnia ne murmurationis malum pro qualicumque causa in aliquo qualicumque verbo vel significatione appareat.</p>
+          <p>[34.7] Quod si deprehensus fuerit, districtiori disciplinae subdatur. [Small m-like mark above the ending of deprehensus; exact operation unresolved.]</p>
+        </div>
+      </div>
+      <div type="chapter" n="35" xml:id="chapter-35">
+        <head>Chapter 35 The Brothers Serving Their Week in the Kitchen</head>
+        <div type="verse-group" n="1–6">
+          <p>[35.1] Fratres sibi invicem serviant [e-/et-like graph before ut, segmentation uncertain], ut nullus excusetur a coquinae offici⟨o⟩ nisi aut si aegritudo aut in causa gravis utilitatis quis occupatus fuerit. [Offici- ending rubbed; smaller o-like supply adopted provisionally. Smaller ine-like letters beside aegritudo are not integrated into a reconstructed earlier/corrected ending.]</p>
+          <p>[35.2] Quia exinde maior mercis ⟨et caritas⟩ adquiritur.</p>
+          <p>[35.3] Inbecillibus autem procurentur solacia ut non cum tristitia hoc faciant.</p>
+          <p>[35.4] Sed habeant omnes solacia secundum modum congregationis aut positionem loci.</p>
+          <p>[35.5] Si maior congregatio fuerit cellararius excusetur a coquina, vel si qui ut diximus maioribus utilitatibus occupantur. [Smaller in at the outer margin beside the maioribus phrase; insertion point not treated as certain.]</p>
+          <p>[35.6] Ceteri sibi sub caritate invicem serviant.</p>
+        </div>
+        <div type="verse-group" n="7–11">
+          <p>[35.7] Egressurus de septimana sabbato munditias faciat. [Middle letters of munditias are disturbed; working reading supported by the visible word and Munich.]</p>
+          <p>[35.8] Lintea cum quibus sibi fratres manus aut pedes tergent lavent.</p>
+          <p>[35.9] Pedes vero tam ipse qui egreditur quam ille qui intraturus est omnibus lavent.</p>
+          <p>[35.10] Vasa ministerii sui munda et sana cellarario resignet.</p>
+          <p>[35.11] Qui cellararius iterum intranti consignet, ut sciat quod dat aut quod recipit.</p>
+        </div>
+        <div type="verse-group" n="12–14">
+          <p>[35.12] Septimanarii autem ante unam horam refectionis accipiant super statutam annonam singulis sibi bibere et pane.</p>
+          <p>[35.13] ut hora refectionis sine murmuratione et gravi labore serviant fratribus suis.</p>
+          <p>[35.14] In diebus tamen sollemnibus usque ad misas sustineant.</p>
+        </div>
+        <div type="verse-group" n="15–18">
+          <p>[35.15] Intrantes et exeuntes ebdomadarii in oratorio mox matutinis finitis dominica omnium genibus provolvantur postulantes pro se orari.</p>
+          <p>[35.16] Egrediens autem de septimana dicat hunc versum: Benedictus es, Domine Deus, qui adiuvasti me et consolatus es me.</p>
+          <p>[35.17] Quo dicto tertio accipiat benedictionem etque egrediens, subsequatur ingrediens dicat: Deus in adiutorium meum intende, Domine ad adiuvandum me festina. [Benedictionem has an m-like two-arch ending; etque is a provisional reading of the connective.]</p>
+          <p>[35.18] Et hoc idem tertio repetatur ab omnibus, et accepta benedictione ingrediatur.</p>
+        </div>
+      </div>
+      <div type="chapter" n="36" xml:id="chapter-36">
+        <head>Chapter 36 Sick Brothers</head>
+        <div type="verse-group" n="1–6">
+          <p>[36.1] Infirmorum cura ante omnia et super omnia adhibenda est, ut sicut revera Christo ita eis serviatur.</p>
+          <p>[36.2] Quia ipse dixit: Infirmus fui et visitastis me.</p>
+          <p>[36.3] Et: Quod fecistis uni de his minimis meis mihi fecistis.</p>
+          <p>[36.4] Sed et ipsi infirmi considerent in honorem Dei sibi serviri, et non superfluitate sua contristent fratres suos servientes sibi.</p>
+          <p>[36.5] Qui tamen patienter portandi sunt, quia de talibus copiosior mercis adquiritur.</p>
+          <p>[36.6] Ergo cura maxima sit abbati ne aliquam neglegentiam patiantur.</p>
+        </div>
+        <div type="verse-group" n="7–10">
+          <p>[36.7] Quibus fratribus infirmis sit cella super se deputata et servitor timens Deum et diligens ac sollicitus.</p>
+          <p>[36.8] Balnearum usus infirmis quotiens expedit offeratur; sanis autem et maxime iuvenibus tardius concedatur.</p>
+          <p>[36.9] Sed et carnium esus infirmis omnino debilibus pro reparatione concedatur. At ubi meliorati fuerint ⟨a carnibus⟩ more solito omnes abstinent.</p>
+          <p>[36.10] Curam autem maximam habeat abbas ne a cellarariis aut servitoribus neglegantur infirmi, quia ad ipsum respicit quidquid a disc…ipulis delin…quitur. [Holes interrupt the two final words; discipulis delinquitur are the working completions, supported by Munich.]</p>
+        </div>
+      </div>
+      <div type="chapter" n="37" xml:id="chapter-37">
+        <head>Chapter 37 The Old and the Very Young</head>
+        <div type="verse-group" n="1–3">
+          <p>[37.1] Licet ipsa natura trahitur ⟨humana⟩ ad misericordiam in his aetatibus, senum videlicet et infantum, tamen et regulae auctoritas eis prospiciat.</p>
+          <p>[37.2] Consideretur semper in eis inbecillitas et nullatenus eis districtio regulae teneatur in alimentis,</p>
+          <p>[37.3] sed sit in eis pia consideratio et praeveniant horas canonicas.</p>
+        </div>
+      </div>
+      <div type="chapter" n="38" xml:id="chapter-38">
+        <head>Chapter 38 The Reader for the Week</head>
+        <div type="verse-group" n="1–4">
+          <p>[38.1] Mensa fratrum edentium lectio deesse non debet, ne⟨que?⟩ fortuito casu quis arripuerit codicem legere ibi, se⟨d⟩ lecturus tota ebdomada dominica ingrediatur. [Smaller que-like letters after ne and d-like supply over se are distinguished from the main line.]</p>
+          <p>[38.2] Qui ingrediens post misas et communionem petat ab omnibus pro se orari, ut avertat ab ipso Deus spiritum elationis. [Smaller frater beside the opening, not inserted into the main sequence.]</p>
+          <p>[38.3] Et dicat hunc versum in oratorio tertio cum omnibus, ipso tamen incipiente: Domine, labia mea aperies et os meum adnuntiabit laudem tuam.</p>
+          <p>[38.4] Et sic accepta benedictione ingrediatur ad legendum.</p>
+        </div>
+        <div type="verse-group" n="5–9">
+          <p>[38.5] Et summum fiat silentium ad mensam, ut nullius mussitatio vel vox nisi solius legentis ibi audiatur.</p>
+          <p>[38.6] Quae necessaria sunt comedentibus et bibentibus sic sibi vicibus fratres ministrent, ut nullus indigeat petere aliquid.</p>
+          <p>[38.7] Si quid tamen opus fuerit, sonitu cuiuscumque signi potius petatur quam voce. [Smaller cum-like word beside opus fuerit; attachment unresolved and not adopted.]</p>
+          <p>[38.8] Nec praesumat ibi aliquis de ipsa lectione aut aliunde quicquam requirere, ne detur occasio,</p>
+          <p>[38.9] nisi forte prior pro aedificatione voluerit aliquid breviter dicere.</p>
+        </div>
+        <div type="verse-group" n="10–12">
+          <p>[38.10] Frater autem ebdomadarius accipiat mixtum priusquam incipiat legere, propter communionem sanctam et ne forte grave sit ei ieiunium sustinere.</p>
+          <p>[38.11] Postea autem cum coquinae ebdomadariis et servitoribus reficiat.</p>
+          <p>[38.12] Fratres autem non per ordinem legant aut cantent, sed qui aedificent audientes.</p>
+        </div>
+      </div>
+      <div type="chapter" n="39" xml:id="chapter-39">
+        <head>Chapter 39 The Quantity of Food</head>
+        <div type="verse-group" n="1–5">
+          <p>[39.1] Sufficere credimus ad refectionem cotidianam tam sextae quam nonae omnibus mensis cocta duo pulmentaria propter diversorum infirmitati[bus?],</p>
+          <p>[39.2] ut forte qui ex illo non potuerit edere ex alio reficiatur.</p>
+          <p>[39.3] Ergo duo pulmentaria cocta fratribus omnibus sufficiant, et si fuerit unde poma aut nascentia leguminum, addatur et tertium.</p>
+          <p>[39.4] Panis libra una appensa sufficiat in die, sive una sit refectio sive prandii et cenae. [Continuous UNAP / PENSA; the word division/expansion una appensa is qualified.]</p>
+          <p>[39.5] Quod si cenaturi sint, de eadem libra tertia pars a cellarario servetur reddenda cenandis.</p>
+        </div>
+        <div type="verse-group" n="6–11">
+          <p>[39.6] Quod si labor forte factus fuerit maior, in arbitrio et potestate abbatis erit, si expediat, aliquid augere,</p>
+          <p>[39.7] remota prae omnibus crapula, ut numquam subripiat monacho indigeries,</p>
+          <p>[39.8] quia nihil sic contrarium est homini christiano quomodo crapula,</p>
+          <p>[39.9] sicut ait Dominus noster: Videte ne graventur corda vestra crapula.</p>
+          <p>[39.10] Pueris vero minori aetate non eadem servetur quantitas, sed minor quam maioribus, servata in omnibus parcitate.</p>
+          <p>[39.11] Carnium quadrupedum omnimodo ab omnibus abstineatur ⟨comestio⟩, praeter omnino debiles et aegrotos.</p>
+        </div>
+      </div>
+      <div type="chapter" n="40" xml:id="chapter-40">
+        <head>Chapter 40 The Measure of Drink</head>
+        <div type="verse-group" n="1–5">
+          <p>[40.1] Unusquisque proprium habet donum ex Deo, alius sic, alius vero sic.</p>
+          <p>[40.2] Et ideo cum aliqua scrupulositate a nobis mensura victus aliorum constituitur.</p>
+          <p>[40.3] Tamen infirmorum cogitantes inbecillitatem credimus eminam vini per singulos sufficere per diem.</p>
+          <p>[40.4] Quibus autem donat Deus tollerantiam abstinentiae propriam se ⟨h⟩abituros mercedem sciant.</p>
+          <p>[40.5] Quod si aut loci necessitas aut labor aut ardor aestatis amplius poposcerit, considerans in omnibus ne subrepat satietas aut ebrietas. [The continuous main sequence lacks the superior-discretion clause. Smaller left-margin writing reads in arbitrio prio / ris consistat; it is recorded separately rather than merged into this main-text transcription.]</p>
+        </div>
+        <div type="verse-group" n="6–9">
+          <p>[40.6] Licet legamus vinum monachorum omnino non esse, sed quia nostris temporibus monachis persuaderi non potest, saltim vel hoc consentiamus ut non usque ad satietatem bibamus, sed parcius. [Consentiamus: provisional reading of crowded medial letters.]</p>
+          <p>[40.7] Quia vinum apostatare faciet etiam sapientes.</p>
+          <p>[40.8] Ubi autem necessitas loci exposcit ut nec suprascripta mensura inveniri possit, sed multo minus aut ex toto nihil, benedicat Deum qui ibi habitet et non murmuret. [Three smaller n-like supplies beside the singular verb lines; not integrated into the main sequence.]</p>
+          <p>[40.9] Hoc ante omni admonentes ut absque murmurationibus sint.</p>
+        </div>
+      </div>
+      <div type="chapter" n="41" xml:id="chapter-41">
+        <head>Chapter 41 The Hours for Meals</head>
+        <div type="verse-group" n="1–5">
+          <p>[1] A sancto pascha usque ad penticosten ad sextam reficiant fratres et ad seram cenent.</p>
+          <p>[2] A penticosten autem tota aestate, si labores agrorum non habent monachi aut nimietas aestatis non perturbat, quarta et sexta feria ieiunent usque ad nonam.</p>
+          <p>[3] Reliquis diebus ad sextam prandeant.</p>
+          <p>[4] Quae prandii sexta, si opera in agro habuerint aut aestatis fervor nimius fuerit, continuanda erit et in abbatis sit providentia.</p>
+          <p>[5] Et sic omnia temperet atque disponet, qualiter et animae salventur et quod faciunt fratres absque murmuratione faciant. [Small mark above the e of disponet; exact corrective value uncertain.]</p>
+        </div>
+        <div type="verse-group" n="6–9">
+          <p>[6] Ab idus autem septembris usque ad caput quadragensimae ad nonam semper reficiant.</p>
+          <p>[7] A quadragensima vero usque in pascha ad vesperum reficiant.</p>
+          <p>[8] Ipsam autem vesperam sic agatur ut lumen lucernae non indigeant reficientes, sed luce adhuc diei omnia consumentur.</p>
+          <p>[9] Sed et omni tempore sive cena sive refectionis sit hora sic temperetur ut luce fiant omnia.</p>
+        </div>
+      </div>
+      <div type="chapter" n="42" xml:id="chapter-42">
+        <head>Chapter 42 Silence</head>
+        <div type="verse-group" n="1–4">
+          <p>[1] Omni tempore silentio debent studere monachi, maxime tamen nocturnis horis.</p>
+          <p>[2] Et ideo omni tempore sive ieiunii sive prandii:</p>
+          <p>[3] Si tempus, mox surrexerint a cena, sedeant omnes in uno loco et legat unus collationes vel vitas patrum aut certe aliquid quod aedificet audientes. [After prandii the opening is compressed and partly rubbed; no full fuerit prandii is visible. Smaller ut-like letters near the mox line are not integrated.]</p>
+          <p>[4] Eptaticum aut regum, quia infirmis intellectibus non erit utile illa hora hanc scripturam audire; aliis horis legantur. [No full main-text non autem visible before Eptaticum; the English negative is supported by Munich’s non autem.]</p>
+        </div>
+        <div type="verse-group" n="5–11">
+          <p>[5] Si autem ieiunii dies fuerint, dicta vespera parvo inte[...], mox ac[...] ad lect[...] collec[...] ut dix[...]. [Hatton 48r col. b is partly unavailable. Munich support: Si autem ieiunii dies fuerint, dicta vespera parvo intervallo mox accedant ad lectionem collationum ut diximus.]</p>
+          <p>[6] Lectis [...]que fo[...] quant[...] permi[...]. [Hatton partly unavailable. Munich support: Et lectis quattuor aut quinque foliis vel quantum hora permittit.]</p>
+          <p>[7] [...]nibus [...] occurrentibus ⟨per hanc moram lectionis⟩, nisi quis forte in adsignato sibi commisso fuerit occupatus. [The beginning is partly unavailable in Hatton; per hanc moram lectionis is smaller right-margin writing. Munich: omnibus in unum occurrentibus per hanc moram lectionis, si quis forte in adsignato sibi commisso fuit occupatus.]</p>
+          <p>[8] Omnes ergo in unum positi conpleant et exeuntes a conpletoriis nulla sit licentia denuo cuiquam [...]liquid. [The end crosses the unavailable corner of 48v col. a. Munich supplies loqui aliquid.]</p>
+          <p>[9] [...] inven[...] erit quis[...] hanc prae[...] tacit[...] regula[...] vindic[...]eat. [Most of this Hatton clause is unavailable. Munich support: Quod si inventus fuerit quisquam taciturnitatis regulam hanc praevaricare, gravi vindictae subiaceat.]</p>
+          <p>[10] [...] si neces[...] [...]ospitum supervenerit aut fortasse abbas alicui aliquid iusserit. [Hatton opening partly unavailable. Munich support: Excepto si necessitas hospitum supervenerit aut forte abbas alicui aliquid iusserit.]</p>
+          <p>[11] Quod tamen et ipsud cum summa gravitate et moderatione honestissime fiat.</p>
+        </div>
+      </div>
+      <div type="chapter" n="43" xml:id="chapter-43">
+        <head>Chapter 43 Those Who Arrive Late for the Work of God or the Table</head>
+        <div type="verse-group" n="1–6">
+          <p>[1] Ad horam divini officii mox ut auditum fuerit signum, relictis omnibus quaelibet fuerint in manibus, summa cum festinatione curratur,</p>
+          <p>[2] cum gravitate tamen ut non scurrilitatis inveniat fomitem.</p>
+          <p>[3] Ergo nihil operi Dei praeponatur.</p>
+          <p>[4] Quod si quis ex nocturnis vigiliis post gloriam psalmi XCIIII [?], Venite exultemus in Domino, quem propter hoc omnino subtrahendo et morose volumus dici, occurrerit, non stet in ordine suo in choro, [Numeral’s upper edge affected by the black strip; XCIIII is provisional.]</p>
+          <p>[5] sed ultimus omnium aut in loco quem talibus neglegentibus constituerit abbas seorsum, ut videantur ab ipso vel ab omnibus,</p>
+          <p>[6] usque dum completo opere Dei publica satisfactione paeniteat.</p>
+        </div>
+        <div type="verse-group" n="7–12">
+          <p>[7] Ideo autem eos in ultimo ⟨loco⟩ aut seorsum iudicavimus debere stare, ut visi ab omnibus vel pro ipsa verecundia sua emendent. [Loco is smaller beside ultimo.]</p>
+          <p>[8] Nam si foris oratorio remanent, erit forte talis qui se aut conlocet et dormit aut certe sedit sibi foris vel fabulis vacat et datur occasio maligno.</p>
+          <p>[9] Sed ingrediantur intus ut nec totum perdant et de reliquo emendent.</p>
+          <p>[10] Diurnis autem horis qui ad opus Dei post gloriam et versum primi psalmi qui post versum dicitur non occurrerit, lege qua supra diximus in ultimo stet,</p>
+          <p>[11] nec praesumat sociari choro psallentium usque ad satisfactionem, nisi forte abbas licentiam dederit permissione sua,</p>
+          <p>[12] ⟨Ita tamen ut satisfaciat reus ex hoc.⟩ [Smaller bottom-margin addition at 49v, adopted.]</p>
+        </div>
+        <div type="verse-group" n="13–19">
+          <p>[13] ⟨Ad mensam autem qui ante versum non occurrerit⟩, et simul omnes dicant versum et orent et sub uno omnes accedant ad mensam. [Opening through occurrerit is the smaller bottom-margin addition at 49v; the remaining clause is continuous main text.]</p>
+          <p>[14] ⟨Qui⟩ vitio non occurrerit, usque ad secundam vicem pro hoc corripiatur. [Qui is a smaller supply over the rubbed opening; no full per neglegentiam suam aut is visible in the main sequence.]</p>
+          <p>[15] Si denuo non emendaverit, non permittatur ad mensae communis participationem,</p>
+          <p>[16] sed sequestratus a consortio omnium reficiat solus, sublata ei portione sua vini, usque ad satisfactionem et emendationem.</p>
+          <p>[17] Similiter autem patiatur qui ad illum versum non fuerit praesens qui post cibum dicitur.</p>
+          <p>[18] Ne quis praesumat ante statutam horam vel postea quicquam cibi aut potus sibi sumere. [Smaller vel aliquis aliud at the bottom margin has an uncertain attachment and is not inserted.]</p>
+          <p>[19] Sed et cui offertur aliquid a priore et accipere renuerit, hora qua desideraverit hoc quod prius recusavit aut aliud, omnino nihil accipiat usque ad emendationem con[…]am [congruam?]. [Middle letters locally uncertain; no different lexical reading established. Munich has clear congruam, supporting the English fitting.]</p>
+        </div>
+      </div>
+      <div type="chapter" n="44" xml:id="chapter-44">
+        <head>Chapter 44 How Those Excluded Are to Make Satisfaction</head>
+        <div type="verse-group" n="1–5">
+          <p>[1] Qui pro gravibus culpis ab oraturio et a mensa excommunicantur, hora qua opus Dei percelebratur in oraturio, ante fores oraturio prostratus iaceat et nihil dicens,</p>
+          <p>[2] nisi tantum posito in terra capite stratus pronus omnium de oraturio exeuntium pedibus.</p>
+          <p>[3] Et tamdiu hoc faciat usque dum abbas iudicaverit satisfactum esse.</p>
+          <p>[4] Qui dum iussus ⟨ab⟩ abbate venerit, volu⟨at⟩ se ipsius abbatis deinde omnium vestigiis ut orent pro ipso,</p>
+          <p>[5] et tunc si iusserit abbas recipiatur in choro vel ordine quo abbas decreverit,</p>
+        </div>
+        <div type="verse-group" n="6–10">
+          <p>[6] ita plane ut psalmum aut lectionem vel aliud quid non praesumat in oratorio inponere nisi iterum abbas iubeat.</p>
+          <p>[7] Et omnibus horis dum completur opus Dei proiciat se in terra in loco quo stat,</p>
+          <p>[8] et sic satisfaciat usque dum ei iubeat abbas ut quiescat iam ab hac satisfactione.</p>
+          <p>[9] Qui vero pro levibus culpis excommunicantur tantum a mensa et in oraturio satisfaciant usque ad iussionem abbatis.</p>
+          <p>[10] Hoc perficiant usque dum benedicat et dicat: Sufficit.</p>
+        </div>
+      </div>
+      <div type="chapter" n="45" xml:id="chapter-45">
+        <head>Chapter 45 Those Who Make Mistakes in the Oratory</head>
+        <div type="verse-group" n="1–3">
+          <p>[1] Si quis dum pronuntiat psalmum responsorium aut antefanam vel lectionem fallitus fuerit, nisi satisfactione ibi coram omnibus humiliatus fuerit, maiori vindictae subiaceat.</p>
+          <p>[2] Quippe qui noluit humilitate corrigere quod neglegentia deliquit.</p>
+          <p>[3] Infantes vero pro tali culpa vapulant.</p>
+        </div>
+      </div>
+      <div type="chapter" n="46" xml:id="chapter-46">
+        <head>Chapter 46 Those Who Do Wrong in Other Matters</head>
+        <div type="verse-group" n="1–6">
+          <p>[1] Si quis dum in labore quovis, in coquina, in cellario, in monasterio, in pistrino, in orto, in arte aliqua dum laborat vel in quocumque loco aliquid deliquerit,</p>
+          <p>[2] aut fregerit quippiam aut perdiderit vel aliquid excesserit ibi,</p>
+          <p>[3] et non veniens continuo ante abbatem vel congregationem ipse ultro satisfecerit et prodiderit delictum suum,</p>
+          <p>[4] dum per alium cognitum fuerit, maiori subiaceat emendationi.</p>
+          <p>[5] Anima[e?] venia[?] peccati causa si fuerit latens, abbati aut spiritalibus senioribus patefaciat,</p>
+          <p>[6] qui scia⟨n⟩t curare et sua et aliena ⟨vulnera⟩ non detegere et puplicare.</p>
+        </div>
+      </div>
+      <div type="chapter" n="47" xml:id="chapter-47">
+        <head>Chapter 47 Announcing the Hour for the Work of God</head>
+        <div type="verse-group" n="1–4">
+          <p>[1] Nuntianda hora operis Dei die noctuque sit cura abbatis: aut ipse nuntiare aut tam sollicito fratri iniungat hanc curam ut omnia horis competentibus conpleantur.</p>
+          <p>[2] Psalmos autem vel antefonas post abbatem ordine suo quibus iussum fuerit inponant.</p>
+          <p>[3] Cantare autem vel legere non praesumat nisi qui potest ipsum officium implere ut aedificentur audientes.</p>
+          <p>[4] Quod cum humilitate et gravitate et tremore fiat et cui iusserit abbas.</p>
+        </div>
+      </div>
+      <div type="chapter" n="48" xml:id="chapter-48">
+        <head>Chapter 48 Daily Manual Work</head>
+        <div type="verse-group" n="1–6">
+          <p>[1] Otiositas inimica est animae et ideo certis temporibus occupari debent fratres in labore manuum certis iterum horis in lectione divina.</p>
+          <p>[2] Ideoque hac dispositione credimus utraque tempora ordinari.</p>
+          <p>[3] Id est ut a pasca usque kalendas octobris a mane exeuntes a prima hora ⟨usque⟩ paene quartam laborent quod eis necessarium fuerit.</p>
+          <p>[4] Ab hora autem quarta usque hora qua sextam agent lectioni vacent.</p>
+          <p>[5] Post sextam autem surgentes a mensa pausent in lecta sua cum omni silentio aut forte qui voluerit legere sic sibi legat ut alterum non inquiet⟨e⟩t.</p>
+          <p>[6] Agatur nona temperius mediante octava hora et ideo quod faciendum est operentur usque ad vesperam.</p>
+        </div>
+        <div type="verse-group" n="7–9">
+          <p>[7] Si autem necessitas loci aut paupertas exegerit ut ad fruges colligendas per se occupentur, non contristentur.</p>
+          <p>[8] Quia tunc vere monachi sunt si labore manuum suarum vivunt sicut et patres nostri et apostoli.</p>
+          <p>[9] Omn[ia] tamen me[nsura]te fiant pr[op]ter pusil[lani]mes. [Bracketed completions supported by Munich 87; Hatton locally stained.]</p>
+        </div>
+        <div type="verse-group" n="10–13">
+          <p>[10] A kal[en]das autem [oc]tobris us[que] ad caput [qua]dragensimae usque in horam secundam plenam lectioni vacent. [Bracketed completions supported by Munich 87; Hatton locally stained.]</p>
+          <p>[11] Hora secunda agatur tertia et usque horam nonam omnes in opus suum laborent quod eis iniungitur.</p>
+          <p>[12] Facto autem primo signo horae nonae disiungan[t] se ab opere su[o s]inguli et sin[t] parati dum se[cun]dum sig[num] pulsaver[it. Et] mox ut au[di]tum fuerit signum, relictis omnibus quaelibet, summa cum festinatione curratur. [Local stained letters completed with Munich 88 main text and its separately written marginal haste clause as comparison.]</p>
+          <p>[13] Post refectionem autem vacent lectionibus suis aut psalmis.</p>
+        </div>
+        <div type="verse-group" n="14–16">
+          <p>[14] In quadragensimae vero diebus ⟨a mane⟩ usque ad tertiam plenam vacent lectionibus suis et usque decimam plenam operentur quod eis iniungitur.</p>
+          <p>[15] In quibus diebus quadragensimae accipiant omnes singuli codices de bibliotheca quos per ordinem ex integro legant.</p>
+          <p>[16] Qui codices in caput quadragensimae dandi sunt.</p>
+        </div>
+        <div type="verse-group" n="17–21">
+          <p>[17] Ante omnia sane deputetur unus aut duo seniores qui circumeant monasterium horis quibus vacant fratres lectioni,</p>
+          <p>[18] et videant ne forte inveniatur frater acediosus qui vacat otio aut fabulis et non est intentus lectioni et non solum sibi inutilis est sed etiam alios extollit.</p>
+          <p>[19] Hic talis si quod absit repertus fuerit corripiatur semel et secundo.</p>
+          <p>[20] Si non emendaverit correctioni regulari subiaceat taliter ut ceteri timeant.</p>
+          <p>[21] Neque frater ad fratrem iungatur horis incompetentibus.</p>
+        </div>
+        <div type="verse-group" n="22–25">
+          <p>[22] Dominico item die lectioni vacent omnes except⟨is⟩ his qui variis officiis deputati sunt.</p>
+          <p>[23] Si quis vero ita neglegens et desidiosus fuerit ut non velit aut non possit meditari aut legere iniungatur ei opus quod faciat et non vacet.</p>
+          <p>[24] Fratribus infirmis aut delicatis tale opus aut ars iniungatur ut nec otiosi sint nec violentia laboris opprimantur aut effugantur.</p>
+          <p>[25] Quorum inbecillitas ab abbate consideranda est.</p>
+        </div>
+      </div>
+      <div type="chapter" n="49" xml:id="chapter-49">
+        <head>Chapter 49 The Observance of Lent</head>
+        <div type="verse-group" n="1–3">
+          <p>[1] Licet omni tempore vita monachi quadragensimae debet observationem habere,</p>
+          <p>[2] tamen quia paucorum est ista virtus, ideo suademus istis diebus quadragensimae omni puritate vitam suam custodire omnes pariter,</p>
+          <p>[3] [Rubbed interval after pariter not reconstructed.] Neglegentias his diebus sanctis diluere.</p>
+        </div>
+        <div type="verse-group" n="4–7">
+          <p>[4] Quod ⟨tunc⟩ digne fit si ab omnibus vitiis temperamus, orationi cum fletibus, lectioni et conpunctioni cordis atque abstinentiae operam demus.</p>
+          <p>[5] Ergo his diebus augeamus nobis aliquid solito penso servitutis nostrae, orationes peculiares, ciborum et potus abstinentia,</p>
+          <p>[6] ut unusquisque super mensuram sibi indictam aliquid propria voluntate cum gaudio Sancti Spiritus offert Deo,</p>
+          <p>[7] id est subtrahat corpori suo de cibo, de potu, de somno, de loquacitate, de scurilitate, et cum spiritalis desiderii gaudio sanctum pascha spectet.</p>
+        </div>
+        <div type="verse-group" n="8–10">
+          <p>[8] Hoc ipsud tamen quod unusquisque offerit abbati suo suggerit et cum eius fiat oratione vel voluntate,</p>
+          <p>[9] quia quod sine patris spiritalis voluntate fit praesumptioni deputabitur et vanae gloriae non mercedi.</p>
+          <p>[10] Ergo cum voluntate abbatis omnia agenda sunt.</p>
+        </div>
+      </div>
+      <div type="chapter" n="50" xml:id="chapter-50">
+        <head>Chapter 50 Brothers Who Work Far from the Oratory or Are Traveling</head>
+        <div type="verse-group" n="1–4">
+          <p>[1] Fratres qui omnino longe sunt et non possunt occurrere hora conpetenti ad oraturium,</p>
+          <p>[2] et abbas hoc perpenderit quia ita est,</p>
+          <p>[3] agant ibi opus Dei ubi operentur cum tremore divino flectentes genua.</p>
+          <p>[4] Similiter qui in itinere directi sunt non eos praetereant horae constitutae, sed ut possunt agant sibi et servitutis pensum non neglant red⟨dere⟩.</p>
+        </div>
+      </div>
+      <div type="chapter" n="51" xml:id="chapter-51">
+        <head>Chapter 51 Brothers Who Do Not Travel Far</head>
+        <div type="verse-group" n="1–3">
+          <p>[1] Frater qui pro quovis responso dirigitur et ea die speratur reverti ad monasterium [rubbed traces not reconstructed], non praesumat foris manducare etiam si a quovis rogetur,</p>
+          <p>[2] nisi forte ab abbate suo ei praecipiatur.</p>
+          <p>[3] Quod si aliter fecerit excommunicetur.</p>
+        </div>
+      </div>
+      <div type="chapter" n="52" xml:id="chapter-52">
+        <head>Chapter 52 The Monastery’s Oratory</head>
+        <div type="verse-group" n="1–5">
+          <p>[1] Oraturium hoc sit quod ⟨dicitur⟩ nec ibi quicquam geratur a⟨u⟩t condatur.</p>
+          <p>[2] Expleto opere Dei omnes cum summo silentio exeant et agatur reverentia Deo,</p>
+          <p>[3] ut frater qui forte sibi peculiariter vult orare non inpediatur alterius inprobitate.</p>
+          <p>[4] Sed et si alter vult sibi forte secretius orare simpliciter intret et oret non in clamosa voce sed in lacrimis et intentione cordis.</p>
+          <p>[5] Ergo qui simile opus non facit non permittatur explicito opere Dei remorari sicut dictum est ne alius impedimentum patiatur.</p>
+        </div>
+      </div>
+      <div type="chapter" n="53" xml:id="chapter-53">
+        <head>Chapter 53 Receiving Guests</head>
+        <div type="verse-group" n="1–7">
+          <p>[1] Omnes supervenientes hospites tamquam Christus suscipiantur, quia ipse dicturus est: Hospes fui et suscepistis me.</p>
+          <p>[2] Et omnibus congruis honor exhibeatur, maxime domesticis fidei et peregrinis.</p>
+          <p>[3] Ut ergo nuntiatus fuerit hospes, occurratur ei a priore vel a fratribus cum omni officio caritatis.</p>
+          <p>[4] Et primitus orent pariter et sic sibi socientur in pace.</p>
+          <p>[5] Quod pacis osculum non prius offeratur nisi oratione praemissa, propter inlusiones diabolicas.</p>
+          <p>[6] In ipsa autem salutatione omnis exhibeatur humilitas omnibus venientibus sive discedentibus hospitibus.</p>
+          <p>[7] Inclinato capite vel prostrato omni corpore Christus in eis adoretur qui et suscipitur.</p>
+        </div>
+        <div type="verse-group" n="8–15">
+          <p>[8] Suscepti autem hospites ducantur ad orationem et postea sedeat cum eis prior aut quem iusserit ipse.</p>
+          <p>[9] Legatur coram hospite lex divina ut aedificetur, et post haec omnis exhibeatur humanitas.</p>
+          <p>[10] Ieiunium a priore frangatur propter hospitem, nisi forte praecipuus sit dies ieiunii qui non possit violari.</p>
+          <p>[11] Fratres autem consuetudinem ieiuniorum prosequantur.</p>
+          <p>[12] Aqua in manibus abbas hospitibus det.</p>
+          <p>[13] Et pedes omnibus hospitibus tam abbas quam cuncta congregatio lavet.</p>
+          <p>[14] Quibus lotis hunc versum dicant: Suscepimus Deus misericordiam tuam in medio templi tui.</p>
+          <p>[15] Pauperum et peregrinorum susceptioni cura exhibeatur sollicite, quia in ipsis magis Christus suscipitur. Nam divitum terror ipse sibi exigit honorem.</p>
+        </div>
+        <div type="verse-group" n="16–24">
+          <p>[16] Coquina abbatis et hospitum super se sit, ut incertis horis supervenientes hospites, qui numquam desunt monasterio, non inquietentur fratres.</p>
+          <p>[17] In qua coquina ad annum ingrediantur duo fratres qui ipsud officium bene impleant.</p>
+          <p>[18] Quibus ut indigent solacia ministrentur ut absque murmuratione sint. Et iterum quando occupationem minorem habent, exeunt ubi eis imperatur in opera.</p>
+          <p>[19] Et non solum in istis, verum in omnibus officiis monasterii ista sit consideratio,</p>
+          <p>[20] ut quando indigent solacia accommodentur eis, et iterum quando vacant oboediant imperatis.</p>
+          <p>[21] Idem [small t-like correction above d] et cellam hospitum habeat adsignatam frater cuius animam timor Dei possidet.</p>
+          <p>[22] Ubi sint lecti strati sufficienter, et domus Dei a sapientibus sapienter administretur.</p>
+          <p>[23] Hospitibus autem cui non praecipitur nullatenus societur neque conloquatur.</p>
+          <p>[24] Sed si obviaverit aut viderit, salutatis humiliter ut diximus et petita benedictione, pertranseat dicens sibi non licere conloqui cum hospite.</p>
+        </div>
+      </div>
+      <div type="chapter" n="54" xml:id="chapter-54">
+        <head>Chapter 54 Whether a Monk May Receive Letters or Anything Else</head>
+        <div type="verse-group" n="1–5">
+          <p>[1] Nullatenus liceat monacho neque a parentibus suis neque a quoquam hominum nec sibi invicem litteras, eulogias vel quaelibet munuscula accipere aut dare sine praecepto abbatis.</p>
+          <p>[2] Quod si etiam a parentibus suis eis quicquam directum fuerit, non praesumant suscipere illud nisi prius indicatum fuerit abbati.</p>
+          <p>[3] Quod si iusserit suscipi, in abbatis sit potestate cui illud iubeat dare.</p>
+          <p>[4] Et non contristetur frater cui forte directum fuerat, ut non detur occasio diabulo.</p>
+          <p>[5] Qui autem aliter praesumpserit disciplinae regulari subiaceat.</p>
+        </div>
+      </div>
+      <div type="chapter" n="55" xml:id="chapter-55">
+        <head>Chapter 55 The Brothers’ Clothing and Footwear</head>
+        <div type="verse-group" n="1–8">
+          <p>[1] Vestimenta fratribus secundum locorum qualitatem ubi habitant vel ⟨aerum⟩ [rubbed main interval] temperiem dentur,</p>
+          <p>[2] quia in frigidis regionibus amplius indigetur, in calidis vero minus.</p>
+          <p>[3] Haec ergo consideratio apud abbatem est.</p>
+          <p>[4] Nos tamen mediocribus locis sufficere credimus monachis per singulos cucullam et tonicam,</p>
+          <p>[5] cucullam in hieme villosam, in aestate puram vel vetustam,</p>
+          <p>[6] et scapul⟨a⟩re propter opera, indumenta pedum pedules et caligas.</p>
+          <p>[7] De quarum rerum omnium colore aut grossitudine non causentur monachi, sed quales invenire possunt in provincia qua habitant aut quod vilius conparare possunt.</p>
+          <p>[8] Abbas autem de mensura provideat ut non sint curta ipsa vestimenta utentibus ea, sed mensurata.</p>
+        </div>
+        <div type="verse-group" n="9–14">
+          <p>[9] Accipientes nova vetera semper reddant in praesenti ponenda in vestiario propter pauperes.</p>
+          <p>[10] Sufficit enim monacho duas tonicas et duas cocullas habere propter noctes et propter lavare ipsas res.</p>
+          <p>[11] Iam quod supra fuerit superfluum est, amputari debet.</p>
+          <p>[12] Et pedules et quodcumque est vetere reddant dum accipiunt nov[a?] [smaller a above disturbed ending].</p>
+          <p>[13] Femoralia hi qui in via diriguntur de vestiario accipiant, qui revertentes lota ibi restituant.</p>
+          <p>[14] Et cocullae et tonicae sint aliquanto a solito quas habent modice meliores, quas exeuntes in via accipiant de vestiario et revertentes restituant.</p>
+        </div>
+        <div type="verse-group" n="15–22">
+          <p>[15] Stramenta autem lectorum sufficiant matta, sagum et lina et capitale.</p>
+          <p>[16] Quae tamen lecta frequenter ab abbate scrutinanda sunt propter opus peculiare ne inveniatur.</p>
+          <p>[17] Et si cui inventum fuerit quod ab abbate non acceperit, gravissimae disciplinae subiaceat.</p>
+          <p>[18] Et ut hoc vitium peculiaris radicitus amputetur, dentur ab abbate omnia quae sunt necessaria,</p>
+          <p>[19] id est coculla, tonica, pedules, caligas, brachile, cultell[us?], graffi⟨um⟩, acu[s?], mapp⟨u⟩la, tabulas, ut omnis auferatur necessitatis excusatio.</p>
+          <p>[20] A quo tamen abbate semper consideretur illa sententia Actuum Apostulorum, quia dabatur singulis prout cuique opus erat.</p>
+          <p>[21] Ita ergo et abbas consideret infirmitates indigentium, non mala voluntate invidentium.</p>
+          <p>[22] In omnibus tamen iudiciis suis Dei retributionem cogitet.</p>
+        </div>
+      </div>
+      <div type="chapter" n="56" xml:id="chapter-56">
+        <head>Chapter 56 The Abbot’s Table</head>
+        <div type="verse-group" n="1–3">
+          <p>[1] Mensa abbatis cum peregrinis et hospitibus sit semper.</p>
+          <p>[2] Quotiens tamen minus sunt hospites, quos vult de fratribus vocare in ipsius sit potestate.</p>
+          <p>[3] Senior tamen unus aut duo semper cum fratribus dimittendo ⟨sunt?⟩ [disturbed interval] propter disciplinam.</p>
+        </div>
+      </div>
+      <div type="chapter" n="57" xml:id="chapter-57">
+        <head>Chapter 57 Craftsmen in the Monastery</head>
+        <div type="verse-group" n="1–3">
+          <p>[1] Artifices si sunt in monasterio cum omni humilitate faciant ipsas artes si permiserit abbas.</p>
+          <p>[2] Quod si aliquis ex eis extollitur pro scientia artis suae eo quod videatur aliquid conferre monasterio,</p>
+          <p>[3] hic talis egrediatur [smaller segregatur beside the main verb] ab ipsa arte et denuo per eam non transeat nisi forte humiliato ei iterum abbas iubeat.</p>
+        </div>
+        <div type="verse-group" n="4–9">
+          <p>[4] Si quid vero ex operibus artificum venundandum est videant ipsi per quorum manus transigenda sunt ne aliquam fraudem praesumant.</p>
+          <p>[5] Memorentur semper Annaniae et Saffirae ne forte mortem quam illi in corpore pertulerunt,</p>
+          <p>[6] hanc isti [smaller vel beside the transition] omnes qui aliquam fraudem de rebus monasterii fecerint in anima patiantur.</p>
+          <p>[7] In ipsis autem praetiis non subripiat avaritiae malum,</p>
+          <p>[8] sed semper aliquantulum vilius detur quam ab aliis saecularibus datur,</p>
+          <p>[9] ut in omnibus glorificetur Deus.</p>
+        </div>
+      </div>
+      <div type="chapter" n="58" xml:id="chapter-58">
+        <head>Chapter 58 The Procedure for Receiving Brothers</head>
+        <div type="verse-group" n="1–8">
+          <p>[1] Noviter veniens quis ad conversationem non ei facilis tribuatur ingressus,</p>
+          <p>[2] sed sicut apostolus: Probate spiritus si ex Deo sunt.</p>
+          <p>[3] Ergo si veniens perseveraverit pulsans et inlatas sibi iniurias et difficultatem ingressus post quattuor aut quinque dies visus fuerit patienter portare et persistere petitioni suae,</p>
+          <p>[4] adnuatur ingressus et sit in cella hospitum paucis diebus.</p>
+          <p>[5] Postea autem sit in cella novitiorum ubi meditet⟨ur⟩ et manducet et dormiat.</p>
+          <p>[6] Et senior ei[s?] talis deputetur qui aptus sit ad lucrandas animas qui super eos omnino curiose intendat.</p>
+          <p>[7] Et sollicitus sit si revera Deum quaerit si sollicitus est ad opus Dei ad oboedientiam ad obpropria.</p>
+          <p>[8] Praedicantur ei omnia dura et aspera ⟨per⟩ qua⟨e?⟩ itur ad Deum.</p>
+        </div>
+        <div type="verse-group" n="9–16">
+          <p>[9] Si promiserit de stabilitate sua perseverantia⟨m?⟩ post duorum mensuum circulum legatur haec regula ei per ordinem,</p>
+          <p>[10] et dicatur ei: Ecce lex sub qua militare vis; si potes observare ingredere, si vero non potes liber discede.</p>
+          <p>[11] Si adhuc steterit tunc ducatur in superdictam cellam novitiorum et iterum probetur in omni patientia.</p>
+          <p>[12] Et post sex mensuum circuitum legatur ei regula ut sciat ad quod ingreditur.</p>
+          <p>[13] Et si adhuc stat post quattuor menses iterum legatur ei regula.</p>
+          <p>[14] Et si habita secum deliberatione promiserit se omnia custodire et cuncta sibi imperata servare tunc suscipiatur in congregationem,</p>
+          <p>[15] sciens ⟨s⟩e ⟨sub⟩ lege regulae constitutum quod ei ex illa die ⟨non⟩ liceat egredi de monasterio,</p>
+          <p>[16] nec collum excutere de sub iugo regulae quia sub tam morosa deliberatione licuit ei excusare aut suscipere.</p>
+        </div>
+        <div type="verse-group" n="17–23">
+          <p>[17] Suscipiendus autem in oraturio coram omnibus promittat de stabilitate sua et conversatione morum suorum et oboedientiam,</p>
+          <p>[18] coram Deo et sanctis eius ut si aliquando aliter fecerit ab eo se damnandum sciat quem inritat.</p>
+          <p>[19] De qua promissione sua faciat petitionem ad nomen sanctorum quorum reliquiae ibi sunt et abbate praesente.</p>
+          <p>[20] Quam petitionem manu sua scribat aut certe si non scit litteras alter ab eo rogatus scribat et ille novitius signum faciat et manu sua eam super altare ponat.</p>
+          <p>[21] Quam dum posuerit incipiat ⟨ipse⟩ novitius [small c-like mark above t] mox hunc versum: Suscipe me Domine secundum eloquium tuum et vivam et ne confundas me ab expectatione mea.</p>
+          <p>[22] Quem versum omnis congregatio tertio respondeat adiungentes Gloria Patri.</p>
+          <p>[23] Tunc ille frater novitius prosternatur singulorum pedibus ut orent pro eum et iam ex illa die in congregatione reputetur.</p>
+        </div>
+        <div type="verse-group" n="24–29">
+          <p>[24] Res si quas habet aut eroget prius pauperibus aut facta sollemniter donatione conferat monasterio nihil sibi reservans ex omnibus,</p>
+          <p>[25] quippe qui ex illo die nec proprii corporis potestatem se habere scit [small a/ta-like group above scit].</p>
+          <p>[26] Mox ergo in oraturio exuatur rebus propriis quibus vestitus est et induatur rebus monasterii.</p>
+          <p>[27] Illa autem vestimenta quibus exutus est reponantur in vestiario conservanda,</p>
+          <p>[28] ut si aliquando suadente diabulo consenserit ut egrediatur de monasterio quod absit tunc exutus rebus monasterii proiciatur.</p>
+          <p>[29] Illam tamen petitionem eius quam de supra altare abbas tulit non recipiat sed in monasterio reservetur.</p>
+        </div>
+      </div>
+      <div type="chapter" n="59" xml:id="chapter-59">
+        <head>Chapter 59 The Sons of Nobles or the Poor Who Are Offered</head>
+        <div type="verse-group" n="1–3">
+          <p>[1] Si quis forte de nobilibus offeret filium suum Deo in monasterio si ipse puer minore aetate est parentes eius faciant petitionem quam supra diximus,</p>
+          <p>[2] et cum oblatione ipsam petitionem et manum pueri involvat in palla altaris et sic eum offerat.</p>
+          <p>[3] De rebus autem suis aut in praesenti per petitionem promittat sub iure iurando quia numquam per se numquam per subiectam personam ne⟨c⟩ quolibet modo ei aliquando aliquid dant [small e above a] aut tribu[i?]nt [small a above the ending] occasionem habendi;</p>
+        </div>
+        <div type="verse-group" n="4–8">
+          <p>[4] vel certe si hoc facere noluerint et aliquid offerre voluerint in eleimosinam monasterio pro mercede sua,</p>
+          <p>[5] faciant ex rebus quas dare volunt monasterio donationem reservato sibi si ita voluerint usum fructum.</p>
+          <p>[6] Atque ita omnia observantur [smaller obstruantur beside the main verb] ut nulla suspicio remaneat puero per quam deceptus perire possit quod absit quod experimento didicimus.</p>
+          <p>[7] Similiter autem et pauperiores faciant.</p>
+          <p>[8] Qui vero ex toto nihil habet simpliciter petitionem faciat et cum oblatione offerat filium suum coram testibus.</p>
+        </div>
+      </div>
+      <div type="chapter" n="60" xml:id="chapter-60">
+        <head>Chapter 60 Priests Who Wish to Live in the Monastery</head>
+        <div type="verse-group" n="1–5">
+          <p>[1] Si quis de ordine sacerdotum in monasterio se suscipi rogaverit non quidem citius adsentiatur.</p>
+          <p>[2] Tamen si omnino persteterit in hac supplicatione sciat se omnem regulae disciplinam servaturum,</p>
+          <p>[3] nec aliquid ei relaxabitur ut sit sicut scriptum est: Amice ad quod venisti.</p>
+          <p>[4] Concedatur ei tamen post abbatem stare et benedicere aut misas tenere si tamen iusserit ei abbas;</p>
+          <p>[5] sin alias nullatenus aliqua praesumat sciens se disciplinae regulae subditum et magis humilitatis exempla omnibus det.</p>
+        </div>
+        <div type="verse-group" n="6–9">
+          <p>[6] Et si forte pro ordinationes aut alicuius rei causa fuerit in monasterio,</p>
+          <p>[7] illum locum adtendat quando ingressus est in monasterio non illum qui ei pro reverentia sacerdotii concessus est.</p>
+          <p>[8] Clericorum autem si quis eodem desiderio monasterio sociari voluerit loco mediocri conlocentur,</p>
+          <p>[9] et ipsi tamen si promittunt de observatione regulae vel propria stabilitate.</p>
+        </div>
+      </div>
+      <div type="chapter" n="61" xml:id="chapter-61">
+        <head>Chapter 61 How Visiting Monks Are to Be Received</head>
+        <div type="verse-group" n="1–5">
+          <p>[1] Si quis monachus peregrinus de longinquis provinciis supervenerit si pro hospite voluerit habitare in monasterio,</p>
+          <p>[2] et contentus est consuetudine loci quam invenerit et non forte superfluitate sua perturbat monasterium,</p>
+          <p>[3] sed simpliciter contentus est quod invenerit suscipiatur quanto tempore cupit.</p>
+          <p>[4] Si qua sane rationabiliter et cum humilitate caritatis reprehendit aut ostendit tractet abbas prudenter ne forte pro hoc ipsum Dominus direxerit.</p>
+          <p>[5] Si vero postea voluerit stabilitatem suam firmare non rennuatur talis voluntas et maxime quia tempore hospitalitatis potuit eius vita dinosci.</p>
+        </div>
+        <div type="verse-group" n="6–10">
+          <p>[6] Quod si superfluus aut vitiosus inventus fuerit tempore hospitalitatis non solum non debet sociari corpori monasterii,</p>
+          <p>[7] verum etiam dicatur ei honeste ut discedat ne eius miseria etiam alii vitientur.</p>
+          <p>[8] Quod si non fuerit talis qui mereatur proici non solum si petierit suscipiatur congregationi sociandus,</p>
+          <p>[9] verum etiam suadeatur ut stet ut eius exemplo alii erudiantur,</p>
+          <p>[10] et quia in omni loco uni Domino servitur uni regi militatur.</p>
+        </div>
+        <div type="verse-group" n="11–14">
+          <p>[11] Quem si etiam talem perspexerit esse abbas liceat eum in superiore aliquantum constituere locum.</p>
+          <p>[12] Non solum autem monachum sed etiam de supradictis gradibus sacerdotum vel clericorum stabilire potest abbas in maiori quam ingrediuntur loco si eorum talem perspexerit vitam esse.</p>
+          <p>[13] Caveat autem abbas ne aliquando de alio noto monasterio monachum ad habitandum suscipiat sine consensu abbatis eius aut litteras commendaticias,</p>
+          <p>[14] quia scriptum est: Quod tibi non vis fieri alteri ne feceris.</p>
+        </div>
+      </div>
+      <div type="chapter" n="62" xml:id="chapter-62">
+        <head>Chapter 62 Priests of the Monastery</head>
+        <div type="verse-group" n="1–7">
+          <p>[1] Si quis abbas sibi praesbiterum vel diaconem ordinari petierit de suis elegat qui dignus sit sacerdotio fungi.</p>
+          <p>[2] Ordinatus autem caveat elationem aut superbiam,</p>
+          <p>[3] nec quicquam praesumat nisi quod ei ab abbate praecipitur sciens se multo magis disciplinae regulari subditum.</p>
+          <p>[4] Nec occasione sacerdotii obliviscatur regulae oboedientiam et disciplinam sed magis ac magis in Deum proficiat.</p>
+          <p>[5] Locum vero illum semper adtendat quod ingressus est in monasterio,</p>
+          <p>[6] praeter officium altaris et si [smaller ni above et; read provisionally as a correction to nisi] forte electio congregationis et voluntas abbatis pro vitae eum merito promovere voluerint.</p>
+          <p>[7] Qui tamen regulam a decanis vel praeposito se constitutam servare sciat.</p>
+        </div>
+        <div type="verse-group" n="8–11">
+          <p>[8] Quod si aliter praesumpserit non sacerdo[s] sed rebelli[o] iudicetur.</p>
+          <p>[9] Et saepe admonitus si non correxerit etiam episcopus adhibeatur in testimonio.</p>
+          <p>[10] Quod si nec sic emendaverit clarescentibus culpis proiciatur de monasterio,</p>
+          <p>[11] si tamen talis fuerit eius contumacia ut subdi aut oboedire regulae nolit.</p>
+        </div>
+      </div>
+      <div type="chapter" n="63" xml:id="chapter-63">
+        <head>Chapter 63 Order within the Community</head>
+        <div type="verse-group" n="1–9">
+          <p>[1] Ordines suos in monasterio ita conservent ⟨omnino⟩ ut conversationis tempus et vitae meritum discernit utque abbas constituerit.</p>
+          <p>[2] Qui abbas non conturbet gregem sibi commissum nec quasi libera utens potestatem iniuste disponat aliquit,</p>
+          <p>[3] sed cogitet semper quia de omnibus iudiciis et operibus suis redditurus est Deo rationem.</p>
+          <p>[4] Ergo secundum ordines quos constituerit vel quos habuerint ipsi fratres sic accedant ad pacem ad communionem ad psalmum inponendum in choro standum,</p>
+          <p>[5] et in omnibus omnino locis aetas non discernat ordines nec praeiudicet,</p>
+          <p>[6] quia Samuhel et Danihel pueri praesbiteros iudicaverunt.</p>
+          <p>[7] Ergo exceptis his quos ut diximus altiori consilio abbas praetulerit vel degradaverit certis ex causis reliqui omnes ut convertuntur ita sint.</p>
+          <p>[8] [smaller ut before Verbi gratia] Verbi gratia qui secunda hora diei venerit in monasterio iuniorem se noverit illius esse qui prima hora venerit diei cuiuslibet aetatis aut dignitatis sit,</p>
+          <p>[9] pueris per omnia ab omnibus conservata disciplina.</p>
+        </div>
+        <div type="verse-group" n="10–15">
+          <p>[10] Iuniores igitur priores suos honorent priores minores suos diligant.</p>
+          <p>[11] In ipsa appellatione nominum nulli liceat alium puro nomine appellare,</p>
+          <p>[12] sed priores iuniores suos fratrum nomine iuniores autem priores suos nonnos [smaller o/no-like supply beside the disturbed group] vocent quod intellegitur paterna reverentia.</p>
+          <p>[13] Abbas autem quia vices Christi agit dominus et abbas vocetur non sua adsumptione sed honore et amore Christi.</p>
+          <p>[14] Ipse autem cogitet et sic se exhibeat ut dignus sit tali honore.</p>
+          <p>[15] Ubicumque autem sibi obviant fratres iunior a priore benedictionem petat.</p>
+        </div>
+        <div type="verse-group" n="16–19">
+          <p>[16] Transeunte maiore minor resurgat et det ei locum sedendi nec praesumat iunior consedere nisi ei praecipiat senior suus,</p>
+          <p>[17] ut fiat quod scriptum est: Honore invicem praevenientes.</p>
+          <p>[18] Pueri parvi vel adoliscentes in oraturio vel ad mensas cum disciplina ordines suos consequantur.</p>
+          <p>[19] Foris autem vel ubi⟨que⟩ [rubbed interval after ubi] custodiam habeant et disciplinam usque dum ad intellegibilem aetatem perveniant.</p>
+        </div>
+      </div>
+      <div type="chapter" n="64" xml:id="chapter-64">
+        <head>Chapter 64 The Office of the Abbot</head>
+        <div type="verse-group" n="1–6">
+          <p>[1] In abbatis ordinatione illam semper consideretur ratio ut hic constitutur [smaller ua-like supply beside the ending] quem sibi omnis concors congregatio secundum timorem Dei sive etiam pars quamvis parva congregationis saniori consilio elegerit.</p>
+          <p>[2] Vitae autem merito et sapientiae doctrina elegatur qui ordinandus est etiam si ultimus fuerit in ordine congregationis.</p>
+          <p>[3] Quod si etiam omnis congregatio vitiis suis quod quidem absit consentientem personam pari consilio elegerit,</p>
+          <p>[4] et vitia ipsa aliquatenus in notitiam episcopi ad cuius diocessim pertinet locus ipse vel abbates [smaller ibu-like letters above the ending] aut christianis vicinis claruerit [smaller n above the ending],</p>
+          <p>[5] prohibeant pravorum praevalere consensum sed domui Dei dignum constituant dispensatorem,</p>
+          <p>[6] scientes pro hoc se recepturos mercedem bonam si illud caste et zelo Dei fiat [smaller ac/n-like supplies] sicut e diverso peccatum si neglegant.</p>
+        </div>
+        <div type="verse-group" n="7–14">
+          <p>[7] Ordinatus autem abba cogitet semper quale onus suscipit et cui redditurus est rationem vilicationis suae,</p>
+          <p>[8] sciatque sibi oportere prodesse magis quam praeesse.</p>
+          <p>[9] Oportet ergo eum esse doctum lege divina ut sciat et sit unde proferat novum [smaller a beside the disturbed ending; nova selected] et vetera castum sobrium misericordem,</p>
+          <p>[10] et semper superexaltet misericordiam iudicio ut eadem ipse consequatur.</p>
+          <p>[11] Oderit vitia diligat fratres.</p>
+          <p>[12] In ipsa autem correptione prudenter agat et ne quid nimis ne dum nimis cupit eradere eruginem frangatur vas.</p>
+          <p>[13] Suam⟨que⟩ fragilitatem semper suspectus sit memineritque calamum quassatum non conterendum.</p>
+          <p>[14] In quibus non dicimus ut permittat nutrire vitia sed prudenter et cum caritate ea amputet ut viderit cuique expedire sicut iam diximus,</p>
+        </div>
+        <div type="verse-group" n="15–22">
+          <p>[15] et studeat plus amari quam timeri.</p>
+          <p>[16] Non sit turbulentus et anxius non sit nimius et obstinatus neque sit zelotypus et nimis suspiciosus quia numquam requiescit.</p>
+          <p>[17] In ipsis imperiis suis sit providus et consideratus et sive secundum Deum sive secundum saeculum sit opera quam iniungit discernat et temperet,</p>
+          <p>[18] cogitans discretionem sancti Iacob dicentis: Si greges meos plus in ambulando fecero laborare morientur cuncti una die.</p>
+          <p>[19] Haec ergo aliaque testimonia discretionis matris virtutum sumens sic omnia temperet ut et fortes sit quod cupiant et infirmi non refugiant.</p>
+          <p>[20] Et praecipue ut praesentem hanc regulam in omnibus conservet,</p>
+          <p>[21] ut dum bene ministraverit audiat a Domino quod servus bonus qui erogabit triticum cumservis suis in tempore suo:</p>
+          <p>[22] Amen dico vobis ait super omnia bona sua constituit eum.</p>
+        </div>
+      </div>
+      <div type="chapter" n="65" xml:id="chapter-65">
+        <head>Chapter 65 The Prior of the Monastery</head>
+        <div type="verse-group" n="1–6">
+          <p>[1] Saepius quidem contigit ut per ordinationem praepositi [smaller in beside the end of this line] scandala gravia monasteris [ending provisionally read with one i] oriantur,</p>
+          <p>[2] dum sint aliqui maligno spiritu superbiae inflati et existimantes se secundos abbates esse qui adsumentes sibi tyrannidem scandala nutriunt et dissensiones in congregatione faciunt.</p>
+          <p>[3] Et maxime in illis locis ubi ab eodem sacerdote vel ab eis abbatibus qui abbatem ordinant ab ipsis etiam et praepositus ordinatur.</p>
+          <p>[4] Quod quam sit absurdum facile advertitur quia ab ipso initio ordinationis materia ei datur superbiendi,</p>
+          <p>[5] dum ei suggeritur a cogitationibus suis exutum eum esse a potestate abbatis sui,</p>
+          <p>[6] quia ab ipsis est ordinatus a quibus et abbas.</p>
+        </div>
+        <div type="verse-group" n="7–10">
+          <p>[7] Hinc suscitantur invidiae rixae detractiones aemulationes dissensiones exordinationes,</p>
+          <p>[8] ut dum contraria sibi abbas praepositusque sentiunt et ipsorum necesse est sub hac dissensione animas periclitari,</p>
+          <p>[9] et hi qui sub ipsis sunt dum adolantur partibus eunt in perditionem.</p>
+          <p>[10] Cuius periculi malum illos respicit in capite qui talibus inordinatione se fecerunt auctores.</p>
+        </div>
+        <div type="verse-group" n="11–17">
+          <p>[11] Ideo nos praevidemus expedire propter pacis caritatisque custodiam in abbatis pendere arbitrio ordinationem monasterii sui.</p>
+          <p>[12] Et si potest fieri per decanos ordinetur ut ante disposuimus omnis utilitas monasterii prout abbas disposuerit,</p>
+          <p>[13] ut dum pluribus committitur unus non superbiat.</p>
+          <p>[14] Quod si aut locus expetit aut congregatio petierit rationabiliter cum humilitate et abbas iudicaverit expedire,</p>
+          <p>[15] quemcumque elegerit abbas cum consilio fratrum timentium Deum ordinet ipse sibi praepositum.</p>
+          <p>[16] ⟨Qui tamen praepositus⟩ illa agat cum reverentia quae ab abbate suo ei iniuncta fuerit [smaller n above the ending] nihil contra abbatis voluntatem aut ordinationem faciens,</p>
+          <p>[17] quia quantum praelatus est ceteris ita eum oportet sollicite observare praecepta regulae.</p>
+        </div>
+        <div type="verse-group" n="18–22">
+          <p>[18] Qui praepositus si repertus fuerit vitiosus aut elatione deceptus superbiae aut contemptor sanctae regulae fuerit conprobatus admoneatur semel usque quater ⟨verbis⟩.</p>
+          <p>[19] Si non emendaverit adhibeatur ei correctio disciplinae regularis.</p>
+          <p>[20] Quod si neque sic correxerit tunc deiciatur de ordine praepositurae et alius qui dignus est in loco eius subrogetur.</p>
+          <p>[21] Quod si et postea in congregatione quietus et oboediens non fuerit etiam de monasterio pellatur.</p>
+          <p>[22] Cogitet tamen abbas se de omnibus iudiciis suis Deo reddere rationem ne forte zeli aut invidiae flamma urat animam.</p>
+        </div>
+      </div>
+      <div type="chapter" n="66" xml:id="chapter-66">
+        <head>Chapter 66 The Gatekeepers of the Monastery</head>
+        <div type="verse-group" n="1–5">
+          <p>[1] Ad portam monasterii ponatur senex sapiens qui sciat accipere responsum et reddere cuius maturitas eum non sinat vagari.</p>
+          <p>[2] Qui portarius cellam debet habere iuxta portam ut venientes semper praesentem inveniant a quo responsum accipiant.</p>
+          <p>[3] Et mox ut aliquis pulsaverit aut pauper clamaverit Deo gratias respondeat aut benedicet,</p>
+          <p>[4] et cum omni mansuetudine timoris Dei reddat responsum festinanter cum fervore caritatis.</p>
+          <p>[5] Qui portarius si indiget solacium iuniorem fratrem accipiat.</p>
+        </div>
+        <div type="verse-group" n="6–8">
+          <p>[6] Monasterium autem si possit fieri ita debet constitui ut omnia necessaria id est aqua molendino [small pan-like group above no] pistrinum ⟨hortus⟩ vel artes diversas [smaller e-like ending supply] intra monasterium exerceantur,</p>
+          <p>[7] ut non sit necessitas monachis vagandi foris quia non expedit omnino animabus eorum.</p>
+          <p>[8] Hanc autem regulam saepius volumus in congregatione legi ne quis fratrum se de ignorantia excuset.</p>
+        </div>
+      </div>
+      <div type="chapter" n="67" xml:id="chapter-67">
+        <head>Chapter 67 Brothers Sent on a Journey</head>
+        <div type="verse-group" n="1–4">
+          <p>[1] Dirigendi fratres in viam omnium fratrum vel abbatis se orationi commendent,</p>
+          <p>[2] et semper ad orationem ultimam operis Dei commemoratio omnium absentium fiat.</p>
+          <p>[3] Revertentes autem de via fratres ipso die quo redeunt per omnes canonicas horas dum expletur opus Dei prostrati loco orationis</p>
+          <p>[4] ab omnibus petant orationem propter excessos ne quis forte subripuerit in via visus aut auditus malae rei aut otiosi sermonis.</p>
+        </div>
+        <div type="verse-group" n="5–7">
+          <p>[5] Ne praesumat quisquam alio referre quaecumque foras monasterio [smaller u-like supply above the ending] viderit aut audierit quia plurima discretio est.</p>
+          <p>[6] Quod si quis praesumpserit vindictae regulari subiaceat,</p>
+          <p>[7] similiter et qui praesumpserit claustra monasterii egredi vel quocumque ire vel quippiam quamvis parvum sine iussione abbatis facere.</p>
+        </div>
+      </div>
+      <div type="chapter" n="68" xml:id="chapter-68">
+        <head>Chapter 68 If a Brother Is Assigned the Impossible</head>
+        <div type="verse-group" n="1–5">
+          <p>[1] Si cui fratri aliqua forte gravia aut inpossibilia iniunguntur suscipiat quidem iubentis imperium cum omni mansuetudine et oboedientia.</p>
+          <p>[2] aū [autem?] si omnino virium suarum mensuram viderit pondus honeris excedere inpossibilitatis causas ei qui sibi praeest patienter et oportune suggerat,</p>
+          <p>[3] non superbiendo aut resistendo vel contradicendo.</p>
+          <p>[4] Quod si post suggestionem suam in sua sententia prioris imperium perduraverit sciat iunior ita sibi expedire,</p>
+          <p>[5] et ex caritate confidens de adiutorio Dei oboediat.</p>
+        </div>
+      </div>
+      <div type="chapter" n="69" xml:id="chapter-69">
+        <head>Chapter 69 No Monk Is to Presume to Defend Another</head>
+        <div type="verse-group" n="1–4">
+          <p>[1] Praecavendum est ne quavis occasione praesumat alter alium defendere monachum in monasterio ⟨aut quasi tueri⟩,</p>
+          <p>[2] etiam si qua[vis?] consanguinitatis propinquitate iungatur.</p>
+          <p>[3] Nec quolibet modo id a monachis praesumatur quia exinde gravissima occassio scandalorum oriri potest.</p>
+          <p>[4] Quod si quis haec transgressus fuerit acrius coherceatur.</p>
+        </div>
+      </div>
+      <div type="chapter" n="70" xml:id="chapter-70">
+        <head>Chapter 70 Do Not Presume to Strike Anyone at Will</head>
+        <div type="verse-group" n="1–3">
+          <p>[1] Vetetur in monasterio omnis praesumptionis occassio,</p>
+          <p>[2] atque constituimus ut nulli liceat quemquam fratrum suorum aut excommunicare aut caedere nisi cui potestas ab abbate data fuerit.</p>
+          <p>[3] Peccantes autem coram omnibus arguantur ut caeteri metum habeant.</p>
+        </div>
+        <div type="verse-group" n="4–7">
+          <p>[4] Infantes [smaller ending-supply above es; exact expansion uncertain] vero usque XV annorum aetatem disciplinae diligentia ab omnibus et custodia sit,</p>
+          <p>[5] sed et hoc cum omni mensura et ratione.</p>
+          <p>[6] Nam in fortiori aetate qui praesumit aliquatenus sine praecepto abbatis vel in ipsis infantibus sine discretione exarserit disciplinae regulari subiaceat,</p>
+          <p>[7] quia scriptum est: Quod tibi non vis fieri alio ne feceris.</p>
+        </div>
+      </div>
+      <div type="chapter" n="71" xml:id="chapter-71">
+        <head>Chapter 71 Brothers Are to Obey One Another</head>
+        <div type="verse-group" n="1–5">
+          <p>[1] Oboedientiae bonum non solum abbati exhibendum est ab omnibus sed etiam sibi invicem ita oboediant fratres,</p>
+          <p>[2] scientes per hanc oboedientiae viam se ituros ad Deum.</p>
+          <p>[3] Praemisso ergo abbatis aut praepositorum qui ab eo constituuntur imperio cui non permittimus privata imperia praeponi,</p>
+          <p>[4] de caetero omnes iuniores prioribus suis omni caritate et sollicitudine oboediant.</p>
+          <p>[5] Quod si quis contentiosus repperitur corripiatur.</p>
+        </div>
+        <div type="verse-group" n="6–9">
+          <p>[6] Si quis autem frater pro quamvis minima causa vel a quocumque priore suo corripitur quolibet modo,</p>
+          <p>[7] vel si leviter senserit animum cuiuscumque prioris contra se iratum vel commotum quamvis modice,</p>
+          <p>[8] mox sine mora tamdiu prostratus in terra ante pedes eius iaceat satisfaciens usque dum benedictione sanetur illa commotio.</p>
+          <p>[9] Quod ⟨si⟩ quis contempserit facere aut corporali vindictae subiaceat aut si contumax fuerit de monasterio expellatur.</p>
+        </div>
+      </div>
+      <div type="chapter" n="72" xml:id="chapter-72">
+        <head>Chapter 72 The Good Zeal Monks Should Have</head>
+        <div type="verse-group" n="1–6">
+          <p>[1] Sicut est zelus amaritudinis malus qui separat a Deo et ducit ad infernum,</p>
+          <p>[2] ita est zelus bonus qui separat a vitiis et ducit ad Deum et ad vitam aeternam.</p>
+          <p>[3] Hunc ergo zelum ferventissimo amore exerceant monachi,</p>
+          <p>[4] id est ut honore se invicem praeveniant,</p>
+          <p>[5] infirmitates suas sive corporum sive morum patientissime tollerent,</p>
+          <p>[6] oboedientiam sibi certatim inpendant.</p>
+        </div>
+        <div type="verse-group" n="7–12">
+          <p>[7] Nullus quod sibi utile iudicat sequatur sed quod magis alio.</p>
+          <p>[8] Caritatem fraternitatis casto inpendant amore,</p>
+          <p>[9] Deum timeant,</p>
+          <p>[10] abbatem suum sincera et humilitate diligant,</p>
+          <p>[11] Christo omnino nihil praeponant,</p>
+          <p>[12] qui nos pariter ad vitam aeternam perducat.</p>
+        </div>
+      </div>
+      <div type="chapter" n="73" xml:id="chapter-73">
+        <head>Chapter 73 This Rule Does Not Contain Every Practice of Righteousness</head>
+        <div type="verse-group" n="1–4">
+          <p>[1] Regulam autem hanc descripsimus ut in hac observationem monasterii aliquatenus vel honestatem morum aut initium conversationis nostr[…] demonstra[…]/mus haber[…] [English closure locally supported by Munich: nos demonstremus habere].</p>
+          <p>[2] Caeterum ad perfectionem conversationis qui festinat sunt doctrinae sanctorum patrum quarum observa[Hatton ends here; Munich continuation:]tio perducet hominem ad celsitudi⟨ne perfectio[nis?]⟩ [smaller completion, ending damaged/qualified].</p>
+          <p>[3] [Munich:] Quae enim pagina aut qui[s?] sermo divinae auctor[i]tatis veteris ac novi testamenti non est rectissima norma vitae humanae?</p>
+          <p>[4] [Munich:] Aut quis liber sanctorum catholicorum patrum hoc non resonat ut recto cursu perveniamus ad creatorem nostrum?</p>
+        </div>
+        <div type="verse-group" n="5–9">
+          <p>[5] [Munich:] Necnon et conlationes patrum et instituta et vitas eorum et regulae [ae-like ending provisionally read] sancti patris nostri Basilii,</p>
+          <p>[6] [Munich:] quid aliud sunt nisi bene viventium et oboedientium monachorum instrumenta virtutum?</p>
+          <p>[7] [Munich, displaced smaller addition below the explicit:] ⟨Nobis autem desidiosis et male viventibus atque neglegentibus rubor confusionis est.⟩</p>
+          <p>[8] [Munich:] Tu quisquis ergo ad patriam caelestem festinas hanc minimam inchoationis regulam descriptam adiuvante Christo perfice,</p>
+          <p>[9] [Munich:] Et tunc demum ad maiora quae supra commemoravimus doctrinae virtutumque culmina Deo protegente pervenies. Amen.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

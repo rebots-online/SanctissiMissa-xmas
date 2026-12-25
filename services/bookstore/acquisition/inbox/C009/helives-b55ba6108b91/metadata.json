@@ -1,0 +1,45 @@
+{
+  "catalogueId": "C009",
+  "title": "Martyrdom of Polycarp",
+  "author": "Church of Smyrna",
+  "status": "acquired",
+  "rights": "Private processing only; exact clickable evidence linked in per-file records.",
+  "sourceUrls": [
+    "https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_I"
+  ],
+  "sourceCompleteness": "Chapters I–XXII.",
+  "sourceScopeAudit": {
+    "independentlyCorroboratedHeadingCoverage": true,
+    "independentLineByLineComparison": false,
+    "facsimileFrontMatterAndIndexCoverage": null
+  },
+  "sources": [
+    {
+      "path": "services/bookstore/acquisition/inbox/C009/helives-b55ba6108b91/martyrdom-of-polycarp.md",
+      "repositoryPath": "services/bookstore/acquisition/inbox/C009/helives-b55ba6108b91/martyrdom-of-polycarp.md",
+      "sha256": "30a270e06a4b3ebfa671d21b494c400d52d218196bd60cec05d4e4d66d688963",
+      "bytes": 31605,
+      "sourceUrl": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/apostolic/martyrdom-of-polycarp.md",
+      "retrievedUrl": "https://raw.githubusercontent.com/baney75/helives/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/apostolic/martyrdom-of-polycarp.md",
+      "primarySourceUrl": "https://www.ccel.org/ccel/schaff/anf01.xml",
+      "sourceGitBlobSha": "949ed3288ceecf327f86582885910723892fd61a",
+      "sourceId": "b55ba6108b916653c09605efa7a2b9ef85b0ab36:library/apostolic/martyrdom-of-polycarp.md",
+      "format": "text",
+      "title": "The Martyrdom of Polycarp",
+      "author": "church-of-smyrna",
+      "edition": "Ante-Nicene Fathers, Vol. 1 (1885), ed. Roberts, Donaldson and Coxe",
+      "translator": "Alexander Roberts and James Donaldson",
+      "licenseClaim": "Public domain",
+      "licenseBasis": "Published 1885 in the United States; ThML edition from the Christian Classics Ethereal Library",
+      "rightsEvidenceUrl": "https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_I",
+      "rightsEvidenceMirrorUrl": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/LICENSE",
+      "ccelCommercialReusePolicy": "https://www.ccel.org/about/copyright.html",
+      "rightsStatus": "Historical text provenance and public-domain claim recorded; mirror derived from CCEL which asks permission for commercial use; independent Wikisource historical edition TOC provides alternate source route; private processing only while publication rights unresolved.",
+      "headings": 25,
+      "verified": true,
+      "role": "selected-source-for-private-graph",
+      "completeSourceArchive": true,
+      "rightsEvidenceAlternateUrl": "https://www.gutenberg.org/ebooks/77576"
+    }
+  ]
+}
