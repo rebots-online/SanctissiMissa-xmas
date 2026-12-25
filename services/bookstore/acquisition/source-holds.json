@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "holds": [
+    {
+      "catalogueId": "C043",
+      "repositoryPath": null,
+      "reason": "Project Gutenberg 5657 is a copyrighted 2002 edition",
+      "recordedAt": "2026-12-24",
+      "evidence": "wrong-content-check-2026-12-24"
+    },
+    {
+      "catalogueId": "C065",
+      "repositoryPath": null,
+      "reason": "folder holds a copyrighted 2026 translation, a 1948 copyrighted translation and software files",
+      "recordedAt": "2026-12-24",
+      "evidence": "wrong-content-check-2026-12-24"
+    },
+    {
+      "catalogueId": "C064",
+      "repositoryPath": null,
+      "reason": "saved web pages with site menus and a site copyright notice",
+      "recordedAt": "2026-12-24",
+      "evidence": "wrong-content-check-2026-12-24"
+    },
+    {
+      "catalogueId": "C067",
+      "repositoryPath": null,
+      "reason": "registered file is an index of archive pieces; the complete crawl (29 pieces, 2,682 web pages) is present but no text file is registered from it",
+      "recordedAt": "2026-12-24",
+      "evidence": "wrong-content-check-2026-12-24"
+    },
+    {
+      "catalogueId": "C006",
+      "repositoryPath": "services/bookstore/acquisition/inbox/C006/helives-b55ba6108b91/first-clement-keith.md",
+      "reason": "Ante-Nicene Fathers volume 9 translation; the catalogue names volume 1",
+      "recordedAt": "2026-12-24",
+      "evidence": "wrong-content-check-2026-12-24"
+    },
+    {
+      "catalogueId": "C053",
+      "repositoryPath": "services/bookstore/acquisition/inbox/C053/pg-33596/33596.txt",
+      "reason": "the complete compilation (Project Gutenberg 33596, 95,029 words): it repeats the catalogued novenas text and contains the whole of C054",
+      "recordedAt": "2026-12-24",
+      "evidence": "wrong-content-check-2026-12-24"
+    }
+  ]
+}

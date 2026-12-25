@@ -1,0 +1,48 @@
+{
+  "catalogueId": "C049",
+  "title": "Lives of the Saints, with reflections for every day",
+  "author": "Alban Butler; historical abridgment/editors",
+  "status": "acquired",
+  "rights": "Upstream explicit CC BY 4.0 including commercial use, with attribution to Andrew McAlorum and disclosure of changes; source identifies historical edition as public domain. Independent printed-page proofreading outstanding.",
+  "sourceUrls": [
+    "https://archive.org/details/livesofsaintswith00butl"
+  ],
+  "sources": [
+    {
+      "path": "inbox/C049/2026-12-23/selected.txt",
+      "repositoryPath": "services/bookstore/acquisition/inbox/C049/2026-12-23/selected.txt",
+      "sha256": "f67b2819ccb98c2582a0fe66cb68e41429f7530a2d0068d681f5e4f089fc805f",
+      "bytes": 756053,
+      "sourceUrl": "https://github.com/ajmc/butler-lives-of-the-saints-1894/blob/main/lives.txt",
+      "retrievedUrl": "https://github.com/ajmc/butler-lives-of-the-saints-1894/blob/main/lives.txt",
+      "format": "text",
+      "rightsStatus": "Upstream explicit CC BY 4.0 including commercial use, with attribution to Andrew McAlorum and disclosure of changes; source identifies historical edition as public domain. Independent printed-page proofreading outstanding.",
+      "rightsEvidence": [
+        "https://github.com/ajmc/butler-lives-of-the-saints-1894/blob/main/README.md#licence",
+        "https://github.com/ajmc/butler-lives-of-the-saints-1894/blob/main/LICENSE"
+      ],
+      "sourceGitBlobSha": "d239dbf39b08f300e2dcbcfcea4ee56186415e12",
+      "notes": "1894 Benziger, 400 lives with reflections across 365 distinct dates; corrected OCR"
+    }
+  ],
+  "sourceCompleteness": "1894 Benziger, 400 lives with reflections across 365 distinct dates; corrected OCR",
+  "rightsEvidence": [
+    "https://github.com/ajmc/butler-lives-of-the-saints-1894/blob/main/README.md#licence",
+    "https://github.com/ajmc/butler-lives-of-the-saints-1894/blob/main/LICENSE"
+  ],
+  "archivedSources": [
+    {
+      "path": "inbox/C049/2026-12-23/alternate-original.txt",
+      "repositoryPath": "services/bookstore/acquisition/inbox/C049/2026-12-23/alternate-original.txt",
+      "sha256": "feed80cde237689450b601870ef82a993e3133e8a7ec6c3dbe745b2aabb34929",
+      "bytes": 1003726,
+      "sourceUrl": "https://archive.org/download/livesofsaintswith00butl/livesofsaintswith00butl_djvu.txt",
+      "retrievedUrl": "https://archive.org/download/livesofsaintswith00butl/livesofsaintswith00butl_djvu.txt",
+      "format": "text",
+      "rightsStatus": "Alternative source archived only; not used for this selected edition. Rights review outstanding.",
+      "rightsEvidence": [],
+      "sourceGitBlobSha": null,
+      "notes": null
+    }
+  ]
+}

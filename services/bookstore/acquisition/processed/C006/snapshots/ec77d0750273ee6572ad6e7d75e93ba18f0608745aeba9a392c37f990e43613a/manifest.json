@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.0.0",
+  "catalogueId": "C006",
+  "title": "First Epistle to the Corinthians",
+  "sourceStatus": "missing",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "author": "Clement of Rome",
+    "catalogueId": "C006",
+    "rights": "Private processing only; exact clickable evidence linked in per-file records.",
+    "sourceCompleteness": "Menzies supplementary ANF IX complete text including restored text, chapters I–LXV; ANF I historical form with only 59 chapters preserved separately as archival alternate, not substituted for complete 65 chapters.",
+    "sourceScopeAudit": {
+      "facsimileFrontMatterAndIndexCoverage": null,
+      "independentLineByLineComparison": false,
+      "independentlyCorroboratedHeadingCoverage": true
+    },
+    "sourceUrls": [
+      "https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_IX"
+    ],
+    "status": "acquired",
+    "title": "First Epistle to the Corinthians"
+  },
+  "sources": [
+    {
+      "source_identity": "C006:source:0:53ba8762579e0f91ca1459e009dea5c1bbcaa811b87f80e4e1d40993e0a15cc3",
+      "sha256": "53ba8762579e0f91ca1459e009dea5c1bbcaa811b87f80e4e1d40993e0a15cc3",
+      "byte_length": 118986,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/apostolic/first-clement-keith.md"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 1,
+    "nodes": 280,
+    "edges": 279,
+    "text_blocks": 278,
+    "reader_order": 278,
+    "search": 278,
+    "embedding_inputs": 284,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "HAS_SECTION": 279
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 284,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 937984,
+    "sha256": "ec77d0750273ee6572ad6e7d75e93ba18f0608745aeba9a392c37f990e43613a",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-23T20:19:28Z",
+  "archive": {
+    "format": "zstd",
+    "bytes": 154940,
+    "sha256": "3b154ddc4b8c692447d9ab8e850e4bddfa131f08b356efd5194688bb1da53d00",
+    "rawSha256": "ec77d0750273ee6572ad6e7d75e93ba18f0608745aeba9a392c37f990e43613a",
+    "parts": [
+      {
+        "filename": "book.sqlite.zst",
+        "bytes": 154940,
+        "sha256": "3b154ddc4b8c692447d9ab8e850e4bddfa131f08b356efd5194688bb1da53d00"
+      }
+    ],
+    "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length.",
+    "verifiedBy": "Local compressed/decompressed digest, SQLite quick_check, foreign_key_check and all table counts checked against manifest."
+  }
+}

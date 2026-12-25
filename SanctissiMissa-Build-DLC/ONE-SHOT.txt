@@ -1,0 +1,556 @@
+# SanctissiMissa Lite | Release repair and build
+
+Project: SanctissiMissa Lite
+Package: mba.robin.helloword
+Repository: https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05
+Baseline: design/stitch-journeys-20261215 @ 9ce155318ac8827ffa57fd0ed3cfd8e9cb91d7bc
+Pack: SM-RC-20261216.1
+Scope: prepare and verify builds only. No deployment, store upload, rollout or charge.
+
+## Paste this into the lead agent
+
+This is the self-contained edition. Use the embedded job IDs, prerequisites and exhibits directly. No other pack files are needed. Execute the numbered briefs in dependency order through final collection and APK verification. If you have only the combined prompt, use its embedded briefs and exhibits. Run the work, keep evidence, and resume incomplete jobs. Do not stop after drafting a plan. Use the existing build host and project conventions. First produce the architecture snapshot, then its executable checklist, then assign bounded coding tasks. Never replace the existing project documents with the pack. Preserve every prior build and local edit. Do not publish, deploy, upload, roll out, buy anything or change production settings. Return the final report specified in SM-11.
+
+## Operating instructions
+
+1. Start on the configured native Linux host. The previously recorded checkout is ~/Documents/devProjects/sanctissimissa-lite-dec-7-2026-5-37-08-pm. Verify the remote before using it. If the folder has moved, use the matching existing checkout. Keep this pack outside the Git tree.
+2. Use the embedded baseline as evidence from 16 December 2026. Fetch current refs and reconcile newer fixes. Never reset a newer branch to this hash. Read AGENTS.md, the applicable Admin-Manual, DOCS/ARCHITECTURE.md, CHECKLIST.md and the release driver. The live project governs file paths and tested capabilities.
+3. Dispatch by job ID. Supply the brief, its approved architecture and checklist items, and the prerequisite evidence. A single agent may run the jobs sequentially. For k store, jobs.json is a portable job list, not a claim of a native import format. Use GLM 5.3 or a newer available GLM with reasoning disabled for fully specified coding tasks if supported. Keep architectural decisions and independent acceptance review separate from implementation.
+4. All changes begin in DOCS/ARCHITECTURE.md, then CHECKLIST.md, then implementation. Give the two documents full metadata. Never fabricate approval, status or a signature. Commit and push reviewed changes in small units to the authorised integration branch. No force pushes. Use only the assigned paths, with the lead coordinating shared files.
+5. Fix reproducible failures within scope. Preserve superseded files under ~/outbox/sanctissimissa/ with unique names. No deletion, /tmp, .tmp/ or destructive cleanup. Build in place. No Cloudflare. If a host, approval or credential is genuinely missing, record exactly which operation is affected and finish independent work. Do not invent a prerequisite or mark skipped work as passed.
+6. Build each recorded candidate once. Only one host may write its release state at a time. Publish no web or store changes. Never invoke the unmodified build_all.sh for this assignment. It runs web-deploy. SM-06 specifies the required build-only behaviour. Commands marked PROPOSED are unavailable until implemented and tested.
+7. Report per job ID, owner, source SHA, inputs, changes, exact commands, return codes, evidence paths, expected versus observed output, residual risk and next action. Use PASS, FAIL, PENDING or UNVERIFIED. A failure in one job does not prevent unrelated jobs from progressing. If a source repair changes frozen inputs, preserve the old attempt and start one new stamped candidate.
+
+## What to open
+
+Use ONE-SHOT.txt for a single context, or briefs/ for individual assignments. The operator guide summarises the sequence. The exhibits include a read-only database query, output inventory, test cases, a report form and sources. All files describe future work. This pack contains no app binary or production evidence.
+
+
+===== briefs/01-baseline.md =====
+
+# SM-01 | Establish the release source
+
+Project: SanctissiMissa Lite
+Package: mba.robin.helloword
+Repository: https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05
+Baseline: design/stitch-journeys-20261215 @ 9ce155318ac8827ffa57fd0ed3cfd8e9cb91d7bc
+Pack: SM-RC-20261216.1
+Scope: prepare and verify builds only. No deployment, store upload, rollout or charge.
+Role: Release lead
+Requires: No prior job
+Owned work: Read-only inspection, then integration branch preparation
+
+Find the correct checkout, active jobs and candidate history before any source changes. Record the current machine, native OS, worktrees, branch, full SHA, remotes, tracked changes, submodules, release locks, staged binaries and any running launch-builds-2 or release driver. Do not interrupt an active build. Use these checks from the project root.
+
+~~~bash
+git remote -v
+git status --short --branch
+git worktree list
+git fetch origin master design/stitch-journeys-20261215
+git rev-parse HEAD origin/master origin/design/stitch-journeys-20261215
+git rev-list --left-right --count origin/master...origin/design/stitch-journeys-20261215
+git diff --stat origin/master...origin/design/stitch-journeys-20261215
+git branch -a --contains 9ce155318ac8827ffa57fd0ed3cfd8e9cb91d7bc
+git submodule status --recursive
+cat version.txt version.json
+~~~
+
+On 16 December the design tip was 25 commits ahead of beafe9b545ccb37a52d31bfafab0984bf138092d with zero behind. Review the actual difference and any later changes. Verify §K, its ledger entry and the approved checklist against the current tree. Review LIBS/UI/STITCH/sanctissimissa-refresh-20261215/REVIEW.md. Keep the prototype outside the shipped app. Select an existing clean integration branch containing both approved histories, or prepare one from current master. Incorporate design work in SM-02 following the required document order. Preserve dirty checkouts using a separate clean worktree if necessary.
+
+Record Play Console’s actual highest uploaded code across all tracks, including drafts, if accessible. Capture evidence from App Bundle Explorer separately from source history. The screenshot shows 2079002 installed and 300002 rejected. Historical 2133612 was built, upload unverified. Current design metadata says 300004. Treat 3.4.55531 and its state as superseded for this repair. Do not resume that release. Unknown Play history does not block local work.
+
+Pass when the report identifies the intended remote, migration base, differences, active-job disposition, integration branch, and the origin of every version number. Distinguish observed upload history from assumptions.
+
+## Return to the lead
+
+Record SM-01, PASS / FAIL / PENDING / UNVERIFIED, commit or input SHA, exact commands and exit codes, observations and evidence locations. Identify any remaining action. Preserve previous work and finish unaffected checks. Do not report a test you did not run. Keep all release writes under one coordinator.
+
+
+===== briefs/02-architecture.md =====
+
+# SM-02 | Record the architecture and executable checklist
+
+Project: SanctissiMissa Lite
+Package: mba.robin.helloword
+Repository: https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05
+Baseline: design/stitch-journeys-20261215 @ 9ce155318ac8827ffa57fd0ed3cfd8e9cb91d7bc
+Pack: SM-RC-20261216.1
+Scope: prepare and verify builds only. No deployment, store upload, rollout or charge.
+Role: Architect and checklist editor
+Requires: SM-01
+Owned work: DOCS/ARCHITECTURE.md first, then CHECKLIST.md and approved integration
+
+Read all later briefs as input to the design. Modify the existing authoritative files in place. Never install these prompts as replacement project documents. Retain earlier signoffs, identify their limits, and respect any actual approval requirement for new decisions.
+
+First commit the architecture snapshot. Include document ID, project, package, schema version, revision, as-of date with timezone, source refs and hashes, owner, role, decision status, superseded clauses, affected platforms, dependencies, invariants, evidence, rollback and approval references. Describe current versus proposed behaviour. Enumerate each changed file, function, data structure, permitted state, transition, CLI option, user-visible string, failure path and acceptance example.
+
+Specify all of the following before assigning a coder.
+
+- A monotonic Android version code, exact source and mirrors, authenticated Play high-water evidence, fallback when unverified, and same-version retry behaviour.
+- A pinned RevenueCat dependency compatible with Billing 8 or later, purchase and restore semantics, native bridge APIs and no-charge verification.
+- Bilingual directive grammar and context, source provenance, rebuild procedure, database identity, cache invalidation and preservation of notes. Separate Gloria Patri expansion from Gloria in excelsis eligibility.
+- A build-only release profile with host transfer, validated completion, receipts, signing, versioned outputs, archive behaviour and no public side effects. Include the 11 deliverables and failure tests from the exhibits.
+- Calendar and reader checks, exact annotations, private comments, homily drafts, restored maps and the string AD MAJOREM GLORIAM DEI.
+
+Then commit CHECKLIST.md. Repeat the metadata with parent architecture SHA and section IDs. Give each ticket one owner, prerequisites, allowed paths, fully specified edits, interfaces, test input, expected result, command, failure recovery and required evidence. Make tickets individually executable without referring a coder to another ticket for design decisions. Record the approved integration sequence. Reconcile previously approved design work on the integration branch, preserving history. Verify both approved histories or documented equivalent changes. Do not silently self-sign new policy.
+
+Pass when every subsequent code edit and test maps to a checklist ID and architecture clause. If the live source needs a new decision, update those two files in that order before changing that part of the code. For jobs 03–06, coordinate shared test and build files centrally.
+
+## Return to the lead
+
+Record SM-02, PASS / FAIL / PENDING / UNVERIFIED, commit or input SHA, exact commands and exit codes, observations and evidence locations. Identify any remaining action. Preserve previous work and finish unaffected checks. Do not report a test you did not run. Keep all release writes under one coordinator.
+
+
+===== briefs/03-version.md =====
+
+# SM-03 | Restore the Android upgrade path
+
+Project: SanctissiMissa Lite
+Package: mba.robin.helloword
+Repository: https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05
+Baseline: design/stitch-journeys-20261215 @ 9ce155318ac8827ffa57fd0ed3cfd8e9cb91d7bc
+Pack: SM-RC-20261216.1
+Scope: prepare and verify builds only. No deployment, store upload, rollout or charge.
+Role: Versioning engineer
+Requires: SM-02
+Owned work: scripts/stamp-version.mjs, version tests and related approved validation
+
+Correct the source of the number. The existing multiplier 100000 produces 300004 for 3.4.55531, below the installed 2079002. Keep mba.robin.helloword, the existing signing lineage, automatic minor increment, display build and desktop version semantics. Retain Tauri autoIncrementVersionCode=false. Never fix this by manually editing generated Gradle output.
+
+Implement the proposed versionCode = MAJOR * 1000000 + MINOR in the canonical stamper if the architecture and current Play history allow it. Keep the existing MINOR < 100000 constraint unless explicitly revised. Require safe positive integers within Play’s 2100000000 limit. Compare against the highest known prior code for a fresh release and reject collisions or downgrades. When a higher code already exists, have the architect specify a durable higher sequence before stamping. Keep the same code on a matching resume. Unknown Play maximum must be labelled UNVERIFIED for upload, not invented or used to prevent independent local tests.
+
+Test the calculation without stamping the working tree. Cover 3.4 → 3000004, 3.5 → 3000005, 3.6 → 3000006, a major boundary, invalid input, overflow, equal code, lower code, and an interrupted run. Show that 3000005 exceeds both 2079002 and 2133612. This example applies only if 3.4 is still the predecessor.
+
+Verify propagation into version.txt, version.json, package manifests, Rust metadata, src-tauri/tauri.conf.json, Tauri properties and Gradle. After SM-08, compare actual APK and AAB manifests with the release record. Verify unchanged package identity and certificate lineage, accounting for Play App Signing. Do not invoke npm run stamp independently.
+
+Pass the code task on tested deterministic generation with no real release stamp. Leave the binary cross-check to SM-10 and identify it in the handoff.
+
+## Return to the lead
+
+Record SM-03, PASS / FAIL / PENDING / UNVERIFIED, commit or input SHA, exact commands and exit codes, observations and evidence locations. Identify any remaining action. Preserve previous work and finish unaffected checks. Do not report a test you did not run. Keep all release writes under one coordinator.
+
+
+===== briefs/04-billing.md =====
+
+# SM-04 | Migrate RevenueCat and prove the packaged billing version
+
+Project: SanctissiMissa Lite
+Package: mba.robin.helloword
+Repository: https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05
+Baseline: design/stitch-journeys-20261215 @ 9ce155318ac8827ffa57fd0ed3cfd8e9cb91d7bc
+Pack: SM-RC-20261216.1
+Scope: prepare and verify builds only. No deployment, store upload, rollout or charge.
+Role: Android commerce engineer
+Requires: SM-02
+Owned work: src-tauri/gen/android/app/build.gradle.kts, CommercePlugin.kt, src-tauri/src/commerce.rs and billing tests
+
+Play reported Billing Library 7.1.1 in bundle 300002. The design branch pins com.revenuecat.purchases:purchases:8.11.0. Confirm the dependency path before changing it. From src-tauri/gen/android run the following on the configured Android host.
+
+~~~bash
+./gradlew :app:dependencyInsight --dependency com.android.billingclient:billing --configuration universalReleaseRuntimeClasspath
+~~~
+
+If the variant has a different name, inspect :app:resolvableConfigurations and use the actual release runtime configuration. Capture the resolved graph both before and after. Choose and record an exact published stable RevenueCat Android 9.x patch compatible with the toolchain and Billing 8+, or retain a compatible newer SDK already integrated. Use the official migration notes. Pin the approved concrete release. Do not use a dynamic selector or force only the transitive Billing Client.
+
+Review src-tauri/gen/android/app/src/main/java/mba/robin/helloword/CommercePlugin.kt and the Rust bridge for changed callbacks, error codes, product lookup, offer selection, cancellation, pending state, entitlement refresh, restore and retries. Update any generated-project source or template that could undo the pin. Check Kotlin, AGP and minSdk compatibility. Compile the release variant through the supported workflow.
+
+Use existing Play package, RevenueCat app, public SDK configuration, products, offering, entitlement IDs, VITE_COMMERCE_CHANNEL=play and existing bookstore verification settings. Verify one-time items have correct consumable status before relying on restoration. Preserve anonymous eligibility and pricing. Do not switch to Test Store or change live product settings. Use deterministic tests for success, cancellation, pending, offline, duplicate callbacks and restore. Exercise real product lookup and existing entitlements without a new charge when available.
+
+Pass on a clean release graph with no selected Billing 7, successful native compilation and passing bridge tests. Record deferred device or dashboard evidence. SM-10 must verify com.google.android.play.billingclient.version in the actual merged manifest and signed artifacts.
+
+## Return to the lead
+
+Record SM-04, PASS / FAIL / PENDING / UNVERIFIED, commit or input SHA, exact commands and exit codes, observations and evidence locations. Identify any remaining action. Preserve previous work and finish unaffected checks. Do not report a test you did not run. Keep all release writes under one coordinator.
+
+
+===== briefs/05-directives.md =====
+
+# SM-05 | Repair literal prayer directives in both languages
+
+Project: SanctissiMissa Lite
+Package: mba.robin.helloword
+Repository: https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05
+Baseline: design/stitch-journeys-20261215 @ 9ce155318ac8827ffa57fd0ed3cfd8e9cb91d7bc
+Pack: SM-RC-20261216.1
+Scope: prepare and verify builds only. No deployment, store upload, rollout or charge.
+Role: Corpus and reader engineer
+Requires: SM-02
+Owned work: scripts/do-parse.mjs, scripts/ingest-corpus.mjs, reader filters, tests and generated corpus
+
+Reproduce the reported symptom first. The reader prints an instruction associated with Gloria where the prayer belongs. Its exact stored spelling, date and section remain unconfirmed. Map visibility does not prove prayer expansion. Save a failing example from the real corpus with node key, section, language, raw input, resolved row and visible text.
+
+1. Preserve current assets/missal.db, public/missal.db if present, relevant generated logs and hashes before ingestion. Use the read-only query in exhibits/directive-triage.sql on both databases. Compare the stored row to vendored Latin and English texts, the prayer dictionaries, scripts/do-parse.mjs resolveContent, the ingestion resolver, the API, src/core/liturgy/massSpecials.ts and src/ui/BilingualText.tsx. If the database is clean, inspect bundled assets, service worker caches, the running reader and an upgrade installation. Reproduce the specific failure before choosing a layer to repair.
+2. The existing tests/ingest.test.ts covers standalone &Gloria when vendored sources exist. Confirm the test executes. Investigate $ and & forms, nested prayer references, decorated or inline forms found in real data, includes, punctuation, line endings and whitespace. Inspect literal ![Gloria] and other fallback markers. Unknown instructions may become italic markers. Classify candidates by grammar and context, not by a substring match.
+3. Add a failing regression from a real row. Resolve valid prayer references in their source language. For a Gloria Patri invocation expect the correct full prayer beginning Glória Patri or Glory be to the Father as applicable. Do not substitute the Greater Doxology. Preserve genuine headings, legitimate red rubrics, Scripture references, response cues and day-dependent controls. Handle cycles and unresolved references with source diagnostics. Do not silently strip unknown instructions or blanket-replace the word Gloria.
+4. Audit every directive family across all reader-visible sections, including Latin rows containing English expansions. Test nested expansion, missing targets, cycles and asymmetric bilingual line counts. Verify the prayer appears exactly where required without duplicate lines or lost text. Include negative controls in exhibits/acceptance.md.
+5. Check VENDORED/divinum-officium/web/www and all pinned scripture sources. Build from the complete inputs, preserving the old DB before this table-rebuilding operation. Run these commands from the integration checkout only after the parser tests pass.
+
+~~~bash
+CORPUS_DESC='Resolve verified liturgical directives in Latin and English' npm run ingest
+node scripts/sync-db.mjs
+sha256sum assets/missal.db public/missal.db
+node --experimental-strip-types --test tests/ingest.test.ts
+~~~
+
+Record SQLite integrity, corpus_meta, file/section/book totals, changed rows by language, fill-log differences and hashes. Check DOCS/CORPUS-FILL-LOG.md and update DOCS/MISSAL-DB-VERSIONS.md as appropriate. Require the complete release corpus. No bootstrap-local-1, stale public copy or runtime fetch workaround. Verify preservation or migration of annotation anchors when offsets change. Keep storage and generated-data tracking consistent with the repository.
+
+Pass on a real failing-before and passing-after bilingual case, zero unaccounted visible engine instructions in the audited corpus, no unintended omission, and matching source/public DB bytes. Report the precise symptom as UNVERIFIED if no example can be reproduced. Finish the wider audit regardless.
+
+## Return to the lead
+
+Record SM-05, PASS / FAIL / PENDING / UNVERIFIED, commit or input SHA, exact commands and exit codes, observations and evidence locations. Identify any remaining action. Preserve previous work and finish unaffected checks. Do not report a test you did not run. Keep all release writes under one coordinator.
+
+
+===== briefs/06-build-driver.md =====
+
+# SM-06 | Make the complete build runnable without publication
+
+Project: SanctissiMissa Lite
+Package: mba.robin.helloword
+Repository: https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05
+Baseline: design/stitch-journeys-20261215 @ 9ce155318ac8827ffa57fd0ed3cfd8e9cb91d7bc
+Pack: SM-RC-20261216.1
+Scope: prepare and verify builds only. No deployment, store upload, rollout or charge.
+Role: Release tooling engineer
+Requires: SM-02
+Owned work: scripts/release-state.mjs, scripts/collect-artifacts.mjs, pre-build gate, wrappers, receipts and release tests
+
+The inspected build_all.sh forwards arguments to scripts/release-state.mjs. Default STAGE_ORDER runs web-deploy before native builds. The original driver has no --build-only flag. Never run it unchanged for this assignment. First check for a newly implemented equivalent that meets this contract. If none exists, implement the following scoped change after SM-02.
+
+Add an orthogonal --build-only flag accepted with --restart or --resume-only, retaining existing mutual exclusions and existing authorised default release behaviour. Persist the selected profile at creation and through stampPending, completion, interruption, receipt validation, archive and resume. Older states belong to their original profile. Reject cross-profile resumes. Determine required stages from the profile in every validator, loop, pending calculation and collect check. Exclude only web-deploy in build-only mode. Never set a fake deployment success. Ensure neither npm hooks nor fallback paths invoke deploy-web.mjs, Surge, store uploads or CI publication. Keep deploy status explicitly out of scope.
+
+The required build stages are test, web, linux, windows, windows-msi, windows-msix, android-release, symbols and collect. The canonical list omits android-debug despite a stale help entry. Fix stale help. Preserve exit 2 for pending host work and keep failures distinct. Native Linux owns cross-Windows PE and NSIS, Android and final collection. Native Windows owns MSI and MSIX. Both hosts must match stamped sourceHead, corpus and .env hashes or documented absence, and the current release state.
+
+Correct flat collection in the same approved workstream. Set the real archive directory to dist/<version>/ using version.json.version, with an explicit dist/latest relative symlink to the completed version. A directory cannot also point to its own child. If the existing project has an approved different physical archive and root symlink layout, preserve that equivalent without a loop. Never replace a real directory with a link or delete earlier versions. Update all affected paths in preflight, manifests, receipts, partial handling, rubrics, tests and release-state archive. Keep dist-web/ separate. Preserve tracked dist outputs and use the configured large-file handling. Promote latest only after successful full verification. Keep APK and AAB standalone. Never zip the APK.
+
+Use isolated project-local fixtures and a deployment spy. Test default and build-only profiles, no deployment even on retries, premature collect, exit 2, stamp interruption, Windows return, stale SHA, input drift, wrong profile, legacy state, duplicate artifact, missing symbols, flat legacy history and interrupted collection. Verify no external call and no double stamp. Test --help, npm run build:release forwarding, Linux Bash and Windows argument parsing. Keep the driver’s host stages intact.
+
+Pass when a complete simulated build crosses both hosts with one stamp, exactly nine required stages, zero publisher calls and an honest terminal state. Update the lead with the exact verified syntax. Never edit completedStages by hand.
+
+## Return to the lead
+
+Record SM-06, PASS / FAIL / PENDING / UNVERIFIED, commit or input SHA, exact commands and exit codes, observations and evidence locations. Identify any remaining action. Preserve previous work and finish unaffected checks. Do not report a test you did not run. Keep all release writes under one coordinator.
+
+
+===== briefs/07-preflight.md =====
+
+# SM-07 | Integrate repairs and qualify the source
+
+Project: SanctissiMissa Lite
+Package: mba.robin.helloword
+Repository: https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05
+Baseline: design/stitch-journeys-20261215 @ 9ce155318ac8827ffa57fd0ed3cfd8e9cb91d7bc
+Pack: SM-RC-20261216.1
+Scope: prepare and verify builds only. No deployment, store upload, rollout or charge.
+Role: Independent reviewer and integration lead
+Requires: SM-03, SM-04, SM-05, SM-06
+Owned work: Integration worktree, release tests and preflight evidence
+
+Merge the approved commits in dependency order. Resolve shared file changes against the signed design and scope. Confirm git status, head and diff checks. Review the complete test plan in exhibits/acceptance.md. Install host-local dependencies from the lockfile. Keep prior local work intact. Check the configured Node runtime supports node:sqlite and --experimental-strip-types. Verify Cargo offline dependencies, Tauri, Linux WebKit and packaging tools, cargo-xwin and NSIS, Android SDK, NDK, Java, signing configuration, and Windows MSVC, SDK, WiX and packaging tools. Record actual versions and actual tool failures.
+
+Run on native Linux with the real release data. Preserve logs and the first failing exit code for each job.
+
+~~~bash
+git diff --check
+git status --short --branch
+node --version
+npm ci
+npm test
+npm run build:vite
+sha256sum assets/missal.db public/missal.db dist-web/missal.db
+bash build_all.sh --help
+~~~
+
+Confirm npm run build:vite compiles TypeScript and builds the PWA only. Avoid build:web because it deploys. Confirm ingest tests were not skipped. Check database integrity, complete content and rendered reader with cold cache and warm upgrade. Run J1–J13 from the project review against full data. Verify links, annotations, exact return, reload and restore. Record actual results and exceptions. Check that test and build hooks did not leave unreviewed tracked drift.
+
+Check version code arithmetic and resolved Billing Client, no unplanned pricing changes and no web publishing path for the chosen profile. Verify generated Android configuration survives regeneration. Verify signing inputs are available through the configured release process, and that environment provisioning is consistent before hashes freeze. Resolve any legacy release.lock through the established preservation workflow. Do not resume 3.4.55531. Confirm no competing job is writing state.
+
+Pass when the integration SHA and inputs are reproducible, build-only mode is proven, preflight succeeds and required fixtures are available. Label unavailable external checks accurately. Continue local build work where feasible. Any unverified reader fix stays out of release claims.
+
+## Return to the lead
+
+Record SM-07, PASS / FAIL / PENDING / UNVERIFIED, commit or input SHA, exact commands and exit codes, observations and evidence locations. Identify any remaining action. Preserve previous work and finish unaffected checks. Do not report a test you did not run. Keep all release writes under one coordinator.
+
+
+===== briefs/08-linux-build.md =====
+
+# SM-08 | Run the coordinated build on native Linux
+
+Project: SanctissiMissa Lite
+Package: mba.robin.helloword
+Repository: https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05
+Baseline: design/stitch-journeys-20261215 @ 9ce155318ac8827ffa57fd0ed3cfd8e9cb91d7bc
+Pack: SM-RC-20261216.1
+Scope: prepare and verify builds only. No deployment, store upload, rollout or charge.
+Role: Linux release operator
+Requires: SM-07
+Owned work: Native Linux host and canonical release state
+
+Run only after the build-only profile is implemented and validated. Native Linux starts the release. Use a clean integrated checkout, the actual signing setup and the complete corpus. Preserve the superseded release state, artifacts and earlier build logs. Capture each command’s output under a unique project-local evidence path. Disable partial collection for the final run. Never run a separate stamp.
+
+PROPOSED syntax after SM-06. For a fresh candidate replacing the old state, run exactly once.
+
+~~~bash
+bash build_all.sh --build-only --restart
+~~~
+
+The wrapper should provision the host, stamp and commit once, run tests, produce dist-web/, Linux DEB and AppImage, the cross-built Windows x64 executable and NSIS installer, the signed universal Android APK and AAB, and native symbols. Confirm on disk which stages ran. Check for the absence of deployments. MSI/MSIX can remain pending while later Linux stages continue. Use the real state, not the last console line, to classify progress.
+
+Capture version.txt, version.json, Git sourceHead after stamping, frozen input hashes, and sanctissimissa-release-state.json. Push the exact stamp commit to the authorised integration branch for the Windows checkout after confirming push-triggered automation cannot publish. Transfer only the necessary state and artifacts over existing approved channels. The state carries input hashes. Match actual provisioned inputs on both hosts. Keep one writer and avoid any source changes until collection.
+
+Exit 2 with only Windows installer stages and collect outstanding means host handoff. On an ordinary failed stage, retain the original error and fix host issues. For unchanged source, matching state and inputs, retry with bash build_all.sh --build-only --resume-only. A pending stamp requires reconciliation before retry. Never paper over source changes, state corruption, or mismatched hashes. Apply the document sequence to a code repair and start a fresh candidate when the frozen source changes.
+
+Pass when all Linux-owned pre-collection stages are evidenced at one stamped SHA. Hand off the Windows work and independently start APK verification once signed artifacts exist. A missing Windows host leaves the release PENDING.
+
+## Return to the lead
+
+Record SM-08, PASS / FAIL / PENDING / UNVERIFIED, commit or input SHA, exact commands and exit codes, observations and evidence locations. Identify any remaining action. Preserve previous work and finish unaffected checks. Do not report a test you did not run. Keep all release writes under one coordinator.
+
+
+===== briefs/09-windows-return.md =====
+
+# SM-09 | Build native Windows packages and return the release state
+
+Project: SanctissiMissa Lite
+Package: mba.robin.helloword
+Repository: https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05
+Baseline: design/stitch-journeys-20261215 @ 9ce155318ac8827ffa57fd0ed3cfd8e9cb91d7bc
+Pack: SM-RC-20261216.1
+Scope: prepare and verify builds only. No deployment, store upload, rollout or charge.
+Role: Windows release operator
+Requires: SM-08
+Owned work: Native Windows checkout, MSI, MSIX and Windows receipt
+
+Use the native Windows host, not WSL. Obtain the exact post-stamp sourceHead, state and input fingerprints from SM-08. Keep the Linux checkout and its outputs untouched while Windows owns the state. Verify the package version, native tools and existing publisher identity. Match assets/missal.db and .env byte hashes or the recorded absent state. Ensure Git line-ending conversions do not change frozen inputs. Install dependencies on Windows locally.
+
+Use PowerShell. The following is PROPOSED syntax after SM-06. Do not run --restart on Windows.
+
+~~~powershell
+git rev-parse HEAD
+git status --short --branch
+Get-Content -Raw .\sanctissimissa-release-state.json
+Get-FileHash .\assets\missal.db -Algorithm SHA256
+npm.cmd ci
+npm.cmd run build:release -- --build-only --resume-only
+$LASTEXITCODE
+~~~
+
+The canonical driver uses scripts/sanctissimissa-v1.40.21223-windows-native-20260913.ps1. Verify the native standalone EXE, MSI first, then MSIX using the same receipt. Check declared installer version mappings, publisher and signature status, launch and upgrade on a suitable test installation. Do not equate the native executable to the separate Linux cross-build.
+
+Exit 2 is expected if only Linux collect remains. Freeze the updated state. Return sanctissimissa-release-state.json plus the complete src-tauri/target/windows-native/ relative tree referenced by the versioned windows-native-metadata.json, including the actual EXE, MSI and MSIX. Preserve the previous Linux copy of the state before handoff. Verify every referenced relative path and SHA-256 on Linux. No fabricated receipts, no transfer of node_modules, no substitute installer.
+
+Pass when the Windows pair, native PE and verified receipt are available to the Linux collector at the same sourceHead. If Windows is unavailable, provide the pending job and exact resume command and finish the other verifications.
+
+## Return to the lead
+
+Record SM-09, PASS / FAIL / PENDING / UNVERIFIED, commit or input SHA, exact commands and exit codes, observations and evidence locations. Identify any remaining action. Preserve previous work and finish unaffected checks. Do not report a test you did not run. Keep all release writes under one coordinator.
+
+
+===== briefs/10-android-proof.md =====
+
+# SM-10 | Verify the signed APK, AAB and native symbols
+
+Project: SanctissiMissa Lite
+Package: mba.robin.helloword
+Repository: https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05
+Baseline: design/stitch-journeys-20261215 @ 9ce155318ac8827ffa57fd0ed3cfd8e9cb91d7bc
+Pack: SM-RC-20261216.1
+Scope: prepare and verify builds only. No deployment, store upload, rollout or charge.
+Role: Android QA reviewer
+Requires: SM-08
+Owned work: Read-only artifact inspection and designated test devices
+
+Use the exact release binaries produced by SM-08. Locate them through the release logs and collector paths. Set APK, AAB, SYMBOLS and BUNDLETOOL to the verified absolute file paths. Select the configured Android Build Tools on PATH. Record outputs and exit status. No Play upload is included.
+
+~~~bash
+sha256sum "$APK" "$AAB" "$SYMBOLS"
+apksigner verify --verbose --print-certs "$APK"
+aapt2 dump badging "$APK"
+aapt2 dump xmltree "$APK" --file AndroidManifest.xml
+jarsigner -verify -verbose -certs "$AAB"
+java -jar "$BUNDLETOOL" validate --bundle="$AAB"
+java -jar "$BUNDLETOOL" dump manifest --bundle="$AAB" --module=base
+java -jar "$BUNDLETOOL" dump config --bundle="$AAB"
+zipalign -c -P 16 -v 4 "$APK"
+unzip -t "$SYMBOLS"
+unzip -Z1 "$SYMBOLS"
+adb devices -l
+~~~
+
+Verify both manifests identify mba.robin.helloword and the same new name and code as the stamp. Record Play high-water evidence separately. Confirm com.google.android.play.billingclient.version is 8.0.0 or higher and matches dependencyInsight. Check the APK signer against the intended test channel and AAB signer against the registered upload key. Do not assume Play’s app-signing certificate equals the upload key. Compare minSdk, targetSdk, supported ABIs, required features and device coverage against the prior release.
+
+Check the bundle alignment settings and all relevant packaged 64-bit native libraries, including third-party libraries. Use NDK llvm-readelf -lW on extracted copies of the actual ELF files. Require LOAD alignment at least 0x4000 and valid offset alignment. For uncompressed native libraries inspect PAGE_ALIGNMENT_16K and a generated install set as well as the standalone APK. Confirm the actual device with adb -s "$SERIAL" shell getconf PAGE_SIZE. Record 16384 only when observed. Test normal-page hardware separately.
+
+Match the symbols archive to every shipped ABI using llvm-readelf -n build IDs and check debug information. The current script targets arm64-v8a, armeabi-v7a, x86 and x86_64, each with libsanctissimissa_lib.so. Inspect src-tauri/gen/android/app/build/outputs/native-debug-symbols/universalRelease/ and the final copy. Record other unsymbolicated libraries explicitly. Never rename an unrelated ZIP to satisfy the check.
+
+Use only the designated test device. If the installed signer is compatible, run adb -s "$SERIAL" install -r "$APK" without wiping data. Check preserved notes, calendar, offline prayer text, billing and restore with no charge. Where production uses another signing key, use a compatible prior test installation for upgrade coverage and leave Play-delivered upgrade unverified. Do not uninstall to fake a successful upgrade. Run a clean install separately on a disposable device. Record device model, API, ABI, page size, previous version, new version, launch outcome, screenshots and relevant logs.
+
+Pass on binary identity, version and billing, verified symbols and alignment, and observed APK results for the tested cases. Identify exact coverage gaps. Device availability does not prevent SM-11 from collecting completed files. APK testing precedes any future AAB upload.
+
+## Return to the lead
+
+Record SM-10, PASS / FAIL / PENDING / UNVERIFIED, commit or input SHA, exact commands and exit codes, observations and evidence locations. Identify any remaining action. Preserve previous work and finish unaffected checks. Do not report a test you did not run. Keep all release writes under one coordinator.
+
+
+===== briefs/11-collect.md =====
+
+# SM-11 | Collect all formats and report the build
+
+Project: SanctissiMissa Lite
+Package: mba.robin.helloword
+Repository: https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05
+Baseline: design/stitch-journeys-20261215 @ 9ce155318ac8827ffa57fd0ed3cfd8e9cb91d7bc
+Pack: SM-RC-20261216.1
+Scope: prepare and verify builds only. No deployment, store upload, rollout or charge.
+Role: Release lead and independent reviewer
+Requires: SM-09, SM-10
+Owned work: Native Linux final collection, archive, evidence and handoff
+
+Begin once the Windows return is verified and Android assessment is recorded, even if a device result is pending. On native Linux compare sourceHead, version identity, state, completed stages and inputs with the original attempt. Reconcile the Windows receipt and its files. Make no source commits between the stamp and collection.
+
+PROPOSED command after SM-06, for the same verified candidate only.
+
+~~~bash
+bash build_all.sh --build-only --resume-only
+~~~
+
+Require exit 0 and all nine build-only stages complete before declaring a complete build. Exit 2 is pending work. A partial inventory can be reported but must never masquerade as full collection. Verify all 11 files in exhibits/artifacts.csv plus JSON and XML release manifests, release notes, terminal state and test evidence. Record absolute paths, bytes and SHA-256. Validate the JSON and XML against the bytes, stored version, package, input hashes and stamped source SHA. Verify the APK, AAB and symbols match SM-10 exactly. Confirm PWA offline assets, service worker update and bundled DB match. Check the Linux packages and both Windows executables and installers independently.
+
+Preserve previous version directories. Confirm dist/<version>/ is complete, the APK remains standalone and dist/latest resolves inside the correct archive after validation. Keep the separate dist-web build output. Archive the terminal release state, leave the active state intact, and commit and push approved tracked distribution changes using the configured storage policy only after collection. Record the artifact commit separately from the source stamp. Ensure no indirect publishing job is triggered. Do not rerun the driver against a newer artifact-only HEAD.
+
+Fill exhibits/report.md with observed results, checksums, failed tests and pending host commands. Distinguish binary completion, tested upgrade, publication readiness and deployment. No Play Console error is proven cleared until later Play validation. No deployment or store action belongs to this run. Provide Canadian English release notes only for verified changes. Preserve Ad Majorem Gloriam Dei and omit any unverified Gloria claim.
+
+Pass on 11 verified files, complete state and evidence. Report any outstanding QA separately with exact remediation. If a platform is missing, lead with the missing output and show what succeeded. Never create dummy deliverables.
+
+## Return to the lead
+
+Record SM-11, PASS / FAIL / PENDING / UNVERIFIED, commit or input SHA, exact commands and exit codes, observations and evidence locations. Identify any remaining action. Preserve previous work and finish unaffected checks. Do not report a test you did not run. Keep all release writes under one coordinator.
+
+
+===== exhibits/acceptance.md =====
+
+# Test matrix
+
+Record expected, actual, build SHA, device or runtime, and an evidence path for every case. Use a fresh profile and a preserved upgrade profile. Never mark absent fixtures as a pass.
+
+| ID | Exercise | Evidence required |
+|---|---|---|
+| CAL-01 | Choose 8 and 15 November 2026 | Resumed Sundays, PentEpi5-0 and PentEpi6-0, with the corresponding Mass texts. |
+| CAL-02 | Choose 22 and 29 November 2026 | Pent24-0 then Adv1-0. The last Sunday after Pentecost occurs exactly once. |
+| CAL-03 | Choose 13 December 2026 | Adv3-0, Gaudete. No fallback to Advent I. Verify the actual proper, not just the header. |
+| CAL-04 | Select a year with no resumed Sunday and a year with a different number | Compare the local vendored calendar reference to the selected day and adjoining weeks. |
+| TXT-01 | Reproduce the user’s visible Gloria instruction | Same real passage before/after, source and DB rows, Latin and English screenshots. Exact spelling still to be established. |
+| TXT-02 | Run &Gloria and each observed equivalent | Full local-language Gloria Patri. No engine directive, duplicate or cross-language fallback. |
+| TXT-03 | Exercise Kyrie, Introit, controls and omitted sections | Gloria in excelsis follows the selected day. Map and reader agree. Correct Gloria Patri shown independently where prescribed. |
+| TXT-04 | Process a legitimate rubric, psalm citation, heading and nested include | Preserve visible text and bilingual alignment. Missing targets and cycles produce diagnostics. Inspect reader, search, excerpts and exports. |
+| DB-01 | Compare source, public, web and bundled DB | Integrity ok, same SHA-256 or explained extraction evidence. Confirm real corpus identity and complete coverage against approved ledger. |
+| UX-01 | Scroll, navigate and return on phone, tablet and desktop | Persistent Mass map, correct focus and anchor. Check dark mode, reduced motion and offline restart. |
+| UX-02 | Highlight text and attach a private comment | After navigation, upgrade and restart, open the exact passage, preserve the comment and exclude it from shared content. |
+| UX-03 | Transfer a reflection or passage to a homily | Source link survives save and reload. No private annotation leaks. Compare J1–J13 with the signed review. |
+| PAY-01 | Query current products, existing entitlement and restore | Correct package and offering. No charge. One-time ownership survives restore. Record unavailable live checks. |
+| PAY-02 | Simulate cancel, pending, offline, error and duplicate callbacks | No duplicate grants, false success or second payment prompt after recognised ownership. |
+| BIN-01 | Check version, signers, old and new device targeting | Both artifacts match the stamp. Demonstrate compatible upgrade and record Play-only uncertainty. |
+| BIN-02 | Test 16 KB, ordinary pages and symbol matching | Log page sizes, ELF evidence and symbol build IDs for shipped ABIs. |
+| HOST-01 | Exercise full release fixtures twice | First pass stamps once. Resume preserves identity, transfer and receipts. No web publication or duplicate stamp. |
+| HOST-02 | Inject stale state, changed input, missing MSIX, corrupt receipt or symbol mismatch | Each specific error remains visible. No partial result marked complete. No existing release lost. |
+| OUT-01 | Inspect the final folder against artifacts.csv | 11 verified payloads, two manifests, notes and state. No APK inside any archive. |
+
+
+===== exhibits/artifacts.csv =====
+
+platform,filename_pattern,stage,verification,status
+Web,sanctissimissa-v<VERSION>-web-pwa.zip,web,Offline launch and corpus,UNVERIFIED
+Linux,sanctissimissa-v<VERSION>-linux-amd64.deb,linux,Package metadata and install,UNVERIFIED
+Linux,sanctissimissa-v<VERSION>-linux-amd64.AppImage,linux,Launch and offline corpus,UNVERIFIED
+Windows,sanctissimissa-v<VERSION>-windows-x64-standalone.exe,windows,Linux cross-built PE,UNVERIFIED
+Windows,sanctissimissa-v<VERSION>-windows-x64-setup.exe,windows,NSIS installer,UNVERIFIED
+Windows,sanctissimissa-v<VERSION>-windows-x64-native-standalone.exe,windows-msi,Native Windows PE,UNVERIFIED
+Windows,sanctissimissa-v<VERSION>-windows-x64.msi,windows-msi,Installer version and receipt,UNVERIFIED
+Windows,sanctissimissa-v<VERSION>-windows-x64.msix,windows-msix,Identity and receipt,UNVERIFIED
+Android,sanctissimissa-v<VERSION>-android-universal-release.apk,android-release,Standalone signed APK and device test,UNVERIFIED
+Android,sanctissimissa-v<VERSION>-android-universal-release.aab,android-release,Signer and base manifest,UNVERIFIED
+Android,sanctissimissa-v<VERSION>-android-native-debug-symbols.zip,symbols,Per-ABI ELF build IDs,UNVERIFIED
+
+
+===== exhibits/directive-triage.sql =====
+
+-- Run with sqlite3 -readonly assets/missal.db < /absolute/path/to/directive-triage.sql
+-- Repeat for public/missal.db and for a copy of the packaged database.
+-- Candidate list only. Legitimate rubrics and headings must be classified.
+PRAGMA query_only=ON;
+PRAGMA integrity_check;
+SELECT key,value FROM corpus_meta ORDER BY key;
+WITH bilingual AS (
+  SELECT n.key AS node_key,t.section AS section,'Latin' AS lang,t.latin AS body
+  FROM text_blocks AS t JOIN nodes AS n ON n.id=t.node_id
+  UNION ALL
+  SELECT n.key,t.section,'English',t.english
+  FROM text_blocks AS t JOIN nodes AS n ON n.id=t.node_id
+), lines(node_key,section,lang,num,txt,tail) AS (
+  SELECT node_key,section,lang,0,'',replace(body,char(13),'')||char(10)
+  FROM bilingual WHERE body IS NOT NULL AND (
+    instr(body,'&')>0 OR instr(body,'$')>0 OR instr(body,'@')>0
+    OR instr(body,'!')>0 OR lower(body) LIKE '%gloria%'
+    OR (lang='Latin' AND lower(body) LIKE '%glory be to the father%'))
+  UNION ALL
+  SELECT node_key,section,lang,num+1,
+    trim(substr(tail,1,instr(tail,char(10))-1),char(9)||' '),
+    substr(tail,instr(tail,char(10))+1)
+  FROM lines WHERE tail<>''
+)
+SELECT node_key,section,lang,num AS line_number,txt
+FROM lines WHERE num>0 AND (
+    substr(txt,1,1) IN ('&','$','@') OR substr(txt,1,2) IN ('![','!&','!*')
+    OR lower(trim(txt,'! []'))='gloria'
+    OR lower(txt) LIKE '%&gloria%' OR lower(txt) LIKE '%$gloria%'
+    OR (lang='Latin' AND lower(txt) LIKE '%glory be to the father%'))
+ORDER BY node_key,section,lang,num;
+
+
+===== exhibits/report.md =====
+
+# SanctissiMissa Lite release report
+
+Replace each UNVERIFIED with a measured result or a concrete missing check. Attach actual commands, logs and checksums. The following is a blank reporting form.
+
+| Decision | Initial state | Required evidence |
+|---|---|---|
+| Build complete | UNVERIFIED | Source stamp SHA, version, code, nine required stages and 11 files |
+| Play upgrade | UNVERIFIED | Highest uploaded code and its source, application ID, signing lineage, device coverage, upgrade test |
+| Billing | UNVERIFIED | Pinned SDK, resolved Billing Client, packaged manifests and no-charge restore result |
+| Gloria directive | UNVERIFIED | Raw spelling, node, language, rendered before/after and whole-corpus scan |
+| Calendar and user flows | UNVERIFIED | Date matrix and J1–J13 with APK, web and desktop results |
+| Native compatibility | UNVERIFIED | 16 KB ELF and ZIP checks, device page size and per-ABI build IDs |
+| Archive | UNVERIFIED | dist directory, latest target, manifests, state, paths, byte counts, hashes and artifact commit |
+| Publication | OUT OF SCOPE | Report zero deployment and upload actions or explicitly disclose any deviation |
+
+## Attach the evidence
+
+- Record architecture and checklist commits, integration and stamp SHAs, each host and tool version, release profile, corpus version, input hashes and stage exit codes.
+- Include the completed artifact inventory. Keep separate columns for observed hash, size, absolute location and result. Compare actual values to the manifests.
+- For each missing result record owner, failed command, first actionable error, preserved state, current host and exact next command. Note any check that needs Play delivery.
+- Supply en-CA copy only for tested features. Keep the user’s motto order. Do not claim the Play rejection has cleared or the release has shipped.
+
+
+===== exhibits/sources.md =====
+
+# Evidence and scope as of 16 December 2026
+
+The operator’s closed testing screenshot, image(20261216-093833).webp, reports version code 300002, no upgrade for 2079002, Billing 7.1.1 below 8.0.0, and missing native symbols. No later Play acceptance is established. No exact screenshot of the Gloria text is included. The literal rendering symptom is user-reported.
+
+## Source snapshot
+
+- [Master at review](https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/commit/beafe9b545ccb37a52d31bfafab0984bf138092d) and [design tip](https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/commit/9ce155318ac8827ffa57fd0ed3cfd8e9cb91d7bc). Recheck before integration.
+- [Architecture law](https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/blob/9ce155318ac8827ffa57fd0ed3cfd8e9cb91d7bc/AGENTS.md), [architecture](https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/blob/9ce155318ac8827ffa57fd0ed3cfd8e9cb91d7bc/DOCS/ARCHITECTURE.md), [checklist](https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/blob/9ce155318ac8827ffa57fd0ed3cfd8e9cb91d7bc/CHECKLIST.md) and [journey review](https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/blob/9ce155318ac8827ffa57fd0ed3cfd8e9cb91d7bc/LIBS/UI/STITCH/sanctissimissa-refresh-20261215/REVIEW.md).
+- [Build metadata](https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/blob/9ce155318ac8827ffa57fd0ed3cfd8e9cb91d7bc/version.json), [version algorithm](https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/blob/9ce155318ac8827ffa57fd0ed3cfd8e9cb91d7bc/scripts/stamp-version.mjs), [Gradle dependency](https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/blob/9ce155318ac8827ffa57fd0ed3cfd8e9cb91d7bc/src-tauri/gen/android/app/build.gradle.kts) and [Android bridge](https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/blob/9ce155318ac8827ffa57fd0ed3cfd8e9cb91d7bc/src-tauri/gen/android/app/src/main/java/mba/robin/helloword/CommercePlugin.kt).
+- [Historical HelloWord build record](https://github.com/Robin-s-AI-World/HelloWord/commit/5a86a486d12b0bda95a9291fda16f04f6694a215). A recorded build is not proof of upload.
+- [Resolver](https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/blob/9ce155318ac8827ffa57fd0ed3cfd8e9cb91d7bc/scripts/do-parse.mjs), [ingestion](https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/blob/9ce155318ac8827ffa57fd0ed3cfd8e9cb91d7bc/scripts/ingest-corpus.mjs), [ingest test](https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/blob/9ce155318ac8827ffa57fd0ed3cfd8e9cb91d7bc/tests/ingest.test.ts), [reader](https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/blob/9ce155318ac8827ffa57fd0ed3cfd8e9cb91d7bc/src/ui/BilingualText.tsx) and [calendar tests](https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/blob/9ce155318ac8827ffa57fd0ed3cfd8e9cb91d7bc/tests/computus.test.ts).
+- [Wrapper](https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/blob/9ce155318ac8827ffa57fd0ed3cfd8e9cb91d7bc/build_all.sh), [driver](https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/blob/9ce155318ac8827ffa57fd0ed3cfd8e9cb91d7bc/scripts/release-state.mjs), [collector](https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/blob/9ce155318ac8827ffa57fd0ed3cfd8e9cb91d7bc/scripts/collect-artifacts.mjs), [symbol packer](https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/blob/9ce155318ac8827ffa57fd0ed3cfd8e9cb91d7bc/scripts/package-android-symbols.sh) and [Windows builder](https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/blob/9ce155318ac8827ffa57fd0ed3cfd8e9cb91d7bc/scripts/sanctissimissa-v1.40.21223-windows-native-20260913.ps1).
+
+## Primary references
+
+- [Android version codes](https://developer.android.com/studio/publish/versioning). Preserve the package upgrade path and strictly increase the integer.
+- [Billing support window](https://developer.android.com/google/play/billing/deprecation-faq) and [RevenueCat migration](https://www.revenuecat.com/docs/sdk-guides/android-native-8x-to-9x-migration). Verify the resolved client and consumable settings.
+- [Android native alignment and device testing](https://developer.android.com/guide/practices/page-sizes). Inspect all packaged libraries and verify runtime page size.
+
+The multiplier, build-only flag and versioned archive are proposed repairs in this pack. The inspected driver includes web publication and no macOS or iOS stage. The 11-file inventory follows the repository collector. Reconcile any additional live targets at SM-01.

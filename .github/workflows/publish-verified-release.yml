@@ -1,0 +1,75 @@
+name: Publish verified release
+
+on:
+  workflow_run:
+    workflows: [Run canonical release, Hosted native releases]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      source_run_id:
+        description: Successful canonical master build run ID (first attempt)
+        required: true
+        type: string
+
+permissions:
+  actions: read
+  contents: write
+
+concurrency:
+  group: publish-verified-release-master-archive
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: >-
+      github.ref == 'refs/heads/master' &&
+      (github.event_name == 'workflow_dispatch' ||
+       (github.event.workflow_run.conclusion == 'success' &&
+        github.event.workflow_run.head_branch == 'master' &&
+        github.event.workflow_run.event == 'workflow_dispatch' &&
+        github.event.workflow_run.run_attempt == 1))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 75
+    env:
+      SOURCE_RUN_ID: ${{ github.event.workflow_run.id || inputs.source_run_id }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+          fetch-depth: 0
+          lfs: false
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Verify source run and artifact inventory
+        id: inventory
+        run: python scripts/publish_verified_release.py inventory
+      - name: Download exact run artifacts including raw APK
+        if: steps.inventory.outputs.archived != 'true'
+        uses: actions/download-artifact@v8
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ env.SOURCE_RUN_ID }}
+          pattern: sanctissimissa-v${{ steps.inventory.outputs.version }}-*
+          path: dist/v${{ steps.inventory.outputs.version }}
+          merge-multiple: true
+      - name: Recover original historical Android native symbols only into dist
+        if: steps.inventory.outputs.recover_cleaned_symbols == 'true'
+        uses: actions/download-artifact@v8
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ env.SOURCE_RUN_ID }}
+          name: sanctissimissa-v${{ steps.inventory.outputs.version }}-android
+          path: dist/v${{ steps.inventory.outputs.version }}
+      - name: Verify original assets, publish candidate, retain Git archive and reserve next development version
+        env:
+          SOURCE_VERSION: ${{ steps.inventory.outputs.version }}
+        run: python scripts/publish_verified_release.py publish
+      - name: Record incomplete publication
+        if: failure()
+        run: echo 'Build-candidate publication, Git archive or next-development reservation is incomplete; no claim of verified end-to-end delivery. Preserve any verified Release and inspect the failed step before resuming.' >> "$GITHUB_STEP_SUMMARY"

@@ -1,0 +1,47 @@
+name: Play readiness and start-up crash check
+# Test branch only: reads a finished build, never builds or uploads to a store. Never goes to master.
+on:
+  push:
+    branches: ['claude/play-check*']
+permissions:
+  contents: write
+  actions: read
+env:
+  GH_TOKEN: ${{ github.token }}
+  VERSION: 3.32.69172
+  RUN: '51676039961'
+jobs:
+  play:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env: {ANDROID_AVD_HOME: /home/runner/.android/avd}
+    steps:
+      - uses: actions/checkout@v4
+        with: {lfs: false}
+      - name: Space and hardware acceleration
+        run: |
+          sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/.ghcup /opt/hostedtoolcache/CodeQL
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm.rules
+          sudo udevadm control --reload-rules; sudo udevadm trigger --name-match=kvm; df -h /
+      - name: Get the Android files
+        run: |
+          mkdir -p a out; gh run download "$RUN" -R "$GITHUB_REPOSITORY" -n "sanctissimissa-v$VERSION-android" -D a
+          find a -type f -printf '%s %p\n' | tee out/files.txt
+          curl -sSfL -o bt.jar https://github.com/google/bundletool/releases/download/1.18.3/bundletool-all-1.18.3.jar
+      - name: Throwaway test key (the emulator accepts any; Play signs its own copies)
+        run: keytool -genkeypair -keystore test.jks -storepass android -keypass android -alias t -keyalg RSA -keysize 2048 -validity 30 -dname CN=emulator-test
+      - name: Emulator
+        run: |
+          sm=$ANDROID_HOME/cmdline-tools/latest/bin; yes | $sm/sdkmanager --licenses >/dev/null 2>&1 || true
+          $sm/sdkmanager --install platform-tools emulator "system-images;android-35;google_apis;x86_64" >/dev/null
+          echo "$ANDROID_HOME/platform-tools" >> "$GITHUB_PATH"; mkdir -p $ANDROID_AVD_HOME
+          echo no | $sm/avdmanager create avd -n t -k "system-images;android-35;google_apis;x86_64" --force
+          printf 'hw.ramSize=4096\nhw.cpu.ncore=4\ndisk.dataPartition.size=8G\nhw.lcd.width=720\nhw.lcd.height=1440\nhw.lcd.density=320\n' >> $ANDROID_AVD_HOME/t.avd/config.ini
+          nohup $ANDROID_HOME/emulator/emulator -avd t -no-window -no-snapshot -no-boot-anim -no-audio -gpu swiftshader_indirect -port 5590 > out/emulator.log 2>&1 &
+      - name: Cold starts with a 192 MB app limit, installed from the AAB
+        run: set -o pipefail; API=35 STEPS=crash python3 -u play-check/crash.py 2>&1 | tee out/crash.txt
+      - if: always()
+        run: |
+          timeout 60 adb -s emulator-5590 logcat -d > out/logcat.txt || true; find out -size +20M -exec gzip -9 {} +; find out -size +90M -delete
+          cd out; git init -q -b r; git add .; git -c user.name=play-check -c user.email=play-check@users.noreply.github.com commit -qm "Results of run $GITHUB_RUN_ID"
+          git push -q --force "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" r:claude/check-out-play

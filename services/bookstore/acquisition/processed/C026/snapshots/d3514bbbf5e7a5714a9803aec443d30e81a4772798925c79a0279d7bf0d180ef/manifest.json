@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.0.0",
+  "catalogueId": "C026",
+  "title": "Summa Theologica: Secunda Secundae",
+  "sourceStatus": "acquired",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "author": "Thomas Aquinas; Fathers of the English Dominican Province",
+    "catalogueId": "C026",
+    "rights": "No complete rights clearance recorded; internal acquisition only, publication hold.",
+    "rightsEvidence": [
+      {
+        "checkedDate": "2026-12-23",
+        "evidenceUrl": "https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/blob/05d0029395cee697416d1634d2d9a8c2adeb44d1/services/bookstore/acquisition/inbox/C026/pg-18755/metadata.yaml",
+        "licencePolicyUrl": "https://www.gutenberg.org/policy/license.html",
+        "metadataBlobSha": "e8306767a6e961bb66fcedf0a7c21cb3ae524d62",
+        "originalCatalogueUrl": "https://www.gutenberg.org/ebooks/18755",
+        "scope": "Source assertion only; US public domain, not territorial clearance or publication approval",
+        "sourceId": "18755",
+        "sourceSha256": "9fd713b74e79fbd6d7f56adb3dd8ed8bcbaba9fca8a21e27c718ea6395096eae",
+        "statement": "Public domain in the USA."
+      }
+    ],
+    "sourceCompleteness": "exact acquisition batch source(s) verified; edition completeness and publication rights not yet verified",
+    "sourceUrls": [
+      "https://www.gutenberg.org/ebooks/18755"
+    ],
+    "status": "acquired",
+    "title": "Summa Theologica: Secunda Secundae"
+  },
+  "sources": [
+    {
+      "source_identity": "C026:source:0:9fd713b74e79fbd6d7f56adb3dd8ed8bcbaba9fca8a21e27c718ea6395096eae",
+      "sha256": "9fd713b74e79fbd6d7f56adb3dd8ed8bcbaba9fca8a21e27c718ea6395096eae",
+      "byte_length": 4214850,
+      "source_url": "https://github.com/GITenberg/Summa-Theologica-Part-II-II--Secunda-Secundae---13-Translated-by-Fathers-of-the-English-Domin__18755/blob/master/18755.txt"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 1,
+    "nodes": 13420,
+    "edges": 14031,
+    "text_blocks": 12082,
+    "reader_order": 12082,
+    "search": 12082,
+    "embedding_inputs": 12147,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "CITES": 1948,
+    "HAS_SECTION": 12083
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 12147,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 30699520,
+    "sha256": "d3514bbbf5e7a5714a9803aec443d30e81a4772798925c79a0279d7bf0d180ef",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-23T20:19:31Z",
+  "archive": {
+    "format": "zstd",
+    "bytes": 6452573,
+    "sha256": "d8ee42c1c749e599c55d3bf025e4685da3db721125cd767d2f42e5e1f0af89d7",
+    "rawSha256": "d3514bbbf5e7a5714a9803aec443d30e81a4772798925c79a0279d7bf0d180ef",
+    "parts": [
+      {
+        "filename": "book.sqlite.zst.part000",
+        "bytes": 3000000,
+        "sha256": "191ddd9d59f37113dd85b9370f9846125e1be2153b513fe7116bd5b5369d3a38"
+      },
+      {
+        "filename": "book.sqlite.zst.part001",
+        "bytes": 3000000,
+        "sha256": "1e2de93357a31253396b291f89a4f3e16cdf8992c7701fd6db231f3be9c7d830"
+      },
+      {
+        "filename": "book.sqlite.zst.part002",
+        "bytes": 452573,
+        "sha256": "156b72b9fb1b8772451724a0d228fe3f842ceb7ae0ba83240555b1a7e34f0ab1"
+      }
+    ],
+    "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length.",
+    "verifiedBy": "Local compressed/decompressed digest, SQLite quick_check, foreign_key_check and all table counts checked against manifest."
+  }
+}

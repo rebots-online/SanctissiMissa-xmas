@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-06",
+  "editions": [
+    {
+      "editionId": "haydock-commentary-en",
+      "sha256": "bd46fdae31ed8f6b253d7ea486b0bfddf68139a0a404d22e51700019267f2e85",
+      "content": {
+        "schemaVersion": 1,
+        "editionId": "haydock-commentary-en",
+        "workId": "work-c002",
+        "catalogueId": "C002",
+        "title": "Haydock Catholic Bible Commentary",
+        "author": "Rev. George Leo Haydock (1859)",
+        "version": "1.0.0",
+        "language": "en",
+        "provenance": "Public domain (Rev. George Leo Haydock, 1811–1859 Douay-Rheims Catholic Bible Commentary; curated liturgical study selections included permanently free in SanctissiMissa v3.0).",
+        "rightsSummary": "Public domain; permanently free per SanctissiMissa Bookstore contract §2 (C002).",
+        "sections": [
+          {
+            "id": "gen-1",
+            "title": "Genesis, Chapter 1 — The Creation",
+            "subtitle": "Old Testament · Pentateuch",
+            "blocks": [
+              {
+                "id": "gen-1-1",
+                "heading": "Gen. 1:1 — In the beginning God created heaven and earth.",
+                "text": "God created out of nothing the whole universe, spiritual and corporeal. The Hebrew word Elohim is plural, joined to a verb in the singular, which the ancient Fathers note as an early intimation of the plurality of Persons in the unity of the Divine Essence. Moses opens the sacred history by sweeping away every idolatry of eternal matter or dual principles.",
+                "citation": "Gen 1:1"
+              },
+              {
+                "id": "gen-1-2",
+                "heading": "Gen. 1:2–3 — And the Spirit of God moved over the waters. And God said: Be light made.",
+                "text": "The Spirit of God brooded over the unformed deep as a bird over its nest, imparting quickening virtue to the waters—a figure, as Tertullian and St. Jerome observe, of the sanctifying grace poured out upon the waters of Baptism. Light was called forth by the bare word of the Almighty before the sun or stars were framed, lest men should adore the luminaries as authors of light.",
+                "citation": "Gen 1:2-3"
+              },
+              {
+                "id": "gen-1-26",
+                "heading": "Gen. 1:26 — Let us make man to our image and likeness.",
+                "text": "God speaks in solemn counsel as He approaches His masterpiece. Man bears the image of God chiefly in his rational and immortal soul, endowed with memory, understanding, and free will, and in the supernatural likeness of sanctifying grace by which he is ordered to the vision of God.",
+                "citation": "Gen 1:26"
+              }
+            ]
+          },
+          {
+            "id": "ps-22",
+            "title": "Psalm 22 (Vulgate) — Dominus regit me",
+            "subtitle": "Old Testament · The Psalter",
+            "blocks": [
+              {
+                "id": "ps-22-1",
+                "heading": "Ps. 22:1–3 — The Lord ruleth me: and I shall want nothing.",
+                "text": "David, himself once a shepherd, celebrates the watchful providence of God toward His faithful people and foreshadows Christ the Good Shepherd. The place of pasture is the Church nourished with the word of God and the Sacraments; the water of refreshment signifies the grace of Baptism and the consolation of the Holy Ghost.",
+                "citation": "Ps 22:1-3"
+              },
+              {
+                "id": "ps-22-5",
+                "heading": "Ps. 22:5 — Thou hast prepared a table before me, against them that afflict me.",
+                "text": "The holy Fathers with one voice recognize in this royal banquet the Eucharistic Altar, where Christ feeds the faithful with His own Body and Blood, anointing their heads with the oil of Confirmation and gladness, and filling the chalice that inebriates the soul with spiritual strength.",
+                "citation": "Ps 22:5"
+              }
+            ]
+          },
+          {
+            "id": "matt-5",
+            "title": "St. Matthew, Chapter 5 — The Beatitudes",
+            "subtitle": "New Testament · Sermon on the Mount",
+            "blocks": [
+              {
+                "id": "matt-5-3",
+                "heading": "Matt. 5:3 — Blessed are the poor in spirit: for theirs is the kingdom of heaven.",
+                "text": "Poverty of spirit is humility of heart and detachment from earthly possessions, whether a man actually relinquishes riches or uses them without setting his affection upon them. St. Augustine observes that the Lord places humility first as the foundation of every Christian virtue, since pride was the beginning of all sin.",
+                "citation": "Matt 5:3"
+              },
+              {
+                "id": "matt-5-8",
+                "heading": "Matt. 5:8 — Blessed are the clean of heart: for they shall see God.",
+                "text": "Not merely outward ceremonial purity, such as the Pharisees prized, but a conscience cleansed from sin and disordered affection. Only the pure eye can bear the splendor of the Beatific Vision; therefore the Church unceasingly prays in the Mass for a clean heart before approaching the Altar.",
+                "citation": "Matt 5:8"
+              }
+            ]
+          },
+          {
+            "id": "john-1",
+            "title": "St. John, Chapter 1 — The Prologue (Last Gospel)",
+            "subtitle": "New Testament · Read at the close of Mass",
+            "blocks": [
+              {
+                "id": "john-1-1",
+                "heading": "John 1:1 — In the beginning was the Word, and the Word was with God, and the Word was God.",
+                "text": "St. John soars at once above all created things to the eternal generation of the Son. In the beginning, before time itself, the Word already was; He was with God, signifying distinction of Person from the Father; and the Word was God, affirming His consubstantial Divinity against every heresy.",
+                "citation": "John 1:1"
+              },
+              {
+                "id": "john-1-14",
+                "heading": "John 1:14 — And the Word was made flesh, and dwelt among us.",
+                "text": "Without ceasing to be what He was from eternity, the Eternal Word assumed a true human nature—body and rational soul—in the womb of the Blessed Virgin Mary. At these solemn words the priest and faithful genuflect at the Last Gospel, adoring the mystery of the Incarnation whence every grace and truth flows into the Church.",
+                "citation": "John 1:14"
+              }
+            ]
+          },
+          {
+            "id": "1cor-11",
+            "title": "1 Corinthians, Chapter 11 — The Holy Eucharist",
+            "subtitle": "New Testament · Epistles of St. Paul",
+            "blocks": [
+              {
+                "id": "1cor-11-23",
+                "heading": "1 Cor. 11:23–25 — The Lord Jesus, the same night in which He was betrayed, took bread.",
+                "text": "St. Paul delivers to the Corinthians the exact liturgical tradition he received from the Lord Himself. The words of consecration—This is My Body, This is the Chalice of the New Testament in My Blood—effect what they signify, making truly, really, and substantially present the Sacrifice of Calvary upon the Catholic altar.",
+                "citation": "1 Cor 11:23-25"
+              },
+              {
+                "id": "1cor-11-28",
+                "heading": "1 Cor. 11:28–29 — Let a man prove himself: and so let him eat of that bread.",
+                "text": "To prove oneself is to examine one's conscience diligently and, if conscious of mortal sin, to be reconciled in the Sacrament of Penance before approaching Holy Communion. He who receives unworthily fails to discern the Body of the Lord from ordinary food and draws judgment upon himself.",
+                "citation": "1 Cor 11:28-29"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
