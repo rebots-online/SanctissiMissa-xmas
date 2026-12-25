@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-06",
+  "note": "Prices are NEVER stored here; live localized prices are fetched strictly from Google Play Billing / RevenueCat at runtime.",
+  "offers": [
+    {
+      "offerId": "offer-confessions",
+      "kind": "edition",
+      "targetId": "confessions-en",
+      "entitlementKey": "reference_confessions-en",
+      "productId": "prod_confessions",
+      "channel": "play"
+    },
+    {
+      "offerId": "offer-imitation",
+      "kind": "edition",
+      "targetId": "imitation-of-christ-en",
+      "entitlementKey": "reference_imitation-of-christ-en",
+      "productId": "prod_imitation_of_christ",
+      "channel": "play"
+    },
+    {
+      "offerId": "offer-devout-life",
+      "kind": "edition",
+      "targetId": "introduction-to-the-devout-life-en",
+      "entitlementKey": "reference_introduction-to-the-devout-life-en",
+      "productId": "prod_devout_life",
+      "channel": "play"
+    },
+    {
+      "offerId": "offer-true-devotion",
+      "kind": "edition",
+      "targetId": "true-devotion-to-the-blessed-virgin-en",
+      "entitlementKey": "reference_true-devotion-to-the-blessed-virgin-en",
+      "productId": "prod_true_devotion",
+      "channel": "play"
+    },
+    {
+      "offerId": "offer-bundle-spiritual-classics",
+      "kind": "bundle",
+      "targetId": "bundle-spiritual-classics-starter",
+      "entitlementKey": "bundle_doctors-and-spiritual-classics",
+      "productId": "prod_bundle_spiritual_classics",
+      "channel": "play"
+    }
+  ]
+}

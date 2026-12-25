@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SanctissiMissa — Local Admin PD Work Studio</title>
+  <style>
+    :root { --bg:#12151b; --panel:#1a1f28; --border:#2b3342; --ink:#f2eee6; --muted:#97a1b3; --gold:#c4a14a; --accent:#7c1f2c; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:14px/1.5 system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--ink); }
+    header { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:12px 18px; border-bottom:1px solid var(--border); background:#0f1218; }
+    header h1 { margin:0; font:600 17px Georgia,serif; letter-spacing:0.06em; color:var(--gold); }
+    .meta { font-size:12px; color:var(--muted); }
+    .grid { display:grid; grid-template-columns:300px 1fr 380px; height:calc(100vh - 53px); }
+    .pane { border-right:1px solid var(--border); display:flex; flex-direction:column; min-height:0; }
+    .pane:last-child { border-right:0; }
+    .pane-head { padding:10px 12px; border-bottom:1px solid var(--border); background:var(--panel); display:flex; flex-direction:column; gap:8px; }
+    .pane-body { flex:1; overflow:auto; padding:12px; display:flex; flex-direction:column; gap:10px; }
+    input, select, textarea, button { font:inherit; color:var(--ink); background:#11151c; border:1px solid var(--border); border-radius:6px; padding:7px 10px; }
+    textarea { resize:vertical; font-family:ui-monospace,monospace; font-size:12.5px; }
+    button { cursor:pointer; background:#232b38; font-weight:600; }
+    button.primary { background:var(--gold); color:#12151b; border-color:var(--gold); }
+    button:disabled { opacity:0.5; cursor:wait; }
+    .work-item { text-align:left; background:transparent; border:1px solid transparent; padding:8px 10px; border-radius:6px; display:flex; flex-direction:column; gap:2px; }
+    .work-item:hover { background:#1c222d; }
+    .work-item.active { background:#232b38; border-color:var(--gold); }
+    .badge { font-size:11px; color:var(--gold); text-transform:uppercase; letter-spacing:0.05em; }
+    .row { display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+    .chat-log { flex:1; overflow:auto; display:flex; flex-direction:column; gap:10px; }
+    .msg { padding:9px 11px; border-radius:8px; white-space:pre-wrap; font-size:13px; }
+    .msg.user { background:#242d3d; align-self:flex-end; max-width:92%; }
+    .msg.assistant { background:#181d26; border:1px solid var(--border); align-self:flex-start; max-width:96%; }
+    .status { font-size:12px; padding:8px 10px; border-radius:6px; background:#19212e; border:1px solid var(--border); color:#d9e2f0; }
+    @media (max-width: 1100px) { .grid { grid-template-columns:1fr; height:auto; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>✠ SanctissiMissa — Local Admin PD Work Studio</h1>
+    <div id="ollama-meta" class="meta">Checking Ollama…</div>
+  </header>
+
+  <div class="grid">
+    <section class="pane">
+      <div class="pane-head">
+        <strong>1. Catalogue Selector (61 works)</strong>
+        <input id="filter" type="search" placeholder="Filter by code, title, author…" />
+        <select id="stage-filter">
+          <option value="all">All stages</option>
+          <option value="candidate">Candidates only</option>
+          <option value="published">Published launch works</option>
+        </select>
+      </div>
+      <div id="work-list" class="pane-body"></div>
+    </section>
+
+    <section class="pane">
+      <div class="pane-head">
+        <strong id="selected-title">2. PD Fetch, Transform &amp; Embed Ingestor</strong>
+        <div id="selected-meta" class="meta">Select a work on the left to inspect provenance &amp; ingest.</div>
+      </div>
+      <div class="pane-body">
+        <div class="row">
+          <input id="pd-url" type="url" style="flex:1" placeholder="https://www.gutenberg.org/cache/epub/…/pg….txt" />
+          <button id="fetch-btn" type="button">Fetch PD URL</button>
+        </div>
+        <div class="row">
+          <input id="provenance" type="text" style="flex:1" placeholder="Provenance & translator/edition year (e.g. Pre-1923 PD, PG #…)" />
+          <select id="lang">
+            <option value="en">English (en)</option>
+            <option value="la-en">Bilingual (la-en)</option>
+          </select>
+        </div>
+        <textarea id="raw-text" rows="13" placeholder="Fetched or pasted public-domain text appears here (Gutenberg headers/footers are stripped automatically)…"></textarea>
+        <div class="row">
+          <label class="row" style="font-size:12.5px">
+            <input id="gen-emb" type="checkbox" /> Generate Ollama embeddings
+          </label>
+          <input id="embed-model" type="text" value="nomic-embed-text" style="width:180px" placeholder="Embed model" />
+          <button id="dry-btn" type="button">Preview Transform</button>
+          <button id="write-btn" type="button" class="primary">Write Package to Bookstore</button>
+        </div>
+        <div id="ingest-out" class="status">Ready. Packages write to services/bookstore/data/packages/&lt;editionId&gt;.json.</div>
+      </div>
+    </section>
+
+    <section class="pane">
+      <div class="pane-head">
+        <strong>3. Ollama Scholar &amp; Commentary Chatbot</strong>
+        <div class="row">
+          <input id="chat-model" type="text" value="qwen3:8b" style="flex:1" placeholder="Local or cloud model (e.g. qwen3:8b or deepseek-v3.1:671b-cloud)" />
+        </div>
+        <div class="row">
+          <button type="button" class="quick-btn" data-prompt="Verify the cleanest public-domain English translation and Gutenberg/Archive.org edition for this work.">Rights &amp; PD check</button>
+          <button type="button" class="quick-btn" data-prompt="Draft a brief scholarly introduction and 3 liturgical connections between this work and the 1962 Traditional Latin Mass.">Draft commentary</button>
+        </div>
+      </div>
+      <div class="pane-body">
+        <div id="chat-log" class="chat-log"></div>
+        <div class="row">
+          <input id="chat-input" type="text" style="flex:1" placeholder="Discuss editions, PD status, section structure, or commentary…" />
+          <button id="send-btn" type="button" class="primary">Send</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    const state = { works: [], selected: null, messages: [] };
+    const $ = (id) => document.getElementById(id);
+
+    async function init() {
+      const cat = await fetch('/api/catalogue').then((r) => r.json());
+      state.works = cat.works;
+      renderWorks();
+      if (state.works[0]) selectWork(state.works[0]);
+
+      const om = await fetch('/api/ollama/models').then((r) => r.json());
+      $('ollama-meta').textContent = om.ok
+        ? `Ollama connected (${om.host}) · ${om.models.length} model(s)`
+        : `Ollama offline at ${om.host} (${om.error || 'start ollama serve or set OLLAMA_HOST + OLLAMA_API_KEY'})`;
+      if (om.ok && om.models.length > 0) {
+        $('chat-model').value = om.models[0].name;
+      }
+    }
+
+    function renderWorks() {
+      const q = $('filter').value.trim().toLowerCase();
+      const stage = $('stage-filter').value;
+      const list = $('work-list');
+      list.innerHTML = '';
+      for (const w of state.works) {
+        const isPub = w.status.startsWith('published');
+        if (stage === 'candidate' && isPub) continue;
+        if (stage === 'published' && !isPub) continue;
+        if (q && !`${w.catalogueId} ${w.title} ${w.author} ${w.category}`.toLowerCase().includes(q)) continue;
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'work-item' + (state.selected?.id === w.id ? ' active' : '');
+        btn.innerHTML = `<span class="badge">${w.catalogueId} · ${w.status}</span><strong>${w.title}</strong><span class="meta">${w.author}</span>`;
+        btn.onclick = () => selectWork(w);
+        list.appendChild(btn);
+      }
+    }
+
+    function selectWork(w) {
+      state.selected = w;
+      state.messages = [];
+      $('selected-title').textContent = `[${w.catalogueId}] ${w.title}`;
+      $('selected-meta').textContent = `${w.author} · ${w.category} · ${w.sourceNotes || 'Candidate'}`;
+      $('pd-url').value = (w.sourceUrls && w.sourceUrls[0]) || '';
+      $('provenance').value = w.sourceNotes || '';
+      $('chat-log').innerHTML = '';
+      renderWorks();
+    }
+
+    async function runIngest(dryRun) {
+      if (!state.selected) return;
+      $('ingest-out').textContent = dryRun ? 'Running transform preview…' : 'Transforming & writing canonical package…';
+      const res = await fetch('/api/ingest', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({
+          workId: state.selected.id,
+          rawText: $('raw-text').value,
+          provenance: $('provenance').value,
+          language: $('lang').value,
+          generateEmbeddings: $('gen-emb').checked,
+          embedModel: $('embed-model').value.trim(),
+          dryRun,
+        }),
+      }).then((r) => r.json());
+      if (res.error) {
+        $('ingest-out').textContent = `Error: ${res.error}`;
+      } else {
+        $('ingest-out').textContent = `${dryRun ? 'Preview' : 'Written'}: ${res.editionId} · ${res.sectionsCount} sections, ${res.blocksCount} blocks, ${res.byteLength} bytes, sha256=${res.sha256.slice(0, 16)}…${res.embeddingsCount ? ` · ${res.embeddingsCount} embeddings` : ''}`;
+      }
+    }
+
+    async function sendChat(overridePrompt) {
+      const prompt = (overridePrompt ?? $('chat-input').value).trim();
+      if (!prompt) return;
+      if (!overridePrompt) $('chat-input').value = '';
+      state.messages.push({ role: 'user', content: prompt });
+      renderChat();
+      $('send-btn').disabled = true;
+      try {
+        const res = await fetch('/api/chat', {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({
+            workId: state.selected?.id,
+            model: $('chat-model').value.trim(),
+            excerpt: $('raw-text').value.slice(0, 3000),
+            messages: state.messages,
+          }),
+        }).then((r) => r.json());
+        state.messages.push({
+          role: 'assistant',
+          content: res.error ? `Error: ${res.error}` : (res.content || '(empty response)'),
+        });
+      } finally {
+        $('send-btn').disabled = false;
+        renderChat();
+      }
+    }
+
+    function renderChat() {
+      const log = $('chat-log');
+      log.innerHTML = '';
+      for (const m of state.messages) {
+        const div = document.createElement('div');
+        div.className = `msg ${m.role}`;
+        div.textContent = m.content;
+        log.appendChild(div);
+      }
+      log.scrollTop = log.scrollHeight;
+    }
+
+    $('filter').oninput = renderWorks;
+    $('stage-filter').onchange = renderWorks;
+    $('fetch-btn').onclick = async () => {
+      const url = $('pd-url').value.trim();
+      if (!url) return;
+      $('ingest-out').textContent = 'Fetching public-domain source…';
+      const res = await fetch('/api/fetch-pd', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ url }),
+      }).then((r) => r.json());
+      if (res.error) $('ingest-out').textContent = `Fetch error: ${res.error}`;
+      else {
+        $('raw-text').value = res.text;
+        $('ingest-out').textContent = `Fetched ${res.byteLength.toLocaleString()} bytes from ${res.url}.`;
+      }
+    };
+    $('dry-btn').onclick = () => runIngest(true);
+    $('write-btn').onclick = () => runIngest(false);
+    $('send-btn').onclick = () => sendChat();
+    $('chat-input').onkeydown = (e) => { if (e.key === 'Enter') sendChat(); };
+    document.querySelectorAll('.quick-btn').forEach((b) => {
+      b.onclick = () => sendChat(b.dataset.prompt);
+    });
+    init();
+  </script>
+</body>
+</html>
