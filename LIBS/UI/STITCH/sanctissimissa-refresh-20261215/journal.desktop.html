@@ -1,0 +1,360 @@
+<html class="h-full"><head>
+<meta charset="utf-8"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "nav-muted": "#a89b84",
+            "on-tertiary-container": "#8bd6c4",
+            "liturgical-black": "#3a3530",
+            "nav-active": "#ffffff",
+            "on-error": "#ffffff",
+            "surface-container-high": "#fae3e2",
+            "ink-light": "#221c14",
+            "on-primary-fixed": "#400009",
+            "primary-fixed-dim": "#ffb3b3",
+            "surface-container": "#ffe9e8",
+            "nav-surface": "#241e17",
+            "on-secondary-fixed-variant": "#5a4400",
+            "hairline-light": "#e2d7bf",
+            "inverse-surface": "#3b2d2d",
+            "on-primary-container": "#ffb5b5",
+            "error-container": "#ffdad6",
+            "background-light": "#f4eee0",
+            "gold-mark": "#d9a520",
+            "background": "#fff8f7",
+            "faint-text-dark": "#a3977f",
+            "tertiary-fixed-dim": "#8ad5c3",
+            "on-surface-variant": "#584141",
+            "background-dark": "#17130e",
+            "soft-text-light": "#4a4034",
+            "on-background": "#251918",
+            "liturgical-rose": "#94435b",
+            "rubric-red": "#9c2733",
+            "outline-variant": "#dfbfbe",
+            "tertiary-fixed": "#a5f1de",
+            "inverse-primary": "#ffb3b3",
+            "on-tertiary-fixed": "#00201a",
+            "surface-container-low": "#fff0ef",
+            "on-secondary-fixed": "#251a00",
+            "on-secondary": "#ffffff",
+            "on-error-container": "#93000a",
+            "tertiary": "#00453b",
+            "brand-gold": "#e9c46a",
+            "error": "#ba1a1a",
+            "rubric-dark": "#e8959a",
+            "tertiary-container": "#005f51",
+            "surface-bright": "#fff8f7",
+            "surface-container-highest": "#f4dddc",
+            "nav-text": "#d9cdb8",
+            "primary-fixed": "#ffdad9",
+            "liturgical-gold": "#a97e13",
+            "inverse-on-surface": "#ffedec",
+            "surface-dim": "#ebd5d4",
+            "liturgical-green": "#3f6b3a",
+            "surface-tint": "#ab323d",
+            "primary-container": "#9c2733",
+            "card-dark": "#201a13",
+            "on-tertiary": "#ffffff",
+            "outline": "#8b7170",
+            "on-primary": "#ffffff",
+            "hairline-dark": "#3a3024",
+            "ink-dark": "#efe6d4",
+            "secondary-fixed": "#ffdf96",
+            "liturgical-violet": "#5d3a80",
+            "on-secondary-container": "#795d08",
+            "secondary-container": "#ffd87c",
+            "card-light": "#fcf9f1",
+            "on-tertiary-fixed-variant": "#005144",
+            "secondary-fixed-dim": "#e7c268",
+            "surface-variant": "#f4dddc",
+            "surface": "#fff8f7",
+            "primary": "#7b0c1e",
+            "on-surface": "#251918",
+            "faint-text-light": "#6f6452",
+            "on-primary-fixed-variant": "#8a1927",
+            "surface-container-lowest": "#ffffff",
+            "soft-text-dark": "#cfc3ad",
+            "secondary": "#765a05"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-xs": "4px",
+            "margin": "16px",
+            "space-sm": "8px",
+            "space-md": "12px",
+            "space-2xl": "32px",
+            "gutter": "16px",
+            "space-xl": "24px",
+            "space-lg": "16px"
+          },
+          "fontFamily": {
+            "screen-title-mobile": ["EB Garamond"],
+            "screen-title": ["EB Garamond"],
+            "reading-latin": ["EB Garamond"],
+            "section-title": ["EB Garamond"],
+            "reading-english": ["EB Garamond"],
+            "label-md": ["Inter"],
+            "label-sm": ["Inter"],
+            "overline": ["Inter"]
+          },
+          "fontSize": {
+            "screen-title-mobile": ["22px", { "lineHeight": "1.3", "fontWeight": "600" }],
+            "screen-title": ["28px", { "lineHeight": "1.3", "fontWeight": "600" }],
+            "reading-latin": ["19px", { "lineHeight": "1.5", "fontWeight": "500" }],
+            "section-title": ["20px", { "lineHeight": "1.4", "fontWeight": "600" }],
+            "reading-english": ["17px", { "lineHeight": "1.5", "fontWeight": "400" }],
+            "label-md": ["14px", { "lineHeight": "1.4", "fontWeight": "500" }],
+            "label-sm": ["13px", { "lineHeight": "1.4", "fontWeight": "500" }],
+            "overline": ["11px", { "lineHeight": "1.4", "letterSpacing": "0.08em", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-[#f4eee0] text-[#221c14] font-reading-english h-full m-0 overflow-hidden flex">
+<!-- Left: SideNavBar -->
+<aside class="flex flex-col h-full w-[232px] fixed top-0 left-0 z-40 bg-nav-surface border-r border-hairline-dark p-space-md justify-between select-none">
+<div class="flex flex-col gap-space-xl">
+<!-- Header / Brand -->
+<div class="flex flex-col gap-space-xs px-2 pt-2">
+<h1 class="text-section-title font-section-title font-semibold text-brand-gold">SanctissiMissa</h1>
+<span class="text-overline font-overline text-nav-muted tracking-widest uppercase">Liturgical Workspace</span>
+</div>
+<!-- Navigation groups -->
+<div class="flex flex-col gap-6">
+<!-- WORSHIP -->
+<div class="flex flex-col gap-1">
+<span class="text-overline font-overline text-nav-muted px-2 mb-1 tracking-widest uppercase">Worship</span>
+<a class="flex items-center gap-3 px-2 py-2 rounded text-label-md font-label-md text-nav-muted hover:bg-surface-container-lowest/5 hover:text-nav-text transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]">menu_book</span>
+<span>Missal</span>
+</a>
+<a class="flex items-center gap-3 px-2 py-2 rounded text-label-md font-label-md text-nav-muted hover:bg-surface-container-lowest/5 hover:text-nav-text transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]">auto_stories</span>
+<span>Breviary</span>
+</a>
+</div>
+<!-- LIBRARY -->
+<div class="flex flex-col gap-1">
+<span class="text-overline font-overline text-nav-muted px-2 mb-1 tracking-widest uppercase">Library</span>
+<a class="flex items-center gap-3 px-2 py-2 rounded text-label-md font-label-md text-nav-muted hover:bg-surface-container-lowest/5 hover:text-nav-text transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]">storefront</span>
+<span>Bookstore</span>
+</a>
+<a class="flex items-center gap-3 px-2 py-2 rounded text-label-md font-label-md text-nav-muted hover:bg-surface-container-lowest/5 hover:text-nav-text transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]">pixel_4_4xl_4a_5_5a_5g</span>
+<span>Library</span>
+</a>
+</div>
+<!-- STUDY -->
+<div class="flex flex-col gap-1">
+<span class="text-overline font-overline text-nav-muted px-2 mb-1 tracking-widest uppercase">Study</span>
+<a class="flex items-center gap-3 px-2 py-2 rounded text-label-md font-label-md text-nav-active font-bold border-l-4 border-rubric-red bg-surface-container-lowest/10 transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">edit_note</span>
+<span>Journal</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Bottom Section of Nav -->
+<div class="flex flex-col gap-4">
+<!-- Day Card at bottom -->
+<div class="bg-card-dark border border-hairline-dark rounded p-3 flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<span class="text-overline font-overline text-brand-gold uppercase">Advent III</span>
+<div class="w-2 h-2 rounded-full bg-rubric-red"></div>
+</div>
+<span class="text-label-sm font-label-sm text-ink-dark">Gaudete Sunday</span>
+<span class="text-[11px] text-nav-muted">Violet / Rose vestments</span>
+</div>
+<!-- Settings & Metadata -->
+<div class="flex flex-col gap-1 pt-2 border-t border-hairline-dark">
+<a class="flex items-center gap-3 px-2 py-1.5 rounded text-label-md font-label-md text-nav-muted hover:text-nav-text" href="#">
+<span class="material-symbols-outlined text-[18px]">settings</span>
+<span>Settings</span>
+</a>
+<a class="flex items-center gap-3 px-2 py-1.5 rounded text-label-md font-label-md text-nav-muted hover:text-nav-text" href="#">
+<span class="material-symbols-outlined text-[18px]">help</span>
+<span>Help &amp; About</span>
+</a>
+<div class="px-2 pt-2 flex justify-between items-center text-[11px] text-nav-muted">
+<span>v3.2.50828</span>
+<span class="w-1.5 h-1.5 rounded-full bg-liturgical-green"></span>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Content Layout Area (marginLeft 232px) -->
+<main class="ml-[232px] flex flex-1 h-screen overflow-hidden">
+<!-- Pane 1: Entry List (~380px wide) -->
+<section class="w-[380px] h-full flex flex-col bg-[#f4eee0] border-r border-hairline-light shrink-0">
+<!-- Top Header & New Note Action -->
+<div class="px-5 pt-5 pb-4 flex flex-col gap-4 border-b border-hairline-light bg-[#f4eee0]">
+<div class="flex items-center justify-between">
+<h2 class="text-screen-title font-screen-title font-semibold text-ink-light">Journal</h2>
+<button class="bg-rubric-red hover:bg-primary text-on-primary px-3 py-2 rounded text-label-md font-label-md flex items-center gap-1.5 transition-all shadow-none">
+<span class="material-symbols-outlined text-[18px]">add</span>
+<span>New note</span>
+</button>
+</div>
+<!-- Filter Chips -->
+<div class="flex items-center gap-1.5 overflow-x-auto pb-1 no-scrollbar">
+<button class="bg-rubric-red text-on-primary px-3 py-1 rounded-full text-label-sm font-label-sm shrink-0">All</button>
+<button class="bg-card-light text-soft-text-light hover:bg-surface-variant px-3 py-1 rounded-full text-label-sm font-label-sm border border-hairline-light shrink-0">Journal entries</button>
+<button class="bg-card-light text-soft-text-light hover:bg-surface-variant px-3 py-1 rounded-full text-label-sm font-label-sm border border-hairline-light shrink-0">Reflections</button>
+<button class="bg-card-light text-soft-text-light hover:bg-surface-variant px-3 py-1 rounded-full text-label-sm font-label-sm border border-hairline-light shrink-0">Study material</button>
+<button class="bg-card-light text-soft-text-light hover:bg-surface-variant px-3 py-1 rounded-full text-label-sm font-label-sm border border-hairline-light shrink-0">Newsletter</button>
+</div>
+<!-- Search / Filter Field -->
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3 text-faint-text-light text-[18px]">search</span>
+<input class="w-full bg-card-light border border-hairline-light rounded pl-9 pr-3 py-2 text-label-md font-label-md text-ink-light placeholder-faint-text-light focus:outline-none focus:border-rubric-red" placeholder="Filter by tag" type="text"/>
+</div>
+</div>
+<!-- Entry List Content Groups -->
+<div class="flex-1 overflow-y-auto p-4 flex flex-col gap-5">
+<!-- Group: TODAY -->
+<div class="flex flex-col gap-2">
+<span class="text-overline font-overline text-rubric-red">TODAY · THIRD SUNDAY OF ADVENT</span>
+<!-- Selected Card -->
+<div class="bg-card-light border-l-4 border-l-rubric-red border border-hairline-light rounded p-3.5 flex flex-col gap-1.5 shadow-none cursor-pointer relative">
+<div class="flex items-center justify-between">
+<span class="text-overline font-overline text-faint-text-light">Journal entry · 13 December 2026</span>
+<span class="material-symbols-outlined text-[16px] text-rubric-red" style="font-variation-settings: 'FILL' 1;">bookmark</span>
+</div>
+<h3 class="text-section-title font-section-title text-ink-light font-semibold">[Entry title]</h3>
+<p class="font-reading-latin italic text-rubric-red text-[15px]">Dominus enim prope est.</p>
+</div>
+</div>
+<!-- Group: DECEMBER 2026 -->
+<div class="flex flex-col gap-2">
+<span class="text-overline font-overline text-faint-text-light">DECEMBER 2026</span>
+<!-- Card 2 -->
+<div class="bg-card-light border border-hairline-light hover:border-outline-variant rounded p-3.5 flex flex-col gap-1.5 cursor-pointer transition-all">
+<span class="text-overline font-overline text-faint-text-light">Reflection · 8 December · Immaculate Conception</span>
+<h3 class="text-section-title font-section-title text-ink-light font-medium">Tota pulchra es, Maria</h3>
+<p class="font-reading-english text-soft-text-light text-[14px] line-clamp-1">Reflections on the pristine purity and predestination of the Blessed Virgin...</p>
+</div>
+<!-- Card 3 -->
+<div class="bg-card-light border border-hairline-light hover:border-outline-variant rounded p-3.5 flex flex-col gap-1.5 cursor-pointer transition-all">
+<span class="text-overline font-overline text-faint-text-light">Study material · 6 December · Second Sunday of Advent</span>
+<h3 class="text-section-title font-section-title text-ink-light font-medium">Ex Sion species decoris eius</h3>
+<p class="font-reading-english text-soft-text-light text-[14px] line-clamp-1">Historical context on the stational church of Santa Croce in Gerusalemme.</p>
+</div>
+</div>
+<!-- Group: NOVEMBER 2026 -->
+<div class="flex flex-col gap-2">
+<span class="text-overline font-overline text-faint-text-light">NOVEMBER 2026</span>
+<!-- Card 4 -->
+<div class="bg-card-light border border-hairline-light hover:border-outline-variant rounded p-3.5 flex flex-col gap-1.5 cursor-pointer transition-all">
+<span class="text-overline font-overline text-faint-text-light">Journal entry · 29 November · First Sunday of Advent</span>
+<h3 class="text-section-title font-section-title text-ink-light font-medium">Ad te levavi animam meam</h3>
+<p class="font-reading-english text-soft-text-light text-[14px] line-clamp-1">Beginning the new liturgical cycle with vigilance and steadfast hope.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Pane 2: Editor Workspace (~680px writing column) -->
+<section class="flex-1 h-full bg-[#fff8f7] flex flex-col overflow-y-auto">
+<!-- Top Action Line -->
+<div class="w-full max-w-[680px] mx-auto px-6 pt-6 pb-3 flex items-center justify-between border-b border-hairline-light">
+<span class="text-overline font-overline text-faint-text-light">Journal entry · Sunday 13 December 2026</span>
+<div class="flex items-center gap-1">
+<button class="p-2 hover:bg-surface-variant text-soft-text-light rounded transition-colors flex items-center gap-1 text-label-sm font-label-sm" title="Export">
+<span class="material-symbols-outlined text-[18px]">export_notes</span>
+<span class="hidden sm:inline">Export</span>
+</button>
+<button class="p-2 hover:bg-surface-variant text-soft-text-light rounded transition-colors flex items-center gap-1 text-label-sm font-label-sm" title="Print">
+<span class="material-symbols-outlined text-[18px]">print</span>
+<span class="hidden sm:inline">Print</span>
+</button>
+<button class="p-2 hover:bg-surface-variant text-soft-text-light rounded transition-colors flex items-center gap-1 text-label-sm font-label-sm" title="Share">
+<span class="material-symbols-outlined text-[18px]">share</span>
+<span class="hidden sm:inline">Share</span>
+</button>
+<div class="w-[1px] h-4 bg-hairline-light mx-1"></div>
+<button class="p-2 hover:bg-error-container hover:text-error text-soft-text-light rounded transition-colors" title="Delete entry">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</div>
+<!-- Centered 680px Writing Container -->
+<div class="w-full max-w-[680px] mx-auto px-6 py-8 flex flex-col gap-6 flex-1">
+<!-- Large Title Input in EB Garamond -->
+<input class="w-full bg-transparent border-0 border-b border-transparent focus:border-rubric-red text-[36px] font-screen-title text-ink-light px-0 py-1 focus:outline-none" placeholder="Title" type="text" value="Dominus enim prope est"/>
+<!-- Rose-tinted linked-passage chip -->
+<div class="bg-surface-container-high border border-outline-variant/50 rounded-lg p-3.5 flex items-center justify-between gap-4">
+<div class="flex items-start gap-3">
+<div class="p-2 bg-rubric-red/10 text-rubric-red rounded mt-0.5">
+<span class="material-symbols-outlined text-[20px]">link</span>
+</div>
+<div class="flex flex-col gap-0.5">
+<span class="font-reading-latin italic text-rubric-red text-[17px]">Dominus enim prope est.</span>
+<span class="text-overline font-overline text-faint-text-light">Linked passage · Introit · Third Sunday of Advent</span>
+</div>
+</div>
+<button class="text-label-md font-label-md text-rubric-red hover:underline shrink-0 font-medium">Open passage</button>
+</div>
+<!-- Formatting Toolbar -->
+<div class="flex items-center gap-1 py-1 border-y border-hairline-light bg-[#fff8f7]">
+<button class="w-[44px] h-[44px] flex items-center justify-center hover:bg-surface-variant text-ink-light rounded transition-colors" title="Bold">
+<span class="material-symbols-outlined text-[20px]">format_bold</span>
+</button>
+<button class="w-[44px] h-[44px] flex items-center justify-center hover:bg-surface-variant text-ink-light rounded transition-colors" title="Italic">
+<span class="material-symbols-outlined text-[20px]">format_italic</span>
+</button>
+<button class="w-[44px] h-[44px] flex items-center justify-center hover:bg-surface-variant text-ink-light rounded transition-colors" title="Heading">
+<span class="material-symbols-outlined text-[20px]">title</span>
+</button>
+<button class="w-[44px] h-[44px] flex items-center justify-center hover:bg-surface-variant text-ink-light rounded transition-colors" title="Quote">
+<span class="material-symbols-outlined text-[20px]">format_quote</span>
+</button>
+<button class="w-[44px] h-[44px] flex items-center justify-center hover:bg-surface-variant text-ink-light rounded transition-colors" title="Bulleted list">
+<span class="material-symbols-outlined text-[20px]">format_list_bulleted</span>
+</button>
+<button class="w-[44px] h-[44px] flex items-center justify-center hover:bg-surface-variant text-ink-light rounded transition-colors" title="Highlight">
+<span class="material-symbols-outlined text-[20px]">highlight</span>
+</button>
+</div>
+<!-- Body Writing Area -->
+<div class="flex flex-col gap-4 flex-1">
+<div class="font-reading-english text-[18px] text-ink-light leading-relaxed outline-none" contenteditable="true">
+<p>[Your reflection]</p>
+</div>
+<div class="font-reading-english text-[15px] text-faint-text-light italic">
+            Which line stayed with you? Write beside it, and the entry keeps its link back to the passage.
+          </div>
+</div>
+<!-- Footer: Hairline separator, Tags label and chips -->
+<div class="pt-6 border-t border-hairline-light flex flex-col gap-3 pb-12">
+<span class="text-overline font-overline text-faint-text-light">Tags</span>
+<div class="flex items-center gap-2 flex-wrap">
+<span class="bg-surface-variant text-on-surface-variant px-3 py-1 rounded-full text-label-sm font-label-sm flex items-center gap-1.5">
+<span>Advent</span>
+<button class="hover:text-rubric-red"><span class="material-symbols-outlined text-[14px]">close</span></button>
+</span>
+<button class="bg-card-light border border-dashed border-outline text-faint-text-light hover:text-ink-light hover:border-ink-light px-3 py-1 rounded-full text-label-sm font-label-sm flex items-center gap-1 transition-all">
+<span class="material-symbols-outlined text-[14px]">add</span>
+<span>Add tag</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+</main>
+</body></html>

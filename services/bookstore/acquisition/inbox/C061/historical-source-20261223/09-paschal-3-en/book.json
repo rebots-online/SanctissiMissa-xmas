@@ -1,0 +1,268 @@
+{
+  "id": "gueranger-liturgical-year-09-paschal-3",
+  "name": {
+    "en-US": "The Liturgical Year: Paschal Time, Book III",
+    "pt-BR": "O Ano Litúrgico: Tempo pascal, III"
+  },
+  "author": {
+    "en-US": "Dom Prosper Guéranger",
+    "pt-BR": "Dom Prosper Guéranger"
+  },
+  "description": {
+    "en-US": "Volume 9 of the English Liturgical Year (Paschal Time, Book III), translated from L’Année liturgique: one chapter per day or feast, with the Latin liturgical texts beside their English. Made from the Internet Archive scan of the 1909 printing; the two-column Latin and English text is separated by script, so some lines may be misassigned.",
+    "pt-BR": "Volume 9 do «Liturgical Year» em inglês (Tempo pascal, III), traduzido de L’Année liturgique: um capítulo por dia ou festa, com os textos litúrgicos em latim ao lado do inglês. Elaborado a partir da digitalização do Internet Archive da impressão de 1909; o texto em duas colunas, em latim e inglês, foi separado por língua, de modo que algumas linhas podem ter sido atribuídas à língua errada."
+  },
+  "composed": "1866",
+  "languages": [
+    "en-US",
+    "pt-BR"
+  ],
+  "work": "gueranger/annee-liturgique",
+  "editions": {
+    "en-US": {
+      "translator": "Rev. Dom Laurence Shepherd (Stanbrook Abbey)",
+      "year": 1909
+    },
+    "pt-BR": {
+      "translator": "Ember",
+      "from": "en-US",
+      "year": 2026
+    }
+  },
+  "sources": [
+    {
+      "language": "en-US",
+      "url": "https://archive.org/details/V09TheLiturgicalYear",
+      "edition": "The Liturgical Year, Paschal Time, Book III, translated from the French of Dom Prosper Guéranger; printing of 1909 (Stanbrook Abbey / Duffy). Internet Archive scan, OCR text.",
+      "description": "Split at each day or feast heading detected in the running text; running heads and page numbers removed; the Latin and English columns of the liturgical texts, interleaved line by line in the OCR, were separated by language and set as a Latin paragraph followed by its English.",
+      "tier": "A",
+      "tierEvidence": "Guéranger (d. 1875) and the translation printed 1870-1912: public domain."
+    }
+  ],
+  "toc": [
+    {
+      "id": "001-preface",
+      "title": {
+        "en-US": "Preface",
+        "pt-BR": "Prefácio"
+      }
+    },
+    {
+      "id": "002-whit-sunday",
+      "title": {
+        "en-US": "Whit Sunday",
+        "pt-BR": "Domingo de Pentecostes"
+      }
+    },
+    {
+      "id": "003-chapter-the-first-the-history-of-paschal-time",
+      "title": {
+        "en-US": "Chapter the First. the History of Paschal Time",
+        "pt-BR": "Capítulo primeiro. A história do Tempo Pascal"
+      }
+    },
+    {
+      "id": "004-chapter-the-second-the-mystery-of-paschal-time",
+      "title": {
+        "en-US": "Chapter the Second. the Mystery of Paschal Time",
+        "pt-BR": "Capítulo segundo. O mistério do Tempo Pascal"
+      }
+    },
+    {
+      "id": "005-chapter-the-third-practice-during-paschal-time",
+      "title": {
+        "en-US": "Chapter the Third. Practice During Paschal Time",
+        "pt-BR": "Capítulo terceiro. Prática durante o Tempo Pascal"
+      }
+    },
+    {
+      "id": "006-chapter-the-fourth-morning-and-night-prayers-for",
+      "title": {
+        "en-US": "Chapter the Fourth. Morning and Night Prayers for Paschal Time",
+        "pt-BR": "Capítulo quarto. Orações da manhã e da noite para o Tempo Pascal"
+      }
+    },
+    {
+      "id": "007-chapter-the-fifth-on-hearing-mass-during-paschal",
+      "title": {
+        "en-US": "Chapter the Fifth. on Hearing Mass During Paschal Time",
+        "pt-BR": "Capítulo quinto. Como assistir à Missa durante o Tempo Pascal"
+      }
+    },
+    {
+      "id": "008-chapter-the-sixth-on-holy-communion-during-pasch",
+      "title": {
+        "en-US": "Chapter the Sixth. on Holy Communion During Paschal Time",
+        "pt-BR": "Capítulo sexto. A Santa Comunhão durante o Tempo Pascal"
+      }
+    },
+    {
+      "id": "009-chapter-the-seventh-of-the-office-of-vespers-for",
+      "title": {
+        "en-US": "Chapter the Seventh. of the Office of Vespers for Sundays and Feasts During Paschal Time",
+        "pt-BR": "Capítulo sétimo. O Ofício de Vésperas dos domingos e festas durante o Tempo Pascal"
+      }
+    },
+    {
+      "id": "010-chapter-the-eighth-of-the-office-of-compline-dur",
+      "title": {
+        "en-US": "Chapter the Eighth. of the Office of Compline, During Paschal Time",
+        "pt-BR": "Capítulo oitavo. O Ofício de Completas durante o Tempo Pascal"
+      }
+    },
+    {
+      "id": "011-fifth-sunday-after-easter",
+      "title": {
+        "en-US": "Fifth Sunday after Easter",
+        "pt-BR": "Quinto Domingo depois da Páscoa"
+      }
+    },
+    {
+      "id": "012-rogation-days-monday",
+      "title": {
+        "en-US": "Rogation Days: Monday",
+        "pt-BR": "Dias das Rogações: segunda-feira"
+      }
+    },
+    {
+      "id": "013-rogation-dats-tuesday",
+      "title": {
+        "en-US": "Rogation Dats: Tuesday",
+        "pt-BR": "Dias das Rogações: terça-feira"
+      }
+    },
+    {
+      "id": "014-rogation-days-wednesday",
+      "title": {
+        "en-US": "Rogation Days: Wednesday",
+        "pt-BR": "Dias das Rogações: quarta-feira"
+      }
+    },
+    {
+      "id": "015-the-ascension-of-our-lord",
+      "title": {
+        "en-US": "The Ascension of Our Lord",
+        "pt-BR": "A Ascensão de nosso Senhor"
+      }
+    },
+    {
+      "id": "016-the-ascension-mass",
+      "title": {
+        "en-US": "The Ascension : Mass",
+        "pt-BR": "A Ascensão: Missa"
+      }
+    },
+    {
+      "id": "017-friday-within-the-octave-of-the-ascension",
+      "title": {
+        "en-US": "Friday \"Within the Octave of the Ascension",
+        "pt-BR": "Sexta-feira na Oitava da Ascensão"
+      }
+    },
+    {
+      "id": "018-saturday-within-the-octave-op-the-ascension",
+      "title": {
+        "en-US": "Saturday Within the Octave Op the Ascension",
+        "pt-BR": "Sábado na Oitava da Ascensão"
+      }
+    },
+    {
+      "id": "019-sunday-within-the-octave-of-the-ascension",
+      "title": {
+        "en-US": "Sunday Within the Octave of the Ascension",
+        "pt-BR": "Domingo na Oitava da Ascensão"
+      }
+    },
+    {
+      "id": "020-monday-within-the-octave-of-the-ascension",
+      "title": {
+        "en-US": "Monday Within the Octave of the Ascension",
+        "pt-BR": "Segunda-feira na Oitava da Ascensão"
+      }
+    },
+    {
+      "id": "021-tuesday-within-the-octave-of-the-ascension",
+      "title": {
+        "en-US": "Tuesday Within the Octave of the Ascension",
+        "pt-BR": "Terça-feira na Oitava da Ascensão"
+      }
+    },
+    {
+      "id": "022-wednesday-within-the-octave-of-the-ascension",
+      "title": {
+        "en-US": "Wednesday Within the Octave of the Ascension",
+        "pt-BR": "Quarta-feira na Oitava da Ascensão"
+      }
+    },
+    {
+      "id": "023-thursday-the-octave-of-the-ascension",
+      "title": {
+        "en-US": "Thursday the Octave of the Ascension",
+        "pt-BR": "Quinta-feira: Oitava da Ascensão"
+      }
+    },
+    {
+      "id": "024-saturday-the-vigil-of-pentecost",
+      "title": {
+        "en-US": "Saturday the Vigil of Pentecost",
+        "pt-BR": "Sábado: Vigília de Pentecostes"
+      }
+    },
+    {
+      "id": "025-whit-sunday-the-dat-of-pentecost",
+      "title": {
+        "en-US": "Whit Sunday the Dat of Pentecost",
+        "pt-BR": "Domingo de Pentecostes: o dia de Pentecostes"
+      }
+    },
+    {
+      "id": "026-monday-in-whitsun-week",
+      "title": {
+        "en-US": "Monday in Whitsun Week",
+        "pt-BR": "Segunda-feira da Semana de Pentecostes"
+      }
+    },
+    {
+      "id": "027-whit-monday",
+      "title": {
+        "en-US": "Whit Monday",
+        "pt-BR": "Segunda-feira de Pentecostes"
+      }
+    },
+    {
+      "id": "028-whit-tuesday",
+      "title": {
+        "en-US": "Whit Tuesday",
+        "pt-BR": "Terça-feira de Pentecostes"
+      }
+    },
+    {
+      "id": "029-wednesday-in-whitsun-week",
+      "title": {
+        "en-US": "Wednesday in Whitsun Week",
+        "pt-BR": "Quarta-feira da Semana de Pentecostes"
+      }
+    },
+    {
+      "id": "030-thursday-in-whitsun-week",
+      "title": {
+        "en-US": "Thursday in Whitsun Week",
+        "pt-BR": "Quinta-feira da Semana de Pentecostes"
+      }
+    },
+    {
+      "id": "031-friday-in-whitstjn-week",
+      "title": {
+        "en-US": "Friday in Whitstjn Week",
+        "pt-BR": "Sexta-feira da Semana de Pentecostes"
+      }
+    },
+    {
+      "id": "032-saturday-in-whitsun-week",
+      "title": {
+        "en-US": "Saturday in Whitsun Week",
+        "pt-BR": "Sábado da Semana de Pentecostes"
+      }
+    }
+  ]
+}

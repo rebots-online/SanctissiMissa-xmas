@@ -1,0 +1,122 @@
+.gloria-omission {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .35rem;
+  border: 1px solid currentColor;
+  border-radius: .4rem;
+  padding: .3rem .55rem;
+  color: var(--rubric, #a22b36);
+  background: var(--card, #fbf7ee);
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+  max-width: 100%;
+}
+.gloria-omission-glyph { font-size: 1.35em; font-weight: 700; line-height: 1; flex-shrink: 0; }
+.gloria-omission-label { text-decoration: line-through; }
+.gloria-omission-reason { font-size: .86em; line-height: 1.3; text-decoration: none; }
+.gloria-omission:hover, .gloria-omission:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+.gloria-omission.gloria-omission--reader {
+  margin: .25rem 0;
+  min-height: 32px;
+}
+.gloria-omission.gloria-omission--map {
+  display: flex;
+  width: 100%;
+  min-height: 44px;
+  padding-inline: .55rem;
+  opacity: 1;
+  gap: .5rem;
+}
+.gloria-omission--map .gloria-omission-glyph { width: 34px; text-align: center; }
+.mapstrip .mstation.gloria-omission--strip {
+  flex: 0 0 112px;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 0;
+  justify-content: center;
+  border-color: transparent;
+  line-height: 1;
+  min-width: 112px;
+  max-width: 112px;
+}
+.gloria-omission--strip .gloria-omission-glyph {
+  position: relative;
+  z-index: 1;
+  background: var(--card, #fbf7ee);
+}
+.gloria-omission--strip .gloria-omission-reason { text-align: center; font-size: 10px; }
+.gloria-omission.gloria-omission--picker { min-height: 44px; }
+.gloria-omission-dialog {
+  box-sizing: border-box;
+  max-width: min(40rem, calc(100% - 2rem));
+  max-height: calc(100% - 2rem);
+  max-height: calc(100dvh - 2rem);
+  overflow: auto;
+  overscroll-behavior: contain;
+  margin: auto;
+  padding: clamp(1rem, 3vw, 1.75rem);
+  border: 1px solid var(--ink-faint, #8a7d6a);
+  border-radius: .65rem;
+  background: var(--card, #fbf7ee);
+  color: var(--ink, #221c14);
+  font: 1rem/1.55 var(--sans, sans-serif);
+}
+.gloria-omission-dialog::backdrop { background: rgb(20 12 7 / .58); }
+.gloria-omission-dialog-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: .75rem;
+}
+.gloria-omission-dialog-head h2 { margin: 0; font-size: 1.35rem; }
+.gloria-omission-dialog-head button { min-height: 44px; flex: 0 0 auto; cursor: pointer; }
+.gloria-omission-dialog-head button:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+.gloria-omission-dialog h3 { font-size: 1.05rem; margin: 1.15rem 0 .4rem; }
+.gloria-omission-dialog p { margin: .4rem 0; }
+.gloria-omission-dialog li { margin: .35rem 0; }
+.gloria-omission-today {
+  border-inline-start: 3px solid var(--rubric, #a22b36);
+  padding: .5rem .75rem;
+  margin: .9rem 0;
+  color: var(--rubric, #a22b36);
+}
+.gloria-omission-scope { font-size: .88rem; color: var(--ink-soft, #4a4034); }
+
+
+/* Context and substitutions are not crossed-out prayers. */
+.gloria-omission:not(.liturgical-explanation--omitted) .gloria-omission-label { text-decoration: none; font-weight: 600; }
+.gloria-omission--reader { vertical-align: middle; }
+.liturgical-explanation-list { display: flex; flex-wrap: wrap; gap: .45rem; margin-block: .4rem; }
+.liturgical-explanation-list > .gloria-omission { max-width: 100%; white-space: normal; }
+.liturgical-explanation-adjacent { padding-inline-start: .75rem; }
+.mapstrip .liturgical-strip-pair { flex: 0 0 172px; display: flex; min-width: 172px; align-items: center; }
+.mapstrip .liturgical-strip-pair > .mstation { flex: 0 0 60px; min-width: 60px; }
+.mapstrip .liturgical-strip-pair > .gloria-omission--strip { flex: 0 0 112px; font-size: 10px; min-width: 112px; max-width: 112px; }
+.route-picker .liturgical-explanation-list { width: 100%; }
+.mapstrip .gloria-omission--strip.liturgical-strip-context {
+  flex: 0 0 112px;
+  width: 112px;
+  min-width: 112px;
+  max-width: 112px;
+  line-height: 1.1;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 0;
+  justify-content: center;
+}
+.mapstrip .gloria-omission--strip.liturgical-strip-context .gloria-omission-label { font-size: 11px; }
+.mapstrip .liturgical-strip-pair > .gloria-omission--strip.mstation { flex: 0 0 112px; min-width: 112px; }
+
+/* Keep the compact strip within its fixed navigation height; the full
+   reason remains available through the native tooltip and teaching dialog. */
+.gloria-omission--strip .gloria-omission-reason {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}

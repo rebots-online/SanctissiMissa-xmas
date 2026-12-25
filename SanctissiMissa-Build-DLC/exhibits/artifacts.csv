@@ -1,0 +1,12 @@
+platform,filename_pattern,stage,verification,status
+Web,sanctissimissa-v<VERSION>-web-pwa.zip,web,Offline launch and corpus,UNVERIFIED
+Linux,sanctissimissa-v<VERSION>-linux-amd64.deb,linux,Package metadata and install,UNVERIFIED
+Linux,sanctissimissa-v<VERSION>-linux-amd64.AppImage,linux,Launch and offline corpus,UNVERIFIED
+Windows,sanctissimissa-v<VERSION>-windows-x64-standalone.exe,windows,Linux cross-built PE,UNVERIFIED
+Windows,sanctissimissa-v<VERSION>-windows-x64-setup.exe,windows,NSIS installer,UNVERIFIED
+Windows,sanctissimissa-v<VERSION>-windows-x64-native-standalone.exe,windows-msi,Native Windows PE,UNVERIFIED
+Windows,sanctissimissa-v<VERSION>-windows-x64.msi,windows-msi,Installer version and receipt,UNVERIFIED
+Windows,sanctissimissa-v<VERSION>-windows-x64.msix,windows-msix,Identity and receipt,UNVERIFIED
+Android,sanctissimissa-v<VERSION>-android-universal-release.apk,android-release,Standalone signed APK and device test,UNVERIFIED
+Android,sanctissimissa-v<VERSION>-android-universal-release.aab,android-release,Signer and base manifest,UNVERIFIED
+Android,sanctissimissa-v<VERSION>-android-native-debug-symbols.zip,symbols,Per-ABI ELF build IDs,UNVERIFIED

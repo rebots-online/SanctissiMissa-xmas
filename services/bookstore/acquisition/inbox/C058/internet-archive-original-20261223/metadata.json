@@ -1,0 +1,44 @@
+{
+  "catalogueId": "C058",
+  "title": "My Prayer Book: Happiness in Goodness",
+  "author": "Francis Xavier Lasance",
+  "status": "acquired",
+  "rights": "Private intake and QA; exact source evidence and complete-source hash verified, no public promotion.",
+  "sourceUrls": [
+    "https://archive.org/details/MyPrayerBookHappinessInGoodness",
+    "https://archive.org/download/MyPrayerBookHappinessInGoodness/MyPrayerBookHappinessInGoodness_djvu.txt",
+    "https://en.wikisource.org/wiki/My_Prayer-Book"
+  ],
+  "sourceCompleteness": "Full archive OCR includes original copyright/approval, text, index and publication advertisements. Also acquired complete separate 738-page historical scan PDF for independent collation. Complete provider OCR byte set; scan-level collation (OCR legibility) pending, not an excerpt product.",
+  "sourceScopeAudit": {
+    "selectedWorkContentAcquired": true,
+    "sourceSetCoverageVerified": true,
+    "independentLineByLineComparison": false,
+    "exactRequestedEdition": true,
+    "completePrintedEditionAttested": false,
+    "providerSha1AndMD5Verified": true
+  },
+  "sources": [
+    {
+      "path": "services/bookstore/acquisition/inbox/C058/internet-archive-original-20261223/MyPrayerBookHappinessInGoodness_djvu.txt",
+      "repositoryPath": "services/bookstore/acquisition/inbox/C058/internet-archive-original-20261223/MyPrayerBookHappinessInGoodness_djvu.txt",
+      "sha256": "4219a51a11076b057b9bc59f5226e6cf8cd08e93ecb20e5a5371584761338aee",
+      "bytes": 1252531,
+      "sourceUrl": "https://archive.org/download/MyPrayerBookHappinessInGoodness/MyPrayerBookHappinessInGoodness_djvu.txt",
+      "retrievedUrl": "https://archive.org/download/MyPrayerBookHappinessInGoodness/MyPrayerBookHappinessInGoodness_djvu.txt",
+      "primarySourceUrl": "https://archive.org/details/MyPrayerBookHappinessInGoodness",
+      "rightsEvidenceUrl": "http://creativecommons.org/publicdomain/mark/1.0/",
+      "rightsEvidenceAlternateUrl": "https://en.wikisource.org/wiki/My_Prayer-Book",
+      "sourceProviderMetadataUrl": "https://archive.org/metadata/MyPrayerBookHappinessInGoodness",
+      "sourceProviderSha1": "393877bdfd30c7e4aeb05e9648fd092cf4bef09b",
+      "sourceProviderMD5": "0fcf454bdbfeb4b152abcd391a0130fe",
+      "sourceId": "MyPrayerBookHappinessInGoodness:MyPrayerBookHappinessInGoodness_djvu.txt",
+      "format": "text",
+      "role": "selected-source-for-private-graph",
+      "verified": true,
+      "completeSourceArchive": true,
+      "edition": "1908 Benziger Brothers, New York/Cincinnati/Chicago",
+      "rightsStatus": "Historical source metadata and edition evidence recorded. Private processing only; public sale pending edition collation and rights review. Public Domain Mark claimed by Internet Archive item; Google digitization notice may request non-commercial use, recorded separately; do not conflate with historical print rights."
+    }
+  ]
+}

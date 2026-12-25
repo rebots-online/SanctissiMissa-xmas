@@ -1,0 +1,132 @@
+{
+  "project": "SanctissiMissa Lite",
+  "stitchProject": "4226623906115001140",
+  "revision": "56355ba4b208060bd5522cd767f9a6d5be726740",
+  "exportCount": 22,
+  "screenIds": "Stitch migration numbers are display order, not stable IDs. Use filenames and blob hashes. The revision above identifies the original 21 HTML files and two documents.",
+  "files": [
+    {
+      "file": "JOURNEYS.md",
+      "sha256": "6986a301d204cc7e67b3d94431b3cd2e61d67b8661c266a88a4ba1e7b975b604",
+      "blob": "50ba2cff6f223f6f420f8d4921e349b45624d27e"
+    },
+    {
+      "file": "about.phone.html",
+      "sha256": "472492c5c4368881cbfd4a7bb6379ba2c33456003922423f844d8813124a62f4",
+      "blob": "a3a6d3097f15e34022e77cbde8d7b53fd03885e1"
+    },
+    {
+      "file": "annotations.phone.html",
+      "sha256": "b8da89fefd4ff5c1cc6f94aa59fbc6fd9b78507627ee28bdc7052bacf79dbb06",
+      "blob": "1da4876a9a680090e1560b3f21bfa97779aad5d4"
+    },
+    {
+      "file": "bookstore.desktop.html",
+      "sha256": "2be3a634c0fb3b89a1090cd53f4f7b972d85d41c66e006fcdddc4c0b9888c8c3",
+      "blob": "ef7b164c916c80436d03db31fb354ee5183392b3"
+    },
+    {
+      "file": "bookstore.phone.html",
+      "sha256": "3d74ac390b2a0378ed5c95435a280dd043d96454c148ac6ec50de3166a440803",
+      "blob": "4dc8f0bd85bab0a45c6541d44d02c035c531d0cc"
+    },
+    {
+      "file": "calendar.phone.html",
+      "sha256": "1dc87d1102a203cecb33450749a69432f5b1d79fd91912ad8b3d8d844bd6c2cd",
+      "blob": "8a53bdf5d958871ac9b7bbb922c58c6e87b9a944"
+    },
+    {
+      "file": "holy-mass.phone.html",
+      "sha256": "0181e8af9599d6ed5356930acf4480a4b2b181d2667b33b741411b6a1bceb251",
+      "blob": "50526fa1f3a8657a34c30bbc3299476845a7fbcb"
+    },
+    {
+      "file": "holy-mass.tablet.html",
+      "sha256": "a1a09a02dae4cc19cfc543bcd1e658d1d6619f20debd1d0b44905c8c806e7049",
+      "blob": "e214f366a4824c2054de925bd458d0954ed6017c"
+    },
+    {
+      "file": "homily.desktop.html",
+      "sha256": "fc34331fd56ab5bb787519c4e4f622429642d8db884320411b3f207dcbadf69f",
+      "blob": "a0c92d898a58304b38a7b349557cf84fa1d5f027"
+    },
+    {
+      "file": "homily.phone.html",
+      "sha256": "dcf8621e8fa73c63cc584bee37904f021e0c34623b35edbe2b943a4caa16a548",
+      "blob": "4b396f7f6c303e6c2b4a93ff7e5fb1074f066b4b"
+    },
+    {
+      "file": "journal.desktop.html",
+      "sha256": "cd1ee92b50d3f891d32ad104a9f44f461cd8850c446a51c26b59bc5822028535",
+      "blob": "fac5c7b9d1b24c11c2164297de5a727260a5d23d"
+    },
+    {
+      "file": "journal.phone.html",
+      "sha256": "40c99378ab10f496a21fae709e8d79e8d7c6dc40e427ca9d78ada81405482243",
+      "blob": "36f0c651ff918390d42de120626b386c1e52e1b5"
+    },
+    {
+      "file": "library.phone.html",
+      "sha256": "8a0127fa71d5c1059a6185c33ebbc3f430739725878c1bbea21936d0d076af55",
+      "blob": "73bb006650062d6bd26ea956c6f9180027695735"
+    },
+    {
+      "file": "more.phone.html",
+      "sha256": "9b0163e4844441f6ff7164781c5cd8f8caec2839ba6a64ef7f1dc039db28bce7",
+      "blob": "8b7a49c863ee008bf44cada92dfc0dc2ef97199c"
+    },
+    {
+      "file": "office.phone.html",
+      "sha256": "6dfd9926f9cd74a7ed3c64b6feee3bb50aca80bc62979af7a0f78c6e192d9c24",
+      "blob": "4b07e013446b5b161ec7ebc5fb5e3720eed99e6c"
+    },
+    {
+      "file": "original/DESIGN.md",
+      "sha256": "c0bcc995564c0c3357fc71d37ca723ef81c97b14b30c7d407e949afc3e722347",
+      "blob": "00c652a7fa7974de4c22ae54979adf44a093a1d4"
+    },
+    {
+      "file": "reader.desktop.html",
+      "sha256": "f379aff5d53d4a79ed04b9f7a5e39f73f609a9d6fd2d9a21acf2456e074e98c1",
+      "blob": "d75f97551bff3a341cc2764cea6ba5a12c7b69d9"
+    },
+    {
+      "file": "reader.phone.html",
+      "sha256": "e932da78bb73f31824c419e1a2f4733167b25d1d8479be30b962fd29e47a6046",
+      "blob": "585937bc797e33b4db0ab9969c4b942103be98d5"
+    },
+    {
+      "file": "reader.tablet.html",
+      "sha256": "494e5d54e8390603c2d5c1838d6408da389dbe49c32731b278cb734a7624c618",
+      "blob": "0b5371b0a99278b446c045f21b3c70df5cec676e"
+    },
+    {
+      "file": "reference.phone.html",
+      "sha256": "80011074798de303d286508e1699f81073d557a55c97d9757b184233e51131b9",
+      "blob": "40ca468525569170f974026a6528586d320d389b"
+    },
+    {
+      "file": "scripture.desktop.html",
+      "sha256": "968dfc114125bfbde40f7b19f2f1c3d1f0a3860717952667a417fffec314e800",
+      "blob": "322141e4bf1ee93517463b35310414c53119d49e"
+    },
+    {
+      "file": "scripture.phone.html",
+      "sha256": "1003b45dfaf32631341bf873d7c8a972f4907860637872de14642cfbb84ace07",
+      "blob": "58cda37d2101622a8903e9a1cc08e95b2d2f8184"
+    },
+    {
+      "file": "settings.phone.html",
+      "sha256": "913ae17301809409b3852602259cc80df0f5c527d8f8776fc74dfefafc0849fd",
+      "blob": "01e9bdfa8996be23172376a738200d0dacc66f53"
+    },
+    {
+      "file": "settings.desktop.html",
+      "sha256": "f665b29d7b988a231d5c8abeada63b0d9763a474daa6f67ff6e79e5c9267ddc1",
+      "blob": "b2597ec113da3652be8c891e3eab861fafea75e1",
+      "revision": "e98f8592040da804d964405480f09a3f202ff5ac",
+      "migrationNumber": 21
+    }
+  ],
+  "legacyStitchProject": "9678867239625794505"
+}

@@ -1,0 +1,33 @@
+{
+  "product": "sanctissimissa",
+  "platform": "windows",
+  "version": "3.15.66027",
+  "versionCode": 3000015,
+  "revision": "45162a7b0d6d1a0fb656ba6639b3d882a20eb90e",
+  "builtAt": 1797961690,
+  "status": "built",
+  "artifacts": [
+    {
+      "name": "sanctissimissa-v3.15.66027-windows-release.exe",
+      "bytes": 267990016,
+      "sha256": "fb3c829e621b8f9a7abfe9a84015e6b128ae92eaa8e0688360897857d9342574"
+    },
+    {
+      "name": "sanctissimissa-v3.15.66027-windows-setup.exe",
+      "bytes": 109110081,
+      "sha256": "273c0739dd15e39893a069215b6e3bac76537f735e3b99a7faa13ce8004d2557"
+    },
+    {
+      "name": "sanctissimissa-v3.15.66027-windows-release.msi",
+      "bytes": 130949120,
+      "sha256": "d4797ce746a2bee2f176ac4b49ff86222562295ffab81c0ebce502475e6bebfa"
+    },
+    {
+      "name": "sanctissimissa-v3.15.66027-windows-unsigned.msix",
+      "bytes": 134454608,
+      "sha256": "52d85a874f0fc8b435d188e94b0cccb3b69a255d9105c55b2ec53890b13eebae"
+    }
+  ],
+  "acceptance": "pending",
+  "dirty": false
+}

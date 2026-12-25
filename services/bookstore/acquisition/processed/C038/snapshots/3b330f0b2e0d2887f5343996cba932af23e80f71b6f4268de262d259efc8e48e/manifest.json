@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.0.0",
+  "catalogueId": "C038",
+  "title": "Dark Night of the Soul",
+  "sourceStatus": "acquired",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "archivedSources": [
+      {
+        "bytes": 370984,
+        "format": "text",
+        "notes": null,
+        "path": "inbox/C038/2026-12-23/alternate-original.txt",
+        "repositoryPath": "services/bookstore/acquisition/inbox/C038/2026-12-23/alternate-original.txt",
+        "retrievedUrl": "https://www.ccel.org/ccel/john_cross/dark_night/cache/dark_night.txt",
+        "rightsEvidence": [],
+        "rightsStatus": "Alternative source archived only; not used for this selected edition. Rights review outstanding.",
+        "sha256": "c76fca7a241fb60a7ae731e45e78140f203b23fdb5b1c9f3d4a1b84c7616cc98",
+        "sourceGitBlobSha": null,
+        "sourceUrl": "https://www.ccel.org/ccel/john_cross/dark_night/cache/dark_night.txt"
+      }
+    ],
+    "author": "John of the Cross",
+    "catalogueId": "C038",
+    "rights": "Upstream explicit CC BY 4.0 including commercial use, with attribution to Andrew McAlorum and disclosure of changes; source identifies historical edition as public domain. Independent printed-page proofreading outstanding.",
+    "rightsEvidence": [
+      "https://github.com/ajmc/john-of-the-cross-dark-night/blob/main/README.md#licence",
+      "https://github.com/ajmc/john-of-the-cross-dark-night/blob/main/LICENSE"
+    ],
+    "sourceCompleteness": "1916 Lewis–Zimmerman, two books; corrected OCR",
+    "sourceUrls": [
+      "https://ccel.org/ccel/john_cross/dark_night/dark_night"
+    ],
+    "status": "acquired",
+    "title": "Dark Night of the Soul"
+  },
+  "sources": [
+    {
+      "source_identity": "C038:source:0:3f4015ab361d58ec72d52248c29f06f1fd0a55426b57f6b5eaf04c0d280f1850",
+      "sha256": "3f4015ab361d58ec72d52248c29f06f1fd0a55426b57f6b5eaf04c0d280f1850",
+      "byte_length": 261764,
+      "source_url": "https://github.com/ajmc/john-of-the-cross-dark-night/blob/main/book.txt"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 1,
+    "nodes": 606,
+    "edges": 605,
+    "text_blocks": 604,
+    "reader_order": 604,
+    "search": 604,
+    "embedding_inputs": 607,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "HAS_SECTION": 605
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 607,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 1884160,
+    "sha256": "3b330f0b2e0d2887f5343996cba932af23e80f71b6f4268de262d259efc8e48e",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-23T20:26:27Z",
+  "archive": {
+    "format": "zstd",
+    "bytes": 492590,
+    "sha256": "38c712c88cdff781e9a253fdc7be63b7880d4fca17ff8f3946aaa72013935a66",
+    "rawSha256": "3b330f0b2e0d2887f5343996cba932af23e80f71b6f4268de262d259efc8e48e",
+    "parts": [
+      {
+        "filename": "book.sqlite.zst",
+        "bytes": 492590,
+        "sha256": "38c712c88cdff781e9a253fdc7be63b7880d4fca17ff8f3946aaa72013935a66"
+      }
+    ],
+    "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length.",
+    "verifiedBy": "Local compressed/decompressed digest, SQLite quick_check, foreign_key_check and all table counts checked against manifest."
+  }
+}

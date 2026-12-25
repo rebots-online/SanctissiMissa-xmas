@@ -1,0 +1,45 @@
+{
+  "catalogueId": "C008",
+  "title": "Epistle to the Philippians",
+  "author": "Polycarp of Smyrna",
+  "status": "acquired",
+  "rights": "Private processing only; exact clickable evidence linked in per-file records.",
+  "sourceUrls": [
+    "https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_I"
+  ],
+  "sourceCompleteness": "Chapters I–XIV.",
+  "sourceScopeAudit": {
+    "independentlyCorroboratedHeadingCoverage": true,
+    "independentLineByLineComparison": false,
+    "facsimileFrontMatterAndIndexCoverage": null
+  },
+  "sources": [
+    {
+      "path": "services/bookstore/acquisition/inbox/C008/helives-b55ba6108b91/polycarp-to-the-philippians.md",
+      "repositoryPath": "services/bookstore/acquisition/inbox/C008/helives-b55ba6108b91/polycarp-to-the-philippians.md",
+      "sha256": "02b419141cb6a99a2c5eebc23f2433d52e3c1c7573f72b592737f0608dde6a2a",
+      "bytes": 25271,
+      "sourceUrl": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/apostolic/polycarp-to-the-philippians.md",
+      "retrievedUrl": "https://raw.githubusercontent.com/baney75/helives/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/apostolic/polycarp-to-the-philippians.md",
+      "primarySourceUrl": "https://www.ccel.org/ccel/schaff/anf01.xml",
+      "sourceGitBlobSha": "60ec3dd71c76e41292a05d90821d289376eda6d2",
+      "sourceId": "b55ba6108b916653c09605efa7a2b9ef85b0ab36:library/apostolic/polycarp-to-the-philippians.md",
+      "format": "text",
+      "title": "The Epistle of Polycarp to the Philippians",
+      "author": "polycarp",
+      "edition": "Ante-Nicene Fathers, Vol. 1 (1885), ed. Roberts, Donaldson and Coxe",
+      "translator": "Alexander Roberts and James Donaldson",
+      "licenseClaim": "Public domain",
+      "licenseBasis": "Published 1885 in the United States; ThML edition from the Christian Classics Ethereal Library",
+      "rightsEvidenceUrl": "https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_I",
+      "rightsEvidenceMirrorUrl": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/LICENSE",
+      "ccelCommercialReusePolicy": "https://www.ccel.org/about/copyright.html",
+      "rightsStatus": "Historical text provenance and public-domain claim recorded; mirror derived from CCEL which asks permission for commercial use; independent Wikisource historical edition TOC provides alternate source route; private processing only while publication rights unresolved.",
+      "headings": 17,
+      "verified": true,
+      "role": "selected-source-for-private-graph",
+      "completeSourceArchive": true,
+      "rightsEvidenceAlternateUrl": "https://www.gutenberg.org/ebooks/77576"
+    }
+  ]
+}
