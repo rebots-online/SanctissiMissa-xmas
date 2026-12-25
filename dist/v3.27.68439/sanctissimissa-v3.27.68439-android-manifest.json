@@ -1,0 +1,187 @@
+{
+  "product": "sanctissimissa",
+  "platform": "android",
+  "version": "3.27.68439",
+  "versionCode": 3000027,
+  "revision": "40aaeb26d6bf2329d827b569b2f0916db016b364",
+  "builtAt": 1798107591,
+  "status": "built",
+  "artifacts": [
+    {
+      "name": "sanctissimissa-v3.27.68439-android-native-debug-symbols.zip",
+      "bytes": 560960602,
+      "sha256": "0e55aa255657513dd19b06fef50378fac950209138da085614236c2231814edf"
+    },
+    {
+      "name": "sanctissimissa-v3.27.68439-android-universal-release.apk",
+      "bytes": 1261022629,
+      "sha256": "4b1307cd7f2446c8d692c0c86c6f290411874f59a3e9cf065dcdea8a3724e9e5"
+    },
+    {
+      "name": "sanctissimissa-v3.27.68439-android-universal-release.aab",
+      "bytes": 567398231,
+      "sha256": "666e8a7118ba4ece462b19e1e7cbbc2aed8e48a1dee4890057662a1cd8949b69"
+    }
+  ],
+  "acceptance": "pending",
+  "dirty": false,
+  "androidNativeReceipts": {
+    "arm64-v8a": {
+      "abi": "arm64-v8a",
+      "target": "aarch64-linux-android",
+      "revision": "40aaeb26d6bf2329d827b569b2f0916db016b364",
+      "version": "3.27.68439",
+      "versionCode": 3000027,
+      "frontendSha256": "4bd195d808adac774345ad25c51668a12cf3a4f6890dc74bfc05ff0a955f0c38",
+      "files": [
+        {
+          "name": "libsanctissimissa_lib.so",
+          "bytes": 317745344,
+          "sha256": "e18d16070b6826420880d414b2d82ff2a08afe6290f666589e11a5baf5152d23"
+        }
+      ],
+      "diskBytes": {
+        "before": {
+          "total": 76887154688,
+          "used": 69572923392,
+          "free": 7297454080
+        },
+        "after": {
+          "total": 76887154688,
+          "used": 74932346880,
+          "free": 1938030592
+        }
+      }
+    },
+    "armeabi-v7a": {
+      "abi": "armeabi-v7a",
+      "target": "armv7-linux-androideabi",
+      "revision": "40aaeb26d6bf2329d827b569b2f0916db016b364",
+      "version": "3.27.68439",
+      "versionCode": 3000027,
+      "frontendSha256": "4bd195d808adac774345ad25c51668a12cf3a4f6890dc74bfc05ff0a955f0c38",
+      "files": [
+        {
+          "name": "libsanctissimissa_lib.so",
+          "bytes": 310568292,
+          "sha256": "9efe0893977b76b74aa4d963461a23ea26532d2d955f278755d8c2f2c990c8c2"
+        }
+      ],
+      "diskBytes": {
+        "before": {
+          "total": 76887154688,
+          "used": 69553074176,
+          "free": 7317303296
+        },
+        "after": {
+          "total": 76887154688,
+          "used": 74844495872,
+          "free": 2025881600
+        }
+      }
+    },
+    "x86": {
+      "abi": "x86",
+      "target": "i686-linux-android",
+      "revision": "40aaeb26d6bf2329d827b569b2f0916db016b364",
+      "version": "3.27.68439",
+      "versionCode": 3000027,
+      "frontendSha256": "4bd195d808adac774345ad25c51668a12cf3a4f6890dc74bfc05ff0a955f0c38",
+      "files": [
+        {
+          "name": "libsanctissimissa_lib.so",
+          "bytes": 311761488,
+          "sha256": "68cb0752e13650e57663b59219021c06150da19aac38ac9494e579685d45e73c"
+        }
+      ],
+      "diskBytes": {
+        "before": {
+          "total": 76887154688,
+          "used": 69560389632,
+          "free": 7309987840
+        },
+        "after": {
+          "total": 76887154688,
+          "used": 74854879232,
+          "free": 2015498240
+        }
+      }
+    },
+    "x86_64": {
+      "abi": "x86_64",
+      "target": "x86_64-linux-android",
+      "revision": "40aaeb26d6bf2329d827b569b2f0916db016b364",
+      "version": "3.27.68439",
+      "versionCode": 3000027,
+      "frontendSha256": "4bd195d808adac774345ad25c51668a12cf3a4f6890dc74bfc05ff0a955f0c38",
+      "files": [
+        {
+          "name": "libsanctissimissa_lib.so",
+          "bytes": 316416744,
+          "sha256": "79954c01ce89549dcd90cd2afed28d303fd1950861bea55f43aeaf611501bf8e"
+        }
+      ],
+      "diskBytes": {
+        "before": {
+          "total": 76887154688,
+          "used": 69572091904,
+          "free": 7298285568
+        },
+        "after": {
+          "total": 76887154688,
+          "used": 74924998656,
+          "free": 1945378816
+        }
+      }
+    }
+  },
+  "androidBuildProfile": {
+    "cargoTargets": [
+      "aarch64-linux-android",
+      "armv7-linux-androideabi",
+      "i686-linux-android",
+      "x86_64-linux-android"
+    ],
+    "abis": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ],
+    "crateTypes": [
+      "cdylib"
+    ],
+    "profile": "release",
+    "source": "verified independent ABI lanes",
+    "overrides": {
+      "CARGO_PROFILE_RELEASE_LTO": "false",
+      "CARGO_PROFILE_RELEASE_DEBUG": "1",
+      "CARGO_PROFILE_RELEASE_STRIP": "none"
+    }
+  },
+  "androidDiskBytes": {
+    "before": {
+      "total": 76887154688,
+      "used": 60498300928,
+      "free": 16372076544
+    },
+    "after": {
+      "total": 76887154688,
+      "used": 73337987072,
+      "free": 3532390400
+    }
+  },
+  "androidApkSmoke": {
+    "mode": "build-only",
+    "versionCode": 3000027,
+    "install": "not-run",
+    "launch": "not-run",
+    "apkSha256": "4b1307cd7f2446c8d692c0c86c6f290411874f59a3e9cf065dcdea8a3724e9e5"
+  },
+  "androidBundleVerification": {
+    "bundletool": "1.18.2",
+    "manifest": "verified",
+    "pageAlignment": "16K"
+  },
+  "androidProductionSignerSha256": "56c13674ef22df95deb1e5c468820e8cfa3ea2f522511749ab7b6e5bde3bd943"
+}

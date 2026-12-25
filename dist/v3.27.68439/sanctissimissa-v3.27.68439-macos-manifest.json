@@ -1,0 +1,18 @@
+{
+  "product": "sanctissimissa",
+  "platform": "macos",
+  "version": "3.27.68439",
+  "versionCode": 3000027,
+  "revision": "40aaeb26d6bf2329d827b569b2f0916db016b364",
+  "builtAt": 1798106360,
+  "status": "built",
+  "artifacts": [
+    {
+      "name": "sanctissimissa-v3.27.68439-macos-release.dmg",
+      "bytes": 137625779,
+      "sha256": "7d3e26d6fb16f2e438b2a210be22add42e6f5539b88ad8ad1fb947991d4d349d"
+    }
+  ],
+  "acceptance": "pending",
+  "dirty": false
+}

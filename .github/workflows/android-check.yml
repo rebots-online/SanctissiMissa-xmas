@@ -1,0 +1,65 @@
+name: Android package check
+# Test branch only: installs an already built, signed package on an emulator. Never goes to master.
+on:
+  push:
+    branches: ['claude/android-check*']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  check:
+    name: android ${{ matrix.api }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 110
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {api: 33, steps: 'probe'}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      API: ${{ matrix.api }}
+      STEPS: ${{ matrix.steps }}
+      ANDROID_AVD_HOME: /home/runner/.android/avd
+    steps:
+      - uses: actions/checkout@v4
+        with: {lfs: false}
+      - name: Allow hardware acceleration and free disk space
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm.rules
+          sudo udevadm control --reload-rules; sudo udevadm trigger --name-match=kvm; ls -l /dev/kvm
+          sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/.ghcup /opt/hostedtoolcache/CodeQL /usr/share/swift; sudo docker image prune -af >/dev/null 2>&1 || true; df -h /
+      - name: Sound recorder
+        timeout-minutes: 8
+        run: |
+          sudo apt-get -o Acquire::Retries=3 update -qq; sudo apt-get install -y -qq pulseaudio pulseaudio-utils ffmpeg libpulse0
+          pulseaudio --start --exit-idle-time=-1; pactl load-module module-null-sink sink_name=rec; pactl set-default-sink rec; pactl load-module module-native-protocol-tcp auth-ip-acl=127.0.0.1 auth-anonymous=1; pactl info | grep -i sink; df -h / /home
+      - name: Get the signed package
+        run: |
+          mkdir -p out apk; . android-check/target.env
+          if [ -n "$TAG" ]; then gh release download "$TAG" -R "$GITHUB_REPOSITORY" -p '*universal-release.apk' -D apk; else
+            id=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RUN/artifacts?per_page=100" --jq '.artifacts[]|select(.name|endswith("universal-release.apk"))|.id'); gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > apk/app.apk; fi
+          mv apk/*.apk app.apk; ls -l app.apk; sha256sum app.apk | tee out/apk.sha256
+          bt=$(ls -d $ANDROID_HOME/build-tools/* | sort -V | tail -1); $bt/aapt dump badging app.apk | grep -E "^package|native-code" | tee out/badging.txt; $bt/aapt dump permissions app.apk | tee out/permissions.txt; $bt/apksigner verify --print-certs app.apk | head -4 | tee out/signer.txt
+      - name: Emulator
+        run: |
+          sm=$ANDROID_HOME/cmdline-tools/latest/bin; yes | $sm/sdkmanager --licenses >/dev/null 2>&1 || true
+          $sm/sdkmanager --install platform-tools emulator "system-images;android-$API;google_apis;x86_64" >/dev/null
+          echo "$ANDROID_HOME/platform-tools" >> "$GITHUB_PATH"
+          mkdir -p $ANDROID_AVD_HOME; echo no | $sm/avdmanager create avd -n t -k "system-images;android-$API;google_apis;x86_64" --force
+          printf 'hw.ramSize=4096\nhw.cpu.ncore=4\ndisk.dataPartition.size=6G\nhw.keyboard=yes\nhw.lcd.width=720\nhw.lcd.height=1440\nhw.lcd.density=320\n' >> $ANDROID_AVD_HOME/t.avd/config.ini
+          PULSE_SERVER=tcp:127.0.0.1 QEMU_AUDIO_DRV=pa nohup $ANDROID_HOME/emulator/emulator -avd t -no-window -no-snapshot -no-boot-anim -gpu swiftshader_indirect -audio pa -port 5590 > out/emulator.log 2>&1 &
+          sleep 5
+      - name: Drive the package
+        run: set -o pipefail; python3 -u android-check/drive.py 2>&1 | tee out/drive.log
+      - if: always()
+        run: timeout 60 adb -s emulator-5590 logcat -d > out/logcat.txt || true; tail -15 out/emulator.log; ls -la out
+      # Artifact downloads are blocked where the results are read, git is not.
+      - if: always()
+        run: |
+          find out -size +20M -exec gzip -9 {} +; find out -size +90M -delete
+          cd out; git init -q -b r; git add .; git -c user.name=android-check -c user.email=android-check@users.noreply.github.com commit -qm "Results of run $GITHUB_RUN_ID, API $API"
+          git push -q --force "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" r:claude/android-check-out-$API-$STEPS; rm -rf .git
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: {name: 'android-check-${{ matrix.api }}', path: out, retention-days: 14}

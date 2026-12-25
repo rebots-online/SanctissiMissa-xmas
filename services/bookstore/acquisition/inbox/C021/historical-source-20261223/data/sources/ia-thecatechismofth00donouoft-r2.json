@@ -1,0 +1,6434 @@
+{
+  "id": "ia-thecatechismofth00donouoft-r2",
+  "kind": "ocr-transcription",
+  "title": "The catechism of the Council of Trent",
+  "author": "Catholic Church",
+  "rights": "Public domain in the USA. First published 1566; the scanned printing is of 1829.",
+  "rightsBasis": "pd-date",
+  "volumes": [
+    {
+      "identifier": "thecatechismofth00donouoft",
+      "url": "https://archive.org/details/thecatechismofth00donouoft",
+      "year": 1829,
+      "publisher": "Lucas Brothers",
+      "ocr": "thecatechismofth00donouoft_djvu.xml",
+      "ocrSha256": "ce45284b1463afed9c535f956600243ce4f62d5b47dcf1de3fcb49e40dc0dba6",
+      "leaves": [
+        6,
+        393
+      ],
+      "secondOcr": {
+        "engine": "tesseract 5.3.4",
+        "langs": "eng+lat+ita",
+        "scale": 1,
+        "lineChoices": {
+          "archive.org": 19731,
+          "tesseract": 765
+        }
+      }
+    }
+  ],
+  "method": "tools/transcribe_scan.py: Internet Archive djvu.xml OCR, running heads and page numbers removed, paragraphs from the scan, words rejoined across line breaks, the space the printer set before punctuation closed, unique known-word OCR repairs recorded, unread words flagged and kept as printed. 316 misreadings corrected by hand against the page images of this scan, each listed in handFixes; no wording was taken from another edition. 23 words the vocabulary does not know (names, Latin, and foreign titles) were checked by hand against the page images and are listed in verifiedWords. A second OCR (tesseract 5.3.4, eng+lat+ita) was run on the scan's page images and its reading taken for a line only where it read more words (765 of 20496 lines).",
+  "words": 203871,
+  "unknownWords": 929,
+  "readRate": 0.9954,
+  "flaggedBlocks": 568,
+  "flagged": [
+    {
+      "block": 22,
+      "words": [
+        "vituperative"
+      ]
+    },
+    {
+      "block": 23,
+      "words": [
+        "Catechismus",
+        "Parochos\"",
+        "Catechismus",
+        "Parochos,\""
+      ]
+    },
+    {
+      "block": 27,
+      "words": [
+        "Foreiro,",
+        "Foscarrari,",
+        "Commendon:8",
+        "Largomarsini"
+      ]
+    },
+    {
+      "block": 28,
+      "words": [
+        "Palavicino,"
+      ]
+    },
+    {
+      "block": 29,
+      "words": [
+        "Pogiani,",
+        "edite"
+      ]
+    },
+    {
+      "block": 30,
+      "words": [
+        "Oltrochius",
+        "Borromsei,",
+        "Pogianum,"
+      ]
+    },
+    {
+      "block": 31,
+      "words": [
+        "Foreiro's"
+      ]
+    },
+    {
+      "block": 33,
+      "words": [
+        "delegit,\""
+      ]
+    },
+    {
+      "block": 34,
+      "words": [
+        "huomo",
+        "molta",
+        "Pogian."
+      ]
+    },
+    {
+      "block": 35,
+      "words": [
+        "Seripandus,",
+        "Antoniano,"
+      ]
+    },
+    {
+      "block": 36,
+      "words": [
+        "Manutius;1",
+        "Lagomarsini's)",
+        "Manutius,7",
+        "A'Kempis,"
+      ]
+    },
+    {
+      "block": 37,
+      "words": [
+        "Letteratura",
+        "Oniin"
+      ]
+    },
+    {
+      "block": 38,
+      "words": [
+        "Catechismum",
+        "absolutum,"
+      ]
+    },
+    {
+      "block": 39,
+      "words": [
+        "Antwerpian"
+      ]
+    },
+    {
+      "block": 40,
+      "words": [
+        "Venet.",
+        "Anotat.",
+        "Elog",
+        "Venet."
+      ]
+    },
+    {
+      "block": 44,
+      "words": [
+        "Manutius",
+        "Figgliucci,",
+        "Sabutin.",
+        "venna,",
+        "Tolouse,"
+      ]
+    },
+    {
+      "block": 45,
+      "words": [
+        "opt."
+      ]
+    },
+    {
+      "block": 53,
+      "words": [
+        "invi-",
+        "reve",
+        "assi-"
+      ]
+    },
+    {
+      "block": 54,
+      "words": [
+        "rupted"
+      ]
+    },
+    {
+      "block": 58,
+      "words": [
+        "anx-"
+      ]
+    },
+    {
+      "block": 60,
+      "words": [
+        "niattet]"
+      ]
+    },
+    {
+      "block": 64,
+      "words": [
+        "J0hr."
+      ]
+    },
+    {
+      "block": 70,
+      "words": [
+        "Lamen."
+      ]
+    },
+    {
+      "block": 72,
+      "words": [
+        "imbodying"
+      ]
+    },
+    {
+      "block": 75,
+      "words": [
+        "divi-"
+      ]
+    },
+    {
+      "block": 98,
+      "words": [
+        "ble,\"4",
+        "admi"
+      ]
+    },
+    {
+      "block": 99,
+      "words": [
+        "eter-"
+      ]
+    },
+    {
+      "block": 112,
+      "words": [
+        "rea-"
+      ]
+    },
+    {
+      "block": 123,
+      "words": [
+        "\"enL"
+      ]
+    },
+    {
+      "block": 128,
+      "words": [
+        "ft\"**1",
+        "wavereth"
+      ]
+    },
+    {
+      "block": 131,
+      "words": [
+        "Fromwhat.",
+        "potence"
+      ]
+    },
+    {
+      "block": 142,
+      "words": [
+        "Ixxxviii."
+      ]
+    },
+    {
+      "block": 156,
+      "words": [
+        "werepassingbefore"
+      ]
+    },
+    {
+      "block": 158,
+      "words": [
+        "na'm'"
+      ]
+    },
+    {
+      "block": 161,
+      "words": [
+        "to'hy"
+      ]
+    },
+    {
+      "block": 171,
+      "words": [
+        "jn"
+      ]
+    },
+    {
+      "block": 183,
+      "words": [
+        "mamty"
+      ]
+    },
+    {
+      "block": 187,
+      "words": [
+        "ception.",
+        "prehension,"
+      ]
+    },
+    {
+      "block": 189,
+      "words": [
+        "ception,"
+      ]
+    },
+    {
+      "block": 193,
+      "words": [
+        "phesies."
+      ]
+    },
+    {
+      "block": 198,
+      "words": [
+        "ence"
+      ]
+    },
+    {
+      "block": 199,
+      "words": [
+        "iLukeii."
+      ]
+    },
+    {
+      "block": 203,
+      "words": [
+        "fre-"
+      ]
+    },
+    {
+      "block": 216,
+      "words": [
+        "coaction;"
+      ]
+    },
+    {
+      "block": 226,
+      "words": [
+        "whyhesu»",
+        "lered:"
+      ]
+    },
+    {
+      "block": 236,
+      "words": [
+        "trinkling"
+      ]
+    },
+    {
+      "block": 252,
+      "words": [
+        "pulture",
+        "imbody",
+        "diately"
+      ]
+    },
+    {
+      "block": 254,
+      "words": [
+        "inextin-",
+        "guishable",
+        "Gehenna,"
+      ]
+    },
+    {
+      "block": 255,
+      "words": [
+        "ofChnst",
+        "stantially",
+        "mony"
+      ]
+    },
+    {
+      "block": 258,
+      "words": [
+        "hxxvii."
+      ]
+    },
+    {
+      "block": 259,
+      "words": [
+        "Ozeas,"
+      ]
+    },
+    {
+      "block": 261,
+      "words": [
+        "defatigable"
+      ]
+    },
+    {
+      "block": 262,
+      "words": [
+        "Ozeas"
+      ]
+    },
+    {
+      "block": 264,
+      "words": [
+        "pecu-"
+      ]
+    },
+    {
+      "block": 270,
+      "words": [
+        "nity,"
+      ]
+    },
+    {
+      "block": 271,
+      "words": [
+        "imbodied"
+      ]
+    },
+    {
+      "block": 287,
+      "words": [
+        "Triumphoi"
+      ]
+    },
+    {
+      "block": 301,
+      "words": [
+        "Areop."
+      ]
+    },
+    {
+      "block": 310,
+      "words": [
+        "Johnii.",
+        "«>Johnxiv.2.]"
+      ]
+    },
+    {
+      "block": 312,
+      "words": [
+        "dwellingplace"
+      ]
+    },
+    {
+      "block": 328,
+      "words": [
+        "Actsi"
+      ]
+    },
+    {
+      "block": 334,
+      "words": [
+        "fre-",
+        "effi-",
+        "cacious"
+      ]
+    },
+    {
+      "block": 337,
+      "words": [
+        "diately",
+        "HolyGhoat..,.",
+        "baptiseth"
+      ]
+    },
+    {
+      "block": 338,
+      "words": [
+        "unninm"
+      ]
+    },
+    {
+      "block": 343,
+      "words": [
+        "crea-"
+      ]
+    },
+    {
+      "block": 345,
+      "words": [
+        "xxvill."
+      ]
+    },
+    {
+      "block": 347,
+      "words": [
+        "forcibl;",
+        "vification,3"
+      ]
+    },
+    {
+      "block": 353,
+      "words": [
+        "VVis.",
+        "xxvm."
+      ]
+    },
+    {
+      "block": 355,
+      "words": [
+        "Paraclate"
+      ]
+    },
+    {
+      "block": 356,
+      "words": [
+        "cer-",
+        "oftheHoly."
+      ]
+    },
+    {
+      "block": 375,
+      "words": [
+        "gogue."
+      ]
+    },
+    {
+      "block": 378,
+      "words": [
+        "enu-",
+        "merate"
+      ]
+    },
+    {
+      "block": 392,
+      "words": [
+        "Hyeroa"
+      ]
+    },
+    {
+      "block": 393,
+      "words": [
+        "iaithuful.1",
+        "iaithlul,"
+      ]
+    },
+    {
+      "block": 395,
+      "words": [
+        "simp.",
+        "preel."
+      ]
+    },
+    {
+      "block": 396,
+      "words": [
+        "penit.]"
+      ]
+    },
+    {
+      "block": 399,
+      "words": [
+        "amonst"
+      ]
+    },
+    {
+      "block": 407,
+      "words": [
+        "Psii."
+      ]
+    },
+    {
+      "block": 408,
+      "words": [
+        "Ixxxvi",
+        "Ixxxvi."
+      ]
+    },
+    {
+      "block": 409,
+      "words": [
+        "fundamenti,"
+      ]
+    },
+    {
+      "block": 428,
+      "words": [
+        "niunication",
+        "dif"
+      ]
+    },
+    {
+      "block": 430,
+      "words": [
+        "comimr"
+      ]
+    },
+    {
+      "block": 432,
+      "words": [
+        "fainteth"
+      ]
+    },
+    {
+      "block": 440,
+      "words": [
+        "blotteth"
+      ]
+    },
+    {
+      "block": 442,
+      "words": [
+        "reve-"
+      ]
+    },
+    {
+      "block": 446,
+      "words": [
+        "Isuias"
+      ]
+    },
+    {
+      "block": 448,
+      "words": [
+        "rence;",
+        "imputability"
+      ]
+    },
+    {
+      "block": 453,
+      "words": [
+        "prepense"
+      ]
+    },
+    {
+      "block": 456,
+      "words": [
+        "°ici*ls"
+      ]
+    },
+    {
+      "block": 457,
+      "words": [
+        "J'kimf"
+      ]
+    },
+    {
+      "block": 460,
+      "words": [
+        "Hymeneus"
+      ]
+    },
+    {
+      "block": 462,
+      "words": [
+        "compa-"
+      ]
+    },
+    {
+      "block": 481,
+      "words": [
+        "resplendant"
+      ]
+    },
+    {
+      "block": 482,
+      "words": [
+        "Hierm."
+      ]
+    },
+    {
+      "block": 485,
+      "words": [
+        "distinc-",
+        "niirable"
+      ]
+    },
+    {
+      "block": 486,
+      "words": [
+        "lities"
+      ]
+    },
+    {
+      "block": 487,
+      "words": [
+        "ble,",
+        "expe"
+      ]
+    },
+    {
+      "block": 490,
+      "words": [
+        "ble:"
+      ]
+    },
+    {
+      "block": 493,
+      "words": [
+        "mys-"
+      ]
+    },
+    {
+      "block": 515,
+      "words": [
+        "jf"
+      ]
+    },
+    {
+      "block": 516,
+      "words": [
+        "blance"
+      ]
+    },
+    {
+      "block": 523,
+      "words": [
+        "fiflh.",
+        "famteth"
+      ]
+    },
+    {
+      "block": 524,
+      "words": [
+        "cxxxvm.",
+        "7Lukexii.37.",
+        "ft.",
+        "lnxiii"
+      ]
+    },
+    {
+      "block": 529,
+      "words": [
+        "laaias"
+      ]
+    },
+    {
+      "block": 535,
+      "words": [
+        "ga!",
+        "01-dinary"
+      ]
+    },
+    {
+      "block": 545,
+      "words": [
+        "Avhich"
+      ]
+    },
+    {
+      "block": 546,
+      "words": [
+        "expain"
+      ]
+    },
+    {
+      "block": 549,
+      "words": [
+        "erud."
+      ]
+    },
+    {
+      "block": 553,
+      "words": [
+        "nincantlg\""
+      ]
+    },
+    {
+      "block": 558,
+      "words": [
+        "showbread,"
+      ]
+    },
+    {
+      "block": 563,
+      "words": [
+        "thinfis"
+      ]
+    },
+    {
+      "block": 566,
+      "words": [
+        "prehension,"
+      ]
+    },
+    {
+      "block": 570,
+      "words": [
+        "exh."
+      ]
+    },
+    {
+      "block": 574,
+      "words": [
+        "adminis-"
+      ]
+    },
+    {
+      "block": 575,
+      "words": [
+        "ceremo-"
+      ]
+    },
+    {
+      "block": 577,
+      "words": [
+        "invi-"
+      ]
+    },
+    {
+      "block": 579,
+      "words": [
+        "Flo."
+      ]
+    },
+    {
+      "block": 580,
+      "words": [
+        "admira-"
+      ]
+    },
+    {
+      "block": 586,
+      "words": [
+        "craments"
+      ]
+    },
+    {
+      "block": 601,
+      "words": [
+        "tne"
+      ]
+    },
+    {
+      "block": 603,
+      "words": [
+        "sacramen."
+      ]
+    },
+    {
+      "block": 610,
+      "words": [
+        "Simb."
+      ]
+    },
+    {
+      "block": 612,
+      "words": [
+        "charact."
+      ]
+    },
+    {
+      "block": 613,
+      "words": [
+        "municating",
+        "admi"
+      ]
+    },
+    {
+      "block": 615,
+      "words": [
+        "tne"
+      ]
+    },
+    {
+      "block": 617,
+      "words": [
+        "considerale"
+      ]
+    },
+    {
+      "block": 620,
+      "words": [
+        "antiquo"
+      ]
+    },
+    {
+      "block": 621,
+      "words": [
+        "fidu"
+      ]
+    },
+    {
+      "block": 627,
+      "words": [
+        "lumina.",
+        "Poedag."
+      ]
+    },
+    {
+      "block": 629,
+      "words": [
+        "revid."
+      ]
+    },
+    {
+      "block": 630,
+      "words": [
+        "tesumony"
+      ]
+    },
+    {
+      "block": 632,
+      "words": [
+        "Oceanus,"
+      ]
+    },
+    {
+      "block": 650,
+      "words": [
+        "the*Son"
+      ]
+    },
+    {
+      "block": 662,
+      "words": [
+        "moilj"
+      ]
+    },
+    {
+      "block": 665,
+      "words": [
+        "Eugenii.]"
+      ]
+    },
+    {
+      "block": 668,
+      "words": [
+        "Higinus.4"
+      ]
+    },
+    {
+      "block": 676,
+      "words": [
+        "multiplica-",
+        "ble"
+      ]
+    },
+    {
+      "block": 681,
+      "words": [
+        "cumcision,"
+      ]
+    },
+    {
+      "block": 682,
+      "words": [
+        "refor.",
+        "Matrim.]"
+      ]
+    },
+    {
+      "block": 683,
+      "words": [
+        "initiantur,"
+      ]
+    },
+    {
+      "block": 685,
+      "words": [
+        "Adamo",
+        "Milevit,"
+      ]
+    },
+    {
+      "block": 688,
+      "words": [
+        "cer-"
+      ]
+    },
+    {
+      "block": 691,
+      "words": [
+        "operib."
+      ]
+    },
+    {
+      "block": 694,
+      "words": [
+        "poen."
+      ]
+    },
+    {
+      "block": 697,
+      "words": [
+        "Oceanus,"
+      ]
+    },
+    {
+      "block": 698,
+      "words": [
+        "Concu"
+      ]
+    },
+    {
+      "block": 701,
+      "words": [
+        "baptismi",
+        "etl.",
+        "Vienn."
+      ]
+    },
+    {
+      "block": 704,
+      "words": [
+        "Duplisiu."
+      ]
+    },
+    {
+      "block": 706,
+      "words": [
+        "baptizatis"
+      ]
+    },
+    {
+      "block": 708,
+      "words": [
+        "debitæ",
+        "remittantur",
+        "concupis.",
+        "imponenda"
+      ]
+    },
+    {
+      "block": 710,
+      "words": [
+        "terri-"
+      ]
+    },
+    {
+      "block": 712,
+      "words": [
+        "ofhappi-"
+      ]
+    },
+    {
+      "block": 714,
+      "words": [
+        "mogt",
+        "gpiendij"
+      ]
+    },
+    {
+      "block": 716,
+      "words": [
+        "justific.",
+        "pecoat.",
+        "cocria"
+      ]
+    },
+    {
+      "block": 721,
+      "words": [
+        "Neoph.",
+        "haptis."
+      ]
+    },
+    {
+      "block": 722,
+      "words": [
+        "baptismum",
+        "capiti",
+        "connectamur,",
+        "voc."
+      ]
+    },
+    {
+      "block": 734,
+      "words": [
+        "Carlha.",
+        "Vien."
+      ]
+    },
+    {
+      "block": 736,
+      "words": [
+        "irregularitate",
+        "menlio,",
+        "apostat.",
+        "reit.",
+        "litterarum,"
+      ]
+    },
+    {
+      "block": 737,
+      "words": [
+        "iicra'"
+      ]
+    },
+    {
+      "block": 738,
+      "words": [
+        "hea-"
+      ]
+    },
+    {
+      "block": 744,
+      "words": [
+        "exor-",
+        "mys-",
+        "tical,"
+      ]
+    },
+    {
+      "block": 748,
+      "words": [
+        "exorcismis",
+        "Nupt.",
+        "concupis."
+      ]
+    },
+    {
+      "block": 749,
+      "words": [
+        "Parmenianum.]"
+      ]
+    },
+    {
+      "block": 753,
+      "words": [
+        "affir-",
+        "mative"
+      ]
+    },
+    {
+      "block": 754,
+      "words": [
+        "signo"
+      ]
+    },
+    {
+      "block": 761,
+      "words": [
+        "lation."
+      ]
+    },
+    {
+      "block": 770,
+      "words": [
+        "citato."
+      ]
+    },
+    {
+      "block": 771,
+      "words": [
+        "cereo",
+        "Nazian."
+      ]
+    },
+    {
+      "block": 772,
+      "words": [
+        "Eccle."
+      ]
+    },
+    {
+      "block": 778,
+      "words": [
+        "Confirma-",
+        "crament:"
+      ]
+    },
+    {
+      "block": 781,
+      "words": [
+        "initiantur."
+      ]
+    },
+    {
+      "block": 783,
+      "words": [
+        "Confirmationem",
+        "Psalmis"
+      ]
+    },
+    {
+      "block": 785,
+      "words": [
+        "encoun-"
+      ]
+    },
+    {
+      "block": 786,
+      "words": [
+        "ity"
+      ]
+    },
+    {
+      "block": 787,
+      "words": [
+        "nitude"
+      ]
+    },
+    {
+      "block": 788,
+      "words": [
+        "citato.]"
+      ]
+    },
+    {
+      "block": 789,
+      "words": [
+        "Laod."
+      ]
+    },
+    {
+      "block": 791,
+      "words": [
+        "Confirma-"
+      ]
+    },
+    {
+      "block": 792,
+      "words": [
+        "Laod."
+      ]
+    },
+    {
+      "block": 798,
+      "words": [
+        "tention"
+      ]
+    },
+    {
+      "block": 800,
+      "words": [
+        "ordinarium",
+        "Confirmationis",
+        "tradunt",
+        "Tusciee",
+        "Campaniee",
+        "Veren."
+      ]
+    },
+    {
+      "block": 809,
+      "words": [
+        "precipi-"
+      ]
+    },
+    {
+      "block": 810,
+      "words": [
+        "ble"
+      ]
+    },
+    {
+      "block": 811,
+      "words": [
+        "Wormaciense,",
+        "habentur",
+        "Conciliorum",
+        "cujusque",
+        "aetatem."
+      ]
+    },
+    {
+      "block": 822,
+      "words": [
+        "confir.]"
+      ]
+    },
+    {
+      "block": 823,
+      "words": [
+        "Emis."
+      ]
+    },
+    {
+      "block": 825,
+      "words": [
+        "SActsii.1.]"
+      ]
+    },
+    {
+      "block": 827,
+      "words": [
+        "Itsritesand"
+      ]
+    },
+    {
+      "block": 831,
+      "words": [
+        "Confirmationem",
+        "iterandam,",
+        "Consec.",
+        "Rhaban."
+      ]
+    },
+    {
+      "block": 838,
+      "words": [
+        "lence"
+      ]
+    },
+    {
+      "block": 841,
+      "words": [
+        "Emiss"
+      ]
+    },
+    {
+      "block": 842,
+      "words": [
+        "exposi-",
+        "bfmh'er",
+        "prac-",
+        "tice"
+      ]
+    },
+    {
+      "block": 847,
+      "words": [
+        "Nicoen."
+      ]
+    },
+    {
+      "block": 850,
+      "words": [
+        "dif-",
+        "craments",
+        "fected",
+        "administra-",
+        "lution",
+        "pyxis,"
+      ]
+    },
+    {
+      "block": 853,
+      "words": [
+        "Catec.",
+        "erud.",
+        "sensum",
+        "cilatus;",
+        "Lanfranci",
+        "Berengarium:"
+      ]
+    },
+    {
+      "block": 855,
+      "words": [
+        "Uvo"
+      ]
+    },
+    {
+      "block": 856,
+      "words": [
+        "myste-",
+        "threo"
+      ]
+    },
+    {
+      "block": 859,
+      "words": [
+        "oitatis",
+        "lem",
+        "Canonib.",
+        "colliguntur?",
+        "sacrem."
+      ]
+    },
+    {
+      "block": 868,
+      "words": [
+        "Alexandr.",
+        "Orthodoxos"
+      ]
+    },
+    {
+      "block": 869,
+      "words": [
+        "celebrat.",
+        "auctoritatam"
+      ]
+    },
+    {
+      "block": 870,
+      "words": [
+        "Math."
+      ]
+    },
+    {
+      "block": 876,
+      "words": [
+        "Cyp.",
+        "sacrif."
+      ]
+    },
+    {
+      "block": 887,
+      "words": [
+        "attinet,",
+        "prodit.",
+        "Hesich.",
+        "Calosorum",
+        "Hiear."
+      ]
+    },
+    {
+      "block": 892,
+      "words": [
+        "conse"
+      ]
+    },
+    {
+      "block": 914,
+      "words": [
+        "Euse.",
+        "Emiss.",
+        "Hycros."
+      ]
+    },
+    {
+      "block": 916,
+      "words": [
+        "Trinitat,"
+      ]
+    },
+    {
+      "block": 919,
+      "words": [
+        "plurim."
+      ]
+    },
+    {
+      "block": 922,
+      "words": [
+        "Hilaries,"
+      ]
+    },
+    {
+      "block": 925,
+      "words": [
+        "popul."
+      ]
+    },
+    {
+      "block": 926,
+      "words": [
+        "Antonium"
+      ]
+    },
+    {
+      "block": 930,
+      "words": [
+        "conse",
+        "tance."
+      ]
+    },
+    {
+      "block": 938,
+      "words": [
+        "suf",
+        "nimous.",
+        "conse-"
+      ]
+    },
+    {
+      "block": 942,
+      "words": [
+        "Eugenii",
+        "approbate]"
+      ]
+    },
+    {
+      "block": 947,
+      "words": [
+        "cration"
+      ]
+    },
+    {
+      "block": 949,
+      "words": [
+        "prurient"
+      ]
+    },
+    {
+      "block": 954,
+      "words": [
+        "Citatur"
+      ]
+    },
+    {
+      "block": 956,
+      "words": [
+        "IhTsacrai"
+      ]
+    },
+    {
+      "block": 959,
+      "words": [
+        "Eugen.]"
+      ]
+    },
+    {
+      "block": 961,
+      "words": [
+        "manducation"
+      ]
+    },
+    {
+      "block": 963,
+      "words": [
+        "Ub."
+      ]
+    },
+    {
+      "block": 974,
+      "words": [
+        "cessarily",
+        "mani-"
+      ]
+    },
+    {
+      "block": 978,
+      "words": [
+        "sacerdotic,"
+      ]
+    },
+    {
+      "block": 979,
+      "words": [
+        "rounicating"
+      ]
+    },
+    {
+      "block": 980,
+      "words": [
+        "dif",
+        "Sacramea"
+      ]
+    },
+    {
+      "block": 989,
+      "words": [
+        "preeparatione",
+        "agendo",
+        "cenit,",
+        "Temy-"
+      ]
+    },
+    {
+      "block": 994,
+      "words": [
+        "prepa-"
+      ]
+    },
+    {
+      "block": 999,
+      "words": [
+        "responsione"
+      ]
+    },
+    {
+      "block": 1001,
+      "words": [
+        "desumptus"
+      ]
+    },
+    {
+      "block": 1004,
+      "words": [
+        "onceayear"
+      ]
+    },
+    {
+      "block": 1006,
+      "words": [
+        "char't"
+      ]
+    },
+    {
+      "block": 1008,
+      "words": [
+        "frequentem",
+        "hortantur",
+        "rejectus",
+        "appendicem",
+        "tomi",
+        "eundem"
+      ]
+    },
+    {
+      "block": 1010,
+      "words": [
+        "communione"
+      ]
+    },
+    {
+      "block": 1011,
+      "words": [
+        "Agathensc"
+      ]
+    },
+    {
+      "block": 1013,
+      "words": [
+        "partici-"
+      ]
+    },
+    {
+      "block": 1014,
+      "words": [
+        "crament,",
+        "offi-",
+        "ciating"
+      ]
+    },
+    {
+      "block": 1015,
+      "words": [
+        "Citat."
+      ]
+    },
+    {
+      "block": 1016,
+      "words": [
+        "speciei",
+        "colliges",
+        "Pammach."
+      ]
+    },
+    {
+      "block": 1020,
+      "words": [
+        "fec'ed",
+        "Sanraments,"
+      ]
+    },
+    {
+      "block": 1025,
+      "words": [
+        "insti-"
+      ]
+    },
+    {
+      "block": 1026,
+      "words": [
+        "fected"
+      ]
+    },
+    {
+      "block": 1029,
+      "words": [
+        "s'acri-",
+        "tution",
+        "dech.\"3"
+      ]
+    },
+    {
+      "block": 1030,
+      "words": [
+        "Sacrif.",
+        "Smyrn.",
+        "sacrific."
+      ]
+    },
+    {
+      "block": 1036,
+      "words": [
+        "Timoth.",
+        "sacrif."
+      ]
+    },
+    {
+      "block": 1040,
+      "words": [
+        "cessity"
+      ]
+    },
+    {
+      "block": 1045,
+      "words": [
+        "Pacianus",
+        "libunum",
+        "Symproniam,",
+        "Euthymiurn,",
+        "Nyssenus",
+        "orationem",
+        "postrema",
+        "variarum,"
+      ],
+      "n": 17
+    },
+    {
+      "block": 1047,
+      "words": [
+        "ferent"
+      ]
+    },
+    {
+      "block": 1050,
+      "words": [
+        "pon.",
+        "poen.",
+        "poen."
+      ]
+    },
+    {
+      "block": 1051,
+      "words": [
+        "poen."
+      ]
+    },
+    {
+      "block": 1058,
+      "words": [
+        "cujt"
+      ]
+    },
+    {
+      "block": 1059,
+      "words": [
+        "dilfide"
+      ]
+    },
+    {
+      "block": 1061,
+      "words": [
+        "noc."
+      ]
+    },
+    {
+      "block": 1065,
+      "words": [
+        "repar."
+      ]
+    },
+    {
+      "block": 1073,
+      "words": [
+        "recon-"
+      ]
+    },
+    {
+      "block": 1075,
+      "words": [
+        "Demoph."
+      ]
+    },
+    {
+      "block": 1076,
+      "words": [
+        "iaterven-"
+      ]
+    },
+    {
+      "block": 1078,
+      "words": [
+        "pcenitent."
+      ]
+    },
+    {
+      "block": 1087,
+      "words": [
+        "ficiently"
+      ]
+    },
+    {
+      "block": 1088,
+      "words": [
+        "pcenit.",
+        "doctrin."
+      ]
+    },
+    {
+      "block": 1090,
+      "words": [
+        "trition",
+        "pe-"
+      ]
+    },
+    {
+      "block": 1092,
+      "words": [
+        "peenit."
+      ]
+    },
+    {
+      "block": 1095,
+      "words": [
+        "rence,",
+        "trition",
+        "unac-",
+        "rable:",
+        "Corozain,"
+      ]
+    },
+    {
+      "block": 1096,
+      "words": [
+        "Triden."
+      ]
+    },
+    {
+      "block": 1102,
+      "words": [
+        "dispo-",
+        "sitions"
+      ]
+    },
+    {
+      "block": 1110,
+      "words": [
+        "lutary"
+      ]
+    },
+    {
+      "block": 1111,
+      "words": [
+        "fession,"
+      ]
+    },
+    {
+      "block": 1116,
+      "words": [
+        "serin."
+      ]
+    },
+    {
+      "block": 1117,
+      "words": [
+        "adul."
+      ]
+    },
+    {
+      "block": 1118,
+      "words": [
+        "Eugenii."
+      ]
+    },
+    {
+      "block": 1120,
+      "words": [
+        "exagoreusis,\""
+      ]
+    },
+    {
+      "block": 1123,
+      "words": [
+        "agite."
+      ]
+    },
+    {
+      "block": 1125,
+      "words": [
+        "stituted"
+      ]
+    },
+    {
+      "block": 1126,
+      "words": [
+        "blished"
+      ]
+    },
+    {
+      "block": 1128,
+      "words": [
+        "pecatorum",
+        "docent"
+      ]
+    },
+    {
+      "block": 1133,
+      "words": [
+        "Aggrava-"
+      ]
+    },
+    {
+      "block": 1134,
+      "words": [
+        "\\yjth"
+      ]
+    },
+    {
+      "block": 1135,
+      "words": [
+        "venialia",
+        "dimittantur",
+        "Tolet."
+      ]
+    },
+    {
+      "block": 1137,
+      "words": [
+        "mordeat"
+      ]
+    },
+    {
+      "block": 1138,
+      "words": [
+        "percata",
+        "mortalia",
+        "oportere",
+        "Ecclesiast.",
+        "pluit",
+        "pcen."
+      ]
+    },
+    {
+      "block": 1139,
+      "words": [
+        "ft,.",
+        "coniHssioii"
+      ]
+    },
+    {
+      "block": 1144,
+      "words": [
+        "rvu"
+      ]
+    },
+    {
+      "block": 1145,
+      "words": [
+        "Johr"
+      ]
+    },
+    {
+      "block": 1149,
+      "words": [
+        "brevibus,"
+      ]
+    },
+    {
+      "block": 1161,
+      "words": [
+        "surate"
+      ]
+    },
+    {
+      "block": 1168,
+      "words": [
+        "prsesertim"
+      ]
+    },
+    {
+      "block": 1169,
+      "words": [
+        "Interum.",
+        "poen.",
+        "pcenitentiales",
+        "Mediolan.]"
+      ]
+    },
+    {
+      "block": 1174,
+      "words": [
+        "poen.",
+        "poen."
+      ]
+    },
+    {
+      "block": 1177,
+      "words": [
+        "hffic"
+      ]
+    },
+    {
+      "block": 1181,
+      "words": [
+        "justific."
+      ]
+    },
+    {
+      "block": 1190,
+      "words": [
+        "ual"
+      ]
+    },
+    {
+      "block": 1196,
+      "words": [
+        "bitrarily;",
+        "diously",
+        "pe-",
+        "nance,"
+      ]
+    },
+    {
+      "block": 1199,
+      "words": [
+        "ThisSacra-",
+        "trcme",
+        "Unc-",
+        "wi",
+        "rst"
+      ]
+    },
+    {
+      "block": 1200,
+      "words": [
+        "promul-"
+      ]
+    },
+    {
+      "block": 1203,
+      "words": [
+        "Hugon.",
+        "dedicat."
+      ]
+    },
+    {
+      "block": 1204,
+      "words": [
+        "Extreni.",
+        "Unc.",
+        "Cabilon.",
+        "Wormacience",
+        "Constan.",
+        "Floren.]"
+      ]
+    },
+    {
+      "block": 1211,
+      "words": [
+        "tration",
+        "ied"
+      ]
+    },
+    {
+      "block": 1227,
+      "words": [
+        "pco-",
+        "«nould",
+        "portance.",
+        "reli-"
+      ]
+    },
+    {
+      "block": 1229,
+      "words": [
+        "pru-"
+      ]
+    },
+    {
+      "block": 1230,
+      "words": [
+        "ecclesiaslico",
+        "videndum",
+        "sciendum",
+        "cujusque",
+        "reformatione;",
+        "altinet",
+        "ordinationibus",
+        "Anastasio"
+      ]
+    },
+    {
+      "block": 1232,
+      "words": [
+        "dignitate",
+        "Smyrn."
+      ]
+    },
+    {
+      "block": 1234,
+      "words": [
+        "Wazian."
+      ]
+    },
+    {
+      "block": 1243,
+      "words": [
+        "lio."
+      ]
+    },
+    {
+      "block": 1254,
+      "words": [
+        "extat"
+      ]
+    },
+    {
+      "block": 1255,
+      "words": [
+        "xMe"
+      ]
+    },
+    {
+      "block": 1263,
+      "words": [
+        "Rliaban.",
+        "institut"
+      ]
+    },
+    {
+      "block": 1266,
+      "words": [
+        "Ostiario",
+        "Tolet."
+      ]
+    },
+    {
+      "block": 1267,
+      "words": [
+        "Ostiar.",
+        "perlectis,"
+      ]
+    },
+    {
+      "block": 1281,
+      "words": [
+        "cruits,"
+      ]
+    },
+    {
+      "block": 1283,
+      "words": [
+        "cruits"
+      ]
+    },
+    {
+      "block": 1286,
+      "words": [
+        "Acolytis"
+      ]
+    },
+    {
+      "block": 1290,
+      "words": [
+        "Subdiaconis",
+        "Arelat."
+      ]
+    },
+    {
+      "block": 1291,
+      "words": [
+        "Eliber."
+      ]
+    },
+    {
+      "block": 1301,
+      "words": [
+        "Diaconis"
+      ]
+    },
+    {
+      "block": 1303,
+      "words": [
+        "mands",
+        "Osias,",
+        "secration"
+      ]
+    },
+    {
+      "block": 1307,
+      "words": [
+        "dif-",
+        "ent",
+        "wwer"
+      ]
+    },
+    {
+      "block": 1308,
+      "words": [
+        "Annivers.",
+        "ajohniii"
+      ]
+    },
+    {
+      "block": 1312,
+      "words": [
+        "primatu",
+        "Summi",
+        "Anacl.",
+        "crosancta.",
+        "Mediolanens.",
+        "citat",
+        "Chalced."
+      ]
+    },
+    {
+      "block": 1313,
+      "words": [
+        "Jf"
+      ]
+    },
+    {
+      "block": 1315,
+      "words": [
+        "cide"
+      ]
+    },
+    {
+      "block": 1316,
+      "words": [
+        "t'ons",
+        "bur-"
+      ]
+    },
+    {
+      "block": 1328,
+      "words": [
+        "holi-",
+        "8iredbyall.",
+        "M'y"
+      ]
+    },
+    {
+      "block": 1329,
+      "words": [
+        "'mjxm",
+        "ofmamaee"
+      ]
+    },
+    {
+      "block": 1338,
+      "words": [
+        "(conjugium)",
+        "conjugendo)",
+        "obnuberent)"
+      ]
+    },
+    {
+      "block": 1341,
+      "words": [
+        "nomin.",
+        "foemina,"
+      ]
+    },
+    {
+      "block": 1343,
+      "words": [
+        "evi-"
+      ]
+    },
+    {
+      "block": 1344,
+      "words": [
+        "lidity",
+        "mation"
+      ]
+    },
+    {
+      "block": 1348,
+      "words": [
+        "ble."
+      ]
+    },
+    {
+      "block": 1354,
+      "words": [
+        "dissolubility,"
+      ]
+    },
+    {
+      "block": 1360,
+      "words": [
+        "xk."
+      ]
+    },
+    {
+      "block": 1362,
+      "words": [
+        "perior",
+        "ori-"
+      ]
+    },
+    {
+      "block": 1367,
+      "words": [
+        "Monog."
+      ]
+    },
+    {
+      "block": 1370,
+      "words": [
+        "ble."
+      ]
+    },
+    {
+      "block": 1380,
+      "words": [
+        "adultress",
+        "adultress"
+      ]
+    },
+    {
+      "block": 1386,
+      "words": [
+        "protoparent,"
+      ]
+    },
+    {
+      "block": 1388,
+      "words": [
+        "Tul."
+      ]
+    },
+    {
+      "block": 1394,
+      "words": [
+        "suf-"
+      ]
+    },
+    {
+      "block": 1395,
+      "words": [
+        "admi",
+        "nistration",
+        "riage.]"
+      ]
+    },
+    {
+      "block": 1396,
+      "words": [
+        "concupis."
+      ]
+    },
+    {
+      "block": 1398,
+      "words": [
+        "aaa"
+      ]
+    },
+    {
+      "block": 1402,
+      "words": [
+        "matrimon."
+      ]
+    },
+    {
+      "block": 1404,
+      "words": [
+        "lovian.",
+        "totan",
+        "thori",
+        "immaculati.\"]"
+      ]
+    },
+    {
+      "block": 1409,
+      "words": [
+        "Deca",
+        "fheentire'"
+      ]
+    },
+    {
+      "block": 1410,
+      "words": [
+        "Imbodying"
+      ]
+    },
+    {
+      "block": 1411,
+      "words": [
+        "Qtisestio"
+      ]
+    },
+    {
+      "block": 1413,
+      "words": [
+        "hsob-",
+        "aw",
+        "tnan",
+        "servance."
+      ]
+    },
+    {
+      "block": 1427,
+      "words": [
+        "Magdal.]"
+      ]
+    },
+    {
+      "block": 1429,
+      "words": [
+        "promul-",
+        "gation"
+      ]
+    },
+    {
+      "block": 1430,
+      "words": [
+        "atten-",
+        "manded"
+      ]
+    },
+    {
+      "block": 1434,
+      "words": [
+        "on'the"
+      ]
+    },
+    {
+      "block": 1436,
+      "words": [
+        "*Lukevi.38."
+      ]
+    },
+    {
+      "block": 1438,
+      "words": [
+        "eartn'"
+      ]
+    },
+    {
+      "block": 1442,
+      "words": [
+        "particu-"
+      ]
+    },
+    {
+      "block": 1445,
+      "words": [
+        "Jere-"
+      ]
+    },
+    {
+      "block": 1446,
+      "words": [
+        "miah"
+      ]
+    },
+    {
+      "block": 1448,
+      "words": [
+        "jent"
+      ]
+    },
+    {
+      "block": 1453,
+      "words": [
+        "hocurately",
+        "ascommand"
+      ]
+    },
+    {
+      "block": 1454,
+      "words": [
+        "Joshue"
+      ]
+    },
+    {
+      "block": 1455,
+      "words": [
+        "Sacrif",
+        "Mamman:",
+        "Nazian."
+      ]
+    },
+    {
+      "block": 1458,
+      "words": [
+        "sume"
+      ]
+    },
+    {
+      "block": 1460,
+      "words": [
+        "Gangre,?"
+      ]
+    },
+    {
+      "block": 1469,
+      "words": [
+        "Nicasri."
+      ]
+    },
+    {
+      "block": 1470,
+      "words": [
+        "Gangr.",
+        "superbiam.]"
+      ]
+    },
+    {
+      "block": 1471,
+      "words": [
+        "Chalced.",
+        "Geron."
+      ]
+    },
+    {
+      "block": 1473,
+      "words": [
+        "praspar."
+      ]
+    },
+    {
+      "block": 1479,
+      "words": [
+        "gustine"
+      ]
+    },
+    {
+      "block": 1480,
+      "words": [
+        "hibit"
+      ]
+    },
+    {
+      "block": 1484,
+      "words": [
+        "preceptorum",
+        "distinctione"
+      ]
+    },
+    {
+      "block": 1488,
+      "words": [
+        "theKo",
+        "ortrod.",
+        "Nicsen."
+      ]
+    },
+    {
+      "block": 1500,
+      "words": [
+        "imaginum",
+        "Niccen.",
+        "tripart,"
+      ]
+    },
+    {
+      "block": 1505,
+      "words": [
+        "sextam",
+        "Gentiliac.",
+        "Barlaham,",
+        "Hippolyt."
+      ]
+    },
+    {
+      "block": 1515,
+      "words": [
+        "\"Jj"
+      ]
+    },
+    {
+      "block": 1516,
+      "words": [
+        "superadd"
+      ]
+    },
+    {
+      "block": 1517,
+      "words": [
+        "Extat"
+      ]
+    },
+    {
+      "block": 1528,
+      "words": [
+        "prtecepto"
+      ]
+    },
+    {
+      "block": 1529,
+      "words": [
+        "explana-",
+        "cept."
+      ]
+    },
+    {
+      "block": 1531,
+      "words": [
+        "noured."
+      ]
+    },
+    {
+      "block": 1532,
+      "words": [
+        "tude.",
+        "hp"
+      ]
+    },
+    {
+      "block": 1545,
+      "words": [
+        "ditisaa",
+        "s'halt"
+      ]
+    },
+    {
+      "block": 1551,
+      "words": [
+        "vio-"
+      ]
+    },
+    {
+      "block": 1559,
+      "words": [
+        "jurat",
+        "proximo"
+      ]
+    },
+    {
+      "block": 1569,
+      "words": [
+        "fafthful"
+      ]
+    },
+    {
+      "block": 1579,
+      "words": [
+        "consectary",
+        "produc-"
+      ]
+    },
+    {
+      "block": 1581,
+      "words": [
+        "ciborum",
+        "delectu",
+        "capitib.]"
+      ]
+    },
+    {
+      "block": 1582,
+      "words": [
+        "whatitdif-."
+      ]
+    },
+    {
+      "block": 1585,
+      "words": [
+        "libellum",
+        "Borrom",
+        "Mediol.",
+        "Bononiens."
+      ]
+    },
+    {
+      "block": 1586,
+      "words": [
+        "mands"
+      ]
+    },
+    {
+      "block": 1590,
+      "words": [
+        "Cyp."
+      ]
+    },
+    {
+      "block": 1608,
+      "words": [
+        "bj*th",
+        "wljy"
+      ]
+    },
+    {
+      "block": 1613,
+      "words": [
+        "orce",
+        "tnese",
+        "wortls:"
+      ]
+    },
+    {
+      "block": 1617,
+      "words": [
+        "fm\""
+      ]
+    },
+    {
+      "block": 1618,
+      "words": [
+        "ployed"
+      ]
+    },
+    {
+      "block": 1620,
+      "words": [
+        "iorget"
+      ]
+    },
+    {
+      "block": 1621,
+      "words": [
+        "mable"
+      ]
+    },
+    {
+      "block": 1622,
+      "words": [
+        "Tribur.",
+        "celebrandas,"
+      ]
+    },
+    {
+      "block": 1623,
+      "words": [
+        "quotidien.]"
+      ]
+    },
+    {
+      "block": 1624,
+      "words": [
+        "interroga.]"
+      ]
+    },
+    {
+      "block": 1629,
+      "words": [
+        "Titul.",
+        "Matisc."
+      ]
+    },
+    {
+      "block": 1630,
+      "words": [
+        "Tribur."
+      ]
+    },
+    {
+      "block": 1635,
+      "words": [
+        "imme-"
+      ]
+    },
+    {
+      "block": 1636,
+      "words": [
+        "lati-"
+      ]
+    },
+    {
+      "block": 1638,
+      "words": [
+        "doctrin."
+      ]
+    },
+    {
+      "block": 1642,
+      "words": [
+        "Alexan."
+      ]
+    },
+    {
+      "block": 1644,
+      "words": [
+        "preecepto."
+      ]
+    },
+    {
+      "block": 1654,
+      "words": [
+        "Rechabites,"
+      ]
+    },
+    {
+      "block": 1655,
+      "words": [
+        "Antonium"
+      ]
+    },
+    {
+      "block": 1660,
+      "words": [
+        "Subveniendum",
+        "parentum",
+        "Gangr."
+      ]
+    },
+    {
+      "block": 1664,
+      "words": [
+        "sitten"
+      ]
+    },
+    {
+      "block": 1665,
+      "words": [
+        "immitigable,"
+      ]
+    },
+    {
+      "block": 1666,
+      "words": [
+        "servance"
+      ]
+    },
+    {
+      "block": 1668,
+      "words": [
+        "solvendas",
+        "Matiscon.]"
+      ]
+    },
+    {
+      "block": 1669,
+      "words": [
+        "Forojul.",
+        "ultiin.",
+        "pita"
+      ]
+    },
+    {
+      "block": 1671,
+      "words": [
+        "°\",d'ltifui"
+      ]
+    },
+    {
+      "block": 1672,
+      "words": [
+        "remunerate",
+        "chaseth"
+      ]
+    },
+    {
+      "block": 1673,
+      "words": [
+        "»lTim.",
+        "ajobiii."
+      ]
+    },
+    {
+      "block": 1681,
+      "words": [
+        "citement"
+      ]
+    },
+    {
+      "block": 1682,
+      "words": [
+        "2£xod."
+      ]
+    },
+    {
+      "block": 1684,
+      "words": [
+        "datory...."
+      ]
+    },
+    {
+      "block": 1688,
+      "words": [
+        "citat",
+        "occidendis.",
+        "iniquitatis."
+      ]
+    },
+    {
+      "block": 1690,
+      "words": [
+        "citatus"
+      ]
+    },
+    {
+      "block": 1692,
+      "words": [
+        "cept",
+        "gation,",
+        "indi-"
+      ]
+    },
+    {
+      "block": 1693,
+      "words": [
+        "ml..."
+      ]
+    },
+    {
+      "block": 1695,
+      "words": [
+        "occidendis."
+      ]
+    },
+    {
+      "block": 1696,
+      "words": [
+        "propense"
+      ]
+    },
+    {
+      "block": 1701,
+      "words": [
+        "jn-",
+        "rity"
+      ]
+    },
+    {
+      "block": 1704,
+      "words": [
+        "Corxiii."
+      ]
+    },
+    {
+      "block": 1707,
+      "words": [
+        "ticular",
+        "Labeans,"
+      ]
+    },
+    {
+      "block": 1711,
+      "words": [
+        "citantur"
+      ]
+    },
+    {
+      "block": 1713,
+      "words": [
+        "phrensied"
+      ]
+    },
+    {
+      "block": 1715,
+      "words": [
+        "\"°™\"eof"
+      ]
+    },
+    {
+      "block": 1717,
+      "words": [
+        "leditur"
+      ]
+    },
+    {
+      "block": 1729,
+      "words": [
+        "casion"
+      ]
+    },
+    {
+      "block": 1731,
+      "words": [
+        "brose,2"
+      ]
+    },
+    {
+      "block": 1732,
+      "words": [
+        "meretrices;"
+      ]
+    },
+    {
+      "block": 1733,
+      "words": [
+        "incip.",
+        "superiore",
+        "officior."
+      ]
+    },
+    {
+      "block": 1745,
+      "words": [
+        "tian,"
+      ]
+    },
+    {
+      "block": 1748,
+      "words": [
+        "crimi-",
+        "tyofitspu-",
+        "Sichemites,8",
+        "Benjamites;*"
+      ]
+    },
+    {
+      "block": 1755,
+      "words": [
+        "eenceof\"",
+        "ilesh."
+      ]
+    },
+    {
+      "block": 1758,
+      "words": [
+        "il*G"
+      ]
+    },
+    {
+      "block": 1760,
+      "words": [
+        "sSKingsxi]"
+      ]
+    },
+    {
+      "block": 1768,
+      "words": [
+        "curet,",
+        "Sacrosancto",
+        "Tridentino",
+        "religioseque",
+        "constitituta",
+        "serventur."
+      ]
+    },
+    {
+      "block": 1770,
+      "words": [
+        "Monog."
+      ]
+    },
+    {
+      "block": 1775,
+      "words": [
+        "bition,",
+        "mandment."
+      ]
+    },
+    {
+      "block": 1779,
+      "words": [
+        "perty,"
+      ]
+    },
+    {
+      "block": 1780,
+      "words": [
+        "tioriect"
+      ]
+    },
+    {
+      "block": 1781,
+      "words": [
+        "Iy"
+      ]
+    },
+    {
+      "block": 1783,
+      "words": [
+        "nessofthe"
+      ]
+    },
+    {
+      "block": 1784,
+      "words": [
+        "meretrices.]"
+      ]
+    },
+    {
+      "block": 1785,
+      "words": [
+        "pccnale.]"
+      ]
+    },
+    {
+      "block": 1790,
+      "words": [
+        "Habaccuc:",
+        "heapeth",
+        "sextary"
+      ]
+    },
+    {
+      "block": 1796,
+      "words": [
+        "nL"
+      ]
+    },
+    {
+      "block": 1804,
+      "words": [
+        "imperantes\")",
+        "(\"suasores\")",
+        "(\"consentientes\")",
+        "(“participantes”)",
+        "prohi-",
+        "approbantes\")"
+      ]
+    },
+    {
+      "block": 1805,
+      "words": [
+        "titulum",
+        "Decretalibus"
+      ]
+    },
+    {
+      "block": 1807,
+      "words": [
+        "pignor."
+      ]
+    },
+    {
+      "block": 1810,
+      "words": [
+        "eleemosyn.]"
+      ]
+    },
+    {
+      "block": 1811,
+      "words": [
+        "Math."
+      ]
+    },
+    {
+      "block": 1818,
+      "words": [
+        "gene-",
+        "rosity"
+      ]
+    },
+    {
+      "block": 1819,
+      "words": [
+        "Isuias:"
+      ]
+    },
+    {
+      "block": 1821,
+      "words": [
+        "Taron.",
+        "Aqnisgr."
+      ]
+    },
+    {
+      "block": 1822,
+      "words": [
+        "cestral"
+      ]
+    },
+    {
+      "block": 1823,
+      "words": [
+        "nity"
+      ]
+    },
+    {
+      "block": 1825,
+      "words": [
+        "liquidate"
+      ]
+    },
+    {
+      "block": 1829,
+      "words": [
+        "datory",
+        "prohibi"
+      ]
+    },
+    {
+      "block": 1836,
+      "words": [
+        "tle"
+      ]
+    },
+    {
+      "block": 1839,
+      "words": [
+        "felw",
+        "njony",
+        "subornation;"
+      ]
+    },
+    {
+      "block": 1840,
+      "words": [
+        "cus,",
+        "ictf"
+      ]
+    },
+    {
+      "block": 1841,
+      "words": [
+        "hibits"
+      ]
+    },
+    {
+      "block": 1843,
+      "words": [
+        "Crescentium."
+      ]
+    },
+    {
+      "block": 1848,
+      "words": [
+        "Merob,"
+      ]
+    },
+    {
+      "block": 1850,
+      "words": [
+        "Nepotianum",
+        "Eugen."
+      ]
+    },
+    {
+      "block": 1860,
+      "words": [
+        "libellis",
+        "famosis",
+        "Bullam",
+        "datain",
+        "Bullam",
+        "Gregori",
+        "datam"
+      ]
+    },
+    {
+      "block": 1871,
+      "words": [
+        "citabatur"
+      ]
+    },
+    {
+      "block": 1872,
+      "words": [
+        "Onsolici",
+        "t'ffi"
+      ]
+    },
+    {
+      "block": 1873,
+      "words": [
+        "ulti-",
+        "inately"
+      ]
+    },
+    {
+      "block": 1876,
+      "words": [
+        "conse-"
+      ]
+    },
+    {
+      "block": 1877,
+      "words": [
+        "gy"
+      ]
+    },
+    {
+      "block": 1880,
+      "words": [
+        "inveteracy"
+      ]
+    },
+    {
+      "block": 1887,
+      "words": [
+        "cacy"
+      ]
+    },
+    {
+      "block": 1902,
+      "words": [
+        "hibitory",
+        "cupiscence"
+      ]
+    },
+    {
+      "block": 1905,
+      "words": [
+        "piscence"
+      ]
+    },
+    {
+      "block": 1906,
+      "words": [
+        "niitted."
+      ]
+    },
+    {
+      "block": 1909,
+      "words": [
+        "grie-",
+        "oflne",
+        "rnu"
+      ]
+    },
+    {
+      "block": 1910,
+      "words": [
+        "1,1)orhlg"
+      ]
+    },
+    {
+      "block": 1924,
+      "words": [
+        "Demetriadem,",
+        "Hedebiam"
+      ]
+    },
+    {
+      "block": 1925,
+      "words": [
+        "Pammach.",
+        "fusius"
+      ]
+    },
+    {
+      "block": 1926,
+      "words": [
+        "Mandatory",
+        "inordinacy"
+      ]
+    },
+    {
+      "block": 1927,
+      "words": [
+        "insepa-",
+        "rable"
+      ]
+    },
+    {
+      "block": 1928,
+      "words": [
+        "concu-",
+        "piscence,",
+        "litiga-",
+        "mandment."
+      ]
+    },
+    {
+      "block": 1929,
+      "words": [
+        "Priscam.”",
+        "institut."
+      ]
+    },
+    {
+      "block": 1941,
+      "words": [
+        "Uohn",
+        "vation."
+      ]
+    },
+    {
+      "block": 1946,
+      "words": [
+        "feady"
+      ]
+    },
+    {
+      "block": 1949,
+      "words": [
+        "tem"
+      ]
+    },
+    {
+      "block": 1951,
+      "words": [
+        "definitione"
+      ]
+    },
+    {
+      "block": 1960,
+      "words": [
+        "GodThow"
+      ]
+    },
+    {
+      "block": 1961,
+      "words": [
+        "\"dirigatur"
+      ]
+    },
+    {
+      "block": 1966,
+      "words": [
+        "ft."
+      ]
+    },
+    {
+      "block": 1979,
+      "words": [
+        "schis"
+      ]
+    },
+    {
+      "block": 1980,
+      "words": [
+        "advan-"
+      ]
+    },
+    {
+      "block": 1983,
+      "words": [
+        "Coelestinum"
+      ]
+    },
+    {
+      "block": 1984,
+      "words": [
+        "Ciron.",
+        "castit.",
+        "monog."
+      ]
+    },
+    {
+      "block": 1990,
+      "words": [
+        "tage"
+      ]
+    },
+    {
+      "block": 1997,
+      "words": [
+        "tlon",
+        "oppo"
+      ]
+    },
+    {
+      "block": 2014,
+      "words": [
+        "tegros;"
+      ]
+    },
+    {
+      "block": 2015,
+      "words": [
+        "hea-"
+      ]
+    },
+    {
+      "block": 2016,
+      "words": [
+        "fivpocntG"
+      ]
+    },
+    {
+      "block": 2025,
+      "words": [
+        "prefator"
+      ]
+    },
+    {
+      "block": 2026,
+      "words": [
+        "septimi"
+      ]
+    },
+    {
+      "block": 2027,
+      "words": [
+        "Orationem",
+        "explicant",
+        "Hierosp.",
+        "Mystag.",
+        "opuscul."
+      ]
+    },
+    {
+      "block": 2032,
+      "words": [
+        "tr'ri"
+      ]
+    },
+    {
+      "block": 2033,
+      "words": [
+        "guar-"
+      ]
+    },
+    {
+      "block": 2036,
+      "words": [
+        "jn",
+        "jecige"
+      ]
+    },
+    {
+      "block": 2038,
+      "words": [
+        "creatione",
+        "redi",
+        "articulum"
+      ]
+    },
+    {
+      "block": 2039,
+      "words": [
+        "irrecoverably?"
+      ]
+    },
+    {
+      "block": 2040,
+      "words": [
+        "Habaccuc,"
+      ]
+    },
+    {
+      "block": 2042,
+      "words": [
+        "Ixxvi."
+      ]
+    },
+    {
+      "block": 2066,
+      "words": [
+        "imperfecti"
+      ]
+    },
+    {
+      "block": 2067,
+      "words": [
+        "icr'the\"1"
+      ]
+    },
+    {
+      "block": 2068,
+      "words": [
+        "\"Wno"
+      ]
+    },
+    {
+      "block": 2074,
+      "words": [
+        "stituting"
+      ]
+    },
+    {
+      "block": 2077,
+      "words": [
+        "effable"
+      ]
+    },
+    {
+      "block": 2091,
+      "words": [
+        "exhaustless"
+      ]
+    },
+    {
+      "block": 2096,
+      "words": [
+        "ofGod.\""
+      ]
+    },
+    {
+      "block": 2099,
+      "words": [
+        "brevit."
+      ]
+    },
+    {
+      "block": 2110,
+      "words": [
+        "Epn."
+      ]
+    },
+    {
+      "block": 2114,
+      "words": [
+        "Ixiv."
+      ]
+    },
+    {
+      "block": 2115,
+      "words": [
+        "Diffiding"
+      ]
+    },
+    {
+      "block": 2116,
+      "words": [
+        "invi-",
+        "sible"
+      ]
+    },
+    {
+      "block": 2120,
+      "words": [
+        "pe-"
+      ]
+    },
+    {
+      "block": 2123,
+      "words": [
+        "\"Hwtmaoa"
+      ]
+    },
+    {
+      "block": 2131,
+      "words": [
+        "rhy"
+      ]
+    },
+    {
+      "block": 2132,
+      "words": [
+        "signi,\")"
+      ]
+    },
+    {
+      "block": 2133,
+      "words": [
+        "lovin.",
+        "Iferesi,"
+      ]
+    },
+    {
+      "block": 2135,
+      "words": [
+        "holi-"
+      ]
+    },
+    {
+      "block": 2136,
+      "words": [
+        "iervent"
+      ]
+    },
+    {
+      "block": 2137,
+      "words": [
+        "ourdeteslii-",
+        "Ihe"
+      ]
+    },
+    {
+      "block": 2145,
+      "words": [
+        "sient"
+      ]
+    },
+    {
+      "block": 2153,
+      "words": [
+        "Godhowto"
+      ]
+    },
+    {
+      "block": 2154,
+      "words": [
+        "tation;"
+      ]
+    },
+    {
+      "block": 2173,
+      "words": [
+        "crite-",
+        "ulti-"
+      ]
+    },
+    {
+      "block": 2175,
+      "words": [
+        "protoparent",
+        "thestateof.,.,"
+      ]
+    },
+    {
+      "block": 2181,
+      "words": [
+        "iGen.",
+        "cxxvj."
+      ]
+    },
+    {
+      "block": 2182,
+      "words": [
+        "Elizeus",
+        "tle:"
+      ]
+    },
+    {
+      "block": 2205,
+      "words": [
+        "variorum,"
+      ]
+    },
+    {
+      "block": 2208,
+      "words": [
+        "citatis"
+      ]
+    },
+    {
+      "block": 2210,
+      "words": [
+        "empha",
+        "sideration"
+      ]
+    },
+    {
+      "block": 2213,
+      "words": [
+        "loveof"
+      ]
+    },
+    {
+      "block": 2218,
+      "words": [
+        "mentofour"
+      ]
+    },
+    {
+      "block": 2221,
+      "words": [
+        "Milev.",
+        "justificatione"
+      ]
+    },
+    {
+      "block": 2229,
+      "words": [
+        "svvi."
+      ]
+    },
+    {
+      "block": 2232,
+      "words": [
+        "Jobxli.25.]"
+      ]
+    },
+    {
+      "block": 2234,
+      "words": [
+        "Utilityof"
+      ]
+    },
+    {
+      "block": 2235,
+      "words": [
+        "peti-"
+      ]
+    },
+    {
+      "block": 2242,
+      "words": [
+        "dif-"
+      ]
+    },
+    {
+      "block": 2244,
+      "words": [
+        "liquidate"
+      ]
+    },
+    {
+      "block": 2248,
+      "words": [
+        "iree"
+      ]
+    },
+    {
+      "block": 2255,
+      "words": [
+        "tian.",
+        "dispo"
+      ]
+    },
+    {
+      "block": 2256,
+      "words": [
+        "strug"
+      ]
+    },
+    {
+      "block": 2258,
+      "words": [
+        "aretom'lke.,,,,,"
+      ]
+    },
+    {
+      "block": 2262,
+      "words": [
+        "Nebuchodonoser,"
+      ]
+    },
+    {
+      "block": 2270,
+      "words": [
+        "immitigable"
+      ]
+    },
+    {
+      "block": 2303,
+      "words": [
+        "Susannah,"
+      ]
+    },
+    {
+      "block": 2309,
+      "words": [
+        "Apo"
+      ]
+    },
+    {
+      "block": 2310,
+      "words": [
+        "wecando",
+        "upholdeth"
+      ]
+    },
+    {
+      "block": 2324,
+      "words": [
+        "rrll."
+      ]
+    },
+    {
+      "block": 2327,
+      "words": [
+        "citat.",
+        "Ixxxii."
+      ]
+    },
+    {
+      "block": 2336,
+      "words": [
+        "Sichimites"
+      ]
+    },
+    {
+      "block": 2340,
+      "words": [
+        "nof"
+      ]
+    },
+    {
+      "block": 2344,
+      "words": [
+        "Ecclesiast."
+      ]
+    },
+    {
+      "block": 2352,
+      "words": [
+        "reveren-",
+        "tial"
+      ]
+    },
+    {
+      "block": 2362,
+      "words": [
+        "ipeo,"
+      ]
+    }
+  ],
+  "corrections": 158,
+  "correctionList": [
+    {
+      "ocr": "Cate",
+      "reading": "Cafe"
+    },
+    {
+      "ocr": "Aquiieia",
+      "reading": "Aquileia"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "tles",
+      "reading": "ties"
+    },
+    {
+      "ocr": "tles",
+      "reading": "ties"
+    },
+    {
+      "ocr": "dence",
+      "reading": "deuce"
+    },
+    {
+      "ocr": "vili",
+      "reading": "viii"
+    },
+    {
+      "ocr": "tence",
+      "reading": "fence"
+    },
+    {
+      "ocr": "cate",
+      "reading": "cafe"
+    },
+    {
+      "ocr": "rior",
+      "reading": "nor"
+    },
+    {
+      "ocr": "antl",
+      "reading": "anti"
+    },
+    {
+      "ocr": "wornb",
+      "reading": "womb"
+    },
+    {
+      "ocr": "isajah",
+      "reading": "isaiah"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "J0hn",
+      "reading": "John"
+    },
+    {
+      "ocr": "clamned",
+      "reading": "damned"
+    },
+    {
+      "ocr": "trom",
+      "reading": "from"
+    },
+    {
+      "ocr": "rior",
+      "reading": "nor"
+    },
+    {
+      "ocr": "Chnst",
+      "reading": "Christ"
+    },
+    {
+      "ocr": "ticle",
+      "reading": "tide"
+    },
+    {
+      "ocr": "xlvj",
+      "reading": "xlvi"
+    },
+    {
+      "ocr": "SlTTETH",
+      "reading": "SiTTETH"
+    },
+    {
+      "ocr": "tles",
+      "reading": "ties"
+    },
+    {
+      "ocr": "func",
+      "reading": "tunc"
+    },
+    {
+      "ocr": "aiso",
+      "reading": "also"
+    },
+    {
+      "ocr": "Trini",
+      "reading": "Trim"
+    },
+    {
+      "ocr": "tran",
+      "reading": "fran"
+    },
+    {
+      "ocr": "syna",
+      "reading": "syria"
+    },
+    {
+      "ocr": "tles",
+      "reading": "ties"
+    },
+    {
+      "ocr": "tles",
+      "reading": "ties"
+    },
+    {
+      "ocr": "deli",
+      "reading": "dell"
+    },
+    {
+      "ocr": "nnity",
+      "reading": "unity"
+    },
+    {
+      "ocr": "poemt",
+      "reading": "poenit"
+    },
+    {
+      "ocr": "ceiestial",
+      "reading": "celestial"
+    },
+    {
+      "ocr": "mili",
+      "reading": "mill"
+    },
+    {
+      "ocr": "aecompanied",
+      "reading": "accompanied"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "effeets",
+      "reading": "effects"
+    },
+    {
+      "ocr": "sanc",
+      "reading": "sane"
+    },
+    {
+      "ocr": "terior",
+      "reading": "tenor"
+    },
+    {
+      "ocr": "tles",
+      "reading": "ties"
+    },
+    {
+      "ocr": "tiie",
+      "reading": "tile"
+    },
+    {
+      "ocr": "Thom",
+      "reading": "Thorn"
+    },
+    {
+      "ocr": "Jolin",
+      "reading": "John"
+    },
+    {
+      "ocr": "vvhy",
+      "reading": "why"
+    },
+    {
+      "ocr": "saer",
+      "reading": "sacr"
+    },
+    {
+      "ocr": "sanc",
+      "reading": "sane"
+    },
+    {
+      "ocr": "tles",
+      "reading": "ties"
+    },
+    {
+      "ocr": "contraets",
+      "reading": "contracts"
+    },
+    {
+      "ocr": "posnit",
+      "reading": "posuit"
+    },
+    {
+      "ocr": "Thom",
+      "reading": "Thorn"
+    },
+    {
+      "ocr": "Thom",
+      "reading": "Thorn"
+    },
+    {
+      "ocr": "Conies",
+      "reading": "Comes"
+    },
+    {
+      "ocr": "sanc",
+      "reading": "sane"
+    },
+    {
+      "ocr": "nion",
+      "reading": "mon"
+    },
+    {
+      "ocr": "Thom",
+      "reading": "Thorn"
+    },
+    {
+      "ocr": "tive",
+      "reading": "five"
+    },
+    {
+      "ocr": "sacrarn",
+      "reading": "sacram"
+    },
+    {
+      "ocr": "gjve",
+      "reading": "give"
+    },
+    {
+      "ocr": "Antiocli",
+      "reading": "Antioch"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "curi",
+      "reading": "curl"
+    },
+    {
+      "ocr": "Triri",
+      "reading": "Trin"
+    },
+    {
+      "ocr": "ference",
+      "reading": "terence"
+    },
+    {
+      "ocr": "Thom",
+      "reading": "Thorn"
+    },
+    {
+      "ocr": "Thom",
+      "reading": "Thorn"
+    },
+    {
+      "ocr": "corisecr",
+      "reading": "consecr"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "disquisjtion",
+      "reading": "disquisition"
+    },
+    {
+      "ocr": "hapt",
+      "reading": "bapt"
+    },
+    {
+      "ocr": "etiarn",
+      "reading": "etiam"
+    },
+    {
+      "ocr": "pocnit",
+      "reading": "poenit"
+    },
+    {
+      "ocr": "ehange",
+      "reading": "change"
+    },
+    {
+      "ocr": "tran",
+      "reading": "fran"
+    },
+    {
+      "ocr": "unvvorthiness",
+      "reading": "unworthiness"
+    },
+    {
+      "ocr": "verhis",
+      "reading": "verbis"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "ixxviii",
+      "reading": "lxxviii"
+    },
+    {
+      "ocr": "contntion",
+      "reading": "contrition"
+    },
+    {
+      "ocr": "instrueted",
+      "reading": "instructed"
+    },
+    {
+      "ocr": "pern",
+      "reading": "peru"
+    },
+    {
+      "ocr": "posnit",
+      "reading": "posuit"
+    },
+    {
+      "ocr": "conscjences",
+      "reading": "consciences"
+    },
+    {
+      "ocr": "poeriit",
+      "reading": "poenit"
+    },
+    {
+      "ocr": "eareful",
+      "reading": "careful"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "onic",
+      "reading": "onie"
+    },
+    {
+      "ocr": "posnit",
+      "reading": "posuit"
+    },
+    {
+      "ocr": "fjrst",
+      "reading": "first"
+    },
+    {
+      "ocr": "tles",
+      "reading": "ties"
+    },
+    {
+      "ocr": "sanc",
+      "reading": "sane"
+    },
+    {
+      "ocr": "thls",
+      "reading": "this"
+    },
+    {
+      "ocr": "Euseh",
+      "reading": "Euseb"
+    },
+    {
+      "ocr": "dence",
+      "reading": "deuce"
+    },
+    {
+      "ocr": "ference",
+      "reading": "terence"
+    },
+    {
+      "ocr": "iristit",
+      "reading": "instit"
+    },
+    {
+      "ocr": "cate",
+      "reading": "cafe"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "iliud",
+      "reading": "illud"
+    },
+    {
+      "ocr": "ixii",
+      "reading": "lxii"
+    },
+    {
+      "ocr": "tlie",
+      "reading": "the"
+    },
+    {
+      "ocr": "vvas",
+      "reading": "was"
+    },
+    {
+      "ocr": "bour",
+      "reading": "hour"
+    },
+    {
+      "ocr": "Thom",
+      "reading": "Thorn"
+    },
+    {
+      "ocr": "Lavv",
+      "reading": "Law"
+    },
+    {
+      "ocr": "ixviii",
+      "reading": "lxviii"
+    },
+    {
+      "ocr": "xxxjii",
+      "reading": "xxxiii"
+    },
+    {
+      "ocr": "ference",
+      "reading": "terence"
+    },
+    {
+      "ocr": "etiarn",
+      "reading": "etiam"
+    },
+    {
+      "ocr": "Thom",
+      "reading": "Thorn"
+    },
+    {
+      "ocr": "dient",
+      "reading": "client"
+    },
+    {
+      "ocr": "xviij",
+      "reading": "xviii"
+    },
+    {
+      "ocr": "nion",
+      "reading": "mon"
+    },
+    {
+      "ocr": "Thom",
+      "reading": "Thorn"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "morai",
+      "reading": "moral"
+    },
+    {
+      "ocr": "tences",
+      "reading": "fences"
+    },
+    {
+      "ocr": "oniy",
+      "reading": "only"
+    },
+    {
+      "ocr": "Ilie",
+      "reading": "Ille"
+    },
+    {
+      "ocr": "whicli",
+      "reading": "which"
+    },
+    {
+      "ocr": "Aritioch",
+      "reading": "Antioch"
+    },
+    {
+      "ocr": "suaded",
+      "reading": "shaded"
+    },
+    {
+      "ocr": "glve",
+      "reading": "give"
+    },
+    {
+      "ocr": "ixvi",
+      "reading": "lxvi"
+    },
+    {
+      "ocr": "Thom",
+      "reading": "Thorn"
+    },
+    {
+      "ocr": "viij",
+      "reading": "viii"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "Thom",
+      "reading": "Thorn"
+    },
+    {
+      "ocr": "eriminal",
+      "reading": "criminal"
+    },
+    {
+      "ocr": "bour's",
+      "reading": "hour's"
+    },
+    {
+      "ocr": "witli",
+      "reading": "with"
+    },
+    {
+      "ocr": "perfeet",
+      "reading": "perfect"
+    },
+    {
+      "ocr": "ixxv",
+      "reading": "lxxv"
+    },
+    {
+      "ocr": "resistetli",
+      "reading": "resisteth"
+    },
+    {
+      "ocr": "dence",
+      "reading": "deuce"
+    },
+    {
+      "ocr": "Thom",
+      "reading": "Thorn"
+    },
+    {
+      "ocr": "Thom",
+      "reading": "Thorn"
+    },
+    {
+      "ocr": "dence",
+      "reading": "deuce"
+    },
+    {
+      "ocr": "Epli",
+      "reading": "Eph"
+    },
+    {
+      "ocr": "sanc",
+      "reading": "sane"
+    },
+    {
+      "ocr": "xxji",
+      "reading": "xxii"
+    },
+    {
+      "ocr": "tiie",
+      "reading": "tile"
+    },
+    {
+      "ocr": "thjs",
+      "reading": "this"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "tran",
+      "reading": "fran"
+    },
+    {
+      "ocr": "Tlie",
+      "reading": "The"
+    },
+    {
+      "ocr": "slon",
+      "reading": "sion"
+    },
+    {
+      "ocr": "ixxvi",
+      "reading": "lxxvi"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "j",
+      "reading": ";"
+    },
+    {
+      "ocr": "tnis",
+      "reading": "tuis"
+    },
+    {
+      "ocr": "whieh",
+      "reading": "which"
+    },
+    {
+      "ocr": "bate",
+      "reading": "hate"
+    },
+    {
+      "ocr": "Thom",
+      "reading": "Thorn"
+    },
+    {
+      "ocr": "deli",
+      "reading": "dell"
+    },
+    {
+      "ocr": "wiliest",
+      "reading": "willest"
+    },
+    {
+      "ocr": "rnercy",
+      "reading": "mercy"
+    }
+  ],
+  "text": "data/texts/ia-thecatechismofth00donouoft-r2.txt",
+  "sha256": "80f527f856ffbf290f6f0885b0ffe0d2dff989cb4697db28eb19b64efd94c51e",
+  "checked": "2026-12-23",
+  "handFixes": [
+    {
+      "leaf": 14,
+      "page": null,
+      "ocr": "• Vol. 2. p. xxxiv. ' Pog. vol. 2. p. xxxix",
+      "reading": "Vol. 2. p. xxxiv. ' Pog. vol. 2. p. xxxix"
+    },
+    {
+      "leaf": 19,
+      "page": null,
+      "ocr": "be heard. w|iaj j^ really is $ the same Saviour has ordained that their mi",
+      "reading": "be heard. w|iaj j really is $ the same Saviour has ordained that their mi"
+    },
+    {
+      "leaf": 21,
+      "page": null,
+      "ocr": "observed & °r(^er requires that, before we proceed to develope those things",
+      "reading": "observed & °r(er requires that, before we proceed to develope those things"
+    },
+    {
+      "leaf": 21,
+      "page": null,
+      "ocr": "* 1 John ii. 3. 6 l John ii. 6. ^ I Tim. vi. 11. 8 Tit. ii. 14.",
+      "reading": "* 1 John ii. 3. 6 l John ii. 6. I Tim. vi. 11. 8 Tit. ii. 14."
+    },
+    {
+      "leaf": 23,
+      "page": null,
+      "ocr": "the work. ^ var[OUS) as to render it no easy task to comprehend them, or,",
+      "reading": "the work. var[OUS) as to render it no easy task to comprehend them, or,"
+    },
+    {
+      "leaf": 24,
+      "page": null,
+      "ocr": "He will, however, observe that order which he deems best V]^.ywh£e",
+      "reading": "He will, however, observe that order which he deems best V].ywh£e"
+    },
+    {
+      "leaf": 24,
+      "page": null,
+      "ocr": "As the word faith has a variety of meanings in the Sacred J£j!J^",
+      "reading": "As the word faith has a variety of meanings in the Sacred J£j!J"
+    },
+    {
+      "leaf": 28,
+      "page": null,
+      "ocr": "conceived no mean idea of the Divinity ; ascribed to him nothing ?^obtain-",
+      "reading": "conceived no mean idea of the Divinity ; ascribed to him nothing ?obtain-"
+    },
+    {
+      "leaf": 28,
+      "page": null,
+      "ocr": "corporeal, nothing gross, nothing compound ; considered him the 1\",^ of™",
+      "reading": "corporeal, nothing gross, nothing compound ; considered him the 1\", of™"
+    },
+    {
+      "leaf": 29,
+      "page": null,
+      "ocr": "3 Heb. iv. 13. < Rom. xi. 33.",
+      "reading": "3 Heb. iv. 13. Rom. xi. 33."
+    },
+    {
+      "leaf": 30,
+      "page": null,
+      "ocr": "sons than one, we must first determine the strictly appropriated \"Father^",
+      "reading": "sons than one, we must first determine the strictly appropriated \"Father"
+    },
+    {
+      "leaf": 30,
+      "page": null,
+      "ocr": "1 Dent. vi. 4. 2 Exod. xx. 3. 3 is. XHV. 6 ; xlviii. 12. < Eph. iv. 5.",
+      "reading": "1 Dent. vi. 4. 2 Exod. xx. 3. 3 is. XHV. 6 ; xlviii. 12. Eph. iv. 5."
+    },
+    {
+      "leaf": 30,
+      "page": null,
+      "ocr": "* Mai. ii. 10. 8 Rom. viii. 15. * } John iii. 1. u Rom. viii. 17",
+      "reading": "* Mai. ii. 10. 8 Rom. viii. 15. * John iii. 1. u Rom. viii. 17"
+    },
+    {
+      "leaf": 32,
+      "page": null,
+      "ocr": "Apocalypse also it is written, \" The Lord God, who is, who ^\"enL °",
+      "reading": "Apocalypse also it is written, \" The Lord God, who is, who \"enL °"
+    },
+    {
+      "leaf": 32,
+      "page": null,
+      "ocr": "1 Matt xxviii. 19. 2 1 John v. 7. 3 Gen. xvii. 1. < Gen. xliii. 14.",
+      "reading": "1 Matt xxviii. 19. 2 1 John v. 7. 3 Gen. xvii. 1. Gen. xliii. 14."
+    },
+    {
+      "leaf": 33,
+      "page": null,
+      "ocr": "' Matt. xvii. 20. 2 james i. 6, 7. 3 1 pet. v. 6. < Ps. xxxii. 8. 33. 10.",
+      "reading": "' Matt. xvii. 20. 2 james i. 6, 7. 3 1 pet. v. 6. Ps. xxxii. 8. 33. 10."
+    },
+    {
+      "leaf": 34,
+      "page": null,
+      "ocr": "previously imparted to the faithful a knowledge of the omni- ^' ^j",
+      "reading": "previously imparted to the faithful a knowledge of the omni- j"
+    },
+    {
+      "leaf": 34,
+      "page": null,
+      "ocr": "1 Luke i. 49. ^ ps. xv. 2. 3 ps. cxiii. 3. 4 ps. xxx;i. 9 . Cxlviii. 5",
+      "reading": "1 Luke i. 49. ps. xv. 2. 3 ps. cxiii. 3. 4 ps. xxx;i. 9 . Cxlviii. 5"
+    },
+    {
+      "leaf": 34,
+      "page": null,
+      "ocr": "• Ps. viii. 4. 6 Gen. i. 14.",
+      "reading": "Ps. viii. 4. 6 Gen. i. 14."
+    },
+    {
+      "leaf": 36,
+      "page": null,
+      "ocr": "the Creed : it may not, however, be unnecessary to add that the ^^{^",
+      "reading": "the Creed : it may not, however, be unnecessary to add that the"
+    },
+    {
+      "leaf": 36,
+      "page": null,
+      "ocr": "again, \" By the word of the Lord the heavens were established •",
+      "reading": "again, \" By the word of the Lord the heavens were established"
+    },
+    {
+      "leaf": 36,
+      "page": null,
+      "ocr": "1 Wisdom xi. 26. 2 Wisdom viii. 1 3 Acts xvii. 27, 28. •> John i 3",
+      "reading": "1 Wisdom xi. 26. 2 Wisdom viii. 1 3 Acts xvii. 27, 28. John i 3"
+    },
+    {
+      "leaf": 39,
+      "page": null,
+      "ocr": "\\",
+      "reading": ""
+    },
+    {
+      "leaf": 40,
+      "page": null,
+      "ocr": "with regard to Jesus are proposed to the faithful, as objects of ^\"true0*1",
+      "reading": "with regard to Jesus are proposed to the faithful, as objects of \"true0*1"
+    },
+    {
+      "leaf": 40,
+      "page": null,
+      "ocr": "i Ps. cix. 4. Heb. v. 5. 2 Heb. v. & vii. =< Luke i. 33. < 1 Cor. 15. 25—27.",
+      "reading": "i Ps. cix. 4. Heb. v. 5. 2 Heb. v. & vii. =< Luke i. 33. 1 Cor. 15. 25—27."
+    },
+    {
+      "leaf": 44,
+      "page": null,
+      "ocr": "i Luke i. 38. 2 Luke i. 31, 32. 3 isajah vii. 14. < Luke i 43.",
+      "reading": "i Luke i. 38. 2 Luke i. 31, 32. 3 isajah vii. 14. Luke i 43."
+    },
+    {
+      "leaf": 45,
+      "page": null,
+      "ocr": "regenerated children of God. When to these subjects, they ^hall",
+      "reading": "regenerated children of God. When to these subjects, they hall"
+    },
+    {
+      "leaf": 45,
+      "page": null,
+      "ocr": "the same sentiments : '• Glory,\" say they, to God in the high",
+      "reading": "the same sentiments : Glory,\" say they, to God in the high"
+    },
+    {
+      "leaf": 47,
+      "page": null,
+      "ocr": "coniers on ,. •, * -\\ r a •L • 11-1,",
+      "reading": "coniers on ,. * r a •L 11-1,"
+    },
+    {
+      "leaf": 48,
+      "page": null,
+      "ocr": "after,) proposes to our belief, that when Pontius Pilate governed ^L°e",
+      "reading": "after,) proposes to our belief, that when Pontius Pilate governed L°e"
+    },
+    {
+      "leaf": 48,
+      "page": null,
+      "ocr": "crucified. Nor can it be matter of doubt that his soul, as to its <",
+      "reading": "crucified. Nor can it be matter of doubt that his soul, as to its"
+    },
+    {
+      "leaf": 48,
+      "page": null,
+      "ocr": "ness, that Jesus Christ suffered when Pilate was procurator of ^^a^1*",
+      "reading": "ness, that Jesus Christ suffered when Pilate was procurator of a1*"
+    },
+    {
+      "leaf": 48,
+      "page": null,
+      "ocr": "1 1 Cor. ii. 2. 2 Mat. xxvi. 38. Mark xiv. 34. 3 1 Tim. vi. 13. < Mat. xx. 19.",
+      "reading": "1 1 Cor. ii. 2. 2 Mat. xxvi. 38. Mark xiv. 34. 3 1 Tim. vi. 13. Mat. xx. 19."
+    },
+    {
+      "leaf": 50,
+      "page": null,
+      "ocr": "from his body, his divinity continued always united both to his {^f0^\"^",
+      "reading": "from his body, his divinity continued always united both to his {f0\""
+    },
+    {
+      "leaf": 50,
+      "page": null,
+      "ocr": "body in the sepulchre, and to his soul in Limbo. It became the separate'^",
+      "reading": "body in the sepulchre, and to his soul in Limbo. It became the separate'"
+    },
+    {
+      "leaf": 52,
+      "page": null,
+      "ocr": "• Rom. xi. 36. 2 Mat. xxvii. 51. Luke xxiii. 44, 45. 3 i peter ii. 5.",
+      "reading": "Rom. xi. 36. 2 Mat. xxvii. 51. Luke xxiii. 44, 45. 3 i peter ii. 5."
+    },
+    {
+      "leaf": 52,
+      "page": null,
+      "ocr": "* Heb. xii. 3. * Heb. vi. 6. « 1 Cor. ii. 8- ^ Tit. i. 16.",
+      "reading": "* Heb. xii. 3. * Heb. vi. 6. « 1 Cor. ii. 8- Tit. i. 16."
+    },
+    {
+      "leaf": 53,
+      "page": null,
+      "ocr": "3 Rom. viii. 32. < Luke xxii. 44",
+      "reading": "3 Rom. viii. 32. Luke xxii. 44"
+    },
+    {
+      "leaf": 54,
+      "page": null,
+      "ocr": "from the passion of Christ, alone remain to be explained. In in,^? ?f.",
+      "reading": "from the passion of Christ, alone remain to be explained. In in,? ?f."
+    },
+    {
+      "leaf": 54,
+      "page": null,
+      "ocr": "i Coloss. i. 24. 2 2 Cor. vii. 4. 3 Rev. i. 5. < Col.ii. 13, 1 1.",
+      "reading": "i Coloss. i. 24. 2 2 Cor. vii. 4. 3 Rev. i. 5. Col.ii. 13, 1 1."
+    },
+    {
+      "leaf": 58,
+      "page": null,
+      "ocr": ", , • -i -11- rior to the",
+      "reading": ", , -i -11- rior to the"
+    },
+    {
+      "leaf": 58,
+      "page": null,
+      "ocr": "1 2Tim.il. 8. 2 2 Cor. xiii. 4. 3 Ps. xcvii. 2. < John x. 17, 18",
+      "reading": "1 2Tim.il. 8. 2 2 Cor. xiii. 4. 3 Ps. xcvii. 2. John x. 17, 18"
+    },
+    {
+      "leaf": 60,
+      "page": null,
+      "ocr": "ticle, there are three things which demand attentive considera- ^j\"f^ are",
+      "reading": "ticle, there are three things which demand attentive considera- j\"f are"
+    },
+    {
+      "leaf": 60,
+      "page": null,
+      "ocr": "he should rise again, in order to manifest the justice of God; ^^f8,!^",
+      "reading": "he should rise again, in order to manifest the justice of God; f8,!"
+    },
+    {
+      "leaf": 62,
+      "page": null,
+      "ocr": "God, and contemplating the blessed and glorious ascension of g^\"^^\"",
+      "reading": "God, and contemplating the blessed and glorious ascension of g\"\""
+    },
+    {
+      "leaf": 64,
+      "page": null,
+      "ocr": "•' My, little children,\" says St. John, \" these things I write to",
+      "reading": "My, little children,\" says St. John, \" these things I write to"
+    },
+    {
+      "leaf": 68,
+      "page": null,
+      "ocr": "God, but also as man, is expressly declared in Scripture: for an >",
+      "reading": "God, but also as man, is expressly declared in Scripture: for an"
+    },
+    {
+      "leaf": 68,
+      "page": null,
+      "ocr": "cause to him also in a special manner, is ascribed wisdom. But ^[j^,1",
+      "reading": "cause to him also in a special manner, is ascribed wisdom. But [j,1"
+    },
+    {
+      "leaf": 69,
+      "page": null,
+      "ocr": "i Acts x. 42. 2 Matt. xxiv. 14. 3 2 Thess. ii. 2, 3. < Dan. vii. 9.",
+      "reading": "i Acts x. 42. 2 Matt. xxiv. 14. 3 2 Thess. ii. 2, 3. Dan. vii. 9."
+    },
+    {
+      "leaf": 70,
+      "page": null,
+      "ocr": "These ^re considerations, which the pastor should very fre- The faith-",
+      "reading": "These re considerations, which the pastor should very fre- The faith-"
+    },
+    {
+      "leaf": 70,
+      "page": null,
+      "ocr": "quently press upon the attention of the faithful; the truth which ^^^1",
+      "reading": "quently press upon the attention of the faithful; the truth which 1"
+    },
+    {
+      "leaf": 71,
+      "page": null,
+      "ocr": "u6!^?^3 the meaning here attached to the words, Holy Ghost; for, as",
+      "reading": "u6!?3 the meaning here attached to the words, Holy Ghost; for, as"
+    },
+    {
+      "leaf": 71,
+      "page": null,
+      "ocr": "' Ps. 1. 12, 13. 2 Wis. ix. 17. 3 Eccles. i. 9- < Matt xxviii. 19-",
+      "reading": "' Ps. 1. 12, 13. 2 Wis. ix. 17. 3 Eccles. i. 9- Matt xxviii. 19-"
+    },
+    {
+      "leaf": 71,
+      "page": null,
+      "ocr": "5 Matt. i. 20. Luke i. 35. <> John i. 33.",
+      "reading": "5 Matt. i. 20. Luke i. 35. John i. 33."
+    },
+    {
+      "leaf": 72,
+      "page": null,
+      "ocr": "Father and the Son. All this is, obviously enough, implied by ^n l",
+      "reading": "Father and the Son. All this is, obviously enough, implied by n l"
+    },
+    {
+      "leaf": 73,
+      "page": null,
+      "ocr": "from?h^°n vine nature, distinct from the Father and the Son, and produced",
+      "reading": "from?h°n vine nature, distinct from the Father and the Son, and produced"
+    },
+    {
+      "leaf": 73,
+      "page": null,
+      "ocr": "< 2 Cor. Hi. 6; 1 Cor. ii. 10. s 2 Petr. i. 21. 6 VVis. i. 7. 7 Matt. xxvm. 1 9.",
+      "reading": "2 Cor. Hi. 6; 1 Cor. ii. 10. s 2 Petr. i. 21. 6 VVis. i. 7. 7 Matt. xxvm. 1 9."
+    },
+    {
+      "leaf": 73,
+      "page": null,
+      "ocr": "• 2 Cor. xiii. 13. 9Heb. i. 14. 10 John xvi. 14. ll John xiv. 26.",
+      "reading": "2 Cor. xiii. 13. 9Heb. i. 14. 10 John xvi. 14. ll John xiv. 26."
+    },
+    {
+      "leaf": 74,
+      "page": null,
+      "ocr": ". -. . . , ,, i • /• Ghost,",
+      "reading": ". -. . . , ,, i /• Ghost,"
+    },
+    {
+      "leaf": 77,
+      "page": null,
+      "ocr": "triumphant i_ • j-«« • j i i^-ici i",
+      "reading": "triumphant i_ j-«« j i i-ici i"
+    },
+    {
+      "leaf": 77,
+      "page": null,
+      "ocr": "and the , . 6 ,, , i-/v • • ,1 •",
+      "reading": "and the , . 6 ,, , i-/v ,1"
+    },
+    {
+      "leaf": 77,
+      "page": null,
+      "ocr": "> 1 Tim. iii. 15. 2 Ezek. xxxiv. 5. John x. 7. « 2 Cor. xi. 2. * Eph. v. 25",
+      "reading": "1 Tim. iii. 15. 2 Ezek. xxxiv. 5. John x. 7. « 2 Cor. xi. 2. * Eph. v. 25"
+    },
+    {
+      "leaf": 77,
+      "page": null,
+      "ocr": "5 Eph. v. 32. 6 Eph. i. 23. ^ Colos. i. 24. 8 Aug. Ench. c. ] 0",
+      "reading": "5 Eph. v. 32. 6 Eph. i. 23. Colos. i. 24. 8 Aug. Ench. c. ] 0"
+    },
+    {
+      "leaf": 79,
+      "page": null,
+      "ocr": "\" an(^ on ^is, ^e sentiments of St. Jerome, in his work against",
+      "reading": "\" an( on is, e sentiments of St. Jerome, in his work against"
+    },
+    {
+      "leaf": 80,
+      "page": null,
+      "ocr": ".1 /• • i /. i . how to be",
+      "reading": ".1 /• i /. i . how to be"
+    },
+    {
+      "leaf": 83,
+      "page": null,
+      "ocr": "~ John xx. 23. b Malt, xviii. 17.",
+      "reading": "John xx. 23. b Malt, xviii. 17."
+    },
+    {
+      "leaf": 84,
+      "page": null,
+      "ocr": "TT i rr> • • i TI i not in the",
+      "reading": "TT i rr> i TI i not in the"
+    },
+    {
+      "leaf": 84,
+      "page": null,
+      "ocr": "j. i • i 11- , . . munion of",
+      "reading": "j. i i 11- , . . munion of"
+    },
+    {
+      "leaf": 84,
+      "page": null,
+      "ocr": "i Heb. xiii. 10. J Hen. xiii. 14. 3 Aug. serm. 131. de. temp. < John i. 3.",
+      "reading": "i Heb. xiii. 10. J Hen. xiii. 14. 3 Aug. serm. 131. de. temp. John i. 3."
+    },
+    {
+      "leaf": 84,
+      "page": null,
+      "ocr": "• Aug. in Joan. Tract. 32. 6 Col. i. 12. • Aug. 1. 19, contr. Faustum. c. 11.",
+      "reading": "Aug. in Joan. Tract. 32. 6 Col. i. 12. Aug. 1. 19, contr. Faustum. c. 11."
+    },
+    {
+      "leaf": 85,
+      "page": null,
+      "ocr": "< Matt. vi. 11. * 1 Cor. xii. 14. 6 Aug. in Ps. 70. serm. 2.",
+      "reading": "Matt. vi. 11. * 1 Cor. xii. 14. 6 Aug. in Ps. 70. serm. 2."
+    },
+    {
+      "leaf": 86,
+      "page": null,
+      "ocr": "alone common : \" graces gratuitously granted,\" such as know- f^^ed\"",
+      "reading": "alone common : \" graces gratuitously granted,\" such as know- fed\""
+    },
+    {
+      "leaf": 86,
+      "page": null,
+      "ocr": "Creed, is alone sufficient to satisfy us, that it conveys a truth, ^le neces",
+      "reading": "Creed, is alone sufficient to satisfy us, that it conveys a truth, le neces"
+    },
+    {
+      "leaf": 87,
+      "page": null,
+      "ocr": "to them. ^Q ke entuire(if rj;he grace of baptism, however, does not give",
+      "reading": "to them. Q ke entuire(if rj;he grace of baptism, however, does not give"
+    },
+    {
+      "leaf": 88,
+      "page": null,
+      "ocr": "our highest admiration, and commands our profoundest reve- e^",
+      "reading": "our highest admiration, and commands our profoundest reve- e"
+    },
+    {
+      "leaf": 90,
+      "page": null,
+      "ocr": "called \" the resurrection of the body,\" is a circumstance which J^'kimf",
+      "reading": "called \" the resurrection of the body,\" is a circumstance which J'kimf"
+    },
+    {
+      "leaf": 94,
+      "page": null,
+      "ocr": "which they suffered should prove a deformity, they shall rise £\" ^\"il",
+      "reading": "which they suffered should prove a deformity, they shall rise £\" \"il"
+    },
+    {
+      "leaf": 94,
+      "page": null,
+      "ocr": "• -i 11 -| . . i • i w * 4 M II!<IJI1 UJ",
+      "reading": "-i 11 . . i i w * 4 M II!<IJI1 UJ"
+    },
+    {
+      "leaf": 94,
+      "page": null,
+      "ocr": "precious stones.\"8 The wicked too, shall rise with all then ^^9°",
+      "reading": "precious stones.\"8 The wicked too, shall rise with all then 9°"
+    },
+    {
+      "leaf": 96,
+      "page": null,
+      "ocr": "the possibility of doubt on the subject, he left us a splendid ^ex",
+      "reading": "the possibility of doubt on the subject, he left us a splendid ex"
+    },
+    {
+      "leaf": 96,
+      "page": null,
+      "ocr": "But in order that the faithful may know what fruit they are ^van-",
+      "reading": "But in order that the faithful may know what fruit they are van-"
+    },
+    {
+      "leaf": 96,
+      "page": null,
+      "ocr": "i Matt. xiii. 43. 2 Matt. xvii. 2. 3 Philip, iii. 21. < 1 Cor. xv. 43.",
+      "reading": "i Matt. xiii. 43. 2 Matt. xvii. 2. 3 Philip, iii. 21. 1 Cor. xv. 43."
+    },
+    {
+      "leaf": 98,
+      "page": null,
+      "ocr": "with the vain opinions of a false philosophy, would place the f,^r '",
+      "reading": "with the vain opinions of a false philosophy, would place the f,r '"
+    },
+    {
+      "leaf": 99,
+      "page": null,
+      "ocr": "lust, intense , , J <v • ^ i i_ A. j",
+      "reading": "lust, intense , , J <v i i_ A. j"
+    },
+    {
+      "leaf": 99,
+      "page": null,
+      "ocr": "> Vid. Aug. de Civ. Dei, lib. 12. cap. 20. lib. 22. c. 29, & 30. de libero arbit, cap.",
+      "reading": "Vid. Aug. de Civ. Dei, lib. 12. cap. 20. lib. 22. c. 29, & 30. de libero arbit, cap."
+    },
+    {
+      "leaf": 100,
+      "page": null,
+      "ocr": "distinction, which has been sanctioned by the most eminent j^^f",
+      "reading": "distinction, which has been sanctioned by the most eminent jf"
+    },
+    {
+      "leaf": 100,
+      "page": null,
+      "ocr": "an ingredient, another an accompaniment of happiness. The ^T-",
+      "reading": "an ingredient, another an accompaniment of happiness. The T-"
+    },
+    {
+      "leaf": 100,
+      "page": null,
+      "ocr": "notion of^ the Deity.5 This, St. Denis clearly shows, when he",
+      "reading": "notion of the Deity.5 This, St. Denis clearly shows, when he"
+    },
+    {
+      "leaf": 104,
+      "page": null,
+      "ocr": "and meaning of the word \" Sacrament,\" and removing all am- « ga^!",
+      "reading": "and meaning of the word \" Sacrament,\" and removing all am- « ga!"
+    },
+    {
+      "leaf": 105,
+      "page": null,
+      "ocr": "objects are of two sorts : some invented as signs, others not ^in",
+      "reading": "objects are of two sorts : some invented as signs, others not in"
+    },
+    {
+      "leaf": 106,
+      "page": null,
+      "ocr": "those things Avhich have been instituted as signs : it makes ™™ ^°v\"",
+      "reading": "those things Avhich have been instituted as signs : it makes ™™ °v\""
+    },
+    {
+      "leaf": 110,
+      "page": null,
+      "ocr": "0 i j • i i i i • consists of",
+      "reading": "0 i j i i i i consists of"
+    },
+    {
+      "leaf": 117,
+      "page": null,
+      "ocr": "of \"the^6 1US °f tne doctrines of the Christian faith, and to the practice",
+      "reading": "of \"the6 1US °f tne doctrines of the Christian faith, and to the practice"
+    },
+    {
+      "leaf": 118,
+      "page": null,
+      "ocr": "we shall explain the nature and substance of the Sacrament ; ^lie word „",
+      "reading": "we shall explain the nature and substance of the Sacrament ; lie word „"
+    },
+    {
+      "leaf": 118,
+      "page": null,
+      "ocr": "~ S. Chrysost. x. 5.",
+      "reading": "S. Chrysost. x. 5."
+    },
+    {
+      "leaf": 121,
+      "page": null,
+      "ocr": "< Vid. Aug. contra Donatist. lib. 6. c. 25. D. Thorn, p. 3. q. 66, art. 5.",
+      "reading": "Vid. Aug. contra Donatist. lib. 6. c. 25. D. Thorn, p. 3. q. 66, art. 5."
+    },
+    {
+      "leaf": 122,
+      "page": null,
+      "ocr": "Jesus Christ only,1 they did so, no doubt, by the inspiration ^Q1^!®",
+      "reading": "Jesus Christ only,1 they did so, no doubt, by the inspiration Q1!®"
+    },
+    {
+      "leaf": 122,
+      "page": null,
+      "ocr": "3 Basil, lib. 1. de Spiritu Sancto, c. 12. < Gal. iii. 27.",
+      "reading": "3 Basil, lib. 1. de Spiritu Sancto, c. 12. Gal. iii. 27."
+    },
+    {
+      "leaf": 124,
+      "page": null,
+      "ocr": "of baptism was promulgated, also admits of no doubt. The ^j^.",
+      "reading": "of baptism was promulgated, also admits of no doubt. The j."
+    },
+    {
+      "leaf": 124,
+      "page": null,
+      "ocr": "to say who are ministers of this Sacrament ; in order that those ^r°f the",
+      "reading": "to say who are ministers of this Sacrament ; in order that those r°f the"
+    },
+    {
+      "leaf": 124,
+      "page": null,
+      "ocr": "to whom this office is specially confided, may study to perform ^em!\"",
+      "reading": "to whom this office is specially confided, may study to perform em!\""
+    },
+    {
+      "leaf": 124,
+      "page": null,
+      "ocr": "a Mark xvi. 15. Matt, xxviii. 19. 3 1 Pet. i. 3. •> Eph. v. 25, 2G.",
+      "reading": "a Mark xvi. 15. Matt, xxviii. 19. 3 1 Pet. i. 3. Eph. v. 25, 2G."
+    },
+    {
+      "leaf": 126,
+      "page": null,
+      "ocr": "• r- i i~ii_ i • ^ ^ i i. I- i institution,",
+      "reading": "r- i i~ii_ i i i. I- i institution,"
+    },
+    {
+      "leaf": 126,
+      "page": null,
+      "ocr": "the most ancient practice of the Church, assist at the baptismal why j^.",
+      "reading": "the most ancient practice of the Church, assist at the baptismal why j."
+    },
+    {
+      "leaf": 130,
+      "page": null,
+      "ocr": "during these lucid intervals, express no wish to be baptized, are S0[^' £hen",
+      "reading": "during these lucid intervals, express no wish to be baptized, are S0[' £hen"
+    },
+    {
+      "leaf": 131,
+      "page": null,
+      "ocr": "quired in* °^ ^e Sacrament, faith, for the same reason, is also necessary :",
+      "reading": "quired in* ° e Sacrament, faith, for the same reason, is also necessary :"
+    },
+    {
+      "leaf": 132,
+      "page": null,
+      "ocr": "otherwise, or should dare I •,- assert \" that although sin is for",
+      "reading": "otherwise, or should dare I assert \" that although sin is for"
+    },
+    {
+      "leaf": 132,
+      "page": null,
+      "ocr": "ledged :fl but concupiscence does not constitute sin, for, as St. mains a^r",
+      "reading": "ledged :fl but concupiscence does not constitute sin, for, as St. mains ar"
+    },
+    {
+      "leaf": 135,
+      "page": null,
+      "ocr": "ofhappi- f At • f i i_ i i.",
+      "reading": "ofhappi- f At f i i_ i i."
+    },
+    {
+      "leaf": 138,
+      "page": null,
+      "ocr": "efficacy of the Sacrament, are, no doubt, common to all ; but as the ^iicra'",
+      "reading": "efficacy of the Sacrament, are, no doubt, common to all ; but as the iicra'"
+    },
+    {
+      "leaf": 138,
+      "page": null,
+      "ocr": "venly gifts and graces. |^d",
+      "reading": "venly gifts and graces. |d"
+    },
+    {
+      "leaf": 139,
+      "page": null,
+      "ocr": "< Mark xvi. 15. Matth. xxviii. 19, 20.",
+      "reading": "Mark xvi. 15. Matth. xxviii. 19, 20."
+    },
+    {
+      "leaf": 140,
+      "page": null,
+      "ocr": "mative being given by him, or, if an infant, by the sponsor, the t°zej a^P\"",
+      "reading": "mative being given by him, or, if an infant, by the sponsor, the t°zej aP\""
+    },
+    {
+      "leaf": 140,
+      "page": null,
+      "ocr": "of the Son, and of the Holy Ghost.\" As man, by yielding the ^{^\"j",
+      "reading": "of the Son, and of the Holy Ghost.\" As man, by yielding the {\"j"
+    },
+    {
+      "leaf": 140,
+      "page": null,
+      "ocr": "'< Cyril. Hier. Catech. 2 et 3.",
+      "reading": "Cyril. Hier. Catech. 2 et 3."
+    },
+    {
+      "leaf": 144,
+      "page": null,
+      "ocr": "matter, we now come to treat. The matter of confirmation is ^lirism-",
+      "reading": "matter, we now come to treat. The matter of confirmation is lirism-"
+    },
+    {
+      "leaf": 153,
+      "page": null,
+      "ocr": "The name '^hat in the Eucharist there are many things to which sacred",
+      "reading": "The name 'hat in the Eucharist there are many things to which sacred"
+    },
+    {
+      "leaf": 154,
+      "page": null,
+      "ocr": "future. It is significant of the passion of Christ : \" This do,\" '•",
+      "reading": "future. It is significant of the passion of Christ : \" This do,\""
+    },
+    {
+      "leaf": 156,
+      "page": null,
+      "ocr": "3 Lib. 2. decret. de celebr. miss. c. final. < Matt. xxvi. 29. Mark xiv. 25",
+      "reading": "3 Lib. 2. decret. de celebr. miss. c. final. Matt. xxvi. 29. Mark xiv. 25"
+    },
+    {
+      "leaf": 157,
+      "page": null,
+      "ocr": "^u* to obviate the possibility of mistakes on the part of the ce-",
+      "reading": "u* to obviate the possibility of mistakes on the part of the ce-"
+    },
+    {
+      "leaf": 158,
+      "page": null,
+      "ocr": "of this Sacrament, is, for the reasons assigned with regard to the j° ^0\"^",
+      "reading": "of this Sacrament, is, for the reasons assigned with regard to the j° 0\""
+    },
+    {
+      "leaf": 158,
+      "page": null,
+      "ocr": "contr. Celsum. Hesich. |. 6. in Levit. c. 22. Cyril. Alex. epist. ad Calosorum epis-",
+      "reading": "contr. Celsum. Hesich. 6. in Levit. c. 22. Cyril. Alex. epist. ad Calosorum epis-"
+    },
+    {
+      "leaf": 164,
+      "page": null,
+      "ocr": "that spiritual joy, of which we have spoken ; nothing is more ^dc(^j[et^",
+      "reading": "that spiritual joy, of which we have spoken ; nothing is more dc(j[et"
+    },
+    {
+      "leaf": 164,
+      "page": null,
+      "ocr": "man ! It became the goodness of the Saviour not to withdraw •",
+      "reading": "man ! It became the goodness of the Saviour not to withdraw"
+    },
+    {
+      "leaf": 164,
+      "page": null,
+      "ocr": "Sacrament are contained not only the true body of Christ, and all ^nt\"r(? p\"e.",
+      "reading": "Sacrament are contained not only the true body of Christ, and all nt\"r(? p\"e."
+    },
+    {
+      "leaf": 164,
+      "page": null,
+      "ocr": "cluded in the idea of both, the divinity and humanity whole and <~",
+      "reading": "cluded in the idea of both, the divinity and humanity whole and"
+    },
+    {
+      "leaf": 164,
+      "page": null,
+      "ocr": "crament all are not contained after the same manner, or by the g^^ent>",
+      "reading": "crament all are not contained after the same manner, or by the gent>"
+    },
+    {
+      "leaf": 166,
+      "page": null,
+      "ocr": "On the Sacrament of the Eucharist. \\ 0 J",
+      "reading": "On the Sacrament of the Eucharist. 0 J"
+    },
+    {
+      "leaf": 166,
+      "page": null,
+      "ocr": "stance of the bread and wine does not continue to exist in the •",
+      "reading": "stance of the bread and wine does not continue to exist in the"
+    },
+    {
+      "leaf": 166,
+      "page": null,
+      "ocr": "^on it is indeed bread; but, no sooner are the words of conse-",
+      "reading": "on it is indeed bread; but, no sooner are the words of conse-"
+    },
+    {
+      "leaf": 168,
+      "page": null,
+      "ocr": "• , i •* • f J .~. • curiously",
+      "reading": ", i f J curiously"
+    },
+    {
+      "leaf": 168,
+      "page": null,
+      "ocr": "< D. Thorn. 3, p. q. 76, Trid. sess. 13, c. 3. et can. 3. et Florent. in decret. Eugen.",
+      "reading": "D. Thorn. 3, p. q. 76, Trid. sess. 13, c. 3. et can. 3. et Florent. in decret. Eugen."
+    },
+    {
+      "leaf": 169,
+      "page": null,
+      "ocr": "•_-..- f",
+      "reading": "f"
+    },
+    {
+      "leaf": 169,
+      "page": null,
+      "ocr": "i. i :.• : to",
+      "reading": "i. i : to"
+    },
+    {
+      "leaf": 170,
+      "page": null,
+      "ocr": "before they presume to approach this Sacrament, le^st they",
+      "reading": "before they presume to approach this Sacrament, lest they"
+    },
+    {
+      "leaf": 172,
+      "page": null,
+      "ocr": "... ..-r-iii • •!• rounicating",
+      "reading": "... ..-r-iii •!• rounicating"
+    },
+    {
+      "leaf": 172,
+      "page": null,
+      "ocr": "i c ^i o -i i £ • i <• i -11 /• pre para-",
+      "reading": "i c i o -i i £ i i -11 /• pre para-"
+    },
+    {
+      "leaf": 172,
+      "page": null,
+      "ocr": "» Gal. v. 6. 9 1 Cor. xi. 28. \"> Matt. xxii. 11",
+      "reading": "» Gal. v. 6. 9 1 Cor. xi. 28. Matt. xxii. 11"
+    },
+    {
+      "leaf": 173,
+      "page": null,
+      "ocr": "3 1 Cor. x. 21. < Job xxvi. 11. * Isa. vi. 3",
+      "reading": "3 1 Cor. x. 21. Job xxvi. 11. * Isa. vi. 3"
+    },
+    {
+      "leaf": 174,
+      "page": null,
+      "ocr": "2 Matt. viii. 8. 10. 3 john xxi. 15. < Matt. xxii. 12, 13.",
+      "reading": "2 Matt. viii. 8. 10. 3 john xxi. 15. Matt. xxii. 12, 13."
+    },
+    {
+      "leaf": 176,
+      "page": null,
+      "ocr": "sanctioned, as it is, by the authority of God and of his Church, H^,0^/1^",
+      "reading": "sanctioned, as it is, by the authority of God and of his Church, H,0/1"
+    },
+    {
+      "leaf": 176,
+      "page": null,
+      "ocr": "even to infants ;3 but, for the reasons already assigned, and for char'^t an",
+      "reading": "even to infants ;3 but, for the reasons already assigned, and for char't an"
+    },
+    {
+      "leaf": 176,
+      "page": null,
+      "ocr": "i /i -i f t~t • i • • i when not",
+      "reading": "i /i -i f t~t i i when not"
+    },
+    {
+      "leaf": 176,
+      "page": null,
+      "ocr": "sanity, a sincerely pious desire of being admitted to its partici- ^r'",
+      "reading": "sanity, a sincerely pious desire of being admitted to its partici- r'"
+    },
+    {
+      "leaf": 176,
+      "page": null,
+      "ocr": "ting under one species. In the first place, the greatest caution \\",
+      "reading": "ting under one species. In the first place, the greatest caution"
+    },
+    {
+      "leaf": 178,
+      "page": null,
+      "ocr": "efficacy of the Sacraments does not depend on *he merit of the °f th^\"1",
+      "reading": "efficacy of the Sacraments does not depend on *he merit of the °f th\"1"
+    },
+    {
+      "leaf": 178,
+      "page": null,
+      "ocr": ".sacrifice is very great, and is two-fold : as a sacrament it is per- [^",
+      "reading": ".sacrifice is very great, and is two-fold : as a sacrament it is per- ["
+    },
+    {
+      "leaf": 180,
+      "page": null,
+      "ocr": "and the same sacrifice with that of the cross : the victim is one j^e of ^he",
+      "reading": "and the same sacrifice with that of the cross : the victim is one je of he"
+    },
+    {
+      "leaf": 188,
+      "page": null,
+      "ocr": "could be remitted, the daily penance, performed for them by the •",
+      "reading": "could be remitted, the daily penance, performed for them by the"
+    },
+    {
+      "leaf": 188,
+      "page": null,
+      "ocr": "3 I John i. 9. •* 1 John ii. 1,2. $2 Mach. ix. 13.",
+      "reading": "3 I John i. 9. 1 John ii. 1,2. $2 Mach. ix. 13."
+    },
+    {
+      "leaf": 190,
+      "page": null,
+      "ocr": "f ,. ... /• i MI j • trition re-",
+      "reading": "f ,. ... /• i MI j trition re-"
+    },
+    {
+      "leaf": 190,
+      "page": null,
+      "ocr": "of heart,\" because the word \"heart\" is frequently used in ^led by",
+      "reading": "of heart,\" because the word \"heart\" is frequently used in led by"
+    },
+    {
+      "leaf": 191,
+      "page": null,
+      "ocr": "6 Matt. x. 37. \"< Matt. xvi. 25. Mark vii. 35.",
+      "reading": "6 Matt. x. 37. Matt. xvi. 25. Mark vii. 35."
+    },
+    {
+      "leaf": 192,
+      "page": null,
+      "ocr": ", ••*.%. I/.-ITI _i • contntion.",
+      "reading": ", ••*.%. I/.-ITI _i contntion."
+    },
+    {
+      "leaf": 196,
+      "page": null,
+      "ocr": "3 Aug. ser. 4, de verbis Domini. •> Greg. horn. 40. in Evangel.",
+      "reading": "3 Aug. ser. 4, de verbis Domini. Greg. horn. 40. in Evangel."
+    },
+    {
+      "leaf": 198,
+      "page": null,
+      "ocr": "< Lat. cone. cap. 22. * Lat. cone. cap. 21.",
+      "reading": "Lat. cone. cap. 22. * Lat. cone. cap. 21."
+    },
+    {
+      "leaf": 199,
+      "page": null,
+      "ocr": "to be men- \\yjth ^ne bare enumeration of our mortal sins, we should not",
+      "reading": "to be men- \\yjth ne bare enumeration of our mortal sins, we should not"
+    },
+    {
+      "leaf": 200,
+      "page": null,
+      "ocr": "i ft • , . coniHssioii",
+      "reading": "i ft , . coniHssioii"
+    },
+    {
+      "leaf": 201,
+      "page": null,
+      "ocr": "confession. ^^ conscjences from sin by frequent confession : when op",
+      "reading": "confession. conscjences from sin by frequent confession : when op"
+    },
+    {
+      "leaf": 201,
+      "page": null,
+      "ocr": "saerament .. ...... .-, •, *Ii. rvu i",
+      "reading": "saerament .. ...... .-, *Ii. rvu i"
+    },
+    {
+      "leaf": 206,
+      "page": null,
+      "ocr": "doubt, great influence in restraining from sin, in bridling, as it ^onic I'M",
+      "reading": "doubt, great influence in restraining from sin, in bridling, as it onic I'M"
+    },
+    {
+      "leaf": 206,
+      "page": null,
+      "ocr": "cautious for the future.\"4 Another advantage resulting from *•",
+      "reading": "cautious for the future.\"4 Another advantage resulting from"
+    },
+    {
+      "leaf": 208,
+      "page": null,
+      "ocr": "eternal life, so that a cup of cold water given in his name shall ^o^0\"",
+      "reading": "eternal life, so that a cup of cold water given in his name shall o0\""
+    },
+    {
+      "leaf": 210,
+      "page": null,
+      "ocr": ".,.11, ., ,., . .. i t* • i solved, un-",
+      "reading": ".,.11, ., ,., . .. i t* i solved, un-"
+    },
+    {
+      "leaf": 210,
+      "page": null,
+      "ocr": "no person is to be absolved until he has first faithfully promised to'^™;/",
+      "reading": "no person is to be absolved until he has first faithfully promised to'™;/"
+    },
+    {
+      "leaf": 210,
+      "page": null,
+      "ocr": "bitrarily ; he will be guided solely by justice, prudence, and |^w l°d",
+      "reading": "bitrarily ; he will be guided solely by justice, prudence, and |w l°d"
+    },
+    {
+      "leaf": 211,
+      "page": null,
+      "ocr": "trcme Unc- wi^ ^rst s^ow that this sacrament is called \" Extreme Unction,\"",
+      "reading": "trcme Unc- wi rst sow that this sacrament is called \" Extreme Unction,\""
+    },
+    {
+      "leaf": 212,
+      "page": null,
+      "ocr": "surprise that, whilst the form of each of the other Sacraments b^™",
+      "reading": "surprise that, whilst the form of each of the other Sacraments b™"
+    },
+    {
+      "leaf": 213,
+      "page": null,
+      "ocr": "when to be ^ *s not to ^e administered to persons in sound health, accord-",
+      "reading": "when to be *s not to e administered to persons in sound health, accord-"
+    },
+    {
+      "leaf": 214,
+      "page": null,
+      "ocr": "whilst the danger of dying continues the same, the sick person ^(f ^hen",
+      "reading": "whilst the danger of dying continues the same, the sick person (f hen"
+    },
+    {
+      "leaf": 215,
+      "page": null,
+      "ocr": "Sacrament ^earn ^rom ^ James, when he says : \" Let him bring in the",
+      "reading": "Sacrament earn rom James, when he says : \" Let him bring in the"
+    },
+    {
+      "leaf": 218,
+      "page": null,
+      "ocr": "dence, are capable of sustaining its weight : \" Nor let any one ^Ji^1.",
+      "reading": "dence, are capable of sustaining its weight : \" Nor let any one Ji1."
+    },
+    {
+      "leaf": 219,
+      "page": null,
+      "ocr": "< Heb. vii. 12.",
+      "reading": "Heb. vii. 12."
+    },
+    {
+      "leaf": 225,
+      "page": null,
+      "ocr": "< Apoc. i. 5, 6 si Pet. ii. 5. 6 Rom. xii. 1. 7 Ps. 1. 19.",
+      "reading": "Apoc. i. 5, 6 si Pet. ii. 5. 6 Rom. xii. 1. 7 Ps. 1. 19."
+    },
+    {
+      "leaf": 226,
+      "page": null,
+      "ocr": "internal and external Priesthood in the New Law, the faithful ^aekxt°efr.",
+      "reading": "internal and external Priesthood in the New Law, the faithful aekxt°efr."
+    },
+    {
+      "leaf": 226,
+      "page": null,
+      "ocr": "secration declare, to offer sacrifice to God, and to administer the j^6^",
+      "reading": "secration declare, to offer sacrifice to God, and to administer the j6"
+    },
+    {
+      "leaf": 226,
+      "page": null,
+      "ocr": "ferent degrees of dignity and power. The first is confined to ^^'h^e",
+      "reading": "ferent degrees of dignity and power. The first is confined to 'he"
+    },
+    {
+      "leaf": 226,
+      "page": null,
+      "ocr": "placed over their respective Sees, to govern not only the other ^nd wwer",
+      "reading": "placed over their respective Sees, to govern not only the other nd wwer"
+    },
+    {
+      "leaf": 227,
+      "page": null,
+      "ocr": "his person the most exalted degree of dignity, • and the full",
+      "reading": "his person the most exalted degree of dignity, and the full"
+    },
+    {
+      "leaf": 228,
+      "page": null,
+      "ocr": "„ _, i • • -i i r » Sacrament",
+      "reading": "„ i -i i r » Sacrament"
+    },
+    {
+      "leaf": 230,
+      "page": null,
+      "ocr": "• i i i t- • i f i i -i ofmamaee",
+      "reading": "i i i t- i f i i -i ofmamaee"
+    },
+    {
+      "leaf": 230,
+      "page": null,
+      "ocr": "< 1 Cor. vii. 7 * John ii. 2.",
+      "reading": "1 Cor. vii. 7 * John ii. 2."
+    },
+    {
+      "leaf": 232,
+      "page": null,
+      "ocr": "ference to the present time. Words which signify a future ^'express-",
+      "reading": "ference to the present time. Words which signify a future 'express-"
+    },
+    {
+      "leaf": 233,
+      "page": null,
+      "ocr": "• Matt xix. 12.",
+      "reading": "Matt xix. 12."
+    },
+    {
+      "leaf": 234,
+      "page": null,
+      "ocr": "cate to the faithful on the subject of marriage, as a natural con- ^ a Sacra>",
+      "reading": "cate to the faithful on the subject of marriage, as a natural con- a Sacra>"
+    },
+    {
+      "leaf": 234,
+      "page": null,
+      "ocr": ", , -11 i • • j * merit, su-",
+      "reading": ", , -11 i j * merit, su-"
+    },
+    {
+      "leaf": 235,
+      "page": null,
+      "ocr": "*nd confers t^e nature of a sacrament principally consists, we learn from",
+      "reading": "*nd confers te nature of a sacrament principally consists, we learn from"
+    },
+    {
+      "leaf": 236,
+      "page": null,
+      "ocr": "leave father and mother, and cleave to his wife, and they two on™*^0",
+      "reading": "leave father and mother, and cleave to his wife, and they two on™*0"
+    },
+    {
+      "leaf": 237,
+      "page": null,
+      "ocr": "• Matt xix. 8. Luke xiv. 18.",
+      "reading": "Matt xix. 8. Luke xiv. 18."
+    },
+    {
+      "leaf": 238,
+      "page": null,
+      "ocr": "| union.? The first advantage, then, is that of legitimate off-",
+      "reading": "union.? The first advantage, then, is that of legitimate off-"
+    },
+    {
+      "leaf": 240,
+      "page": null,
+      "ocr": "Old Law, by whom marriage, although not raised to the dignity ^° ^",
+      "reading": "Old Law, by whom marriage, although not raised to the dignity °"
+    },
+    {
+      "leaf": 243,
+      "page": null,
+      "ocr": "force hsob- ^aw *s no ^ess a Person tnan God himself — that God whose",
+      "reading": "force hsob- aw *s no ess a Person tnan God himself — that God whose"
+    },
+    {
+      "leaf": 245,
+      "page": null,
+      "ocr": "> 1 Cor. vii. 19, « Gal. vi. 15. 7 John xiv. 21. 23.",
+      "reading": "1 Cor. vii. 19, « Gal. vi. 15. 7 John xiv. 21. 23."
+    },
+    {
+      "leaf": 246,
+      "page": null,
+      "ocr": "tion, is, that God has j^re-eminently displayed his clemency and ™™£^",
+      "reading": "tion, is, that God has j^re-eminently displayed his clemency and ™™£"
+    },
+    {
+      "leaf": 247,
+      "page": null,
+      "ocr": "'h\"10 h^ ^e eartn' God chose one which descended from Abraham ;",
+      "reading": "'h\"10 h e eartn' God chose one which descended from Abraham ;"
+    },
+    {
+      "leaf": 247,
+      "page": null,
+      "ocr": "to^' ' that it was the divine will that Abraham should be a stranger",
+      "reading": "to' ' that it was the divine will that Abraham should be a stranger"
+    },
+    {
+      "leaf": 248,
+      "page": null,
+      "ocr": "Israel received this law, deserve particular attention. They j1,\"^^6",
+      "reading": "Israel received this law, deserve particular attention. They j1,\"6"
+    },
+    {
+      "leaf": 250,
+      "page": null,
+      "ocr": "pastor will observe that this is the first and principal command- ^e™^\"d\"",
+      "reading": "pastor will observe that this is the first and principal command- e™\"d\""
+    },
+    {
+      "leaf": 250,
+      "page": null,
+      "ocr": "curately taught that the veneration and invocation of angels and j^1",
+      "reading": "curately taught that the veneration and invocation of angels and j1"
+    },
+    {
+      "leaf": 250,
+      "page": null,
+      "ocr": "ashes of the saints, are not forbidden by this commandment.4 jj™J^)slted",
+      "reading": "ashes of the saints, are not forbidden by this commandment.4 jj™J)slted"
+    },
+    {
+      "leaf": 251,
+      "page": null,
+      "ocr": "'• Matt, xviii. 10.",
+      "reading": "Matt, xviii. 10."
+    },
+    {
+      "leaf": 252,
+      "page": null,
+      "ocr": "Trent,3 and by the testimony of the Holy Fathers.4 In order ^ fa",
+      "reading": "Trent,3 and by the testimony of the Holy Fathers.4 In order fa"
+    },
+    {
+      "leaf": 253,
+      "page": null,
+      "ocr": "• Rom. xv. 30. Heb, xiii. 18. 2 Ambr. epist. 85. et serm. 95.",
+      "reading": "Rom. xv. 30. Heb, xiii. 18. 2 Ambr. epist. 85. et serm. 95."
+    },
+    {
+      "leaf": 258,
+      "page": null,
+      "ocr": "the menaces of God's judgments — menaces which declare that \"^^Jj",
+      "reading": "the menaces of God's judgments — menaces which declare that \"Jj"
+    },
+    {
+      "leaf": 258,
+      "page": null,
+      "ocr": "^\\now that the Lord thy God is a strong and faithful God,",
+      "reading": "\\now that the Lord thy God is a strong and faithful God,"
+    },
+    {
+      "leaf": 258,
+      "page": null,
+      "ocr": "variance with the sentence pronounced by the prophet : \" The [\"j1-1^\"\"",
+      "reading": "variance with the sentence pronounced by the prophet : \" The [\"j1-1\"\""
+    },
+    {
+      "leaf": 258,
+      "page": null,
+      "ocr": "< Josue xxiv. 19, 20. 5 2 Par. 36. iii. 6. 4 Kings xxii. 20. 6 Ezech. xviii. 4.",
+      "reading": "Josue xxiv. 19, 20. 5 2 Par. 36. iii. 6. 4 Kings xxii. 20. 6 Ezech. xviii. 4."
+    },
+    {
+      "leaf": 260,
+      "page": null,
+      "ocr": "commanding the performance of a duty, and will give to each a ^\"e ^.j^61",
+      "reading": "commanding the performance of a duty, and will give to each a \"e .j61"
+    },
+    {
+      "leaf": 260,
+      "page": null,
+      "ocr": "noured. Christians, whose tongues should every day celebrate the Pf Go^'",
+      "reading": "noured. Christians, whose tongues should every day celebrate the Pf Go'"
+    },
+    {
+      "leaf": 262,
+      "page": null,
+      "ocr": "< 3 Kings i. 17. $ St. Hieron in hunc locum. t> Jerem. iv 2.",
+      "reading": "3 Kings i. 17. $ St. Hieron in hunc locum. t> Jerem. iv 2."
+    },
+    {
+      "leaf": 264,
+      "page": null,
+      "ocr": "and satisfactorily established. The law of God, the purity and £e^on-",
+      "reading": "and satisfactorily established. The law of God, the purity and £eon-"
+    },
+    {
+      "leaf": 264,
+      "page": null,
+      "ocr": "sanctity of which will not be questioned,1 not only permits but ditisaa^",
+      "reading": "sanctity of which will not be questioned,1 not only permits but ditisaa"
+    },
+    {
+      "leaf": 264,
+      "page": null,
+      "ocr": "| Ps. xviii. 8. 2 Deut. vi. 13. 3 Ps, lxii, 12.",
+      "reading": "Ps. xviii. 8. 2 Deut. vi. 13. 3 Ps, lxii, 12."
+    },
+    {
+      "leaf": 267,
+      "page": null,
+      "ocr": "\\ -, Ps. xiii. 5. et liii. 26. 2 3 Kings xxi. 13. Job i. 11. et ii. 9. * Exod. xx. 1.",
+      "reading": "-, Ps. xiii. 5. et liii. 26. 2 3 Kings xxi. 13. Job i. 11. et ii. 9. * Exod. xx. 1."
+    },
+    {
+      "leaf": 268,
+      "page": null,
+      "ocr": "God! •",
+      "reading": "God!"
+    },
+    {
+      "leaf": 269,
+      "page": null,
+      "ocr": "^a^' '^e Point °f difference is evident : the other command",
+      "reading": "a' 'e Point °f difference is evident : the other command"
+    },
+    {
+      "leaf": 269,
+      "page": null,
+      "ocr": "^ Isa. lvi. 58. 66. 5Jerem, 17. 6 Ezek. xx. 22, 23. 46.",
+      "reading": "Isa. lvi. 58. 66. 5Jerem, 17. 6 Ezek. xx. 22, 23. 46."
+    },
+    {
+      "leaf": 270,
+      "page": null,
+      "ocr": "consecrate the first day of the week to the divine worship, {^f^,,,",
+      "reading": "consecrate the first day of the week to the divine worship, {f,,,"
+    },
+    {
+      "leaf": 270,
+      "page": null,
+      "ocr": "what to avoid, on the Lord's-day, it will not be found foreign J^\"^™\"*",
+      "reading": "what to avoid, on the Lord's-day, it will not be found foreign J\"™\"*"
+    },
+    {
+      "leaf": 273,
+      "page": null,
+      "ocr": "condemn* ^orce^ in tnese wortls : \" Six days shall thou labour, and shalt",
+      "reading": "condemn* orce in tnese wortls : \" Six days shall thou labour, and shalt"
+    },
+    {
+      "leaf": 273,
+      "page": null,
+      "ocr": "command- l 111^1111 i • • i",
+      "reading": "command- l 1111111 i i"
+    },
+    {
+      "leaf": 274,
+      "page": null,
+      "ocr": "i • • i tr. i , ployed on",
+      "reading": "i i tr. i , ployed on"
+    },
+    {
+      "leaf": 274,
+      "page": null,
+      "ocr": "i_ -11 P i i T n • days how",
+      "reading": "i_ -11 P i i T n days how"
+    },
+    {
+      "leaf": 278,
+      "page": null,
+      "ocr": ", ' Cor. iv. 14 — 1C. « Eccl. xliv. 1. • 4 Kings v. 13 s4 Kings ii 12.",
+      "reading": ", ' Cor. iv. 14 — 1C. « Eccl. xliv. 1. 4 Kings v. 13 s4 Kings ii 12."
+    },
+    {
+      "leaf": 279,
+      "page": null,
+      "ocr": "rents'0 ^ an^ dutiful love. This respectful regard they challenge upon",
+      "reading": "rents'0 an dutiful love. This respectful regard they challenge upon"
+    },
+    {
+      "leaf": 279,
+      "page": null,
+      "ocr": "| De officiis filiorum erga parentes vid. Antonium Augustinum lib. 10. tit. 19.",
+      "reading": "De officiis filiorum erga parentes vid. Antonium Augustinum lib. 10. tit. 19."
+    },
+    {
+      "leaf": 279,
+      "page": null,
+      "ocr": "^ Gen. xlvi. 3 3 Kings ii. 19. 4 Proverbs i. 8, 9.",
+      "reading": "Gen. xlvi. 3 3 Kings ii. 19. 4 Proverbs i. 8, 9."
+    },
+    {
+      "leaf": 279,
+      "page": null,
+      "ocr": "s Ephes. vi. 1. « Col. iii. 20. \"> Gen. xxii. 9-",
+      "reading": "s Ephes. vi. 1. « Col. iii. 20. Gen. xxii. 9-"
+    },
+    {
+      "leaf": 281,
+      "page": null,
+      "ocr": "» Vid. Aug. lib. 5. de civil Dei, c. 10, 11. 14, 15. '•> Ps. cxix. 7.",
+      "reading": "» Vid. Aug. lib. 5. de civil Dei, c. 10, 11. 14, 15. Ps. cxix. 7."
+    },
+    {
+      "leaf": 282,
+      "page": null,
+      "ocr": "whose piety God really deems it a reward to bestow them, ^i\"ay\"°",
+      "reading": "whose piety God really deems it a reward to bestow them, i\"ay\"°"
+    },
+    {
+      "leaf": 282,
+      "page": null,
+      "ocr": "dutifulness, he also reserves the heaviest chastisements to punish n16\"1.0^1",
+      "reading": "dutifulness, he also reserves the heaviest chastisements to punish n16\"1.01"
+    },
+    {
+      "leaf": 282,
+      "page": null,
+      "ocr": "/.i. i . • i i . . , violation,",
+      "reading": "/.i. i . i i . . , violation,"
+    },
+    {
+      "leaf": 283,
+      "page": null,
+      "ocr": "wards their • TJ- i_- i t-i-ij L •",
+      "reading": "wards their TJ- i_- i t-i-ij L"
+    },
+    {
+      "leaf": 286,
+      "page": null,
+      "ocr": "extensive, embracing every human creature ; there is no indi- {^.® Person",
+      "reading": "extensive, embracing every human creature ; there is no indi- {.® Person"
+    },
+    {
+      "leaf": 290,
+      "page": null,
+      "ocr": "not without good reason : the devil was a murderer from the \"°™\"^eof",
+      "reading": "not without good reason : the devil was a murderer from the \"°™\"eof"
+    },
+    {
+      "leaf": 291,
+      "page": null,
+      "ocr": "command- ^now t]iat they are objects of mutual and undivided affection ;",
+      "reading": "command- now t]iat they are objects of mutual and undivided affection ;"
+    },
+    {
+      "leaf": 292,
+      "page": null,
+      "ocr": "that by detailing too diffusely the variety of ways in which the e'^P?s.i*",
+      "reading": "that by detailing too diffusely the variety of ways in which the e'P?s.i*"
+    },
+    {
+      "leaf": 294,
+      "page": null,
+      "ocr": "law promulgated by God in the Old Testament, the adulterer ^red from",
+      "reading": "law promulgated by God in the Old Testament, the adulterer red from"
+    },
+    {
+      "leaf": 294,
+      "page": null,
+      "ocr": "7 Levit. xx. 10. 20^: viii. 5 8 Gen. xxxiv 25. 9 Gen. xix. 24,",
+      "reading": "7 Levit. xx. 10. 20: viii. 5 8 Gen. xxxiv 25. 9 Gen. xix. 24,"
+    },
+    {
+      "leaf": 295,
+      "page": null,
+      "ocr": "€J il*G C ts • * ^",
+      "reading": "€J il*G C ts *"
+    },
+    {
+      "leaf": 295,
+      "page": null,
+      "ocr": "• Judges xx. 2 2 Kings xi. and xii. sSKingsxi",
+      "reading": "Judges xx. 2 2 Kings xi. and xii. sSKingsxi"
+    },
+    {
+      "leaf": 295,
+      "page": null,
+      "ocr": "7 Se xxi 31. « Ephes. v. 18. • '",
+      "reading": "7 Se xxi 31. « Ephes. v. 18. '"
+    },
+    {
+      "leaf": 296,
+      "page": null,
+      "ocr": "^",
+      "reading": ""
+    },
+    {
+      "leaf": 296,
+      "page": null,
+      "ocr": "> Parochus imprimis curet, ut que de sacris imaginibus a Sacrosancto Concilio",
+      "reading": "Parochus imprimis curet, ut que de sacris imaginibus a Sacrosancto Concilio"
+    },
+    {
+      "leaf": 297,
+      "page": null,
+      "ocr": "i^roof of *' ^or vv'^ ^e exercise(l m unfolding the infinite love of God to man :",
+      "reading": "i^roof of *' or vv' e exercise(l m unfolding the infinite love of God to man :"
+    },
+    {
+      "leaf": 297,
+      "page": null,
+      "ocr": "mandment. r ~ , , , . , PT , . ,,. , ,., ,.. ,f • .",
+      "reading": "mandment. r , , , . , PT , . ,,. , ,., ,.. ,f ."
+    },
+    {
+      "leaf": 298,
+      "page": null,
+      "ocr": "him to insult and contumely, is a more grievous sin than theft,3 \"\"an^t'h^ft •",
+      "reading": "him to insult and contumely, is a more grievous sin than theft,3 \"\"an^t'h^ft"
+    },
+    {
+      "leaf": 298,
+      "page": null,
+      "ocr": ",. 1^,, i tioriect in",
+      "reading": ",. 1,, i tioriect in"
+    },
+    {
+      "leaf": 298,
+      "page": null,
+      "ocr": "i • i • , . T J sin of theft",
+      "reading": "i i , . T J sin of theft"
+    },
+    {
+      "leaf": 299,
+      "page": null,
+      "ocr": "making such restitution, on the part of those who have be^n",
+      "reading": "making such restitution, on the part of those who have ben"
+    },
+    {
+      "leaf": 301,
+      "page": null,
+      "ocr": "restitution; ... ,. . ,1 r • ^- • u- r",
+      "reading": "restitution; ... ,. . ,1 r u- r"
+    },
+    {
+      "leaf": 303,
+      "page": null,
+      "ocr": "i Matt. xxv. 34. 41. 2 Luke vi. 38. 3 Mark x. 29, 30. < Luke xvi. 9.",
+      "reading": "i Matt. xxv. 34. 41. 2 Luke vi. 38. 3 Mark x. 29, 30. Luke xvi. 9."
+    },
+    {
+      "leaf": 308,
+      "page": null,
+      "ocr": ", i \" i • • i • i i felw testi-",
+      "reading": ", i \" i i i i felw testi-"
+    },
+    {
+      "leaf": 308,
+      "page": null,
+      "ocr": "ings or the interests of any man. Hence, St. Augustine to ^™e any",
+      "reading": "ings or the interests of any man. Hence, St. Augustine to ™e any"
+    },
+    {
+      "leaf": 308,
+      "page": null,
+      "ocr": "cus, where the commandments are repeated, we read : \" Thou ^ictf °",
+      "reading": "cus, where the commandments are repeated, we read : \" Thou ictf °"
+    },
+    {
+      "leaf": 310,
+      "page": null,
+      "ocr": "To deceive by a jocose or officious lie, although neither useful Jocose an^",
+      "reading": "To deceive by a jocose or officious lie, although neither useful Jocose an"
+    },
+    {
+      "leaf": 310,
+      "page": null,
+      "ocr": ".. n • c -i • prohibited.",
+      "reading": ".. n c -i prohibited."
+    },
+    {
+      "leaf": 312,
+      "page": null,
+      "ocr": "degrading vice of lying, the pastor will place before them the I!688-!11^1",
+      "reading": "degrading vice of lying, the pastor will place before them the I!688-!111"
+    },
+    {
+      "leaf": 312,
+      "page": null,
+      "ocr": "principal heads. In the first place, he will inform them how • m.",
+      "reading": "principal heads. In the first place, he will inform them how m."
+    },
+    {
+      "leaf": 314,
+      "page": null,
+      "ocr": "i L • i i i i • curing the",
+      "reading": "i L i i i i curing the"
+    },
+    {
+      "leaf": 316,
+      "page": null,
+      "ocr": "partly mandatory, partly prohibitory. With regard to the pro- ™™^",
+      "reading": "partly mandatory, partly prohibitory. With regard to the pro- ™™"
+    },
+    {
+      "leaf": 317,
+      "page": null,
+      "ocr": "piscence is . , , , , . . ,, . , ... , , \\",
+      "reading": "piscence is . , , , , . . ,, . , ... , ,"
+    },
+    {
+      "leaf": 318,
+      "page": null,
+      "ocr": "only the habitation in which we dwell, but, as we know from !^h0'^e\"",
+      "reading": "only the habitation in which we dwell, but, as we know from !h0'e\""
+    },
+    {
+      "leaf": 320,
+      "page": null,
+      "ocr": "i Rom. vi. 12. 2 James iii. 14. 3 \\ John ii. 16. < Mark iv. 18, 19",
+      "reading": "i Rom. vi. 12. 2 James iii. 14. 3 John ii. 16. Mark iv. 18, 19"
+    },
+    {
+      "leaf": 323,
+      "page": null,
+      "ocr": "most powerful means of casting out demons : '• this kind of",
+      "reading": "most powerful means of casting out demons : this kind of"
+    },
+    {
+      "leaf": 323,
+      "page": null,
+      "ocr": "iLukexi. 1. 2 Luke vi. 12. » 1 Pet. iii. 7. et iv. 19. < Uohn iii.21,22",
+      "reading": "iLukexi. 1. 2 Luke vi. 12. » 1 Pet. iii. 7. et iv. 19. Uohn iii.21,22"
+    },
+    {
+      "leaf": 324,
+      "page": null,
+      "ocr": "• , , r . , . . , hear our",
+      "reading": ", , r . , . . , hear our"
+    },
+    {
+      "leaf": 324,
+      "page": null,
+      "ocr": "even injurious. \" God,\" says St. Augustine, •' denies some",
+      "reading": "even injurious. \" God,\" says St. Augustine, denies some"
+    },
+    {
+      "leaf": 326,
+      "page": null,
+      "ocr": "> Hilar. in Psal. 63. 2 Exod. xxxii. 10. 3 i Tim. ii. 1.",
+      "reading": "Hilar. in Psal. 63. 2 Exod. xxxii. 10. 3 i Tim. ii. 1."
+    },
+    {
+      "leaf": 327,
+      "page": null,
+      "ocr": "- 3 P, hi. 9. < ft. liv. 23. • Ench. cap vii",
+      "reading": "- 3 P, hi. 9. ft. liv. 23. Ench. cap vii"
+    },
+    {
+      "leaf": 331,
+      "page": null,
+      "ocr": "Nazianz. in oral, de St. Cyprian. < Pa. xlix. 15.",
+      "reading": "Nazianz. in oral, de St. Cyprian. Pa. xlix. 15."
+    },
+    {
+      "leaf": 332,
+      "page": null,
+      "ocr": "Apoc. viii. 3. 2 Eccl. xviii. 23. 3 ps. ci. 18. < Eccl. ixxv. 21.",
+      "reading": "Apoc. viii. 3. 2 Eccl. xviii. 23. 3 ps. ci. 18. Eccl. ixxv. 21."
+    },
+    {
+      "leaf": 333,
+      "page": null,
+      "ocr": "1 Luke xviii. 13. 2 Luke vii. 37. 3 isa. i. 15. < 1 Tim. ii. 8.",
+      "reading": "1 Luke xviii. 13. 2 Luke vii. 37. 3 isa. i. 15. 1 Tim. ii. 8."
+    },
+    {
+      "leaf": 334,
+      "page": null,
+      "ocr": "Amongst the motives to confidence, are to be numbered the -l\"\"^\"^6",
+      "reading": "Amongst the motives to confidence, are to be numbered the -l\"\"\"6"
+    },
+    {
+      "leaf": 335,
+      "page": null,
+      "ocr": "e Ps. xxvi. 8. '• St. Aug. ad. Probam. cap. 8, 9, 10.",
+      "reading": "e Ps. xxvi. 8. St. Aug. ad. Probam. cap. 8, 9, 10."
+    },
+    {
+      "leaf": 336,
+      "page": null,
+      "ocr": "Christians, is unknown amongst infidels, of whom Christ our j^1\"1'1^011\"",
+      "reading": "Christians, is unknown amongst infidels, of whom Christ our j1\"1'1011\""
+    },
+    {
+      "leaf": 336,
+      "page": null,
+      "ocr": "heart ; and from the imitation of their example, Christ our Lord f^0^*16",
+      "reading": "heart ; and from the imitation of their example, Christ our Lord f0*16"
+    },
+    {
+      "leaf": 337,
+      "page": null,
+      "ocr": "^or^ wor(^s' which inspire those who approach God piously to",
+      "reading": "or wor(s' which inspire those who approach God piously to"
+    },
+    {
+      "leaf": 338,
+      "page": null,
+      "ocr": "faithful may be taught from the works of Creation, Government °^® P*0\"",
+      "reading": "faithful may be taught from the works of Creation, Government °® P*0\""
+    },
+    {
+      "leaf": 338,
+      "page": null,
+      "ocr": "injury. As parents, when their children have occasion to travel tr^'ri",
+      "reading": "injury. As parents, when their children have occasion to travel tr'ri"
+    },
+    {
+      "leaf": 339,
+      "page": null,
+      "ocr": "articulum supra, pag. 24. \"> Exod. xvii. 7. 8 Ezek. viii. 1.",
+      "reading": "articulum supra, pag. 24. Exod. xvii. 7. 8 Ezek. viii. 1."
+    },
+    {
+      "leaf": 340,
+      "page": null,
+      "ocr": "pour out the inexhaustible treasures of his mercy. •",
+      "reading": "pour out the inexhaustible treasures of his mercy."
+    },
+    {
+      "leaf": 340,
+      "page": null,
+      "ocr": "^ Ps. Ixxvi. 10. 6 Hab. iii. 2. 7 Mich. vii. 18.",
+      "reading": "Ps. Ixxvi. 10. 6 Hab. iii. 2. 7 Mich. vii. 18."
+    },
+    {
+      "leaf": 342,
+      "page": null,
+      "ocr": "> Eph. v. 1. 21 Thess. v. 5. 3 jer. Xxii. 24.",
+      "reading": "Eph. v. 1. 21 Thess. v. 5. 3 jer. Xxii. 24."
+    },
+    {
+      "leaf": 342,
+      "page": null,
+      "ocr": "< Ps. cxxxviii. 8. Aug. lib. 1. Conf o. 3. D Thorn. 1. p. q. 8. art. 2.",
+      "reading": "Ps. cxxxviii. 8. Aug. lib. 1. Conf o. 3. D Thorn. 1. p. q. 8. art. 2."
+    },
+    {
+      "leaf": 346,
+      "page": null,
+      "ocr": "i T-V- • • i i • f . as it re-",
+      "reading": "i T-V- i i f . as it re-"
+    },
+    {
+      "leaf": 348,
+      "page": null,
+      "ocr": "' Rom. ii. 24. 2 Ezek. xxxvi. 20. 3 Matt. v. 16. < 1 Pet ii. 12.",
+      "reading": "' Rom. ii. 24. 2 Ezek. xxxvi. 20. 3 Matt. v. 16. 1 Pet ii. 12."
+    },
+    {
+      "leaf": 350,
+      "page": null,
+      "ocr": "point out the advantages to be derived by the faithful from this J?)^^8",
+      "reading": "point out the advantages to be derived by the faithful from this J?)8"
+    },
+    {
+      "leaf": 351,
+      "page": null,
+      "ocr": "d°h-y ^e Justice °f Christ our Lord ; and of it our Lord says in St.",
+      "reading": "d°h-y e Justice °f Christ our Lord ; and of it our Lord says in St."
+    },
+    {
+      "leaf": 351,
+      "page": null,
+      "ocr": "\"jus- Luk-e . „ ^ kingdom Of God is within you.\"9 Jesus Christ,",
+      "reading": "\"jus- Luk-e . „ kingdom Of God is within you.\"9 Jesus Christ,"
+    },
+    {
+      "leaf": 354,
+      "page": null,
+      "ocr": "deserving, by our unworthiness and perversity, to become n^1^11",
+      "reading": "deserving, by our unworthiness and perversity, to become n111"
+    },
+    {
+      "leaf": 354,
+      "page": null,
+      "ocr": "and accomplishes his eternal salvation ; whether they are invi- ^L*\"",
+      "reading": "and accomplishes his eternal salvation ; whether they are invi- L*\""
+    },
+    {
+      "leaf": 355,
+      "page": null,
+      "ocr": "m°^ salutary gifts which we obtain through its concession, the pas",
+      "reading": "m° salutary gifts which we obtain through its concession, the pas"
+    },
+    {
+      "leaf": 356,
+      "page": null,
+      "ocr": "i- i , 111 i • t- i this know",
+      "reading": "i- i , 111 i t- i this know"
+    },
+    {
+      "leaf": 358,
+      "page": null,
+      "ocr": "<• a • e AH • j i u • i frequently",
+      "reading": "a e AH j i u i frequently"
+    },
+    {
+      "leaf": 361,
+      "page": null,
+      "ocr": "This petition also includes thanksgiving. We • revere the",
+      "reading": "This petition also includes thanksgiving. We revere the"
+    },
+    {
+      "leaf": 362,
+      "page": null,
+      "ocr": "ing for temporal blessings, our minds and our desires are to be ,™RS ^",
+      "reading": "ing for temporal blessings, our minds and our desires are to be ,™RS"
+    },
+    {
+      "leaf": 362,
+      "page": null,
+      "ocr": "< Matt. xx. 22. s Lib. 2. serm. Dom. in monte. c. 16. item. ep. 121. c. 6.",
+      "reading": "Matt. xx. 22. s Lib. 2. serm. Dom. in monte. c. 16. item. ep. 121. c. 6."
+    },
+    {
+      "leaf": 366,
+      "page": null,
+      "ocr": "said, \" To me all things are delivered, and to whom I will, I ^m'",
+      "reading": "said, \" To me all things are delivered, and to whom I will, I m'"
+    },
+    {
+      "leaf": 367,
+      "page": null,
+      "ocr": "1 1 Tim. vi. 17. • 2 Horn. 14. oper. imperf in Matt.",
+      "reading": "1 1 Tim. vi. 17. 2 Horn. 14. oper. imperf in Matt."
+    },
+    {
+      "leaf": 368,
+      "page": null,
+      "ocr": "a Apoc. ii. 17. 6 John vi. 57. '< Matt. xxvi. 26. 1 Cor. xi. 24.",
+      "reading": "a Apoc. ii. 17. 6 John vi. 57. Matt. xxvi. 26. 1 Cor. xi. 24."
+    },
+    {
+      "leaf": 370,
+      "page": null,
+      "ocr": "but listen to God himself declaring by the mouth of David, {^^j",
+      "reading": "but listen to God himself declaring by the mouth of David, {j"
+    },
+    {
+      "leaf": 372,
+      "page": null,
+      "ocr": "for our sins, God himself declares by the mouth of his prophet : ^^",
+      "reading": "for our sins, God himself declares by the mouth of his prophet :"
+    },
+    {
+      "leaf": 374,
+      "page": null,
+      "ocr": "is our duty to pray also for others. This manner of praying, '^^'",
+      "reading": "is our duty to pray also for others. This manner of praying,"
+    },
+    {
+      "leaf": 374,
+      "page": null,
+      "ocr": "• c n j ^ j • be under*-",
+      "reading": "c n j j be under*-"
+    },
+    {
+      "leaf": 375,
+      "page": null,
+      "ocr": "? Mark xi. 25. < Matt. v. 41.",
+      "reading": "? Mark xi. 25. Matt. v. 41."
+    },
+    {
+      "leaf": 376,
+      "page": null,
+      "ocr": ".,, , , , r 11 • use of this",
+      "reading": ".,, , , , r 11 use of this"
+    },
+    {
+      "leaf": 384,
+      "page": null,
+      "ocr": ".P.,,,!- -i • ,. j i • II assistance",
+      "reading": ".P.,,,!- -i ,. j i II assistance"
+    },
+    {
+      "leaf": 384,
+      "page": null,
+      "ocr": "* Heb xi. 33. 6 1 John ii. 13. •> Matt. xxvi. 41. « James iv. 7.",
+      "reading": "* Heb xi. 33. 6 1 John ii. 13. Matt. xxvi. 41. « James iv. 7."
+    },
+    {
+      "leaf": 386,
+      "page": null,
+      "ocr": "inseparable from human life, it will not be difficult to convince ^c^es",
+      "reading": "inseparable from human life, it will not be difficult to convince ces"
+    },
+    {
+      "leaf": 388,
+      "page": null,
+      "ocr": ",1 • T . , J . \" considered",
+      "reading": ",1 T . , J . \" considered"
+    },
+    {
+      "leaf": 390,
+      "page": null,
+      "ocr": ", , , , . i • i • <* J evils, and",
+      "reading": ", , , , . i i J evils, and"
+    },
+    {
+      "leaf": 390,
+      "page": null,
+      "ocr": "6 Serm. 5, de omnibus Sanctis. \"< 2 Kings xi. 1",
+      "reading": "6 Serm. 5, de omnibus Sanctis. 2 Kings xi. 1"
+    },
+    {
+      "leaf": 391,
+      "page": null,
+      "ocr": "-•> Exod. xxxiv. 35. 2 Cor. iii. 13, « PJ. v. 5.",
+      "reading": "Exod. xxxiv. 35. 2 Cor. iii. 13, « PJ. v. 5."
+    },
+    {
+      "leaf": 392,
+      "page": null,
+      "ocr": "breathe the same spirit, beginning with sentiments of reveren- {i™^int8",
+      "reading": "breathe the same spirit, beginning with sentiments of reveren- {i™int8"
+    },
+    {
+      "leaf": 392,
+      "page": null,
+      "ocr": "< Ps. iv. 9. * Ps. vi. 2. 9. e Ps. 53. 3.",
+      "reading": "Ps. iv. 9. * Ps. vi. 2. 9. e Ps. 53. 3."
+    }
+  ],
+  "verifiedWords": [
+    "Calini",
+    "Cyrill",
+    "Ench",
+    "Euch",
+    "Florent",
+    "Hierar",
+    "Lagomarsini",
+    "Mogunt",
+    "Pog",
+    "Pogianus",
+    "affirmatory",
+    "capitibus",
+    "citatos",
+    "citatur",
+    "consec",
+    "consecrat",
+    "diligendo",
+    "mandatory",
+    "matrim",
+    "nupt",
+    "patena",
+    "prohibitory",
+    "variis"
+  ],
+  "readGate": {
+    "gate": 0.995,
+    "words": 203871,
+    "unknown": 929,
+    "readRate": 0.9954,
+    "scorer": "tools/transcribe_scan.py; vocabulary of the proofread hosted texts in data/texts (ia-* excluded)",
+    "engine": "archive.org djvu.xml OCR, with tesseract 5.3.4 (eng+lat+ita, image scale 1) chosen per line where it reads more words",
+    "lineChoices": {
+      "archive.org": 19731,
+      "tesseract": 765
+    },
+    "thirdOcr": {
+      "engine": "unlimited-ocr-2 (SGLang, OpenAI-compatible API)",
+      "lineChoices": {
+        "unlimited-ocr": 1558
+      }
+    },
+    "leavesScored": [
+      6,
+      393
+    ],
+    "omitted": [
+      {
+        "what": "the Latin Praxis Catechismi",
+        "leaves": [
+          394,
+          405
+        ],
+        "pages": "389-400"
+      },
+      {
+        "what": "the general index",
+        "leaves": [
+          406,
+          418
+        ],
+        "pages": "401-413"
+      }
+    ],
+    "handFixes": 316,
+    "verifiedWords": 23,
+    "foreignWords": {},
+    "measured": "2026-12-11"
+  },
+  "omitted": [
+    {
+      "what": "the Latin Praxis Catechismi",
+      "leaves": [
+        394,
+        405
+      ],
+      "pages": "389-400"
+    },
+    {
+      "what": "the general index",
+      "leaves": [
+        406,
+        418
+      ],
+      "pages": "401-413"
+    }
+  ],
+  "bytes": 1180581,
+  "correctedFrom": {
+    "edition": "ia-thecatechismofth00donouoft",
+    "text": "data/texts/ia-thecatechismofth00donouoft.txt",
+    "sha256": "56fd7cafc21b860ca6484515a30d284c4a02e7e753e204f23df8b9be4b76ad08",
+    "note": "The earlier edition, kept unchanged as the retired edition."
+  },
+  "pageCorrections": {
+    "count": 37,
+    "date": "2026-12-23",
+    "method": "Words read off the page images of the same scan (rule 12, loosened December 22, 2026): Tesseract and a blind reader, or two blind readers, agreed; where they did not, the printed text stands. Ledger: docs/research/page-corrections-2026-12-23/ia-thecatechismofth00donouoft.json."
+  }
+}

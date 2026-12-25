@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.0.0",
+  "catalogueId": "C032",
+  "title": "Introduction to the Devout Life",
+  "sourceStatus": "acquired",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "author": "Francis de Sales",
+    "catalogueId": "C032",
+    "rights": "Historical source text retrieved from CCEL; digital edition and translation copyright not yet independently cleared; publication HOLD.",
+    "sampleDescriptor": {
+      "access": "paid",
+      "byteLength": 4534,
+      "editionId": "introduction-to-the-devout-life-en",
+      "provenance": "Public domain — classic pre-1923 English translation.",
+      "sha256": "e616858b1358bb0ac367d26dfc9c10e8d2afdb65ef0b011c89ff75cf5a0b94e1"
+    },
+    "sourceCompleteness": "Complete staged source body preserved and normalized text coverage verified; exact editorial/rights evidence retained.",
+    "sourceUrls": [
+      "https://www.ccel.org/ccel/desales/devout_life.toc.html"
+    ],
+    "status": "acquired",
+    "title": "Introduction to the Devout Life"
+  },
+  "sources": [
+    {
+      "source_identity": "C032:source:0:96846cfe6ee67adc514e679de3e9cdecba8c0fca309f47f02e040f08f12cd81a",
+      "sha256": "96846cfe6ee67adc514e679de3e9cdecba8c0fca309f47f02e040f08f12cd81a",
+      "byte_length": 505415,
+      "source_url": "https://www.google.com.br/books/edition/Introduction_to_the_Devout_Life/d8kCAAAAQAAJ"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 1,
+    "nodes": 836,
+    "edges": 835,
+    "text_blocks": 834,
+    "reader_order": 834,
+    "search": 834,
+    "embedding_inputs": 869,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "HAS_SECTION": 835
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 869,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 3362816,
+    "sha256": "426c99113dd60dc27dea862d55f6047af595cf82ca18dfcf9f187c99f3225ca2",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-23T20:19:33Z",
+  "archive": {
+    "format": "zstd",
+    "bytes": 564806,
+    "sha256": "b60d4745b5b4d8dd6e69cbb0300538f2131a9f768213e232a3e22c4e02b9abb8",
+    "rawSha256": "426c99113dd60dc27dea862d55f6047af595cf82ca18dfcf9f187c99f3225ca2",
+    "repositoryPath": "services/bookstore/acquisition/processed/C032/snapshots/426c99113dd60dc27dea862d55f6047af595cf82ca18dfcf9f187c99f3225ca2/book.sqlite.zst",
+    "gitBlobSha": "f7f3fece0441ad67d622ab8ecf8b697d27d12a87"
+  }
+}
