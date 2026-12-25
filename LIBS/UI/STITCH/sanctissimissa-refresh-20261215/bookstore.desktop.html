@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SanctissiMissa - Bookstore</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "primary-fixed": "#ffdad9",
+            "hairline-light": "#e2d7bf",
+            "liturgical-rose": "#94435b",
+            "rubric-red": "#9c2733",
+            "background": "#fff8f7",
+            "on-secondary": "#ffffff",
+            "on-secondary-fixed-variant": "#5a4400",
+            "surface": "#fff8f7",
+            "outline": "#8b7170",
+            "on-tertiary-container": "#8bd6c4",
+            "surface-dim": "#ebd5d4",
+            "on-primary-fixed": "#400009",
+            "outline-variant": "#dfbfbe",
+            "primary-container": "#9c2733",
+            "nav-active": "#ffffff",
+            "rubric-dark": "#e8959a",
+            "gold-mark": "#d9a520",
+            "brand-gold": "#e9c46a",
+            "ink-dark": "#efe6d4",
+            "surface-container-high": "#fae3e2",
+            "card-light": "#fcf9f1",
+            "secondary-fixed-dim": "#e7c268",
+            "on-background": "#251918",
+            "on-error": "#ffffff",
+            "secondary-fixed": "#ffdf96",
+            "on-surface": "#251918",
+            "inverse-on-surface": "#ffedec",
+            "on-surface-variant": "#584141",
+            "error": "#ba1a1a",
+            "faint-text-dark": "#a3977f",
+            "ink-light": "#221c14",
+            "secondary-container": "#ffd87c",
+            "secondary": "#765a05",
+            "surface-bright": "#fff8f7",
+            "on-primary-fixed-variant": "#8a1927",
+            "liturgical-gold": "#a97e13",
+            "nav-text": "#d9cdb8",
+            "inverse-surface": "#3b2d2d",
+            "on-secondary-fixed": "#251a00",
+            "nav-muted": "#a89b84",
+            "soft-text-light": "#4a4034",
+            "tertiary-fixed": "#a5f1de",
+            "primary-fixed-dim": "#ffb3b3",
+            "on-tertiary-fixed-variant": "#005144",
+            "inverse-primary": "#ffb3b3",
+            "error-container": "#ffdad6",
+            "background-dark": "#17130e",
+            "surface-container-lowest": "#ffffff",
+            "on-error-container": "#93000a",
+            "tertiary-fixed-dim": "#8ad5c3",
+            "liturgical-black": "#3a3530",
+            "on-secondary-container": "#795d08",
+            "tertiary-container": "#005f51",
+            "liturgical-green": "#3f6b3a",
+            "liturgical-violet": "#5d3a80",
+            "surface-container-low": "#fff0ef",
+            "surface-variant": "#f4dddc",
+            "card-dark": "#201a13",
+            "tertiary": "#00453b",
+            "surface-tint": "#ab323d",
+            "surface-container-highest": "#f4dddc",
+            "hairline-dark": "#3a3024",
+            "on-tertiary": "#ffffff",
+            "on-tertiary-fixed": "#00201a",
+            "background-light": "#f4eee0",
+            "on-primary-container": "#ffb5b5",
+            "primary": "#7b0c1e",
+            "nav-surface": "#241e17",
+            "faint-text-light": "#6f6452",
+            "soft-text-dark": "#cfc3ad",
+            "on-primary": "#ffffff",
+            "surface-container": "#ffe9e8"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "margin": "16px",
+            "space-lg": "16px",
+            "space-xs": "4px",
+            "space-sm": "8px",
+            "space-xl": "24px",
+            "gutter": "16px",
+            "space-md": "12px",
+            "space-2xl": "32px"
+          },
+          "fontFamily": {
+            "reading-latin": ["EB Garamond"],
+            "overline": ["Inter"],
+            "screen-title-mobile": ["EB Garamond"],
+            "label-md": ["Inter"],
+            "screen-title": ["EB Garamond"],
+            "reading-english": ["EB Garamond"],
+            "label-sm": ["Inter"],
+            "section-title": ["EB Garamond"]
+          },
+          "fontSize": {
+            "reading-latin": ["19px", { "lineHeight": "1.5", "fontWeight": "500" }],
+            "overline": ["11px", { "lineHeight": "1.4", "letterSpacing": "0.08em", "fontWeight": "600" }],
+            "screen-title-mobile": ["22px", { "lineHeight": "1.3", "fontWeight": "600" }],
+            "label-md": ["14px", { "lineHeight": "1.4", "fontWeight": "500" }],
+            "screen-title": ["28px", { "lineHeight": "1.3", "fontWeight": "600" }],
+            "reading-english": ["17px", { "lineHeight": "1.5", "fontWeight": "400" }],
+            "label-sm": ["13px", { "lineHeight": "1.4", "fontWeight": "500" }],
+            "section-title": ["20px", { "lineHeight": "1.4", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-background-light text-on-surface font-reading-english antialiased selection:bg-rubric-red selection:text-white">
+<!-- Side Navigation Rail -->
+<aside class="flex flex-col h-full w-[232px] p-space-md z-40 fixed top-0 left-0 bg-nav-surface border-r border-hairline-dark">
+<!-- Header/Logo -->
+<div class="flex flex-col mb-space-xl px-2 pt-2">
+<span class="text-section-title font-section-title font-semibold text-brand-gold">SanctissiMissa</span>
+<span class="text-label-sm font-label-sm text-nav-muted">Liturgical Workspace</span>
+</div>
+<!-- Navigation Groups -->
+<div class="flex-1 overflow-y-auto space-y-6">
+<!-- WORSHIP -->
+<div>
+<div class="text-overline font-overline text-nav-muted px-2 mb-2">WORSHIP</div>
+<nav class="space-y-1">
+<a class="flex items-center gap-3 px-3 py-2 rounded text-label-md font-label-md text-nav-muted hover:bg-surface-container-lowest/5 hover:text-nav-text transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 0;">menu_book</span>
+<span>Missal</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded text-label-md font-label-md text-nav-muted hover:bg-surface-container-lowest/5 hover:text-nav-text transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 0;">auto_stories</span>
+<span>Breviary</span>
+</a>
+</nav>
+</div>
+<!-- LIBRARY -->
+<div>
+<div class="text-overline font-overline text-nav-muted px-2 mb-2">LIBRARY</div>
+<nav class="space-y-1">
+<!-- Active Bookstore Item -->
+<a class="flex items-center gap-3 px-3 py-2 rounded text-label-md font-label-md text-nav-active font-bold border-l-4 border-rubric-red bg-surface-container-lowest/10 transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">storefront</span>
+<span>Bookstore</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 rounded text-label-md font-label-md text-nav-muted hover:bg-surface-container-lowest/5 hover:text-nav-text transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 0;">pixel_4_4xl_4a_5_5a_5g</span>
+<span>Library</span>
+</a>
+</nav>
+</div>
+<!-- STUDY -->
+<div>
+<div class="text-overline font-overline text-nav-muted px-2 mb-2">STUDY</div>
+<nav class="space-y-1">
+<a class="flex items-center gap-3 px-3 py-2 rounded text-label-md font-label-md text-nav-muted hover:bg-surface-container-lowest/5 hover:text-nav-text transition-all duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 0;">settings</span>
+<span>Settings</span>
+</a>
+</nav>
+</div>
+</div>
+<!-- Footer / Day Card & Version -->
+<div class="pt-4 border-t border-hairline-dark/60 space-y-3">
+<!-- Day Card Component -->
+<div class="bg-card-dark p-3 rounded border border-hairline-dark">
+<div class="flex items-center gap-2 mb-1">
+<div class="w-2 h-2 rounded-full bg-rubric-red"></div>
+<span class="text-overline font-overline text-brand-gold">1ST CLASS · VESTMENT</span>
+</div>
+<div class="text-label-md font-label-md font-semibold text-ink-dark">Sunday within the Octave</div>
+</div>
+<div class="flex items-center justify-between text-label-sm font-label-sm text-nav-muted px-1">
+<span>Help &amp; About</span>
+<span>v3.2.50828</span>
+</div>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="ml-[232px] min-h-screen pb-20">
+<!-- Hero Band -->
+<section class="bg-card-dark text-ink-dark px-12 py-12 border-b border-hairline-dark">
+<div class="max-w-7xl mx-auto grid grid-cols-12 gap-8 items-center">
+<!-- Left Hero Copy -->
+<div class="col-span-8 space-y-4">
+<div class="text-overline font-overline text-brand-gold tracking-widest">BOOKSTORE</div>
+<h1 class="text-screen-title font-screen-title font-bold text-ink-dark text-[36px] leading-tight">
+            Sixty-one classics of the Catholic tradition, read beside the Mass.
+          </h1>
+<p class="text-reading-english text-soft-text-dark max-w-2xl">
+            Scripture, the Fathers, the catechisms and the great spiritual writers. Each edition installs to your library and reads offline. No account, no sign-in.
+          </p>
+<!-- Actions & Stats -->
+<div class="flex flex-wrap items-center gap-4 pt-2">
+<button class="bg-brand-gold text-background-dark px-5 py-2.5 rounded font-label-md font-semibold hover:bg-secondary-fixed transition-all duration-200 shadow-none">
+              Read Haydock free
+            </button>
+<button class="border border-hairline-dark text-ink-dark px-5 py-2.5 rounded font-label-md font-medium hover:bg-surface-container-lowest/10 transition-all duration-200">
+              My Library · 1
+            </button>
+<a class="text-label-md font-label-md text-brand-gold hover:underline underline-offset-4 ml-2" href="#">
+              Restore purchases
+            </a>
+</div>
+<!-- Stats Line -->
+<div class="flex items-center gap-6 pt-4 text-label-sm font-label-sm text-faint-text-dark">
+<span class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-liturgical-green"></span> 5 ready to read</span>
+<span>·</span>
+<span>56 in preparation</span>
+<span>·</span>
+<span>8 shelves</span>
+</div>
+</div>
+<!-- Right Side Cloth-Bound Covers -->
+<div class="col-span-4 flex items-center justify-end gap-3">
+<!-- Haydock Book -->
+<div class="w-24 h-36 bg-primary-container rounded-sm shadow-none p-3 flex flex-col justify-between border-l-4 border-brand-gold transform -rotate-3">
+<span class="text-[10px] font-bold text-brand-gold uppercase tracking-wider">Free</span>
+<span class="text-xs font-reading-latin text-on-primary font-semibold leading-snug">Haydock Bible</span>
+<span class="text-[9px] text-on-primary-container">Commentary</span>
+</div>
+<!-- Confessions Book -->
+<div class="w-28 h-40 bg-card-light text-on-surface rounded-sm shadow-none p-3 flex flex-col justify-between border-l-4 border-rubric-red z-10">
+<span class="text-[10px] font-bold text-rubric-red uppercase tracking-wider">C004</span>
+<span class="text-sm font-reading-latin font-bold leading-snug">Confessions</span>
+<span class="text-[10px] text-faint-text-light">Augustine</span>
+</div>
+<!-- Imitation Book -->
+<div class="w-24 h-36 bg-liturgical-violet rounded-sm shadow-none p-3 flex flex-col justify-between border-l-4 border-brand-gold transform rotate-3">
+<span class="text-[10px] font-bold text-brand-gold uppercase tracking-wider">$4.99</span>
+<span class="text-xs font-reading-latin text-white font-semibold leading-snug">Imitation of Christ</span>
+<span class="text-[9px] text-tertiary-fixed">Thomas à Kempis</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Two Columns Layout Section -->
+<section class="max-w-7xl mx-auto px-12 py-10">
+<div class="grid grid-cols-12 gap-8 items-start">
+<!-- Left Column: Ready to read -->
+<div class="col-span-7 space-y-6">
+<div>
+<h2 class="text-section-title font-section-title font-bold text-on-surface">Ready to read</h2>
+<p class="text-label-sm font-label-sm text-faint-text-light">Rights reviewed, typeset and available to install today.</p>
+</div>
+<!-- Vertical Book Spines List -->
+<div class="space-y-3">
+<!-- Book 1 (Haydock) -->
+<div class="bg-card-light p-4 rounded border border-hairline-light flex items-center justify-between hover:border-outline-variant transition-all duration-200">
+<div class="flex items-center gap-4">
+<div class="w-10 h-14 bg-primary-container rounded-sm flex items-center justify-center text-brand-gold">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">book</span>
+</div>
+<div>
+<h3 class="font-reading-latin font-bold text-[18px] text-on-surface">Haydock Catholic Bible Commentary</h3>
+<p class="text-label-sm font-label-sm text-faint-text-light">Free · permanently offline · Scripture and commentary</p>
+</div>
+</div>
+<span class="text-label-sm font-label-sm text-liturgical-green font-semibold bg-surface-container-low px-2.5 py-1 rounded">Installed</span>
+</div>
+<!-- Book 2 (Confessions - Selected) -->
+<div class="bg-card-light p-4 rounded border-2 border-rubric-red flex items-center justify-between shadow-none">
+<div class="flex items-center gap-4">
+<div class="w-10 h-14 bg-rubric-red rounded-sm flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">auto_stories</span>
+</div>
+<div>
+<h3 class="font-reading-latin font-bold text-[18px] text-on-surface">Confessions</h3>
+<p class="text-label-sm font-label-sm text-faint-text-light">Augustine · $4.99 · Fathers and early Church</p>
+</div>
+</div>
+<span class="text-label-sm font-label-sm text-rubric-red font-semibold bg-surface-container-high px-2.5 py-1 rounded">Selected</span>
+</div>
+<!-- Book 3 -->
+<div class="bg-card-light p-4 rounded border border-hairline-light flex items-center justify-between hover:border-outline-variant transition-all duration-200">
+<div class="flex items-center gap-4">
+<div class="w-10 h-14 bg-liturgical-violet rounded-sm flex items-center justify-center text-brand-gold">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 0;">menu_book</span>
+</div>
+<div>
+<h3 class="font-reading-latin font-bold text-[18px] text-on-surface">Imitation of Christ</h3>
+<p class="text-label-sm font-label-sm text-faint-text-light">Thomas à Kempis · $4.99 · Spiritual life and prayer</p>
+</div>
+</div>
+<button class="text-label-sm font-label-sm text-primary font-semibold hover:underline">View</button>
+</div>
+<!-- Book 4 -->
+<div class="bg-card-light p-4 rounded border border-hairline-light flex items-center justify-between hover:border-outline-variant transition-all duration-200">
+<div class="flex items-center gap-4">
+<div class="w-10 h-14 bg-secondary rounded-sm flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 0;">book</span>
+</div>
+<div>
+<h3 class="font-reading-latin font-bold text-[18px] text-on-surface">Introduction to the Devout Life</h3>
+<p class="text-label-sm font-label-sm text-faint-text-light">St. Francis de Sales · $4.99 · Spiritual life and prayer</p>
+</div>
+</div>
+<button class="text-label-sm font-label-sm text-primary font-semibold hover:underline">View</button>
+</div>
+<!-- Book 5 -->
+<div class="bg-card-light p-4 rounded border border-hairline-light flex items-center justify-between hover:border-outline-variant transition-all duration-200">
+<div class="flex items-center gap-4">
+<div class="w-10 h-14 bg-tertiary-container rounded-sm flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 0;">menu_book</span>
+</div>
+<div>
+<h3 class="font-reading-latin font-bold text-[18px] text-on-surface">True Devotion to the Blessed Virgin</h3>
+<p class="text-label-sm font-label-sm text-faint-text-light">St. Louis de Montfort · $4.99 · Marian devotion</p>
+</div>
+</div>
+<button class="text-label-sm font-label-sm text-primary font-semibold hover:underline">View</button>
+</div>
+</div>
+</div>
+<!-- Right Column Card: Selected edition -->
+<div class="col-span-5 bg-card-light p-6 rounded border border-hairline-light space-y-6 sticky top-6">
+<div class="flex items-start justify-between">
+<div>
+<span class="text-overline font-overline text-rubric-red">Fathers and early Church · C004</span>
+<h3 class="text-section-title font-section-title font-bold text-on-surface text-[24px]">Confessions</h3>
+<p class="text-label-sm font-label-sm text-faint-text-light">Augustine · E. B. Pusey translation</p>
+</div>
+<div class="w-12 h-16 bg-rubric-red rounded-sm flex items-center justify-center text-white shadow-none">
+<span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 1;">auto_stories</span>
+</div>
+</div>
+<!-- Option Buttons -->
+<div class="space-y-3">
+<button class="w-full text-left p-3.5 rounded border-2 border-rubric-red bg-surface-container-low flex items-center justify-between">
+<div>
+<div class="text-label-md font-label-md font-semibold text-on-surface">This edition — Lifetime access</div>
+<div class="text-label-sm font-label-sm text-faint-text-light">One purchase</div>
+</div>
+<span class="text-label-md font-label-md font-bold text-rubric-red">$4.99</span>
+</button>
+<button class="w-full text-left p-3.5 rounded border border-hairline-light bg-card-light hover:border-outline-variant flex items-center justify-between transition-all duration-200">
+<div>
+<div class="text-label-md font-label-md font-medium text-on-surface">Spiritual Classics Launch Pack</div>
+<div class="text-label-sm font-label-sm text-faint-text-light">Bundle of 5 primary texts</div>
+</div>
+<span class="text-label-md font-label-md font-semibold text-on-surface">$19.99</span>
+</button>
+</div>
+<!-- Primary Button -->
+<button class="w-full bg-primary text-on-primary py-3 rounded font-label-md font-semibold hover:bg-primary-container transition-all duration-200 shadow-none text-center">
+            Continue to Google Play
+          </button>
+<!-- Note -->
+<p class="text-label-sm font-label-sm text-faint-text-light leading-relaxed">
+            One-time purchase through Google Play Billing. No account or sign-in. After purchase the edition is verified and installed offline in My Library.
+          </p>
+<!-- Facts -->
+<div class="pt-4 border-t border-hairline-light grid grid-cols-3 gap-2 text-center">
+<div>
+<div class="text-overline font-overline text-faint-text-light">Edition</div>
+<div class="text-label-md font-label-md font-semibold text-on-surface">1.0.0</div>
+</div>
+<div>
+<div class="text-overline font-overline text-faint-text-light">Rights reviewed</div>
+<div class="text-label-md font-label-md font-semibold text-on-surface">6 Dec 2026</div>
+</div>
+<div>
+<div class="text-overline font-overline text-faint-text-light">Status</div>
+<div class="text-label-md font-label-md font-semibold text-liturgical-green">Published</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Next Section: The whole library -->
+<section class="max-w-7xl mx-auto px-12 py-10 border-t border-hairline-light mt-8">
+<!-- Header & Search -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
+<div>
+<h2 class="text-section-title font-section-title font-bold text-on-surface text-[24px]">The whole library</h2>
+<p class="text-label-sm font-label-sm text-faint-text-light">Bound spines are ready to read. Paper spines are in preparation.</p>
+</div>
+<!-- Search Field -->
+<div class="w-full md:w-80 relative">
+<span class="material-symbols-outlined absolute left-3 top-2.5 text-faint-text-light text-[20px]">search</span>
+<input class="w-full bg-card-light border border-hairline-light rounded pl-10 pr-4 py-2 text-label-md font-label-md text-on-surface placeholder-faint-text-light focus:outline-none focus:border-rubric-red" placeholder="Search by title, author or code, e.g. Augustine" type="text"/>
+</div>
+</div>
+<!-- Filter Chips -->
+<div class="flex flex-wrap items-center gap-2 mb-10 pb-2">
+<button class="bg-rubric-red text-white px-3.5 py-1.5 rounded-full text-label-sm font-label-sm font-medium">All · 61</button>
+<button class="bg-card-light border border-hairline-light text-on-surface px-3.5 py-1.5 rounded-full text-label-sm font-label-sm font-medium hover:border-outline-variant">Scripture · 3</button>
+<button class="bg-card-light border border-hairline-light text-on-surface px-3.5 py-1.5 rounded-full text-label-sm font-label-sm font-medium hover:border-outline-variant">Fathers · 13</button>
+<button class="bg-card-light border border-hairline-light text-on-surface px-3.5 py-1.5 rounded-full text-label-sm font-label-sm font-medium hover:border-outline-variant">Catechism and theology · 14</button>
+<button class="bg-card-light border border-hairline-light text-on-surface px-3.5 py-1.5 rounded-full text-label-sm font-label-sm font-medium hover:border-outline-variant">Spiritual life · 15</button>
+<button class="bg-card-light border border-hairline-light text-on-surface px-3.5 py-1.5 rounded-full text-label-sm font-label-sm font-medium hover:border-outline-variant">Saints · 5</button>
+<button class="bg-card-light border border-hairline-light text-on-surface px-3.5 py-1.5 rounded-full text-label-sm font-label-sm font-medium hover:border-outline-variant">Marian · 3</button>
+<button class="bg-card-light border border-hairline-light text-on-surface px-3.5 py-1.5 rounded-full text-label-sm font-label-sm font-medium hover:border-outline-variant">Prayer books · 5</button>
+<button class="bg-card-light border border-hairline-light text-on-surface px-3.5 py-1.5 rounded-full text-label-sm font-label-sm font-medium hover:border-outline-variant">The Mass · 3</button>
+<button class="bg-card-light border border-hairline-light text-faint-text-light px-3.5 py-1.5 rounded-full text-label-sm font-label-sm font-medium hover:border-outline-variant">Ready to read only</button>
+</div>
+<!-- Shelves of Spines Grid -->
+<div class="space-y-12">
+<!-- Shelf 1 -->
+<div>
+<h3 class="text-overline font-overline text-faint-text-light mb-4 uppercase tracking-wider">Scripture and commentary · 3</h3>
+<div class="grid grid-cols-6 gap-4">
+<div class="bg-primary-container h-44 rounded-sm p-3 flex flex-col justify-between border-l-4 border-brand-gold shadow-none">
+<span class="text-[10px] text-brand-gold font-bold">SCR-01</span>
+<span class="text-reading-latin text-on-primary text-sm font-bold">Haydock Bible</span>
+<span class="text-[10px] text-on-primary-container">Ready</span>
+</div>
+<div class="bg-card-light h-44 rounded-sm p-3 flex flex-col justify-between border border-hairline-light border-l-4 border-faint-text-light shadow-none opacity-80">
+<span class="text-[10px] text-faint-text-light font-bold">SCR-02</span>
+<span class="text-reading-latin text-on-surface text-sm font-bold">Rheims New Testament</span>
+<span class="text-[10px] text-faint-text-light">In prep</span>
+</div>
+<div class="bg-card-light h-44 rounded-sm p-3 flex flex-col justify-between border border-hairline-light border-l-4 border-faint-text-light shadow-none opacity-80">
+<span class="text-[10px] text-faint-text-light font-bold">SCR-03</span>
+<span class="text-reading-latin text-on-surface text-sm font-bold">Douay Old Testament</span>
+<span class="text-[10px] text-faint-text-light">In prep</span>
+</div>
+</div>
+</div>
+<!-- Shelf 2 -->
+<div>
+<h3 class="text-overline font-overline text-faint-text-light mb-4 uppercase tracking-wider">Fathers and early Church · 13</h3>
+<div class="grid grid-cols-6 gap-4">
+<div class="bg-rubric-red h-44 rounded-sm p-3 flex flex-col justify-between border-l-4 border-brand-gold shadow-none">
+<span class="text-[10px] text-brand-gold font-bold">C004</span>
+<span class="text-reading-latin text-white text-sm font-bold">Confessions</span>
+<span class="text-[10px] text-primary-fixed">Ready</span>
+</div>
+<div class="bg-card-light h-44 rounded-sm p-3 flex flex-col justify-between border border-hairline-light border-l-4 border-faint-text-light shadow-none opacity-80">
+<span class="text-[10px] text-faint-text-light font-bold">FAT-02</span>
+<span class="text-reading-latin text-on-surface text-sm font-bold">On the Incarnation</span>
+<span class="text-[10px] text-faint-text-light">In prep</span>
+</div>
+<div class="bg-card-light h-44 rounded-sm p-3 flex flex-col justify-between border border-hairline-light border-l-4 border-faint-text-light shadow-none opacity-80">
+<span class="text-[10px] text-faint-text-light font-bold">FAT-03</span>
+<span class="text-reading-latin text-on-surface text-sm font-bold">City of God</span>
+<span class="text-[10px] text-faint-text-light">In prep</span>
+</div>
+<div class="bg-card-light h-44 rounded-sm p-3 flex flex-col justify-between border border-hairline-light border-l-4 border-faint-text-light shadow-none opacity-80">
+<span class="text-[10px] text-faint-text-light font-bold">FAT-04</span>
+<span class="text-reading-latin text-on-surface text-sm font-bold">The Apostolic Fathers</span>
+<span class="text-[10px] text-faint-text-light">In prep</span>
+</div>
+</div>
+</div>
+<!-- Shelf 3 -->
+<div>
+<h3 class="text-overline font-overline text-faint-text-light mb-4 uppercase tracking-wider">Spiritual life and prayer · 15</h3>
+<div class="grid grid-cols-6 gap-4">
+<div class="bg-liturgical-violet h-44 rounded-sm p-3 flex flex-col justify-between border-l-4 border-brand-gold shadow-none">
+<span class="text-[10px] text-brand-gold font-bold">SPT-01</span>
+<span class="text-reading-latin text-white text-sm font-bold">Imitation of Christ</span>
+<span class="text-[10px] text-tertiary-fixed">Ready</span>
+</div>
+<div class="bg-secondary h-44 rounded-sm p-3 flex flex-col justify-between border-l-4 border-brand-gold shadow-none">
+<span class="text-[10px] text-brand-gold font-bold">SPT-02</span>
+<span class="text-reading-latin text-white text-sm font-bold">Introduction to Devout Life</span>
+<span class="text-[10px] text-secondary-fixed">Ready</span>
+</div>
+<div class="bg-card-light h-44 rounded-sm p-3 flex flex-col justify-between border border-hairline-light border-l-4 border-faint-text-light shadow-none opacity-80">
+<span class="text-[10px] text-faint-text-light font-bold">SPT-03</span>
+<span class="text-reading-latin text-on-surface text-sm font-bold">Interior Castle</span>
+<span class="text-[10px] text-faint-text-light">In prep</span>
+</div>
+<div class="bg-card-light h-44 rounded-sm p-3 flex flex-col justify-between border border-hairline-light border-l-4 border-faint-text-light shadow-none opacity-80">
+<span class="text-[10px] text-faint-text-light font-bold">SPT-04</span>
+<span class="text-reading-latin text-on-surface text-sm font-bold">Spiritual Combat</span>
+<span class="text-[10px] text-faint-text-light">In prep</span>
+</div>
+<div class="bg-card-light h-44 rounded-sm p-3 flex flex-col justify-between border border-hairline-light border-l-4 border-faint-text-light shadow-none opacity-80">
+<span class="text-[10px] text-faint-text-light font-bold">SPT-05</span>
+<span class="text-reading-latin text-on-surface text-sm font-bold">Practice of the Presence</span>
+<span class="text-[10px] text-faint-text-light">In prep</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+</body></html>

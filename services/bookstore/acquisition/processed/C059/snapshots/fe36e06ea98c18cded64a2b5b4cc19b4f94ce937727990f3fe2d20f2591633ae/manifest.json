@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.1.0",
+  "catalogueId": "C059",
+  "title": "Holy Sacrifice of the Mass",
+  "sourceStatus": "acquired",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "acquisitionBatch": "services/bookstore/acquisition/inbox/batch-2026-12-23-exact-archive-originals.json",
+    "author": "Nicholas Gihr",
+    "catalogueId": "C059",
+    "priorRegisteredAuthor": "Nikolaus Gihr",
+    "priorRegisteredTitle": "Holy Sacrifice of the Mass: dogmatically, liturgically and ascetically explained",
+    "priorRights": "No complete rights clearance recorded; internal acquisition only, publication hold.",
+    "priorSourceCompleteness": "not acquired",
+    "priorSourceStatus": "missing",
+    "rights": "Private intake and QA; exact source evidence and complete-source hash verified, no public promotion.",
+    "sourceCompleteness": "Full archive OCR includes title/imprimatur, contents, whole work and alphabetical index through Z. Complete provider OCR byte set; scan-level collation (OCR legibility) pending, not an excerpt product.",
+    "sourceScopeAudit": {
+      "completePrintedEditionAttested": false,
+      "exactRequestedEdition": true,
+      "independentLineByLineComparison": false,
+      "providerSha1AndMD5Verified": true,
+      "selectedWorkContentAcquired": true,
+      "sourceSetCoverageVerified": true
+    },
+    "sourceUrls": [
+      "https://archive.org/details/holysacrificeofm00gihriala",
+      "https://archive.org/details/TheHolySacrificeOfTheMass1902",
+      "https://archive.org/download/TheHolySacrificeOfTheMass1902/TheHolySacrificeOfTheMass1902_djvu.txt",
+      "https://openlibrary.org/books/OL26325098M/The_Holy_Sacrifice_Of_The_Mass"
+    ],
+    "status": "acquired",
+    "title": "Holy Sacrifice of the Mass"
+  },
+  "sources": [
+    {
+      "source_identity": "C059:source:0:08f27c737526e27507ce332dc9f25b3f6e4526630be0b655de3c9b13cf9f1c0f",
+      "sha256": "08f27c737526e27507ce332dc9f25b3f6e4526630be0b655de3c9b13cf9f1c0f",
+      "byte_length": 3010783,
+      "source_url": "https://archive.org/download/TheHolySacrificeOfTheMass1902/TheHolySacrificeOfTheMass1902_djvu.txt"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 1,
+    "nodes": 7490,
+    "edges": 7489,
+    "text_blocks": 7488,
+    "reader_order": 7488,
+    "search": 7488,
+    "embedding_inputs": 7792,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "HAS_SECTION": 7489
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 7792,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 21245952,
+    "sha256": "fe36e06ea98c18cded64a2b5b4cc19b4f94ce937727990f3fe2d20f2591633ae",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-24T16:12:50Z",
+  "readerExclusions": {
+    "frontMatterBlocks": 0,
+    "linkParagraphs": 0
+  },
+  "phaseSeconds": 1.312,
+  "archive": {
+    "format": "zstd",
+    "bytes": 3751417,
+    "sha256": "086a5705ad83b07fb85154b482932b46a0ea47b7807d25184db7bbbc7bbca2d4",
+    "rawSha256": "fe36e06ea98c18cded64a2b5b4cc19b4f94ce937727990f3fe2d20f2591633ae",
+    "parts": [
+      {
+        "filename": "book.sqlite.zst.part000",
+        "bytes": 3000000,
+        "sha256": "99219b59d4477a268e003014e638983188841adc47300fe0923cdde6601a8fb7"
+      },
+      {
+        "filename": "book.sqlite.zst.part001",
+        "bytes": 751417,
+        "sha256": "9b2136139080b755a9ef50cab6625101309547e2069e20ab20d33650f78cea6c"
+      }
+    ],
+    "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length."
+  }
+}

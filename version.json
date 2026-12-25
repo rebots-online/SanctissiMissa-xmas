@@ -1,0 +1,20 @@
+{
+  "version": "3.33.69224",
+  "versionBase": "3.33",
+  "buildNumber": "69224",
+  "versionCode": 3000033,
+  "buildDate": "2026-12-24T23:04:08.340Z",
+  "productName": "SanctissiMissa",
+  "internalName": "sanctissimissa",
+  "packageName": "mba.robin.helloword",
+  "versionCodeFormula": "MAJOR*1000000+MINOR",
+  "versionCodeFloor": 3000032,
+  "playHighWater": {
+    "code": 2133612,
+    "status": "UNVERIFIED",
+    "evidence": [
+      "Play Console closed-testing report 2026-12-16: 2079002 installed, 300002 rejected",
+      "historical build 2133612, upload unverified"
+    ]
+  }
+}

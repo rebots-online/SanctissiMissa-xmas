@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.1.0",
+  "catalogueId": "C020",
+  "title": "Explanation of the Baltimore Catechism",
+  "sourceStatus": "acquired",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "author": "Thomas L. Kinkead; edition contributors",
+    "catalogueId": "C020",
+    "rights": "No complete rights clearance recorded; internal acquisition only, publication hold.",
+    "rightsEvidence": [
+      {
+        "checkedDate": "2026-12-23",
+        "evidenceUrl": "https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/blob/05d0029395cee697416d1634d2d9a8c2adeb44d1/services/bookstore/acquisition/inbox/C020/pg-14554/metadata.yaml",
+        "licencePolicyUrl": "https://www.gutenberg.org/policy/license.html",
+        "metadataBlobSha": "562bf64b1b0638b0c0d847ecd5890832f92ca5fa",
+        "originalCatalogueUrl": "https://www.gutenberg.org/ebooks/14554",
+        "scope": "Source assertion only; US public domain, not territorial clearance or publication approval",
+        "sourceId": "14554",
+        "sourceSha256": "889ba8fdaa61ee756f0c5c555c62bc6d4ad4ad9ca84c5378abe25ce52a65ff5a",
+        "statement": "Public domain in the USA."
+      }
+    ],
+    "sourceCompleteness": "exact acquisition batch source(s) verified; edition completeness and publication rights not yet verified",
+    "sourceUrls": [
+      "https://www.gutenberg.org/ebooks/14554"
+    ],
+    "status": "acquired",
+    "title": "Explanation of the Baltimore Catechism"
+  },
+  "sources": [
+    {
+      "source_identity": "C020:source:0:889ba8fdaa61ee756f0c5c555c62bc6d4ad4ad9ca84c5378abe25ce52a65ff5a",
+      "sha256": "889ba8fdaa61ee756f0c5c555c62bc6d4ad4ad9ca84c5378abe25ce52a65ff5a",
+      "byte_length": 772209,
+      "source_url": "https://github.com/GITenberg/Baltimore-Catechism-No.-4--13-Sunday-School-Teachers-and-Advanced-Classes_14554/blob/master/14554.txt"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 1,
+    "nodes": 1379,
+    "edges": 1378,
+    "text_blocks": 1337,
+    "reader_order": 1337,
+    "search": 1337,
+    "embedding_inputs": 1439,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "CITES": 40,
+    "HAS_SECTION": 1338
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 1439,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 5017600,
+    "sha256": "f5f81c115f174c02ba57232aec9c5eb9d6c6e38aee2cc5479463363d60cd12be",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-24T16:12:36Z",
+  "readerExclusions": {
+    "frontMatterBlocks": 0,
+    "linkParagraphs": 0
+  },
+  "phaseSeconds": 0.228,
+  "archive": {
+    "format": "zstd",
+    "bytes": 747724,
+    "sha256": "5d762a896f124c0bb8b28691d58ef9504d0aa3bb0597ebf691ca928539e8ea0f",
+    "rawSha256": "f5f81c115f174c02ba57232aec9c5eb9d6c6e38aee2cc5479463363d60cd12be",
+    "repositoryPath": "services/bookstore/acquisition/processed/C020/snapshots/f5f81c115f174c02ba57232aec9c5eb9d6c6e38aee2cc5479463363d60cd12be/book.sqlite.zst"
+  }
+}

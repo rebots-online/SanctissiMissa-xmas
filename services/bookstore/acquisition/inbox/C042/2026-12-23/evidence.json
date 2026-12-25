@@ -1,0 +1,35 @@
+{
+  "catalogueId": "C042",
+  "title": "Spiritual Combat, with supplement and Path of Paradise",
+  "author": "Lorenzo Scupoli",
+  "status": "acquired",
+  "rights": "Historical 1875 edition source; territory and redistribution review pending; internal only.",
+  "sourceUrls": [
+    "https://en.wikisource.org/wiki/The_Spiritual_Combat",
+    "https://en.wikisource.org/wiki/Index:Spiritualcombat.djvu"
+  ],
+  "sources": [
+    {
+      "path": "inbox/C042/2026-12-23/selected.txt",
+      "repositoryPath": "services/bookstore/acquisition/inbox/C042/2026-12-23/selected.txt",
+      "sha256": "ed62a2efaf122f0d6b594a51dc75fb517ccde12d816777886c0c969540b4d985",
+      "bytes": 402348,
+      "sourceUrl": "https://archive.org/download/spiritualcombat00scupgoog/spiritualcombat00scupgoog_djvu.txt",
+      "retrievedUrl": "https://archive.org/download/spiritualcombat00scupgoog/spiritualcombat00scupgoog_djvu.txt",
+      "format": "text",
+      "rightsStatus": "Historical 1875 edition source; territory and redistribution review pending; internal only.",
+      "rightsEvidence": [
+        "https://archive.org/details/spiritualcombat00scupgoog",
+        "https://en.wikisource.org/wiki/File:Spiritualcombat.djvu"
+      ],
+      "sourceGitBlobSha": null,
+      "notes": "1875 Rivingtons scan OCR; title and contents identify Spiritual Combat (66 chapters), Supplement (38 chapters), Path of Paradise and appendices. Whole retrieved OCR; errors and possible scan omissions not independently corrected."
+    }
+  ],
+  "sourceCompleteness": "1875 Rivingtons scan OCR; title and contents identify Spiritual Combat (66 chapters), Supplement (38 chapters), Path of Paradise and appendices. Whole retrieved OCR; errors and possible scan omissions not independently corrected.",
+  "rightsEvidence": [
+    "https://archive.org/details/spiritualcombat00scupgoog",
+    "https://en.wikisource.org/wiki/File:Spiritualcombat.djvu"
+  ],
+  "archivedSources": []
+}
