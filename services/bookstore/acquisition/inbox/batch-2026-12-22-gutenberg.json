@@ -1,0 +1,720 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-22",
+  "sourceRegister": "SanctissiMissa-Content-Acquisition-and-Archive-Register.xlsx",
+  "stage": "inbox",
+  "purpose": "ING-63A source acquisition only",
+  "operatorDirective": "Exclude duplicate Douay–Rheims already in corpus",
+  "sourceCount": 25,
+  "workCount": 23,
+  "sourceBytes": 26557261,
+  "records": [
+    {
+      "catalogueId": "C004",
+      "title": "Confessions",
+      "status": "source-acquired",
+      "editionCompleteness": "not yet editorially verified",
+      "publication": "hold",
+      "sources": [
+        {
+          "id": "3296",
+          "repo": "The-Confessions-of-St.-Augustine_3296",
+          "sourceFile": "3296.txt",
+          "sourceUrl": "https://github.com/GITenberg/The-Confessions-of-St.-Augustine_3296/blob/master/3296.txt",
+          "sourceSha": "d15d99e4c91ea4137e263986a421ccb1e19aa607",
+          "metadataSha": "111bb5ab03db53692fad7a0444e9053bdb5ee0e0",
+          "sourceBytes": 632173,
+          "sourceSHA256": "f37221c34040d6f1799f92237f33040a5d7a8f387098e90cb1fb159db0e03391",
+          "metadataBytes": 2086,
+          "metadataSHA256": "65aefae0793342d7c1ffa1c6aa9a07de652ed2f877d886ad160e33558bf0c8a5",
+          "startMarker": true,
+          "endMarker": true,
+          "rights": "rights: Public domain in the USA.",
+          "blobVerified": true,
+          "primarySourceUrl": "https://www.gutenberg.org/ebooks/3296",
+          "localSource": "services/bookstore/acquisition/inbox/C004/pg-3296/3296.txt",
+          "localMetadata": "services/bookstore/acquisition/inbox/C004/pg-3296/metadata.yaml",
+          "rightsStatus": "Review required; source metadata identifies US public domain, not commercial publication clearance."
+        }
+      ]
+    },
+    {
+      "catalogueId": "C005",
+      "title": "City of God, volumes I–II",
+      "status": "source-acquired",
+      "editionCompleteness": "not yet editorially verified",
+      "publication": "hold",
+      "sources": [
+        {
+          "id": "45304",
+          "repo": "The-City-of-God-Volume-I_45304",
+          "sourceFile": "45304-0.txt",
+          "sourceUrl": "https://github.com/GITenberg/The-City-of-God-Volume-I_45304/blob/master/45304-0.txt",
+          "sourceSha": "967cac93abd5567b37cdff8891f8946618b6707f",
+          "metadataSha": "fd5987f8a010bb5c24a1e4567946b654314c6bd3",
+          "sourceBytes": 1357446,
+          "sourceSHA256": "f24b475a29c2d7b5c3e450fabc98d566e9d4c99d8098c2fb4e51a95cf52d082b",
+          "metadataBytes": 1177,
+          "metadataSHA256": "be18adc5bbcc582644b6200a42fc7c4933c5ac1f726ea6c0816fa3782e356992",
+          "startMarker": true,
+          "endMarker": true,
+          "rights": "rights: Public domain in the USA.",
+          "blobVerified": true,
+          "primarySourceUrl": "https://www.gutenberg.org/ebooks/45304",
+          "localSource": "services/bookstore/acquisition/inbox/C005/pg-45304/45304-0.txt",
+          "localMetadata": "services/bookstore/acquisition/inbox/C005/pg-45304/metadata.yaml",
+          "rightsStatus": "Review required; source metadata identifies US public domain, not commercial publication clearance."
+        },
+        {
+          "id": "45305",
+          "repo": "The-City-of-God-Volume-II_45305",
+          "sourceFile": "45305-0.txt",
+          "sourceUrl": "https://github.com/GITenberg/The-City-of-God-Volume-II_45305/blob/master/45305-0.txt",
+          "sourceSha": "7353cc4d527a1aff9b042d5813f3327695cc55d2",
+          "metadataSha": "2c46c78ad1ddc43fdfbf85083bf2b4e9523c2e1a",
+          "sourceBytes": 1435048,
+          "sourceSHA256": "21fa05433501585255469ff7733dc272e7fc0e585d14cf79f7480b497acc53ec",
+          "metadataBytes": 1180,
+          "metadataSHA256": "9a14000fddf2c07d91775f4596ff846a4fa530bb5ac6f4c17bc3d0d6e419987b",
+          "startMarker": true,
+          "endMarker": true,
+          "rights": "rights: Public domain in the USA.",
+          "blobVerified": true,
+          "primarySourceUrl": "https://www.gutenberg.org/ebooks/45305",
+          "localSource": "services/bookstore/acquisition/inbox/C005/pg-45305/45305-0.txt",
+          "localMetadata": "services/bookstore/acquisition/inbox/C005/pg-45305/metadata.yaml",
+          "rightsStatus": "Review required; source metadata identifies US public domain, not commercial publication clearance."
+        }
+      ]
+    },
+    {
+      "catalogueId": "C017",
+      "title": "Baltimore Catechism No. 1",
+      "status": "source-acquired",
+      "editionCompleteness": "not yet editorially verified",
+      "publication": "hold",
+      "sources": [
+        {
+          "id": "14551",
+          "repo": "A-Catechism-of-Christian-Doctrine_14551",
+          "sourceFile": "14551.txt",
+          "sourceUrl": "https://github.com/GITenberg/A-Catechism-of-Christian-Doctrine_14551/blob/master/14551.txt",
+          "sourceSha": "9ea8cb721541282d7ae40e04c7f540f52b3d6ce3",
+          "metadataSha": "95f112173e5a83685635506ad8cb1e0d8c137c6e",
+          "sourceBytes": 91693,
+          "sourceSHA256": "a6430e8d9f709e76972e79997e2bd5912181bc7b9bd187d36c346a300db1dcc0",
+          "metadataBytes": 924,
+          "metadataSHA256": "91c3e0b0a05d4e598a60e00034c746b9783ee5f58f63fcf336eba598d32fba82",
+          "startMarker": true,
+          "endMarker": true,
+          "rights": "rights: Public domain in the USA.",
+          "blobVerified": true,
+          "primarySourceUrl": "https://www.gutenberg.org/ebooks/14551",
+          "localSource": "services/bookstore/acquisition/inbox/C017/pg-14551/14551.txt",
+          "localMetadata": "services/bookstore/acquisition/inbox/C017/pg-14551/metadata.yaml",
+          "rightsStatus": "Review required; source metadata identifies US public domain, not commercial publication clearance."
+        }
+      ]
+    },
+    {
+      "catalogueId": "C018",
+      "title": "Baltimore Catechism No. 2",
+      "status": "source-acquired",
+      "editionCompleteness": "not yet editorially verified",
+      "publication": "hold",
+      "sources": [
+        {
+          "id": "14552",
+          "repo": "A-Catechism-of-Christian-Doctrine_14552",
+          "sourceFile": "14552.txt",
+          "sourceUrl": "https://github.com/GITenberg/A-Catechism-of-Christian-Doctrine_14552/blob/master/14552.txt",
+          "sourceSha": "8badf5cc387a824f8a439069ed6c669ca2d42388",
+          "metadataSha": "a75812068764d0a5e69aa913bfc17100da44842a",
+          "sourceBytes": 137661,
+          "sourceSHA256": "14012913adadf3c1129a01f79f3f24568b944bc033983985fe7f4a85aac29cd1",
+          "metadataBytes": 924,
+          "metadataSHA256": "9d3c95f0cf68feda5eff25eef3b6cdadbe64ce7921271ed71a14fec3f6383c17",
+          "startMarker": true,
+          "endMarker": true,
+          "rights": "rights: Public domain in the USA.",
+          "blobVerified": true,
+          "primarySourceUrl": "https://www.gutenberg.org/ebooks/14552",
+          "localSource": "services/bookstore/acquisition/inbox/C018/pg-14552/14552.txt",
+          "localMetadata": "services/bookstore/acquisition/inbox/C018/pg-14552/metadata.yaml",
+          "rightsStatus": "Review required; source metadata identifies US public domain, not commercial publication clearance."
+        }
+      ]
+    },
+    {
+      "catalogueId": "C019",
+      "title": "Baltimore Catechism No. 3",
+      "status": "source-acquired",
+      "editionCompleteness": "not yet editorially verified",
+      "publication": "hold",
+      "sources": [
+        {
+          "id": "14553",
+          "repo": "A-Catechism-of-Christian-Doctrine_14553",
+          "sourceFile": "14553.txt",
+          "sourceUrl": "https://github.com/GITenberg/A-Catechism-of-Christian-Doctrine_14553/blob/master/14553.txt",
+          "sourceSha": "005b4815d10f8e3fc3ba772776a0f62426dab634",
+          "metadataSha": "0d558f7d5ef056ce0bfd2a9c979777f6d1b85b4e",
+          "sourceBytes": 437679,
+          "sourceSHA256": "9e89129188cdfd3807aecb987a35d11c360ae6157bc48518321601c707191cf6",
+          "metadataBytes": 924,
+          "metadataSHA256": "14c615539428ccd08911e3a0a74c2ae5edd3467405c3339dac02d28778c9f2b3",
+          "startMarker": true,
+          "endMarker": true,
+          "rights": "rights: Public domain in the USA.",
+          "blobVerified": true,
+          "primarySourceUrl": "https://www.gutenberg.org/ebooks/14553",
+          "localSource": "services/bookstore/acquisition/inbox/C019/pg-14553/14553.txt",
+          "localMetadata": "services/bookstore/acquisition/inbox/C019/pg-14553/metadata.yaml",
+          "rightsStatus": "Review required; source metadata identifies US public domain, not commercial publication clearance."
+        }
+      ]
+    },
+    {
+      "catalogueId": "C020",
+      "title": "Explanation of the Baltimore Catechism",
+      "status": "source-acquired",
+      "editionCompleteness": "not yet editorially verified",
+      "publication": "hold",
+      "sources": [
+        {
+          "id": "14554",
+          "repo": "Baltimore-Catechism-No.-4--13-Sunday-School-Teachers-and-Advanced-Classes_14554",
+          "sourceFile": "14554.txt",
+          "sourceUrl": "https://github.com/GITenberg/Baltimore-Catechism-No.-4--13-Sunday-School-Teachers-and-Advanced-Classes_14554/blob/master/14554.txt",
+          "sourceSha": "dc46e048893bce952c30ba18086ed6dfc977ec30",
+          "metadataSha": "562bf64b1b0638b0c0d847ecd5890832f92ca5fa",
+          "sourceBytes": 772209,
+          "sourceSHA256": "889ba8fdaa61ee756f0c5c555c62bc6d4ad4ad9ca84c5378abe25ce52a65ff5a",
+          "metadataBytes": 997,
+          "metadataSHA256": "e3c141fc1c95b3be9a161af89c4f42196e99ff1ba44fb1a6b4ecefbffef7b40c",
+          "startMarker": true,
+          "endMarker": true,
+          "rights": "rights: Public domain in the USA.",
+          "blobVerified": true,
+          "primarySourceUrl": "https://www.gutenberg.org/ebooks/14554",
+          "localSource": "services/bookstore/acquisition/inbox/C020/pg-14554/14554.txt",
+          "localMetadata": "services/bookstore/acquisition/inbox/C020/pg-14554/metadata.yaml",
+          "rightsStatus": "Review required; source metadata identifies US public domain, not commercial publication clearance."
+        }
+      ]
+    },
+    {
+      "catalogueId": "C023",
+      "title": "The Faith of Our Fathers",
+      "status": "source-acquired",
+      "editionCompleteness": "not yet editorially verified",
+      "publication": "hold",
+      "sources": [
+        {
+          "id": "27435",
+          "repo": "The-Faith-of-Our-Fathers_27435",
+          "sourceFile": "27435-0.txt",
+          "sourceUrl": "https://github.com/GITenberg/The-Faith-of-Our-Fathers_27435/blob/master/27435-0.txt",
+          "sourceSha": "1deacc8bfa65cb9f30ec49932638be771fcbbf5c",
+          "metadataSha": "bda8fa46430d8f0e8b3ac1b14ac18f31ececa61b",
+          "sourceBytes": 769261,
+          "sourceSHA256": "52a1b91199366aab3163ae3939b7556e028c97ecfe18f5ccb5cbb92f6397f785",
+          "metadataBytes": 905,
+          "metadataSHA256": "9a6432f817a5d130c312779a68a0007cbf247dd9a7213dba17fc5a9a750e06a7",
+          "startMarker": true,
+          "endMarker": true,
+          "rights": "rights: Public domain in the USA.",
+          "blobVerified": true,
+          "primarySourceUrl": "https://www.gutenberg.org/ebooks/27435",
+          "localSource": "services/bookstore/acquisition/inbox/C023/pg-27435/27435-0.txt",
+          "localMetadata": "services/bookstore/acquisition/inbox/C023/pg-27435/metadata.yaml",
+          "rightsStatus": "Review required; source metadata identifies US public domain, not commercial publication clearance."
+        }
+      ]
+    },
+    {
+      "catalogueId": "C024",
+      "title": "Summa Theologica: Prima Pars",
+      "status": "source-acquired",
+      "editionCompleteness": "not yet editorially verified",
+      "publication": "hold",
+      "sources": [
+        {
+          "id": "17611",
+          "repo": "Summa-Theologica-Part-I--Prima-Pars-From-the-Complete-American-Edition_17611",
+          "sourceFile": "17611.txt",
+          "sourceUrl": "https://github.com/GITenberg/Summa-Theologica-Part-I--Prima-Pars-From-the-Complete-American-Edition_17611/blob/master/17611.txt",
+          "sourceSha": "e632384fabce49a11f8da47e1b8fc9b0b9e14df8",
+          "metadataSha": "62161a798979879c8239a3419202208824c6d455",
+          "sourceBytes": 2911896,
+          "sourceSHA256": "42c63460f754e61caeaf551d15142064fdafa597f682f220f3835f350ecf9630",
+          "metadataBytes": 1195,
+          "metadataSHA256": "4276692e60be3806276c1c085d182a073b0ace598c2279010f4970a3ba73cec0",
+          "startMarker": true,
+          "endMarker": true,
+          "rights": "rights: Public domain in the USA.",
+          "blobVerified": true,
+          "primarySourceUrl": "https://www.gutenberg.org/ebooks/17611",
+          "localSource": "services/bookstore/acquisition/inbox/C024/pg-17611/17611.txt",
+          "localMetadata": "services/bookstore/acquisition/inbox/C024/pg-17611/metadata.yaml",
+          "rightsStatus": "Review required; source metadata identifies US public domain, not commercial publication clearance."
+        }
+      ]
+    },
+    {
+      "catalogueId": "C025",
+      "title": "Summa Theologica: Prima Secundae",
+      "status": "source-acquired",
+      "editionCompleteness": "not yet editorially verified",
+      "publication": "hold",
+      "sources": [
+        {
+          "id": "17897",
+          "repo": "Summa-Theologica-Part-I-II--Pars-Prima-Secundae-From-the-Complete-American-Edition_17897",
+          "sourceFile": "17897.txt",
+          "sourceUrl": "https://github.com/GITenberg/Summa-Theologica-Part-I-II--Pars-Prima-Secundae-From-the-Complete-American-Edition_17897/blob/master/17897.txt",
+          "sourceSha": "5f12325dad1a614b5648a12a8c783ebbee5583d5",
+          "metadataSha": "0dfa94ed62bf83815f1a4591e1e25dd41f6906ef",
+          "sourceBytes": 2903005,
+          "sourceSHA256": "0f4dd4447dc604fe18f5d4b308b4c2458103263dc7fa3f07b6b05c744d2c4f76",
+          "metadataBytes": 1231,
+          "metadataSHA256": "8246ec82eea80b4e1cfb4a6b9f336f4d426eb62a7ada2c2c516bdf20099e2852",
+          "startMarker": true,
+          "endMarker": true,
+          "rights": "rights: Public domain in the USA.",
+          "blobVerified": true,
+          "primarySourceUrl": "https://www.gutenberg.org/ebooks/17897",
+          "localSource": "services/bookstore/acquisition/inbox/C025/pg-17897/17897.txt",
+          "localMetadata": "services/bookstore/acquisition/inbox/C025/pg-17897/metadata.yaml",
+          "rightsStatus": "Review required; source metadata identifies US public domain, not commercial publication clearance."
+        }
+      ]
+    },
+    {
+      "catalogueId": "C026",
+      "title": "Summa Theologica: Secunda Secundae",
+      "status": "source-acquired",
+      "editionCompleteness": "not yet editorially verified",
+      "publication": "hold",
+      "sources": [
+        {
+          "id": "18755",
+          "repo": "Summa-Theologica-Part-II-II--Secunda-Secundae---13-Translated-by-Fathers-of-the-English-Domin__18755",
+          "sourceFile": "18755.txt",
+          "sourceUrl": "https://github.com/GITenberg/Summa-Theologica-Part-II-II--Secunda-Secundae---13-Translated-by-Fathers-of-the-English-Domin__18755/blob/master/18755.txt",
+          "sourceSha": "705436936a0b3537d1acbcf4a9cc7630f386ef5e",
+          "metadataSha": "e8306767a6e961bb66fcedf0a7c21cb3ae524d62",
+          "sourceBytes": 4214850,
+          "sourceSHA256": "9fd713b74e79fbd6d7f56adb3dd8ed8bcbaba9fca8a21e27c718ea6395096eae",
+          "metadataBytes": 1279,
+          "metadataSHA256": "cb5acc0ae6a15d59e1fe63c4bc97a9a2fa353514f1c67021d5f99cbe78955329",
+          "startMarker": true,
+          "endMarker": true,
+          "rights": "rights: Public domain in the USA.",
+          "blobVerified": true,
+          "primarySourceUrl": "https://www.gutenberg.org/ebooks/18755",
+          "localSource": "services/bookstore/acquisition/inbox/C026/pg-18755/18755.txt",
+          "localMetadata": "services/bookstore/acquisition/inbox/C026/pg-18755/metadata.yaml",
+          "rightsStatus": "Review required; source metadata identifies US public domain, not commercial publication clearance."
+        }
+      ]
+    },
+    {
+      "catalogueId": "C027",
+      "title": "Summa Theologica: Tertia Pars",
+      "status": "source-acquired",
+      "editionCompleteness": "not yet editorially verified",
+      "publication": "hold",
+      "sources": [
+        {
+          "id": "19950",
+          "repo": "Summa-Theologica-Part-III--Tertia-Pars-From-the-Complete-American-Edition_19950",
+          "sourceFile": "19950.txt",
+          "sourceUrl": "https://github.com/GITenberg/Summa-Theologica-Part-III--Tertia-Pars-From-the-Complete-American-Edition_19950/blob/master/19950.txt",
+          "sourceSha": "44a916bdb0b9a6565a6c09d1377d5c9f1cf4e96f",
+          "metadataSha": "6f69e6fbba5c5915cabc58d943182617d5b0a8f8",
+          "sourceBytes": 2757589,
+          "sourceSHA256": "3730bef6765fe6b9ea927ade376614a282638ccb3c43e4260cc636b0eefde28a",
+          "metadataBytes": 1204,
+          "metadataSHA256": "5d6f2ae2f38d9fd07c0f51d6e33ddd2bf3914b5284667f0700ccc278ed81850c",
+          "startMarker": true,
+          "endMarker": true,
+          "rights": "rights: Public domain in the USA.",
+          "blobVerified": true,
+          "primarySourceUrl": "https://www.gutenberg.org/ebooks/19950",
+          "localSource": "services/bookstore/acquisition/inbox/C027/pg-19950/19950.txt",
+          "localMetadata": "services/bookstore/acquisition/inbox/C027/pg-19950/metadata.yaml",
+          "rightsStatus": "Review required; source metadata identifies US public domain, not commercial publication clearance."
+        }
+      ]
+    },
+    {
+      "catalogueId": "C028",
+      "title": "On Prayer and the Contemplative Life",
+      "status": "source-acquired",
+      "editionCompleteness": "not yet editorially verified",
+      "publication": "hold",
+      "sources": [
+        {
+          "id": "22295",
+          "repo": "On-Prayer-and-The-Contemplative-Life_22295",
+          "sourceFile": "22295.txt",
+          "sourceUrl": "https://github.com/GITenberg/On-Prayer-and-The-Contemplative-Life_22295/blob/master/22295.txt",
+          "sourceSha": "ee99da0c979afc51ac845865bfe5d55049b303eb",
+          "metadataSha": "faf0f4a36657ee6a3a1a950a113a994f2f57baeb",
+          "sourceBytes": 451177,
+          "sourceSHA256": "36a5acd34f70dce1000a8f9c756da88cb55c987dbcbc4ab3839807852afca18e",
+          "metadataBytes": 1097,
+          "metadataSHA256": "6309079191b2eb4a6cf9b8411c6b020da815c82f4f2ef5f4110f383a415b3418",
+          "startMarker": true,
+          "endMarker": true,
+          "rights": "rights: Public domain in the USA.",
+          "blobVerified": true,
+          "primarySourceUrl": "https://www.gutenberg.org/ebooks/22295",
+          "localSource": "services/bookstore/acquisition/inbox/C028/pg-22295/22295.txt",
+          "localMetadata": "services/bookstore/acquisition/inbox/C028/pg-22295/metadata.yaml",
+          "rightsStatus": "Review required; source metadata identifies US public domain, not commercial publication clearance."
+        }
+      ]
+    },
+    {
+      "catalogueId": "C029",
+      "title": "Essay on the Development of Christian Doctrine",
+      "status": "source-acquired",
+      "editionCompleteness": "not yet editorially verified",
+      "publication": "hold",
+      "sources": [
+        {
+          "id": "35110",
+          "repo": "An-Essay-on-the-Development-of-Christian-Doctrine_35110",
+          "sourceFile": "35110-0.txt",
+          "sourceUrl": "https://github.com/GITenberg/An-Essay-on-the-Development-of-Christian-Doctrine_35110/blob/master/35110-0.txt",
+          "sourceSha": "ded7cb450e3c08516f64b1ef3a83cb54e41fb39a",
+          "metadataSha": "d917bc0f954a8757c23fb2df753afd16d01336c3",
+          "sourceBytes": 846266,
+          "sourceSHA256": "4747f6e2fe4e572fe4fdcbf04f404c45ef9c08a1f4f5ed1e5058be5d44694c8a",
+          "metadataBytes": 1009,
+          "metadataSHA256": "a04afd0cb5f964c0df0da0b297e6f9b10e4c9aff4aa823674a8ca3d34492375c",
+          "startMarker": true,
+          "endMarker": true,
+          "rights": "rights: Public domain in the USA.",
+          "blobVerified": true,
+          "primarySourceUrl": "https://www.gutenberg.org/ebooks/35110",
+          "localSource": "services/bookstore/acquisition/inbox/C029/pg-35110/35110-0.txt",
+          "localMetadata": "services/bookstore/acquisition/inbox/C029/pg-35110/metadata.yaml",
+          "rightsStatus": "Review required; source metadata identifies US public domain, not commercial publication clearance."
+        }
+      ]
+    },
+    {
+      "catalogueId": "C030",
+      "title": "Essay in Aid of a Grammar of Assent",
+      "status": "source-acquired",
+      "editionCompleteness": "not yet editorially verified",
+      "publication": "hold",
+      "sources": [
+        {
+          "id": "34022",
+          "repo": "An-Essay-In-Aid-Of-A-Grammar-Of-Assent_34022",
+          "sourceFile": "34022-0.txt",
+          "sourceUrl": "https://github.com/GITenberg/An-Essay-In-Aid-Of-A-Grammar-Of-Assent_34022/blob/master/34022-0.txt",
+          "sourceSha": "da159d3d46b0a77ffb8e021c00a3926740b34ce0",
+          "metadataSha": "28898ea38bbfcbb358b3e954b779146af6c00460",
+          "sourceBytes": 816306,
+          "sourceSHA256": "ec65049372f2bbd05a51aa6ef9203fd61f835a9b48cc3f6b5bf7c7ee67656bbd",
+          "metadataBytes": 1001,
+          "metadataSHA256": "70c6af4c08ce104938026641350b624a85a046cd48b168dfa5e18bde0cebb972",
+          "startMarker": true,
+          "endMarker": true,
+          "rights": "rights: Public domain in the USA.",
+          "blobVerified": true,
+          "primarySourceUrl": "https://www.gutenberg.org/ebooks/34022",
+          "localSource": "services/bookstore/acquisition/inbox/C030/pg-34022/34022-0.txt",
+          "localMetadata": "services/bookstore/acquisition/inbox/C030/pg-34022/metadata.yaml",
+          "rightsStatus": "Review required; source metadata identifies US public domain, not commercial publication clearance."
+        }
+      ]
+    },
+    {
+      "catalogueId": "C031",
+      "title": "Imitation of Christ",
+      "status": "source-acquired",
+      "editionCompleteness": "not yet editorially verified",
+      "publication": "hold",
+      "sources": [
+        {
+          "id": "1653",
+          "repo": "The-Imitation-of-Christ_1653",
+          "sourceFile": "1653.txt",
+          "sourceUrl": "https://github.com/GITenberg/The-Imitation-of-Christ_1653/blob/master/1653.txt",
+          "sourceSha": "fde645b173c0f10196cf55b9d0fb255421ee4fb6",
+          "metadataSha": "c6ab20f75d330e6b7a95aaa6330997d9d6e03f21",
+          "sourceBytes": 359002,
+          "sourceSHA256": "8c711d890bd5dff3a675ec31b193e9f5a1bde9328464099b487e33c792f64ade",
+          "metadataBytes": 4274,
+          "metadataSHA256": "156c6e2ea901bf46903d8f15032b7a4485927a5c796fbae1e1d1568ddb138bc6",
+          "startMarker": false,
+          "endMarker": false,
+          "rights": "rights: Public domain in the USA.",
+          "blobVerified": true,
+          "primarySourceUrl": "https://www.gutenberg.org/ebooks/1653",
+          "localSource": "services/bookstore/acquisition/inbox/C031/pg-1653/1653.txt",
+          "localMetadata": "services/bookstore/acquisition/inbox/C031/pg-1653/metadata.yaml",
+          "rightsStatus": "Review required; source metadata identifies US public domain, not commercial publication clearance."
+        }
+      ]
+    },
+    {
+      "catalogueId": "C036",
+      "title": "Life of St. Teresa of Jesus",
+      "status": "source-acquired",
+      "editionCompleteness": "not yet editorially verified",
+      "publication": "hold",
+      "sources": [
+        {
+          "id": "8120",
+          "repo": "The-Life-of-St.-Teresa-of-Jesus-of-the-Order-of-Our-Lady-of-Carmel_8120",
+          "sourceFile": "8120.txt",
+          "sourceUrl": "https://github.com/GITenberg/The-Life-of-St.-Teresa-of-Jesus-of-the-Order-of-Our-Lady-of-Carmel_8120/blob/master/8120.txt",
+          "sourceSha": "c0505f9db4d1b6517792730de82765c0ad0094c8",
+          "metadataSha": "bf886ddd39ad4645156a8159d8ab0d79421142a9",
+          "sourceBytes": 1116200,
+          "sourceSHA256": "0b5dd0b235f7ceea14fd375c86fba0f0b4f5d326db0c6685e760f2e67cfa19a9",
+          "metadataBytes": 1347,
+          "metadataSHA256": "967a612c88b0b257cd0c79a1ebaa6195fb54073354f1c0ca7c3d2d09ec136315",
+          "startMarker": true,
+          "endMarker": true,
+          "rights": "rights: Public domain in the USA.",
+          "blobVerified": true,
+          "primarySourceUrl": "https://www.gutenberg.org/ebooks/8120",
+          "localSource": "services/bookstore/acquisition/inbox/C036/pg-8120/8120.txt",
+          "localMetadata": "services/bookstore/acquisition/inbox/C036/pg-8120/metadata.yaml",
+          "rightsStatus": "Review required; source metadata identifies US public domain, not commercial publication clearance."
+        }
+      ]
+    },
+    {
+      "catalogueId": "C046",
+      "title": "Story of a Soul, with additional writings",
+      "status": "source-acquired",
+      "editionCompleteness": "not yet editorially verified",
+      "publication": "hold",
+      "sources": [
+        {
+          "id": "16772",
+          "repo": "The-Story-of-a-Soul--L-Histoire-d-une--me---The-Autobiography-of-St.-Th-r-se-of-LisieuxWith-A__16772",
+          "sourceFile": "16772.txt",
+          "sourceUrl": "https://github.com/GITenberg/The-Story-of-a-Soul--L-Histoire-d-une--me---The-Autobiography-of-St.-Th-r-se-of-LisieuxWith-A__16772/blob/master/16772.txt",
+          "sourceSha": "29ff16128a5143d7119a3c2f37c6e0b8c074d305",
+          "metadataSha": "30aa45642ea20a506ecc0e1857a406593889cbc6",
+          "sourceBytes": 606443,
+          "sourceSHA256": "7245eee9a3013bdb6382d7a007ba12edc44363ead4933722ada7efb5bb0f2629",
+          "metadataBytes": 1629,
+          "metadataSHA256": "3672b75ef96a56d61f601c0e961fb8e7fd581cb9d7965cfb5c80f674168499be",
+          "startMarker": true,
+          "endMarker": true,
+          "rights": "rights: Public domain in the USA.",
+          "blobVerified": true,
+          "primarySourceUrl": "https://www.gutenberg.org/ebooks/16772",
+          "localSource": "services/bookstore/acquisition/inbox/C046/pg-16772/16772.txt",
+          "localMetadata": "services/bookstore/acquisition/inbox/C046/pg-16772/metadata.yaml",
+          "rightsStatus": "Review required; source metadata identifies US public domain, not commercial publication clearance."
+        }
+      ]
+    },
+    {
+      "catalogueId": "C047",
+      "title": "Autobiography of St. Ignatius",
+      "status": "source-acquired",
+      "editionCompleteness": "not yet editorially verified",
+      "publication": "hold",
+      "sources": [
+        {
+          "id": "24534",
+          "repo": "The-Autobiography-of-St.-Ignatius_24534",
+          "sourceFile": "24534.txt",
+          "sourceUrl": "https://github.com/GITenberg/The-Autobiography-of-St.-Ignatius_24534/blob/master/24534.txt",
+          "sourceSha": "3d8d7f831fe637a008b88b5a73e99a1d402bd344",
+          "metadataSha": "f45b2ff4837311c80ee9792cf101edbd3a7bb983",
+          "sourceBytes": 153616,
+          "sourceSHA256": "bcb626f235e3eb8513288d84f0586cc35be224e3835b7fe05901223ef80b668f",
+          "metadataBytes": 1159,
+          "metadataSHA256": "5d4dfdd239032aedcc923fbe78359dc3309c5279925c0359e2ed5f7cff6ff47f",
+          "startMarker": true,
+          "endMarker": true,
+          "rights": "rights: Public domain in the USA.",
+          "blobVerified": true,
+          "primarySourceUrl": "https://www.gutenberg.org/ebooks/24534",
+          "localSource": "services/bookstore/acquisition/inbox/C047/pg-24534/24534.txt",
+          "localMetadata": "services/bookstore/acquisition/inbox/C047/pg-24534/metadata.yaml",
+          "rightsStatus": "Review required; source metadata identifies US public domain, not commercial publication clearance."
+        }
+      ]
+    },
+    {
+      "catalogueId": "C048",
+      "title": "Apologia pro Vita Sua",
+      "status": "source-acquired",
+      "editionCompleteness": "not yet editorially verified",
+      "publication": "hold",
+      "sources": [
+        {
+          "id": "19690",
+          "repo": "Apologia-pro-Vita-Sua_19690",
+          "sourceFile": "19690.txt",
+          "sourceUrl": "https://github.com/GITenberg/Apologia-pro-Vita-Sua_19690/blob/master/19690.txt",
+          "sourceSha": "d519ec033aa5c21066dc9480b899620365c66fc7",
+          "metadataSha": "08210562e642ebfd7a523df5a9d872b2a7db7ddd",
+          "sourceBytes": 794287,
+          "sourceSHA256": "07a1e0224fc6bfa72ed00787fbb75565ad61327aaab3a1df8dd7c384c238c9a7",
+          "metadataBytes": 1636,
+          "metadataSHA256": "c6e7868c43e96f65216b18763da60bd0a70be4e5b2eba40facdbc886a9c036fe",
+          "startMarker": true,
+          "endMarker": true,
+          "rights": "rights: Public domain in the USA.",
+          "blobVerified": true,
+          "primarySourceUrl": "https://www.gutenberg.org/ebooks/19690",
+          "localSource": "services/bookstore/acquisition/inbox/C048/pg-19690/19690.txt",
+          "localMetadata": "services/bookstore/acquisition/inbox/C048/pg-19690/metadata.yaml",
+          "rightsStatus": "Review required; source metadata identifies US public domain, not commercial publication clearance."
+        }
+      ]
+    },
+    {
+      "catalogueId": "C051",
+      "title": "Glories of Mary",
+      "status": "source-acquired",
+      "editionCompleteness": "not yet editorially verified",
+      "publication": "hold",
+      "sources": [
+        {
+          "id": "72411",
+          "repo": "The-glories-of-Mary_72411",
+          "sourceFile": "72411-0.txt",
+          "sourceUrl": "https://github.com/GITenberg/The-glories-of-Mary_72411/blob/master/72411-0.txt",
+          "sourceSha": "6848fe18ecbe49f5252e31a6fcbdf8e06abdc52a",
+          "metadataSha": "bd26657126c1dac28524703e787d5a88cc7162d0",
+          "sourceBytes": 1212329,
+          "sourceSHA256": "aaae0e3e8a98174d0d5e65d86e6e3f2d601429515c95744a3b3f6dad598ef556",
+          "metadataBytes": 1543,
+          "metadataSHA256": "92ac57317ff01e58ecd6a11d0983437dc69936f5770f33695199f8259c4f71ac",
+          "startMarker": true,
+          "endMarker": true,
+          "rights": "rights: Public domain in the USA.",
+          "blobVerified": true,
+          "primarySourceUrl": "https://www.gutenberg.org/ebooks/72411",
+          "localSource": "services/bookstore/acquisition/inbox/C051/pg-72411/72411-0.txt",
+          "localMetadata": "services/bookstore/acquisition/inbox/C051/pg-72411/metadata.yaml",
+          "rightsStatus": "Review required; source metadata identifies US public domain, not commercial publication clearance."
+        }
+      ]
+    },
+    {
+      "catalogueId": "C053",
+      "title": "Mary, the Help of Christians: novenas",
+      "status": "source-acquired",
+      "editionCompleteness": "not yet editorially verified",
+      "publication": "hold",
+      "sources": [
+        {
+          "id": "33671",
+          "repo": "Mary-the-Help-of-ChristiansNovenas-in-Preparation-for-the-Principal-Feasts-of-the-Blessed-Vir__33671",
+          "sourceFile": "33671.txt",
+          "sourceUrl": "https://github.com/GITenberg/Mary-the-Help-of-ChristiansNovenas-in-Preparation-for-the-Principal-Feasts-of-the-Blessed-Vir__33671/blob/master/33671.txt",
+          "sourceSha": "a5e0f8f6696264b7c946bd75771a217c2c2142f2",
+          "metadataSha": "51bb8821db8ce4a87eeb2f25394f431f7f7cbc4f",
+          "sourceBytes": 152159,
+          "sourceSHA256": "3774a2c43971f177e81f4707e55af38371540b077319bc6acd929a8d08da5f24",
+          "metadataBytes": 1213,
+          "metadataSHA256": "e7a5eef1883307f7d70507dbeac7fd698a9b36a18630e2ee76bcbd7afdbbf9f4",
+          "startMarker": true,
+          "endMarker": true,
+          "rights": "rights: Public domain in the USA.",
+          "blobVerified": true,
+          "primarySourceUrl": "https://www.gutenberg.org/ebooks/33671",
+          "localSource": "services/bookstore/acquisition/inbox/C053/pg-33671/33671.txt",
+          "localMetadata": "services/bookstore/acquisition/inbox/C053/pg-33671/metadata.yaml",
+          "rightsStatus": "Review required; source metadata identifies US public domain, not commercial publication clearance."
+        },
+        {
+          "id": "33596",
+          "repo": "Mary-Help-of-Christians-and-the-Fourteen-Saints-Invoked-as-Holy-Helpers--13-Instructions-Nove__33596",
+          "sourceFile": "33596.txt",
+          "sourceUrl": "https://github.com/GITenberg/Mary-Help-of-Christians-and-the-Fourteen-Saints-Invoked-as-Holy-Helpers--13-Instructions-Nove__33596/blob/master/33596.txt",
+          "sourceSha": "ff84543051394be46b425e7eea84ce4bdd8fe41d",
+          "metadataSha": "9f1e8de011a6fb9660cfc2c626d7ec4242e650fb",
+          "sourceBytes": 573425,
+          "sourceSHA256": "1f7d813ff4de2176b247e9d470ab8eb883a200b7e47233ad8fbe180a2e5a40cb",
+          "metadataBytes": 1737,
+          "metadataSHA256": "6a74de63c35e75bed83d2695004bd096ceece6ae358f4e2a63e093a0e14ec469",
+          "startMarker": true,
+          "endMarker": true,
+          "rights": "rights: Public domain in the USA.",
+          "blobVerified": true,
+          "primarySourceUrl": "https://www.gutenberg.org/ebooks/33596",
+          "localSource": "services/bookstore/acquisition/inbox/C053/pg-33596/33596.txt",
+          "localMetadata": "services/bookstore/acquisition/inbox/C053/pg-33596/metadata.yaml",
+          "rightsStatus": "Review required; source metadata identifies US public domain, not commercial publication clearance."
+        }
+      ]
+    },
+    {
+      "catalogueId": "C054",
+      "title": "General Catholic Devotions",
+      "status": "source-acquired",
+      "editionCompleteness": "not yet editorially verified",
+      "publication": "hold",
+      "sources": [
+        {
+          "id": "33676",
+          "repo": "General-Catholic-Devotions_33676",
+          "sourceFile": "33676.txt",
+          "sourceUrl": "https://github.com/GITenberg/General-Catholic-Devotions_33676/blob/master/33676.txt",
+          "sourceSha": "72bf53e20130c7dcec1ed8e584d5c8fa135a2c18",
+          "metadataSha": "61c2fd930e21d2dd71ecf3c8088a75d27a73da88",
+          "sourceBytes": 99972,
+          "sourceSHA256": "6bffae9ab1c4bed41e9adfe00d33ab3fa691e043e2676c9ff3992e661d85a7ba",
+          "metadataBytes": 856,
+          "metadataSHA256": "391ae00d4c1d006739588a64cdb29f4cf4c9909928dd9b13dcb9656fd61f52d4",
+          "startMarker": true,
+          "endMarker": true,
+          "rights": "rights: Public domain in the USA.",
+          "blobVerified": true,
+          "primarySourceUrl": "https://www.gutenberg.org/ebooks/33676",
+          "localSource": "services/bookstore/acquisition/inbox/C054/pg-33676/33676.txt",
+          "localMetadata": "services/bookstore/acquisition/inbox/C054/pg-33676/metadata.yaml",
+          "rightsStatus": "Review required; source metadata identifies US public domain, not commercial publication clearance."
+        }
+      ]
+    },
+    {
+      "catalogueId": "C055",
+      "title": "Our Monthly Devotions",
+      "status": "source-acquired",
+      "editionCompleteness": "not yet editorially verified",
+      "publication": "hold",
+      "sources": [
+        {
+          "id": "50739",
+          "repo": "Our-Monthly-Devotions_50739",
+          "sourceFile": "50739-0.txt",
+          "sourceUrl": "https://github.com/GITenberg/Our-Monthly-Devotions_50739/blob/master/50739-0.txt",
+          "sourceSha": "8321241dcef1d0cbaf0b594fa7b283241fe4a03f",
+          "metadataSha": "03b91103ad1acbb319aacd9332ca16d99e2d2158",
+          "sourceBytes": 955569,
+          "sourceSHA256": "b14d91829eb1fc323c279afaadee5076a8c0de69f0920fa0653e6dfaa54169f8",
+          "metadataBytes": 675,
+          "metadataSHA256": "9354d64c3fe91fc046509767c0b8f32007a26e203e74eeba4c68416b2a9cb3b7",
+          "startMarker": true,
+          "endMarker": true,
+          "rights": "rights: Public domain in the USA.",
+          "blobVerified": true,
+          "primarySourceUrl": "https://www.gutenberg.org/ebooks/50739",
+          "localSource": "services/bookstore/acquisition/inbox/C055/pg-50739/50739-0.txt",
+          "localMetadata": "services/bookstore/acquisition/inbox/C055/pg-50739/metadata.yaml",
+          "rightsStatus": "Review required; source metadata identifies US public domain, not commercial publication clearance."
+        }
+      ]
+    }
+  ]
+}

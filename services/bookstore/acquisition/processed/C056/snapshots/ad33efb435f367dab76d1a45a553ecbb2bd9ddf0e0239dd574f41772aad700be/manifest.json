@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.1.0",
+  "catalogueId": "C056",
+  "title": "Golden Manual",
+  "sourceStatus": "acquired",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "acquisitionBatch": "services/bookstore/acquisition/inbox/batch-2026-12-23-exact-archive-originals.json",
+    "author": "Catholic Church",
+    "catalogueId": "C056",
+    "priorRegisteredAuthor": "Compiled from approved Catholic sources; individual compiler unresolved",
+    "priorRegisteredTitle": "Golden Manual: guide to Catholic devotion, public and private",
+    "priorRights": "No complete rights clearance recorded; internal acquisition only, publication hold.",
+    "priorSourceCompleteness": "not acquired",
+    "priorSourceStatus": "missing",
+    "rights": "Private intake and QA; exact source evidence and complete-source hash verified, no public promotion.",
+    "sourceCompleteness": "Full imprint and historical approbation through alphabetical index and printer colophon, source scan as published. Complete provider OCR byte set; scan-level collation (OCR legibility) pending, not an excerpt product.",
+    "sourceScopeAudit": {
+      "completePrintedEditionAttested": false,
+      "exactRequestedEdition": true,
+      "independentLineByLineComparison": false,
+      "providerSha1AndMD5Verified": true,
+      "selectedWorkContentAcquired": true,
+      "sourceSetCoverageVerified": true
+    },
+    "sourceUrls": [
+      "https://archive.org/details/TheGoldenManual1850",
+      "https://archive.org/download/TheGoldenManual1850/TheGoldenManual1850_djvu.txt"
+    ],
+    "status": "acquired",
+    "title": "Golden Manual"
+  },
+  "sources": [
+    {
+      "source_identity": "C056:source:0:946322e4dcc8965a2b5f013efd91a0bb8e9038c982e41d1c0ab275fcd8b0d806",
+      "sha256": "946322e4dcc8965a2b5f013efd91a0bb8e9038c982e41d1c0ab275fcd8b0d806",
+      "byte_length": 1714437,
+      "source_url": "https://archive.org/download/TheGoldenManual1850/TheGoldenManual1850_djvu.txt"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 1,
+    "nodes": 17573,
+    "edges": 17572,
+    "text_blocks": 17571,
+    "reader_order": 17571,
+    "search": 17571,
+    "embedding_inputs": 17588,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "HAS_SECTION": 17572
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 17588,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 20168704,
+    "sha256": "ad33efb435f367dab76d1a45a553ecbb2bd9ddf0e0239dd574f41772aad700be",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-24T16:12:48Z",
+  "readerExclusions": {
+    "frontMatterBlocks": 0,
+    "linkParagraphs": 0
+  },
+  "phaseSeconds": 0.934,
+  "archive": {
+    "format": "zstd",
+    "bytes": 3681087,
+    "sha256": "3e395b345082558109979380831ecf44c696d77f7217e5f7c8cd1a2790f95fb8",
+    "rawSha256": "ad33efb435f367dab76d1a45a553ecbb2bd9ddf0e0239dd574f41772aad700be",
+    "parts": [
+      {
+        "filename": "book.sqlite.zst.part000",
+        "bytes": 3000000,
+        "sha256": "8ddc58e4bf23fa2f3ce5f691790aabb8eca2b2e7f962e33e90d90d72fbb95bda"
+      },
+      {
+        "filename": "book.sqlite.zst.part001",
+        "bytes": 681087,
+        "sha256": "3b638f4614d2ae38d9b9ba6383af19c52266564092432c359d65c8ff009404a4"
+      }
+    ],
+    "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length."
+  }
+}

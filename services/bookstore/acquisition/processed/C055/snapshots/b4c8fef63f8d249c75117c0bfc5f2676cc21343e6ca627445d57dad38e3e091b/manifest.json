@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.1.0",
+  "catalogueId": "C055",
+  "title": "Our Monthly Devotions",
+  "sourceStatus": "acquired",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "author": "Albert A. Lings",
+    "catalogueId": "C055",
+    "rights": "No complete rights clearance recorded; internal acquisition only, publication hold.",
+    "rightsEvidence": [
+      {
+        "checkedDate": "2026-12-23",
+        "evidenceUrl": "https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/blob/05d0029395cee697416d1634d2d9a8c2adeb44d1/services/bookstore/acquisition/inbox/C055/pg-50739/metadata.yaml",
+        "licencePolicyUrl": "https://www.gutenberg.org/policy/license.html",
+        "metadataBlobSha": "03b91103ad1acbb319aacd9332ca16d99e2d2158",
+        "originalCatalogueUrl": "https://www.gutenberg.org/ebooks/50739",
+        "scope": "Source assertion only; US public domain, not territorial clearance or publication approval",
+        "sourceId": "50739",
+        "sourceSha256": "b14d91829eb1fc323c279afaadee5076a8c0de69f0920fa0653e6dfaa54169f8",
+        "statement": "Public domain in the USA."
+      }
+    ],
+    "sourceCompleteness": "exact acquisition batch source(s) verified; edition completeness and publication rights not yet verified",
+    "sourceUrls": [
+      "https://www.gutenberg.org/ebooks/50739"
+    ],
+    "status": "acquired",
+    "title": "Our Monthly Devotions"
+  },
+  "sources": [
+    {
+      "source_identity": "C055:source:0:b14d91829eb1fc323c279afaadee5076a8c0de69f0920fa0653e6dfaa54169f8",
+      "sha256": "b14d91829eb1fc323c279afaadee5076a8c0de69f0920fa0653e6dfaa54169f8",
+      "byte_length": 955569,
+      "source_url": "https://github.com/GITenberg/Our-Monthly-Devotions_50739/blob/master/50739-0.txt"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 1,
+    "nodes": 3886,
+    "edges": 3885,
+    "text_blocks": 3884,
+    "reader_order": 3884,
+    "search": 3884,
+    "embedding_inputs": 3924,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "HAS_SECTION": 3885
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 3924,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 7548928,
+    "sha256": "b4c8fef63f8d249c75117c0bfc5f2676cc21343e6ca627445d57dad38e3e091b",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-24T16:12:47Z",
+  "readerExclusions": {
+    "frontMatterBlocks": 0,
+    "linkParagraphs": 0
+  },
+  "phaseSeconds": 0.335,
+  "archive": {
+    "format": "zstd",
+    "bytes": 1154559,
+    "sha256": "9febc0e27953da4ecf71aa554391d4d2ecf69e7d4f017fc318b9266bb8064514",
+    "rawSha256": "b4c8fef63f8d249c75117c0bfc5f2676cc21343e6ca627445d57dad38e3e091b",
+    "repositoryPath": "services/bookstore/acquisition/processed/C055/snapshots/b4c8fef63f8d249c75117c0bfc5f2676cc21343e6ca627445d57dad38e3e091b/book.sqlite.zst"
+  }
+}

@@ -1,0 +1,254 @@
+name: Hosted native releases
+on:
+  workflow_dispatch:
+  workflow_call:
+permissions:
+  contents: read
+concurrency:
+  group: release-stamp-${{ github.repository }}
+  cancel-in-progress: false
+jobs:
+  reserve:
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    outputs:
+      revision: ${{ steps.reserve.outputs.revision }}
+      version: ${{ steps.reserve.outputs.version }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+          lfs: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Reserve and push one stamp before any platform builds
+        id: reserve
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          bash build_all.sh --reserve
+  build:
+    needs: reserve
+    permissions:
+      contents: read
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 75
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {platform: web, os: ubuntu-24.04}
+          - {platform: windows, os: windows-latest}
+          - {platform: macos, os: macos-latest}
+          - {platform: linux, os: ubuntu-24.04}
+    defaults:
+      run:
+        shell: bash
+    env:
+      PLATFORM: ${{ matrix.platform }}
+      SHA: ${{ needs.reserve.outputs.revision }}
+      VERSION: ${{ needs.reserve.outputs.version }}
+      CARGO_BUILD_JOBS: '2'
+      CARGO_INCREMENTAL: '0'
+    steps:
+      - if: runner.os == 'Windows'
+        run: git config --global core.longpaths true
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.reserve.outputs.revision }}
+          persist-credentials: false
+          lfs: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Linux build dependencies
+        if: matrix.platform == 'linux'
+        run: |
+          sudo apt-get -o Acquire::Retries=3 update
+          sudo apt-get -o Acquire::Retries=3 install -y libwebkit2gtk-4.1-dev libappindicator3-dev librsvg2-dev patchelf rpm libssl-dev gstreamer1.0-plugins-base gstreamer1.0-plugins-good
+      - name: Build desktop or web
+        run: bash build_all.sh --platform "$PLATFORM" --revision "$SHA"
+      - name: Linux AppImage carries the sound plugins
+        if: matrix.platform == 'linux'
+        run: node scripts/verify-linux-media.mjs "dist/v${VERSION}/sanctissimissa-v${VERSION}-linux-release.AppImage"
+      - name: Preserve failed build receipt
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: failed-${{ matrix.platform }}-${{ env.VERSION }}
+          path: dist/v${{ env.VERSION }}/*-manifest.json
+          if-no-files-found: ignore
+          retention-days: 3
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sanctissimissa-v${{ env.VERSION }}-${{ matrix.platform }}
+          path: |
+            dist/v${{ env.VERSION }}/sanctissimissa-v${{ env.VERSION }}-${{ matrix.platform }}-*
+            !dist/**/*.apk
+            !dist/**/*-tauri.json
+            !dist/**/*.map
+          if-no-files-found: error
+          retention-days: 3
+          compression-level: 0
+  android-native:
+    name: android-native (${{ matrix.abi }})
+    needs: reserve
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+    timeout-minutes: 75
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {abi: arm64-v8a, triple: aarch64-linux-android}
+          - {abi: armeabi-v7a, triple: armv7-linux-androideabi}
+          - {abi: x86, triple: i686-linux-android}
+          - {abi: x86_64, triple: x86_64-linux-android}
+    env:
+      SHA: ${{ needs.reserve.outputs.revision }}
+      VERSION: ${{ needs.reserve.outputs.version }}
+      CARGO_BUILD_JOBS: '2'
+      CARGO_INCREMENTAL: '0'
+      ABI: ${{ matrix.abi }}
+      TRIPLE: ${{ matrix.triple }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.reserve.outputs.revision }}
+          persist-credentials: false
+          lfs: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - name: Reclaim unused tools from the disposable Android runner
+        if: runner.environment == 'github-hosted'
+        run: bash scripts/reclaim-hosted-disk.sh
+      - name: Prepare one Android Rust target
+        run: |
+          rustup target add "$TRIPLE"
+          ndk="$ANDROID_HOME/ndk/27.0.12077973"
+          if [ ! -d "$ndk" ]; then "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "ndk;27.0.12077973"; fi
+          echo "NDK_HOME=$ndk" >> "$GITHUB_ENV"
+      - name: Build one production ABI and record unstripped JNI inputs
+        env:
+          ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: bash build_all.sh --android-native-abi "$ABI" --revision "$SHA"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: android-native-${{ env.VERSION }}-${{ matrix.abi }}
+          path: dist/v${{ env.VERSION }}/android-native/${{ matrix.abi }}
+          if-no-files-found: error
+          retention-days: 3
+          compression-level: 6
+  android:
+    name: android
+    needs: [reserve, android-native]
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+    timeout-minutes: 75
+    env:
+      SHA: ${{ needs.reserve.outputs.revision }}
+      VERSION: ${{ needs.reserve.outputs.version }}
+      CARGO_BUILD_JOBS: '2'
+      CARGO_INCREMENTAL: '0'
+      SM_ANDROID_PREBUILT_JNI: ${{ github.workspace }}/dist/v${{ needs.reserve.outputs.version }}/android-native
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.reserve.outputs.revision }}
+          persist-credentials: false
+          lfs: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - name: Reclaim unused tools from the disposable Android runner
+        if: runner.environment == 'github-hosted'
+        run: bash scripts/reclaim-hosted-disk.sh
+      - name: Prepare Android SDK
+        run: |
+          rustup target add aarch64-linux-android armv7-linux-androideabi i686-linux-android x86_64-linux-android
+          ndk="$ANDROID_HOME/ndk/27.0.12077973"
+          if [ ! -d "$ndk" ]; then "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "ndk;27.0.12077973"; fi
+          echo "NDK_HOME=$ndk" >> "$GITHUB_ENV"
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platform-tools" "platforms;android-36" "build-tools;36.0.0"
+      - uses: actions/download-artifact@v4
+        with:
+          name: android-native-${{ env.VERSION }}-arm64-v8a
+          path: dist/v${{ env.VERSION }}/android-native/arm64-v8a
+      - uses: actions/download-artifact@v4
+        with:
+          name: android-native-${{ env.VERSION }}-armeabi-v7a
+          path: dist/v${{ env.VERSION }}/android-native/armeabi-v7a
+      - uses: actions/download-artifact@v4
+        with:
+          name: android-native-${{ env.VERSION }}-x86
+          path: dist/v${{ env.VERSION }}/android-native/x86
+      - uses: actions/download-artifact@v4
+        with:
+          name: android-native-${{ env.VERSION }}-x86_64
+          path: dist/v${{ env.VERSION }}/android-native/x86_64
+      - name: Report Android disk capacity before Gradle packaging
+        run: |
+          df -h "$GITHUB_WORKSPACE" "$ANDROID_HOME"
+          du -sh "$SM_ANDROID_PREBUILT_JNI"
+      - name: Build and verify signed universal APK, then build and verify universal AAB
+        env:
+          ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: bash build_all.sh --platform android --revision "$SHA"
+      - name: Preserve failed build receipt
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: failed-android-${{ env.VERSION }}
+          path: |
+            dist/v${{ env.VERSION }}/*-manifest.json
+          if-no-files-found: ignore
+          retention-days: 3
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sanctissimissa-v${{ env.VERSION }}-android
+          path: |
+            dist/v${{ env.VERSION }}/sanctissimissa-v${{ env.VERSION }}-android-*
+            !dist/**/*.apk
+            !dist/**/*-tauri.json
+            !dist/**/*.map
+          if-no-files-found: error
+          retention-days: 3
+          compression-level: 0
+      - uses: actions/upload-artifact@v7
+        with:
+          path: dist/v${{ env.VERSION }}/sanctissimissa-v${{ env.VERSION }}-android-universal-release.apk
+          archive: false
+          if-no-files-found: error
+          retention-days: 3

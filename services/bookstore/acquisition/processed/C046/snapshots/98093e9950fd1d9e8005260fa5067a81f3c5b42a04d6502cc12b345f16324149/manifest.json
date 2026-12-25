@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.1.0",
+  "catalogueId": "C046",
+  "title": "Story of a Soul, with additional writings",
+  "sourceStatus": "acquired",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "author": "Thérèse of Lisieux; Thomas N. Taylor, translator",
+    "catalogueId": "C046",
+    "rights": "No complete rights clearance recorded; internal acquisition only, publication hold.",
+    "rightsEvidence": [
+      {
+        "checkedDate": "2026-12-23",
+        "evidenceUrl": "https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/blob/05d0029395cee697416d1634d2d9a8c2adeb44d1/services/bookstore/acquisition/inbox/C046/pg-16772/metadata.yaml",
+        "licencePolicyUrl": "https://www.gutenberg.org/policy/license.html",
+        "metadataBlobSha": "30aa45642ea20a506ecc0e1857a406593889cbc6",
+        "originalCatalogueUrl": "https://www.gutenberg.org/ebooks/16772",
+        "scope": "Source assertion only; US public domain, not territorial clearance or publication approval",
+        "sourceId": "16772",
+        "sourceSha256": "7245eee9a3013bdb6382d7a007ba12edc44363ead4933722ada7efb5bb0f2629",
+        "statement": "Public domain in the USA."
+      }
+    ],
+    "sourceCompleteness": "exact acquisition batch source(s) verified; edition completeness and publication rights not yet verified",
+    "sourceUrls": [
+      "https://www.gutenberg.org/ebooks/16772"
+    ],
+    "status": "acquired",
+    "title": "Story of a Soul, with additional writings"
+  },
+  "sources": [
+    {
+      "source_identity": "C046:source:0:7245eee9a3013bdb6382d7a007ba12edc44363ead4933722ada7efb5bb0f2629",
+      "sha256": "7245eee9a3013bdb6382d7a007ba12edc44363ead4933722ada7efb5bb0f2629",
+      "byte_length": 606443,
+      "source_url": "https://github.com/GITenberg/The-Story-of-a-Soul--L-Histoire-d-une--me---The-Autobiography-of-St.-Th-r-se-of-LisieuxWith-A__16772/blob/master/16772.txt"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 1,
+    "nodes": 1891,
+    "edges": 1904,
+    "text_blocks": 1744,
+    "reader_order": 1744,
+    "search": 1744,
+    "embedding_inputs": 1747,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "CITES": 159,
+    "HAS_SECTION": 1745
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 1747,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 4452352,
+    "sha256": "98093e9950fd1d9e8005260fa5067a81f3c5b42a04d6502cc12b345f16324149",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-24T16:12:45Z",
+  "readerExclusions": {
+    "frontMatterBlocks": 0,
+    "linkParagraphs": 0
+  },
+  "phaseSeconds": 0.192,
+  "archive": {
+    "format": "zstd",
+    "bytes": 745689,
+    "sha256": "bc84a27a47be24fd6204a34442fd5608d79dab880115f615d196fc5e208084ba",
+    "rawSha256": "98093e9950fd1d9e8005260fa5067a81f3c5b42a04d6502cc12b345f16324149",
+    "repositoryPath": "services/bookstore/acquisition/processed/C046/snapshots/98093e9950fd1d9e8005260fa5067a81f3c5b42a04d6502cc12b345f16324149/book.sqlite.zst"
+  }
+}
