@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.1.0",
+  "catalogueId": "C013",
+  "title": "Against Heresies, books I–V",
+  "sourceStatus": "acquired",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "acquisitionBatch": "services/bookstore/acquisition/inbox/batch-2026-12-23-anf-npnf.json",
+    "author": "Irenaeus of Lyons",
+    "catalogueId": "C013",
+    "rights": "No complete rights clearance recorded; internal acquisition only, publication hold. Private processing only; exact clickable evidence linked in per-file records.",
+    "sourceCompleteness": "Five books I–V, closing Book V chapter XXXVI.",
+    "sourceScopeAudit": {
+      "facsimileFrontMatterAndIndexCoverage": null,
+      "independentLineByLineComparison": false,
+      "independentlyCorroboratedHeadingCoverage": true
+    },
+    "sourceUrls": [
+      "https://www.ccel.org/ccel/schaff/anf01.html",
+      "https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_I"
+    ],
+    "status": "acquired",
+    "title": "Against Heresies, books I–V"
+  },
+  "sources": [
+    {
+      "source_identity": "C013:source:0:cb7e0eede3dd87bb45a5d856100f9f9e90a4637e30e05cc1b39ecc814fd0b272",
+      "sha256": "cb7e0eede3dd87bb45a5d856100f9f9e90a4637e30e05cc1b39ecc814fd0b272",
+      "byte_length": 1601359,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/ante-nicene/irenaeus/against-heresies.md"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 1,
+    "nodes": 1137,
+    "edges": 1136,
+    "text_blocks": 1135,
+    "reader_order": 1135,
+    "search": 1135,
+    "embedding_inputs": 1515,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "HAS_SECTION": 1136
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 1515,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 9764864,
+    "sha256": "62ba161d6ed5907f1be7bd2817976ef5793e0ecdbb1c84e3b14df40d3cb53484",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-24T16:12:32Z",
+  "readerExclusions": {
+    "frontMatterBlocks": 1,
+    "linkParagraphs": 0
+  },
+  "phaseSeconds": 0.496,
+  "archive": {
+    "format": "zstd",
+    "bytes": 1227858,
+    "sha256": "d38ec7f3cdc02ba7a3b95ae0a8aad121295bce600ebe757c7ae4d87c2e9d910b",
+    "rawSha256": "62ba161d6ed5907f1be7bd2817976ef5793e0ecdbb1c84e3b14df40d3cb53484",
+    "repositoryPath": "services/bookstore/acquisition/processed/C013/snapshots/62ba161d6ed5907f1be7bd2817976ef5793e0ecdbb1c84e3b14df40d3cb53484/book.sqlite.zst"
+  }
+}

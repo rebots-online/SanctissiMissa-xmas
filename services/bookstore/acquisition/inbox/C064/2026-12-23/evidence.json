@@ -1,0 +1,249 @@
+{
+  "catalogueId": "C064",
+  "title": "Golden Legend",
+  "author": "Jacobus de Voragine; William Caxton; F. S. Ellis",
+  "status": "acquired",
+  "rights": "Fordham Internet Medieval Sourcebook allows electronic copying for personal/educational use; specific e-text copyright and commercial-use prohibition stated. Internal ingestion only; publication hold and independent edition-source review.",
+  "sourceUrls": [
+    "https://sanctissimissa.online/#reading-list",
+    "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume1.asp",
+    "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume2.asp",
+    "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume3.asp",
+    "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume4.asp",
+    "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume5.asp",
+    "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume6.asp",
+    "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume7.asp"
+  ],
+  "sources": [
+    {
+      "path": "inbox/C064/2026-12-23/volume-1.txt",
+      "repositoryPath": "services/bookstore/acquisition/inbox/C064/2026-12-23/volume-1.txt",
+      "sha256": "59f1bdafaac34f5f9597b2b7c05fa529d107c29abb5bb8084bb99a8c908dcd82",
+      "bytes": 451818,
+      "sourceUrl": "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume1.asp",
+      "retrievedUrl": "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume1.asp",
+      "format": "text",
+      "rightsStatus": "Fordham Internet Medieval Sourcebook allows electronic copying for personal/educational use; specific e-text copyright and commercial-use prohibition stated. Internal ingestion only; publication hold and independent edition-source review.",
+      "rightsEvidence": [
+        "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume1.asp",
+        "https://sourcebooks.fordham.edu/basis/goldenlegend/index.asp"
+      ],
+      "notes": "All seven volumes of 1900 Temple Classics edition, Caxton translation, F. S. Ellis text modernization, electronic transcription by Robert Blackmon; source index expressly states complete seven-volume text. Each complete HTML preserved; reader extraction removes outer navigation but retains all text in content panel. No excerpt substitution."
+    },
+    {
+      "path": "inbox/C064/2026-12-23/volume-2.txt",
+      "repositoryPath": "services/bookstore/acquisition/inbox/C064/2026-12-23/volume-2.txt",
+      "sha256": "fcc3a73ab2f45f7a52455df23a5a057c56d596d851b60b76dafb0732acbb080d",
+      "bytes": 436147,
+      "sourceUrl": "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume2.asp",
+      "retrievedUrl": "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume2.asp",
+      "format": "text",
+      "rightsStatus": "Fordham Internet Medieval Sourcebook allows electronic copying for personal/educational use; specific e-text copyright and commercial-use prohibition stated. Internal ingestion only; publication hold and independent edition-source review.",
+      "rightsEvidence": [
+        "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume2.asp",
+        "https://sourcebooks.fordham.edu/basis/goldenlegend/index.asp"
+      ],
+      "notes": "All seven volumes of 1900 Temple Classics edition, Caxton translation, F. S. Ellis text modernization, electronic transcription by Robert Blackmon; source index expressly states complete seven-volume text. Each complete HTML preserved; reader extraction removes outer navigation but retains all text in content panel. No excerpt substitution."
+    },
+    {
+      "path": "inbox/C064/2026-12-23/volume-3.txt",
+      "repositoryPath": "services/bookstore/acquisition/inbox/C064/2026-12-23/volume-3.txt",
+      "sha256": "d9a9b5752e0b336fbe48d9a87d84519f994529f492a2d38df1107caf08a22146",
+      "bytes": 510501,
+      "sourceUrl": "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume3.asp",
+      "retrievedUrl": "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume3.asp",
+      "format": "text",
+      "rightsStatus": "Fordham Internet Medieval Sourcebook allows electronic copying for personal/educational use; specific e-text copyright and commercial-use prohibition stated. Internal ingestion only; publication hold and independent edition-source review.",
+      "rightsEvidence": [
+        "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume3.asp",
+        "https://sourcebooks.fordham.edu/basis/goldenlegend/index.asp"
+      ],
+      "notes": "All seven volumes of 1900 Temple Classics edition, Caxton translation, F. S. Ellis text modernization, electronic transcription by Robert Blackmon; source index expressly states complete seven-volume text. Each complete HTML preserved; reader extraction removes outer navigation but retains all text in content panel. No excerpt substitution."
+    },
+    {
+      "path": "inbox/C064/2026-12-23/volume-4.txt",
+      "repositoryPath": "services/bookstore/acquisition/inbox/C064/2026-12-23/volume-4.txt",
+      "sha256": "6c1d7d92e38bde1bf2bffec9e80d0fa0e12eb938b5dba2b883bc48672fa3f45c",
+      "bytes": 459279,
+      "sourceUrl": "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume4.asp",
+      "retrievedUrl": "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume4.asp",
+      "format": "text",
+      "rightsStatus": "Fordham Internet Medieval Sourcebook allows electronic copying for personal/educational use; specific e-text copyright and commercial-use prohibition stated. Internal ingestion only; publication hold and independent edition-source review.",
+      "rightsEvidence": [
+        "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume4.asp",
+        "https://sourcebooks.fordham.edu/basis/goldenlegend/index.asp"
+      ],
+      "notes": "All seven volumes of 1900 Temple Classics edition, Caxton translation, F. S. Ellis text modernization, electronic transcription by Robert Blackmon; source index expressly states complete seven-volume text. Each complete HTML preserved; reader extraction removes outer navigation but retains all text in content panel. No excerpt substitution."
+    },
+    {
+      "path": "inbox/C064/2026-12-23/volume-5.txt",
+      "repositoryPath": "services/bookstore/acquisition/inbox/C064/2026-12-23/volume-5.txt",
+      "sha256": "0fe12280b4c8e1f205c551c673f2865c8e0679c7045f13285ea2e3a39b3235b8",
+      "bytes": 432195,
+      "sourceUrl": "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume5.asp",
+      "retrievedUrl": "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume5.asp",
+      "format": "text",
+      "rightsStatus": "Fordham Internet Medieval Sourcebook allows electronic copying for personal/educational use; specific e-text copyright and commercial-use prohibition stated. Internal ingestion only; publication hold and independent edition-source review.",
+      "rightsEvidence": [
+        "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume5.asp",
+        "https://sourcebooks.fordham.edu/basis/goldenlegend/index.asp"
+      ],
+      "notes": "All seven volumes of 1900 Temple Classics edition, Caxton translation, F. S. Ellis text modernization, electronic transcription by Robert Blackmon; source index expressly states complete seven-volume text. Each complete HTML preserved; reader extraction removes outer navigation but retains all text in content panel. No excerpt substitution."
+    },
+    {
+      "path": "inbox/C064/2026-12-23/volume-6.txt",
+      "repositoryPath": "services/bookstore/acquisition/inbox/C064/2026-12-23/volume-6.txt",
+      "sha256": "abd4c2bee5c6199d6c49b02cfd953d80e157313e2a40a7a1ef98a3ff598c52b2",
+      "bytes": 460871,
+      "sourceUrl": "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume6.asp",
+      "retrievedUrl": "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume6.asp",
+      "format": "text",
+      "rightsStatus": "Fordham Internet Medieval Sourcebook allows electronic copying for personal/educational use; specific e-text copyright and commercial-use prohibition stated. Internal ingestion only; publication hold and independent edition-source review.",
+      "rightsEvidence": [
+        "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume6.asp",
+        "https://sourcebooks.fordham.edu/basis/goldenlegend/index.asp"
+      ],
+      "notes": "All seven volumes of 1900 Temple Classics edition, Caxton translation, F. S. Ellis text modernization, electronic transcription by Robert Blackmon; source index expressly states complete seven-volume text. Each complete HTML preserved; reader extraction removes outer navigation but retains all text in content panel. No excerpt substitution."
+    },
+    {
+      "path": "inbox/C064/2026-12-23/volume-7.txt",
+      "repositoryPath": "services/bookstore/acquisition/inbox/C064/2026-12-23/volume-7.txt",
+      "sha256": "a6e1c7714cc1ab15afe7afbfb971503502fb745b32a5d350381ae9ee1b4a3e92",
+      "bytes": 495000,
+      "sourceUrl": "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume7.asp",
+      "retrievedUrl": "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume7.asp",
+      "format": "text",
+      "rightsStatus": "Fordham Internet Medieval Sourcebook allows electronic copying for personal/educational use; specific e-text copyright and commercial-use prohibition stated. Internal ingestion only; publication hold and independent edition-source review.",
+      "rightsEvidence": [
+        "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume7.asp",
+        "https://sourcebooks.fordham.edu/basis/goldenlegend/index.asp"
+      ],
+      "notes": "All seven volumes of 1900 Temple Classics edition, Caxton translation, F. S. Ellis text modernization, electronic transcription by Robert Blackmon; source index expressly states complete seven-volume text. Each complete HTML preserved; reader extraction removes outer navigation but retains all text in content panel. No excerpt substitution."
+    }
+  ],
+  "sourceCompleteness": "All seven volumes of 1900 Temple Classics edition, Caxton translation, F. S. Ellis text modernization, electronic transcription by Robert Blackmon; source index expressly states complete seven-volume text. Each complete HTML preserved; reader extraction removes outer navigation but retains all text in content panel. No excerpt substitution.",
+  "archivedSources": [
+    {
+      "path": "inbox/C064/2026-12-23/index.html",
+      "repositoryPath": "services/bookstore/acquisition/inbox/C064/2026-12-23/index.html",
+      "sha256": "d3c919607258cbdd58e3eb26d2e1a8a9b457fa3f6536d8c41a94ee260af3fe66",
+      "bytes": 43538,
+      "sourceUrl": "https://sourcebooks.fordham.edu/basis/goldenlegend/index.asp",
+      "retrievedUrl": "https://sourcebooks.fordham.edu/basis/goldenlegend/index.asp",
+      "format": "html",
+      "rightsStatus": "Fordham Internet Medieval Sourcebook allows electronic copying for personal/educational use; specific e-text copyright and commercial-use prohibition stated. Internal ingestion only; publication hold and independent edition-source review.",
+      "rightsEvidence": [
+        "https://sourcebooks.fordham.edu/basis/goldenlegend/index.asp"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "inbox/C064/2026-12-23/volume-1.html",
+      "repositoryPath": "services/bookstore/acquisition/inbox/C064/2026-12-23/volume-1.html",
+      "sha256": "6b133f4f56df32b8352eba9a4e98fc57940ec9ccc66095b43b472ac24d76987c",
+      "bytes": 504871,
+      "sourceUrl": "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume1.asp",
+      "retrievedUrl": "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume1.asp",
+      "format": "html",
+      "rightsStatus": "Fordham Internet Medieval Sourcebook allows electronic copying for personal/educational use; specific e-text copyright and commercial-use prohibition stated. Internal ingestion only; publication hold and independent edition-source review.",
+      "rightsEvidence": [
+        "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume1.asp",
+        "https://sourcebooks.fordham.edu/basis/goldenlegend/index.asp"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "inbox/C064/2026-12-23/volume-2.html",
+      "repositoryPath": "services/bookstore/acquisition/inbox/C064/2026-12-23/volume-2.html",
+      "sha256": "9ca6d93cde67f62c723e10a9c85ff9e6c272bafdbfa24842c78ff6f573cff531",
+      "bytes": 544198,
+      "sourceUrl": "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume2.asp",
+      "retrievedUrl": "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume2.asp",
+      "format": "html",
+      "rightsStatus": "Fordham Internet Medieval Sourcebook allows electronic copying for personal/educational use; specific e-text copyright and commercial-use prohibition stated. Internal ingestion only; publication hold and independent edition-source review.",
+      "rightsEvidence": [
+        "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume2.asp",
+        "https://sourcebooks.fordham.edu/basis/goldenlegend/index.asp"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "inbox/C064/2026-12-23/volume-3.html",
+      "repositoryPath": "services/bookstore/acquisition/inbox/C064/2026-12-23/volume-3.html",
+      "sha256": "6c9fba545c67d7d1da7e52989db9b54d0fd64aaff5cfb295812a4f4d463928c7",
+      "bytes": 646338,
+      "sourceUrl": "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume3.asp",
+      "retrievedUrl": "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume3.asp",
+      "format": "html",
+      "rightsStatus": "Fordham Internet Medieval Sourcebook allows electronic copying for personal/educational use; specific e-text copyright and commercial-use prohibition stated. Internal ingestion only; publication hold and independent edition-source review.",
+      "rightsEvidence": [
+        "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume3.asp",
+        "https://sourcebooks.fordham.edu/basis/goldenlegend/index.asp"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "inbox/C064/2026-12-23/volume-4.html",
+      "repositoryPath": "services/bookstore/acquisition/inbox/C064/2026-12-23/volume-4.html",
+      "sha256": "9a2a60b3b365e81510619bc3ca153f15a088d6265f7679259428d7874076cc43",
+      "bytes": 518689,
+      "sourceUrl": "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume4.asp",
+      "retrievedUrl": "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume4.asp",
+      "format": "html",
+      "rightsStatus": "Fordham Internet Medieval Sourcebook allows electronic copying for personal/educational use; specific e-text copyright and commercial-use prohibition stated. Internal ingestion only; publication hold and independent edition-source review.",
+      "rightsEvidence": [
+        "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume4.asp",
+        "https://sourcebooks.fordham.edu/basis/goldenlegend/index.asp"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "inbox/C064/2026-12-23/volume-5.html",
+      "repositoryPath": "services/bookstore/acquisition/inbox/C064/2026-12-23/volume-5.html",
+      "sha256": "0a7dbda4886717e3c48b682e4684bff704851ac06c76f62a602799423325f672",
+      "bytes": 503371,
+      "sourceUrl": "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume5.asp",
+      "retrievedUrl": "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume5.asp",
+      "format": "html",
+      "rightsStatus": "Fordham Internet Medieval Sourcebook allows electronic copying for personal/educational use; specific e-text copyright and commercial-use prohibition stated. Internal ingestion only; publication hold and independent edition-source review.",
+      "rightsEvidence": [
+        "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume5.asp",
+        "https://sourcebooks.fordham.edu/basis/goldenlegend/index.asp"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "inbox/C064/2026-12-23/volume-6.html",
+      "repositoryPath": "services/bookstore/acquisition/inbox/C064/2026-12-23/volume-6.html",
+      "sha256": "f171efbb80033028e80a1631cb5bc2f5aa8a0d5b7b543258897a85a857179881",
+      "bytes": 519398,
+      "sourceUrl": "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume6.asp",
+      "retrievedUrl": "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume6.asp",
+      "format": "html",
+      "rightsStatus": "Fordham Internet Medieval Sourcebook allows electronic copying for personal/educational use; specific e-text copyright and commercial-use prohibition stated. Internal ingestion only; publication hold and independent edition-source review.",
+      "rightsEvidence": [
+        "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume6.asp",
+        "https://sourcebooks.fordham.edu/basis/goldenlegend/index.asp"
+      ],
+      "notes": ""
+    },
+    {
+      "path": "inbox/C064/2026-12-23/volume-7.html",
+      "repositoryPath": "services/bookstore/acquisition/inbox/C064/2026-12-23/volume-7.html",
+      "sha256": "890b2644a845198a9986eff018319c650b0c9fcb182028282c6cbae959fa3dc7",
+      "bytes": 596802,
+      "sourceUrl": "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume7.asp",
+      "retrievedUrl": "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume7.asp",
+      "format": "html",
+      "rightsStatus": "Fordham Internet Medieval Sourcebook allows electronic copying for personal/educational use; specific e-text copyright and commercial-use prohibition stated. Internal ingestion only; publication hold and independent edition-source review.",
+      "rightsEvidence": [
+        "https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume7.asp",
+        "https://sourcebooks.fordham.edu/basis/goldenlegend/index.asp"
+      ],
+      "notes": ""
+    }
+  ],
+  "rightsEvidence": [
+    "https://sourcebooks.fordham.edu/basis/goldenlegend/index.asp"
+  ]
+}

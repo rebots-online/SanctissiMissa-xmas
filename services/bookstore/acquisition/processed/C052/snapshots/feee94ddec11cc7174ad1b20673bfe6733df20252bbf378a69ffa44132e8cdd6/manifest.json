@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.1.0",
+  "catalogueId": "C052",
+  "title": "True Devotion to the Blessed Virgin",
+  "sourceStatus": "acquired",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "author": "Louis-Marie Grignion de Montfort; Frederick William Faber, translator",
+    "catalogueId": "C052",
+    "previousSourceCandidates": [
+      {
+        "bytes": 293373,
+        "format": "text",
+        "path": "source/C052/treatiseontruede00grig_djvu.txt",
+        "primarySourceUrl": "https://archive.org/details/treatiseontruede00grig",
+        "retrievedUrl": "https://dn720002.ca.archive.org/0/items/treatiseontruede00grig/treatiseontruede00grig_djvu.txt",
+        "rightsStatus": "Historic Faber translation (1863 or early reprint); IA source metadata and OCR verified; OCR/edition completeness and jurisdictional release rights HOLD.",
+        "sha256": "d7f9920e0e9e70878b7cc55d7ab349e69b0aa8ff36d8b6b93daaad2e739d51c5",
+        "sourceCompleteness": "Historical Faber OCR candidate; no full edition QA, publication HOLD.",
+        "sourceMetadata": {
+          "archiveFormat": "DjVuTXT",
+          "creator": "Grignion de Montfort, Louis-Marie, Saint, 1673-1716",
+          "date": "1904",
+          "identifier": "treatiseontruede00grig",
+          "licenseurl": null,
+          "publisher": "London : Burns & Oates, Ltd. ; New York ; Cincinnati : Benziger Bros.",
+          "rights": null,
+          "sha1": "32a3ddfbab6cdeeb1af1bcd3207e2c096b1dd8b0",
+          "title": "A treatise on the true devotion to the Blessed Virgin"
+        },
+        "sourceUrl": "https://archive.org/download/treatiseontruede00grig/treatiseontruede00grig_djvu.txt"
+      }
+    ],
+    "rights": "Historic Faber translation (1863 or early reprint); IA source metadata and OCR verified; OCR/edition completeness and jurisdictional release rights HOLD.",
+    "rightsEvidence": [
+      {
+        "checkedDate": "2026-12-23",
+        "evidenceUrl": "https://github.com/ajmc/montfort-true-devotion/blob/main/LICENSE",
+        "scope": "Source-specific evidence; publication review is separate",
+        "statement": "CC BY 4.0; commercial reuse with attribution and disclosure of changes."
+      },
+      {
+        "checkedDate": "2026-12-23",
+        "evidenceUrl": "https://github.com/ajmc/montfort-true-devotion#licence",
+        "scope": "Source-specific evidence; publication review is separate",
+        "statement": "Source maintainer states Faber 1863 book public domain; current corrected source CC BY 4.0, commercial use allowed with credit; earlier CC0 versions remain CC0."
+      },
+      {
+        "checkedDate": "2026-12-23",
+        "evidenceUrl": "https://doi.org/10.5281/zenodo.24762091",
+        "scope": "Source-specific evidence; publication review is separate",
+        "statement": "Citation DOI supplied by source maintainer; cite McAlorum and original edition."
+      },
+      {
+        "checkedDate": "2026-12-23",
+        "evidenceUrl": "https://archive.org/details/TreatiseTrueDevotionBlessedVirgin",
+        "scope": "Source-specific evidence; publication review is separate",
+        "statement": "Historical scan cited by source maintainer."
+      },
+      {
+        "checkedDate": "2026-12-23",
+        "evidenceUrl": "https://archive.org/details/ATreatiseOnTheTrueDevotion",
+        "scope": "Source-specific evidence; publication review is separate",
+        "statement": "Second historical scan cited by source maintainer."
+      }
+    ],
+    "sampleDescriptor": {
+      "access": "paid",
+      "byteLength": 4212,
+      "editionId": "true-devotion-to-the-blessed-virgin-en",
+      "provenance": "Public domain — Fr. Frederick William Faber translation (1863).",
+      "sha256": "7429097e04cd7d9a264d904355ab96e3b74b4d998e424fd9d6ff74201f9c239a"
+    },
+    "selectedIngestSource": {
+      "archivedSourcePath": "services/bookstore/acquisition/outbox/true-devotion-to-the-blessed-virgin-en/40500c862110158392e63b0c7448c8a457e6ce98fb02139a98ba74634c5c4394/source.txt",
+      "archivedSourceSha256": "255613f606ee7cc612c23759451b890941b152072fb6d170f260aeaf81baf452",
+      "bytes": 243170,
+      "format": "text",
+      "path": "services/bookstore/acquisition/outbox/true-devotion-to-the-blessed-virgin-en/40500c862110158392e63b0c7448c8a457e6ce98fb02139a98ba74634c5c4394/source.txt",
+      "resolvedUrl": "https://github.com/ajmc/montfort-true-devotion/blob/main/book.txt",
+      "rightsAndCoverageEvidencePath": "services/bookstore/acquisition/outbox/true-devotion-to-the-blessed-virgin-en/40500c862110158392e63b0c7448c8a457e6ce98fb02139a98ba74634c5c4394/rights-and-coverage-evidence.json",
+      "rightsStatus": "Source-specific evidence recorded; internal ingestion explicitly authorized; no publication approval inferred.",
+      "sha256": "255613f606ee7cc612c23759451b890941b152072fb6d170f260aeaf81baf452",
+      "sourceUrl": "https://github.com/ajmc/montfort-true-devotion",
+      "stagedPackageSha256": "40500c862110158392e63b0c7448c8a457e6ce98fb02139a98ba74634c5c4394"
+    },
+    "sourceCompleteness": "Full upstream text (Introduction, Parts I-II, Communion practice, Consecration) preserved; source explicitly notes OCR errors remain and no full human proofread. Print-front-matter and page-level fidelity not independently established.",
+    "sourceUrls": [
+      "https://www.sdbv.org/TD_E-BOOK.pdf"
+    ],
+    "status": "acquired",
+    "title": "True Devotion to the Blessed Virgin"
+  },
+  "sources": [
+    {
+      "source_identity": "C052:source:0:255613f606ee7cc612c23759451b890941b152072fb6d170f260aeaf81baf452",
+      "sha256": "255613f606ee7cc612c23759451b890941b152072fb6d170f260aeaf81baf452",
+      "byte_length": 243170,
+      "source_url": "https://github.com/ajmc/montfort-true-devotion"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 1,
+    "nodes": 363,
+    "edges": 362,
+    "text_blocks": 361,
+    "reader_order": 361,
+    "search": 361,
+    "embedding_inputs": 378,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "HAS_SECTION": 362
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 378,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 1650688,
+    "sha256": "feee94ddec11cc7174ad1b20673bfe6733df20252bbf378a69ffa44132e8cdd6",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-24T16:12:46Z",
+  "readerExclusions": {
+    "frontMatterBlocks": 0,
+    "linkParagraphs": 0
+  },
+  "phaseSeconds": 0.078,
+  "archive": {
+    "format": "zstd",
+    "bytes": 250591,
+    "sha256": "06084be26ebf520e0912017808ceace00d846bca21d002e56aa4d1c5b9c8f12d",
+    "rawSha256": "feee94ddec11cc7174ad1b20673bfe6733df20252bbf378a69ffa44132e8cdd6",
+    "repositoryPath": "services/bookstore/acquisition/processed/C052/snapshots/feee94ddec11cc7174ad1b20673bfe6733df20252bbf378a69ffa44132e8cdd6/book.sqlite.zst"
+  }
+}

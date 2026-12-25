@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.0.0",
+  "catalogueId": "C012",
+  "title": "Second Apology",
+  "sourceStatus": "missing",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "author": "Justin Martyr",
+    "catalogueId": "C012",
+    "rights": "Private processing only; exact clickable evidence linked in per-file records.",
+    "sourceCompleteness": "Chapters I–XV.",
+    "sourceScopeAudit": {
+      "facsimileFrontMatterAndIndexCoverage": null,
+      "independentLineByLineComparison": false,
+      "independentlyCorroboratedHeadingCoverage": true
+    },
+    "sourceUrls": [
+      "https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_I"
+    ],
+    "status": "acquired",
+    "title": "Second Apology"
+  },
+  "sources": [
+    {
+      "source_identity": "C012:source:0:2aa94b7758938809243b2f4e1e33bcfa1e4991fa256b83d60c925dac164e4e57",
+      "sha256": "2aa94b7758938809243b2f4e1e33bcfa1e4991fa256b83d60c925dac164e4e57",
+      "byte_length": 30110,
+      "source_url": "https://github.com/baney75/helives/blob/b55ba6108b916653c09605efa7a2b9ef85b0ab36/library/ante-nicene/justin-martyr/second-apology.md"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 1,
+    "nodes": 45,
+    "edges": 44,
+    "text_blocks": 43,
+    "reader_order": 43,
+    "search": 43,
+    "embedding_inputs": 50,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "HAS_SECTION": 44
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 50,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 303104,
+    "sha256": "2bfdf14afceb98c06a32a4a9f246497b5168693ca6c11be98f40db1852fb2757",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-23T20:19:28Z",
+  "archive": {
+    "format": "zstd",
+    "bytes": 41178,
+    "sha256": "da88d2153b036bdfe5208d7e0d0cac978cdae5d48780b38d45420142dca41468",
+    "rawSha256": "2bfdf14afceb98c06a32a4a9f246497b5168693ca6c11be98f40db1852fb2757",
+    "parts": [
+      {
+        "filename": "book.sqlite.zst",
+        "bytes": 41178,
+        "sha256": "da88d2153b036bdfe5208d7e0d0cac978cdae5d48780b38d45420142dca41468"
+      }
+    ],
+    "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length.",
+    "verifiedBy": "Local compressed/decompressed digest, SQLite quick_check, foreign_key_check and all table counts checked against manifest."
+  }
+}

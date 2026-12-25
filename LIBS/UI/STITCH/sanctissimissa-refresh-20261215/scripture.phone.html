@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SanctissiMissa - Sacred Scripture</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "inverse-primary": "#ffb3b3",
+            "outline-variant": "#dfbfbe",
+            "on-error-container": "#93000a",
+            "on-background": "#251918",
+            "tertiary-fixed-dim": "#8ad5c3",
+            "on-secondary": "#ffffff",
+            "tertiary-fixed": "#a5f1de",
+            "ink-light": "#221c14",
+            "surface": "#fff8f7",
+            "surface-tint": "#ab323d",
+            "tertiary-container": "#005f51",
+            "primary-container": "#9c2733",
+            "on-secondary-fixed": "#251a00",
+            "hairline-dark": "#3a3024",
+            "surface-bright": "#fff8f7",
+            "nav-muted": "#a89b84",
+            "on-surface-variant": "#584141",
+            "on-tertiary": "#ffffff",
+            "nav-surface": "#241e17",
+            "outline": "#8b7170",
+            "liturgical-violet": "#5d3a80",
+            "secondary": "#765a05",
+            "surface-container-low": "#fff0ef",
+            "background-light": "#f4eee0",
+            "soft-text-dark": "#cfc3ad",
+            "inverse-on-surface": "#ffedec",
+            "liturgical-gold": "#a97e13",
+            "surface-container-lowest": "#ffffff",
+            "background-dark": "#17130e",
+            "hairline-light": "#e2d7bf",
+            "primary-fixed": "#ffdad9",
+            "on-primary-fixed-variant": "#8a1927",
+            "inverse-surface": "#3b2d2d",
+            "on-secondary-container": "#795d08",
+            "on-primary": "#ffffff",
+            "background": "#fff8f7",
+            "on-tertiary-fixed-variant": "#005144",
+            "rubric-dark": "#e8959a",
+            "secondary-fixed-dim": "#e7c268",
+            "on-primary-container": "#ffb5b5",
+            "on-surface": "#251918",
+            "error-container": "#ffdad6",
+            "brand-gold": "#e9c46a",
+            "on-primary-fixed": "#400009",
+            "error": "#ba1a1a",
+            "surface-variant": "#f4dddc",
+            "faint-text-dark": "#a3977f",
+            "liturgical-rose": "#94435b",
+            "primary": "#7b0c1e",
+            "surface-container-highest": "#f4dddc",
+            "surface-container-high": "#fae3e2",
+            "surface-dim": "#ebd5d4",
+            "primary-fixed-dim": "#ffb3b3",
+            "faint-text-light": "#6f6452",
+            "ink-dark": "#efe6d4",
+            "secondary-container": "#ffd87c",
+            "secondary-fixed": "#ffdf96",
+            "on-tertiary-fixed": "#00201a",
+            "surface-container": "#ffe9e8",
+            "on-error": "#ffffff",
+            "nav-text": "#d9cdb8",
+            "card-light": "#fcf9f1",
+            "tertiary": "#00453b",
+            "card-dark": "#201a13",
+            "liturgical-green": "#3f6b3a",
+            "rubric-red": "#9c2733",
+            "liturgical-black": "#3a3530",
+            "soft-text-light": "#4a4034",
+            "gold-mark": "#d9a520",
+            "on-tertiary-container": "#8bd6c4",
+            "on-secondary-fixed-variant": "#5a4400",
+            "nav-active": "#ffffff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-lg": "16px",
+            "space-xs": "4px",
+            "gutter": "16px",
+            "space-sm": "8px",
+            "space-md": "12px",
+            "space-2xl": "32px",
+            "space-xl": "24px",
+            "margin": "16px"
+          },
+          "fontFamily": {
+            "label-sm": ["Inter"],
+            "reading-latin": ["EB Garamond"],
+            "overline": ["Inter"],
+            "section-title": ["EB Garamond"],
+            "reading-english": ["EB Garamond"],
+            "screen-title": ["EB Garamond"],
+            "label-md": ["Inter"],
+            "screen-title-mobile": ["EB Garamond"]
+          },
+          "fontSize": {
+            "label-sm": ["13px", { "lineHeight": "1.4", "fontWeight": "500" }],
+            "reading-latin": ["19px", { "lineHeight": "1.5", "fontWeight": "500" }],
+            "overline": ["11px", { "lineHeight": "1.4", "letterSpacing": "0.08em", "fontWeight": "600" }],
+            "section-title": ["20px", { "lineHeight": "1.4", "fontWeight": "600" }],
+            "reading-english": ["17px", { "lineHeight": "1.5", "fontWeight": "400" }],
+            "screen-title": ["28px", { "lineHeight": "1.3", "fontWeight": "600" }],
+            "label-md": ["14px", { "lineHeight": "1.4", "fontWeight": "500" }],
+            "screen-title-mobile": ["22px", { "lineHeight": "1.3", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light text-ink-light font-reading-english antialiased pb-20 select-none">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-40 bg-card-light flex justify-between items-center w-full px-4 h-14 border-b border-hairline-light">
+<div class="flex items-center space-x-3">
+<button class="w-11 h-11 flex items-center justify-center text-primary hover:bg-primary/10 rounded-full transition-colors">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="font-screen-title-mobile text-screen-title-mobile font-bold text-ink-light">SanctissiMissa</h1>
+</div>
+<button class="w-11 h-11 flex items-center justify-center text-primary hover:bg-primary/10 rounded-full transition-colors">
+<span class="material-symbols-outlined">tune</span>
+</button>
+</header>
+<!-- Main Content Area (390px constrained layout) -->
+<main class="max-w-[390px] mx-auto px-4 pt-4 pb-12">
+<!-- Screen Header -->
+<div class="mb-4">
+<h2 class="font-screen-title-mobile text-screen-title-mobile font-bold text-ink-light">Sacred Scripture</h2>
+<p class="font-label-sm text-label-sm text-soft-text-light mt-0.5">Joannes 1 · Vulgate and Douay–Rheims</p>
+</div>
+<!-- Three-segment switch "Atlas mode" -->
+<div class="flex bg-surface-container-low border border-hairline-light rounded-xl p-1 mb-4">
+<button class="flex-1 py-2 text-center font-label-sm text-label-sm font-semibold bg-primary text-on-primary rounded-lg shadow-sm">Canonical</button>
+<button class="flex-1 py-2 text-center font-label-sm text-label-sm text-soft-text-light hover:text-ink-light transition-colors">Imagery</button>
+<button class="flex-1 py-2 text-center font-label-sm text-label-sm text-soft-text-light hover:text-ink-light transition-colors">Parallels</button>
+</div>
+<!-- Horizontally scrolling book strip -->
+<div class="flex items-center space-x-2 overflow-x-auto pb-2 mb-4 scrollbar-none -mx-4 px-4">
+<button class="px-3 py-1.5 rounded-lg border border-hairline-light bg-card-light font-label-sm text-label-sm text-soft-text-light whitespace-nowrap">Matthæus</button>
+<button class="px-3 py-1.5 rounded-lg border border-hairline-light bg-card-light font-label-sm text-label-sm text-soft-text-light whitespace-nowrap">Marcus</button>
+<button class="px-3 py-1.5 rounded-lg border border-hairline-light bg-card-light font-label-sm text-label-sm text-soft-text-light whitespace-nowrap">Lucas</button>
+<button class="px-3 py-1.5 rounded-lg border border-primary bg-primary text-on-primary font-label-sm text-label-sm font-semibold whitespace-nowrap shadow-sm">Joannes</button>
+<button class="px-3 py-1.5 rounded-lg border border-hairline-light bg-card-light font-label-sm text-label-sm text-soft-text-light whitespace-nowrap">Actus Apostolorum</button>
+<button class="px-3 py-1.5 rounded-lg border border-hairline-light bg-card-light font-label-sm text-label-sm text-soft-text-light whitespace-nowrap">Ad Romanos</button>
+<button class="px-3 py-1.5 rounded-lg border border-hairline-light bg-card-light font-label-sm text-label-sm text-soft-text-light whitespace-nowrap">Ad Corinthios I</button>
+<button class="px-3 py-1.5 rounded-lg border border-hairline-light bg-card-light font-label-sm text-label-sm text-soft-text-light whitespace-nowrap">Ad Philippenses</button>
+<button class="px-3 py-1.5 rounded-lg border border-hairline-light bg-card-light font-label-sm text-label-sm text-soft-text-light whitespace-nowrap">Genesis</button>
+<button class="px-3 py-1.5 rounded-lg border border-hairline-light bg-card-light font-label-sm text-label-sm text-soft-text-light whitespace-nowrap">Psalmi</button>
+<button class="px-3 py-1.5 rounded-lg border border-hairline-light bg-card-light font-label-sm text-label-sm text-soft-text-light whitespace-nowrap">Isaias</button>
+<button class="flex items-center space-x-1 px-3 py-1.5 rounded-lg border border-hairline-light bg-card-light font-label-sm text-label-sm text-primary whitespace-nowrap">
+<span>All books</span>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</button>
+</div>
+<!-- Chapter Header & Navigation Controls -->
+<div class="flex items-center justify-between pt-2 pb-3 border-b border-hairline-light mb-4">
+<div>
+<h3 class="font-serif text-[24px] font-semibold text-ink-light">Joannes 1</h3>
+<p class="font-label-sm text-label-sm text-faint-text-light">The Gospel according to St John · Vulgate and Douay–Rheims</p>
+</div>
+<div class="flex items-center space-x-1">
+<button class="w-11 h-11 flex items-center justify-center rounded-lg border border-hairline-light text-soft-text-light opacity-50 cursor-not-allowed" disabled="">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="w-11 h-11 flex items-center justify-center rounded-lg border border-hairline-light text-primary hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Horizontally scrolling chapter number strip 1 to 21 -->
+<div class="flex items-center space-x-2 overflow-x-auto pb-3 mb-6 scrollbar-none -mx-4 px-4">
+<!-- Chapter 1 active -->
+<button class="w-10 h-10 flex items-center justify-center rounded-lg bg-primary text-on-primary font-label-sm text-label-sm font-semibold shrink-0 shadow-sm">1</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg border border-hairline-light bg-card-light text-soft-text-light font-label-sm text-label-sm shrink-0">2</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg border border-hairline-light bg-card-light text-soft-text-light font-label-sm text-label-sm shrink-0">3</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg border border-hairline-light bg-card-light text-soft-text-light font-label-sm text-label-sm shrink-0">4</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg border border-hairline-light bg-card-light text-soft-text-light font-label-sm text-label-sm shrink-0">5</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg border border-hairline-light bg-card-light text-soft-text-light font-label-sm text-label-sm shrink-0">6</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg border border-hairline-light bg-card-light text-soft-text-light font-label-sm text-label-sm shrink-0">7</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg border border-hairline-light bg-card-light text-soft-text-light font-label-sm text-label-sm shrink-0">8</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg border border-hairline-light bg-card-light text-soft-text-light font-label-sm text-label-sm shrink-0">9</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg border border-hairline-light bg-card-light text-soft-text-light font-label-sm text-label-sm shrink-0">10</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg border border-hairline-light bg-card-light text-soft-text-light font-label-sm text-label-sm shrink-0">11</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg border border-hairline-light bg-card-light text-soft-text-light font-label-sm text-label-sm shrink-0">12</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg border border-hairline-light bg-card-light text-soft-text-light font-label-sm text-label-sm shrink-0">13</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg border border-hairline-light bg-card-light text-soft-text-light font-label-sm text-label-sm shrink-0">14</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg border border-hairline-light bg-card-light text-soft-text-light font-label-sm text-label-sm shrink-0">15</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg border border-hairline-light bg-card-light text-soft-text-light font-label-sm text-label-sm shrink-0">16</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg border border-hairline-light bg-card-light text-soft-text-light font-label-sm text-label-sm shrink-0">17</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg border border-hairline-light bg-card-light text-soft-text-light font-label-sm text-label-sm shrink-0">18</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg border border-hairline-light bg-card-light text-soft-text-light font-label-sm text-label-sm shrink-0">19</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg border border-hairline-light bg-card-light text-soft-text-light font-label-sm text-label-sm shrink-0">20</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg border border-hairline-light bg-card-light text-soft-text-light font-label-sm text-label-sm shrink-0">21</button>
+</div>
+<!-- Soft accent note in a light tinted card -->
+<div class="bg-card-light border border-hairline-light rounded-xl p-3.5 mb-6 flex items-start space-x-3">
+<span class="material-symbols-outlined text-primary mt-0.5">info</span>
+<div class="flex-1">
+<p class="font-label-sm text-label-sm text-ink-light">Verses 19–28 are the Gospel of the Third Sunday of Advent.</p>
+<a class="font-label-sm text-label-sm text-primary font-semibold inline-flex items-center mt-1 hover:underline" href="#">
+          Open on its source day
+          <span class="material-symbols-outlined text-[14px] ml-1">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Scripture Verses Container -->
+<div class="space-y-6">
+<!-- Verse 19 -->
+<div class="border-b border-hairline-light/60 pb-5">
+<div class="flex items-start">
+<span class="text-xs text-faint-light font-bold mr-2 mt-1">19</span>
+<div>
+<p class="font-serif text-[19px] leading-relaxed text-ink-light font-medium mb-1">Et hoc est testimonium Joannis, quando miserunt Judæi ab Jerosolymis sacerdotes et levitas ad eum ut interrogarent eum: Tu quis es?</p>
+<p class="font-sans text-[17px] leading-relaxed text-soft-text-light">And this is the testimony of John, when the Jews sent from Jerusalem priests and Levites to him, to ask him: Who art thou?</p>
+</div>
+</div>
+</div>
+<!-- Verse 23 -->
+<div class="border-b border-hairline-light/60 pb-5">
+<div class="flex items-start">
+<span class="text-xs text-faint-light font-bold mr-2 mt-1">23</span>
+<div>
+<p class="font-serif text-[19px] leading-relaxed text-ink-light font-medium mb-1">Ait: <span class="bg-primary/10 text-primary px-1 rounded">Ego vox clamantis in deserto:</span> Dirigite viam Domini, sicut dixit Isaias propheta.</p>
+<p class="font-sans text-[17px] leading-relaxed text-soft-text-light">He said: I am the voice of one crying in the wilderness, make straight the way of the Lord, as said the prophet Isaias.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Commentary card -->
+<div class="mt-8 bg-card-light border border-hairline-light rounded-xl p-4 shadow-sm">
+<div class="flex justify-between items-start mb-2">
+<div>
+<span class="font-overline text-overline text-primary tracking-wider uppercase">Haydock · John 1:23</span>
+<h4 class="font-serif text-[18px] font-semibold text-ink-light mt-0.5">Ego vox clamantis in deserto</h4>
+</div>
+<span class="material-symbols-outlined text-soft-text-light">menu_book</span>
+</div>
+<p class="font-reading-english text-[15px] leading-relaxed text-soft-text-light mb-4">
+        [Haydock commentary on this verse: St. Chrysostom notes the humility of the Baptist, who points entirely away from himself and directs all attention to the coming Word...]
+      </p>
+<button class="w-full h-[44px] bg-primary/10 hover:bg-primary/15 text-primary font-label-sm text-label-sm font-semibold rounded-lg flex items-center justify-center space-x-2 transition-colors">
+<span>Open in Haydock</span>
+<span class="material-symbols-outlined text-[18px]">open_in_new</span>
+</button>
+</div>
+</main>
+<!-- Dark Bottom Tab Bar (56px) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-2 h-14 bg-nav-surface border-t border-hairline-dark">
+<a class="flex flex-col items-center justify-center text-nav-muted px-2 py-1 hover:text-nav-text transition-colors" href="#">
+<span class="material-symbols-outlined text-[20px]">church</span>
+<span class="font-label-sm text-[11px] mt-0.5">Mass</span>
+</a>
+<a class="flex flex-col items-center justify-center text-nav-muted px-2 py-1 hover:text-nav-text transition-colors" href="#">
+<span class="material-symbols-outlined text-[20px]">menu_book</span>
+<span class="font-label-sm text-[11px] mt-0.5">Missal</span>
+</a>
+<a class="flex flex-col items-center justify-center text-nav-muted px-2 py-1 hover:text-nav-text transition-colors" href="#">
+<span class="material-symbols-outlined text-[20px]">schedule</span>
+<span class="font-label-sm text-[11px] mt-0.5">Office</span>
+</a>
+<a class="flex flex-col items-center justify-center text-nav-active bg-primary-container/20 rounded-xl px-3 py-1" href="#">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">auto_stories</span>
+<span class="font-label-sm text-[11px] font-semibold mt-0.5">Scripture</span>
+</a>
+<a class="flex flex-col items-center justify-center text-nav-muted px-2 py-1 hover:text-nav-text transition-colors" href="#">
+<span class="material-symbols-outlined text-[20px]">more_horiz</span>
+<span class="font-label-sm text-[11px] mt-0.5">More</span>
+</a>
+</nav>
+</body></html>
