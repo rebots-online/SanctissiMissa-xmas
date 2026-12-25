@@ -1,0 +1,24 @@
+[   64] Android 10 heapgrowthlimit 192m WebView Current WebView Update Service state
+  Current WebView package (name, version): (com.google.android.webview, 74.0.3729.185)
+[  101] install: Performing Streamed Install
+Success 37 s
+[  101] === first start
+[  252] start first NOT READY after 150 s
+[  252] page says: SANCTISSIMISSA
+MISSALE ROMANUM
+AD MAJOREM GLORIAM DEI
+Copyright © 2026 Robin L. M. Cheung, MBA. All rights reserved. | agent Mozilla/5.0 (Linux; Android 10; Android SDK built for x86_64 Build/QSR1.211112.011; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/74.0.3729.185 Mobile Safari/537.36
+[  253] === A shared folder, download, Listen
+[  254]   clear: Success
+[  406] start  NOT READY after 152 s
+[  436]   not found: [...document.querySelectorAll('button')].find(b=>b.offsetParent&&/Missal$/.test((b.getAttribute('aria-label')||'')+' '+b.textContent.trim()))
+[  497] pressing SyntaxError: Unexpected token .
+[  497]   not found: [...document.querySelectorAll('button')].find(b=>b.offsetParent&&/Listen to Introit/.test((b.getAttribute('aria-label')||'')+' '+b.textContent.trim()))
+[  501] card: SyntaxError: Unexpected token .
+[  501]   not found: [...document.querySelectorAll('button')].find(b=>b.offsetParent&&/Choose folder/.test((b.getAttribute('aria-label')||'')+' '+b.textContent.trim()))
+[  501] card after folder: SyntaxError: Unexpected token .
+[  502]   not found: [...document.querySelectorAll('button')].find(b=>b.offsetParent&&/^\s*Download( now)?$/.test((b.getAttribute('aria-label')||'')+' '+b.textContent.trim()))
+[  502]   no Download button
+[  502] card: SyntaxError: Unexpected token . requests to huggingface seen by the page: 0
+[  503] crashes: 12-24 22:15:35.069  3343  3343 E AndroidRuntime: *** FATAL EXCEPTION IN SYSTEM PROCESS: main
+

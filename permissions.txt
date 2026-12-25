@@ -1,0 +1,6 @@
+package: mba.robin.helloword
+uses-permission: name='android.permission.INTERNET'
+uses-permission: name='com.android.vending.BILLING'
+permission: mba.robin.helloword.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+uses-permission: name='mba.robin.helloword.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION'
+uses-permission: name='android.permission.ACCESS_NETWORK_STATE'
