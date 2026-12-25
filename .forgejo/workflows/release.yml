@@ -1,0 +1,14 @@
+# Dormant until a provisioned Forgejo host is explicitly selected.
+name: Local signed release
+on:
+  workflow_dispatch:
+jobs:
+  build:
+    if: github.ref == 'refs/heads/master'
+    runs-on: linux-amd64
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+          lfs: false
+      - run: bash build_all.sh

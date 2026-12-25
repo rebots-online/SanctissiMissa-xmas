@@ -1,0 +1,43 @@
+# SanctissiMissa Bookstore Service — Portable Compose Stack
+# Works identically on:
+#   - Homelab behind an existing SSL-terminating reverse proxy (bind 127.0.0.1:8787, TRUST_PROXY=true)
+#   - Oracle Cloud Always Free Ubuntu 24.04 (Ampere A1 ARM64 or AMD Micro)
+#   - Vultr / Hostinger VPS
+#
+# Quick start:
+#   1. cp .env.example .env && npm run keygen >> .env
+#   2. Fill REVENUECAT_PROJECT_ID, REVENUECAT_SECRET_KEY, REVENUECAT_WEBHOOK_AUTH, ALLOWED_ORIGINS
+#   3. docker compose up -d --build
+services:
+  bookstore:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: sanctissimissa-bookstore
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      HOST: "0.0.0.0"
+      PORT: "8787"
+      SQLITE_PATH: "/data/bookstore.db"
+      CONTENT_ROOT: "/data/packages"
+      CATALOG_PATH: "/data/catalog.json"
+      TRUST_PROXY: "${TRUST_PROXY:-true}"
+    ports:
+      # Loopback-only binding so an existing homelab or host reverse proxy owns TLS.
+      - "127.0.0.1:8787:8787"
+    volumes:
+      - ./data:/data
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:8787/healthz').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 30s
+      timeout: 5s
+      retries: 3

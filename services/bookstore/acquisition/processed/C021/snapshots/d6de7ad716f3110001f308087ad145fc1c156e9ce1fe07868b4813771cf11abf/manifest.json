@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.1.0",
+  "catalogueId": "C021",
+  "title": "Catechism of the Council of Trent",
+  "sourceStatus": "acquired",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "acquisitionBatch": "services/bookstore/acquisition/inbox/batch-2026-12-23-exact-archive-originals.json",
+    "author": "Catholic Church; Jeremiah Donovan",
+    "catalogueId": "C021",
+    "priorRegisteredAuthor": "Catholic Church; Jeremiah Donovan",
+    "priorRegisteredTitle": "Catechism of the Council of Trent",
+    "priorRights": "Private processing only; clickable source evidence per file. No commercial release authorized.",
+    "priorSourceCompleteness": "Complete English catechism proper through Amen; Lucas Brothers Baltimore 1829 Donovan translation, not the registered 1833 J. Myres printing. Alternate source expressly omits Latin Praxis Catechismi and general index; these must be recovered from the full facsimile before claiming a complete printed edition. No release.",
+    "priorSourceStatus": "acquired",
+    "rights": "Private intake and QA; exact source evidence and complete-source hash verified, no public promotion.",
+    "sourceCompleteness": "Title page identifies Donovan and James Myres; OCR has Latin Praxis Catechismi beginning on printed p.520 and rear general index, advertisements and LOC scan closure. Full derivative replaces 1829 body-only alternate. Complete provider OCR byte set; scan-level collation (OCR legibility) pending, not an excerpt product.",
+    "sourceScopeAudit": {
+      "completePrintedEditionAttested": false,
+      "exactRequestedEdition": true,
+      "independentLineByLineComparison": false,
+      "providerSha1AndMD5Verified": true,
+      "selectedWorkContentAcquired": true,
+      "sourceSetCoverageVerified": true
+    },
+    "sourceUrls": [
+      "https://www.loc.gov/resource/gdcmassbookdig.catechismofcounc00cath/?st=gallery",
+      "https://archive.org/details/thecatechismofth00donouoft",
+      "https://archive.org/details/catechismofcounc00cath",
+      "https://archive.org/download/catechismofcounc00cath/catechismofcounc00cath_djvu.txt"
+    ],
+    "status": "acquired",
+    "title": "Catechism of the Council of Trent"
+  },
+  "sources": [
+    {
+      "source_identity": "C021:source:0:ec61712559ce7714fa6cd45886fe631005824596b5e551192026981ce98ea518",
+      "sha256": "ec61712559ce7714fa6cd45886fe631005824596b5e551192026981ce98ea518",
+      "byte_length": 1562912,
+      "source_url": "https://archive.org/download/catechismofcounc00cath/catechismofcounc00cath_djvu.txt"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 1,
+    "nodes": 5529,
+    "edges": 5528,
+    "text_blocks": 5527,
+    "reader_order": 5527,
+    "search": 5527,
+    "embedding_inputs": 5691,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "HAS_SECTION": 5528
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 5691,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 12283904,
+    "sha256": "d6de7ad716f3110001f308087ad145fc1c156e9ce1fe07868b4813771cf11abf",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-24T16:12:37Z",
+  "readerExclusions": {
+    "frontMatterBlocks": 0,
+    "linkParagraphs": 0
+  },
+  "phaseSeconds": 0.682,
+  "archive": {
+    "format": "zstd",
+    "bytes": 1942880,
+    "sha256": "3d6a0168cd07f2ace863fa2f47884a6a5e05966758c2df837ec3130c27e4d3ae",
+    "rawSha256": "d6de7ad716f3110001f308087ad145fc1c156e9ce1fe07868b4813771cf11abf",
+    "repositoryPath": "services/bookstore/acquisition/processed/C021/snapshots/d6de7ad716f3110001f308087ad145fc1c156e9ce1fe07868b4813771cf11abf/book.sqlite.zst"
+  }
+}

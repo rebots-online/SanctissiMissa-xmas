@@ -1,0 +1,9 @@
+name: Run canonical release
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    uses: ./.github/workflows/hosted-native.yml
+    secrets: inherit

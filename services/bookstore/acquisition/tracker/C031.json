@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "catalogueId": "C031",
+  "revision": 1,
+  "operator": {
+    "description": {
+      "value": "Classic spiritual counsel on following Christ.",
+      "at": "2026-12-20T00:00:00Z",
+      "by": "workbook-import"
+    },
+    "licensingRationale": {
+      "value": "Catalogue identifies exact Gutenberg item as U.S. public domain. Verify embedded licence, historical edition, contributors, digital additions and intended territories. Existing package provenance: Public domain — William Benham classic English text (Project Gutenberg #1653).",
+      "at": "2026-12-20T00:00:00Z",
+      "by": "workbook-import"
+    },
+    "rightsStatus": {
+      "value": "Existing selection reviewed; full edition pending",
+      "at": "2026-12-20T00:00:00Z",
+      "by": "workbook-import"
+    },
+    "editionNotes": {
+      "value": "Public domain — William Benham classic English text (Project Gutenberg #1653). Current package: 4 sections, 9 text blocks, 5,811 bytes. Paid title; incomplete selections. Issue #13.",
+      "at": "2026-12-20T00:00:00Z",
+      "by": "workbook-import"
+    },
+    "contentStatus": {
+      "value": "Partial selections",
+      "at": "2026-12-20T00:00:00Z",
+      "by": "workbook-import"
+    },
+    "downloadVerification": {
+      "value": "Not verified",
+      "at": "2026-12-20T00:00:00Z",
+      "by": "workbook-import"
+    },
+    "publicationDecision": {
+      "value": "Hold",
+      "at": "2026-12-20T00:00:00Z",
+      "by": "workbook-import"
+    }
+  },
+  "sources": {},
+  "package": {
+    "textCompleteness": {
+      "value": "Partial selections",
+      "at": "2026-12-20T00:00:00Z",
+      "by": "workbook-import"
+    },
+    "liveDelivery": {
+      "value": "Not verified",
+      "at": "2026-12-20T00:00:00Z",
+      "by": "workbook-import"
+    }
+  },
+  "pipeline": {
+    "claim": null,
+    "lastRun": null,
+    "progress": null
+  },
+  "studio": {
+    "working": null,
+    "lastFetch": null,
+    "lastStage": null
+  }
+}

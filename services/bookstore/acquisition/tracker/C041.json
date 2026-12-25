@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "catalogueId": "C041",
+  "revision": 1,
+  "operator": {
+    "description": {
+      "value": "Ignatius of Loyola’s structured spiritual exercises.",
+      "at": "2026-12-20T00:00:00Z",
+      "by": "workbook-import"
+    },
+    "licensingRationale": {
+      "value": "Research lead only. Exact edition, complete source, translation or commercial-use basis is unresolved. Obtain cleared historical source or permission.",
+      "at": "2026-12-20T00:00:00Z",
+      "by": "workbook-import"
+    },
+    "rightsStatus": {
+      "value": "Review required",
+      "at": "2026-12-20T00:00:00Z",
+      "by": "workbook-import"
+    },
+    "editionNotes": {
+      "value": "No edition package in repository catalogue.",
+      "at": "2026-12-20T00:00:00Z",
+      "by": "workbook-import"
+    },
+    "contentStatus": {
+      "value": "Not prepared",
+      "at": "2026-12-20T00:00:00Z",
+      "by": "workbook-import"
+    },
+    "downloadVerification": {
+      "value": "Not verified",
+      "at": "2026-12-20T00:00:00Z",
+      "by": "workbook-import"
+    },
+    "publicationDecision": {
+      "value": "Hold",
+      "at": "2026-12-20T00:00:00Z",
+      "by": "workbook-import"
+    }
+  },
+  "sources": {},
+  "package": {},
+  "pipeline": {
+    "claim": null,
+    "lastRun": null,
+    "progress": null
+  },
+  "studio": {
+    "working": null,
+    "lastFetch": null,
+    "lastStage": null
+  }
+}

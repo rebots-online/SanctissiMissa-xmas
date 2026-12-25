@@ -1,0 +1,351 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.0.0",
+  "catalogueId": "C060",
+  "title": "Explanation of the Prayers and Ceremonies of Holy Mass",
+  "sourceStatus": "acquired",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "author": "Prosper Guéranger",
+    "catalogueId": "C060",
+    "rights": "Private processing only; clickable source evidence per file. No commercial release authorized.",
+    "sourceCompleteness": "45/45 English chapter files match the 1885 Shepherd translation TOC in exact order; preliminary notice in first chapter and English Ordinary of the Mass appendix in Last Gospel. Source transcription derived from scan OCR, independent line collation pending.",
+    "sourceScopeAudit": {
+      "completePrintedEditionAttested": false,
+      "exactRequestedEdition": true,
+      "independentLineByLineComparison": false,
+      "selectedWorkContentAcquired": true,
+      "sourceSetCoverageVerified": true
+    },
+    "sourceUrls": [
+      "https://archive.org/details/ExplanationOfThePrayersAndGurangerProsperO.S.B.S5723"
+    ],
+    "status": "acquired",
+    "title": "Explanation of the Prayers and Ceremonies of Holy Mass"
+  },
+  "sources": [
+    {
+      "source_identity": "C060:source:0:8252f48ea9179e922b90a6661d4cd70963aa9c5d0cc8a579cb552cd82704db3f",
+      "sha256": "8252f48ea9179e922b90a6661d4cd70963aa9c5d0cc8a579cb552cd82704db3f",
+      "byte_length": 3942,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/explication-messe/en-US/avant-propos.md"
+    },
+    {
+      "source_identity": "C060:source:1:3e057292c1a367ba23dfca34f9e5638202a3366ae1b18b0fb37c0126ebf2b2ec",
+      "sha256": "3e057292c1a367ba23dfca34f9e5638202a3366ae1b18b0fb37c0126ebf2b2ec",
+      "byte_length": 2002,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/explication-messe/en-US/explication-de-la-messe.md"
+    },
+    {
+      "source_identity": "C060:source:2:ac66aedd4b7e08fc20284112d7d8cf42389631faca68f7e1e98a08dcd99179d3",
+      "sha256": "ac66aedd4b7e08fc20284112d7d8cf42389631faca68f7e1e98a08dcd99179d3",
+      "byte_length": 3245,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/explication-messe/en-US/judica.md"
+    },
+    {
+      "source_identity": "C060:source:3:81b946d19f3037d6102363ce3bb09df476c92d0b1139a212d19621f216bd65ef",
+      "sha256": "81b946d19f3037d6102363ce3bb09df476c92d0b1139a212d19621f216bd65ef",
+      "byte_length": 8172,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/explication-messe/en-US/confiteor.md"
+    },
+    {
+      "source_identity": "C060:source:4:062d83f00365fe90f519b2557b1e2ccd5b4f7770b069a85bac76c0df5aa180ed",
+      "sha256": "062d83f00365fe90f519b2557b1e2ccd5b4f7770b069a85bac76c0df5aa180ed",
+      "byte_length": 2388,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/explication-messe/en-US/encensement-autel.md"
+    },
+    {
+      "source_identity": "C060:source:5:b80986a8d6fabfd5d81b7812623de257a12da41b9c4e4d839f1b634195dbe32d",
+      "sha256": "b80986a8d6fabfd5d81b7812623de257a12da41b9c4e4d839f1b634195dbe32d",
+      "byte_length": 1598,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/explication-messe/en-US/introit.md"
+    },
+    {
+      "source_identity": "C060:source:6:844b10a61bc20e3cddee71ef74096f876c668d298a204d47623087847295a68e",
+      "sha256": "844b10a61bc20e3cddee71ef74096f876c668d298a204d47623087847295a68e",
+      "byte_length": 1899,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/explication-messe/en-US/kyrie.md"
+    },
+    {
+      "source_identity": "C060:source:7:978baf6208b0e59cc7a97420cf3d40545319175169a38a85494431afdb7776c3",
+      "sha256": "978baf6208b0e59cc7a97420cf3d40545319175169a38a85494431afdb7776c3",
+      "byte_length": 8116,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/explication-messe/en-US/gloria.md"
+    },
+    {
+      "source_identity": "C060:source:8:804e3e98c14305013290c98f62db1b681c23a2312f13ff48699edbb9f848f190",
+      "sha256": "804e3e98c14305013290c98f62db1b681c23a2312f13ff48699edbb9f848f190",
+      "byte_length": 4469,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/explication-messe/en-US/collecte.md"
+    },
+    {
+      "source_identity": "C060:source:9:f7f5b456f33d82bd7a5a055b5dbc9d0141781fa68574eb91025dd90de7009bbb",
+      "sha256": "f7f5b456f33d82bd7a5a055b5dbc9d0141781fa68574eb91025dd90de7009bbb",
+      "byte_length": 2591,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/explication-messe/en-US/epitre.md"
+    },
+    {
+      "source_identity": "C060:source:10:dd0cacd189c6d6d4766a6327f8bf204971bb3af3a120745081cf1fd867d98a7c",
+      "sha256": "dd0cacd189c6d6d4766a6327f8bf204971bb3af3a120745081cf1fd867d98a7c",
+      "byte_length": 803,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/explication-messe/en-US/graduel.md"
+    },
+    {
+      "source_identity": "C060:source:11:ad63b78120f677af4ee904152f802130953106585d9ae0f1e3740ed67b3f08cd",
+      "sha256": "ad63b78120f677af4ee904152f802130953106585d9ae0f1e3740ed67b3f08cd",
+      "byte_length": 1202,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/explication-messe/en-US/alleluia-trait.md"
+    },
+    {
+      "source_identity": "C060:source:12:2e1bda6b49af79641e0598dca676a9b283ed60567b0f14eb5b3fa4546edbcae3",
+      "sha256": "2e1bda6b49af79641e0598dca676a9b283ed60567b0f14eb5b3fa4546edbcae3",
+      "byte_length": 1555,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/explication-messe/en-US/sequence.md"
+    },
+    {
+      "source_identity": "C060:source:13:51fb75ffe10608d60c4a58be03ab567ecb451134962b17122749643ad3e1e181",
+      "sha256": "51fb75ffe10608d60c4a58be03ab567ecb451134962b17122749643ad3e1e181",
+      "byte_length": 6019,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/explication-messe/en-US/evangile.md"
+    },
+    {
+      "source_identity": "C060:source:14:56ad91509fe637828e909552b26dbf5a0724d20f29eaadb642a1279bdd564305",
+      "sha256": "56ad91509fe637828e909552b26dbf5a0724d20f29eaadb642a1279bdd564305",
+      "byte_length": 32702,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/explication-messe/en-US/credo.md"
+    },
+    {
+      "source_identity": "C060:source:15:36d21ee3be8461e6ab645271e23cf364ae0887e5f041b9c57d229999b2a5a86b",
+      "sha256": "36d21ee3be8461e6ab645271e23cf364ae0887e5f041b9c57d229999b2a5a86b",
+      "byte_length": 13927,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/explication-messe/en-US/offertoire.md"
+    },
+    {
+      "source_identity": "C060:source:16:e1437221eacd6a132fbdac266990b4013242dfaa398ac5c4578c768185d3872f",
+      "sha256": "e1437221eacd6a132fbdac266990b4013242dfaa398ac5c4578c768185d3872f",
+      "byte_length": 5873,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/explication-messe/en-US/encensement-offertoire.md"
+    },
+    {
+      "source_identity": "C060:source:17:5bb807b36b8d0d93aa240fb151915c808d35ab0193aaabfa727f551c06f0be32",
+      "sha256": "5bb807b36b8d0d93aa240fb151915c808d35ab0193aaabfa727f551c06f0be32",
+      "byte_length": 2871,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/explication-messe/en-US/lavabo.md"
+    },
+    {
+      "source_identity": "C060:source:18:71d20831f5f212bcbc9e0c660880813c77d0cab00b3951240d1b79b28c471e2d",
+      "sha256": "71d20831f5f212bcbc9e0c660880813c77d0cab00b3951240d1b79b28c471e2d",
+      "byte_length": 6160,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/explication-messe/en-US/suscipe.md"
+    },
+    {
+      "source_identity": "C060:source:19:6dd41472e8defb63492063c140126cf8311a7792623b66aa52ed189aac46c79e",
+      "sha256": "6dd41472e8defb63492063c140126cf8311a7792623b66aa52ed189aac46c79e",
+      "byte_length": 2869,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/explication-messe/en-US/orate-fratres.md"
+    },
+    {
+      "source_identity": "C060:source:20:c2bf1176f636299b41f3951e621726a9714e2a1255647a97f3a8441da5a22fc2",
+      "sha256": "c2bf1176f636299b41f3951e621726a9714e2a1255647a97f3a8441da5a22fc2",
+      "byte_length": 5821,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/explication-messe/en-US/preface.md"
+    },
+    {
+      "source_identity": "C060:source:21:4e63368bfdcdee76800b849d3b3b6a67d45b1954dd30eab27dcede90e42024f4",
+      "sha256": "4e63368bfdcdee76800b849d3b3b6a67d45b1954dd30eab27dcede90e42024f4",
+      "byte_length": 5633,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/explication-messe/en-US/sanctus.md"
+    },
+    {
+      "source_identity": "C060:source:22:69ed526670a07eb50a7f3720137033f2aabb79bab17e6b87c7d1a540ff863a45",
+      "sha256": "69ed526670a07eb50a7f3720137033f2aabb79bab17e6b87c7d1a540ff863a45",
+      "byte_length": 5251,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/explication-messe/en-US/canon.md"
+    },
+    {
+      "source_identity": "C060:source:23:fe60c659e1483c85d6165592797bca547417a78141a5da28d9d561c0052e2e4f",
+      "sha256": "fe60c659e1483c85d6165592797bca547417a78141a5da28d9d561c0052e2e4f",
+      "byte_length": 9568,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/explication-messe/en-US/te-igitur.md"
+    },
+    {
+      "source_identity": "C060:source:24:6ec126291055a132053cf1d8b3c8318ed1b7bbd41b30b10c1363ce852dccc236",
+      "sha256": "6ec126291055a132053cf1d8b3c8318ed1b7bbd41b30b10c1363ce852dccc236",
+      "byte_length": 4434,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/explication-messe/en-US/memento-vivants.md"
+    },
+    {
+      "source_identity": "C060:source:25:845bafe4c6d3a243287c9ee539c2d2a266298cb96ab60ef587ea0ef902dd9602",
+      "sha256": "845bafe4c6d3a243287c9ee539c2d2a266298cb96ab60ef587ea0ef902dd9602",
+      "byte_length": 7706,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/explication-messe/en-US/communicantes.md"
+    },
+    {
+      "source_identity": "C060:source:26:0da06be36d9bbe3a37c61d93a6abdc08a32755611965b3d09dcd02c105597c05",
+      "sha256": "0da06be36d9bbe3a37c61d93a6abdc08a32755611965b3d09dcd02c105597c05",
+      "byte_length": 2538,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/explication-messe/en-US/hanc-igitur.md"
+    },
+    {
+      "source_identity": "C060:source:27:232f548d8101994abbe0176d148255d5a6a8d36dbf024185504aae46bd9aceb1",
+      "sha256": "232f548d8101994abbe0176d148255d5a6a8d36dbf024185504aae46bd9aceb1",
+      "byte_length": 3587,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/explication-messe/en-US/quam-oblationem.md"
+    },
+    {
+      "source_identity": "C060:source:28:d08cf3519f6bb90f4a1ec06e87895e228976a6a852efa169e7bce871120d1bb9",
+      "sha256": "d08cf3519f6bb90f4a1ec06e87895e228976a6a852efa169e7bce871120d1bb9",
+      "byte_length": 5395,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/explication-messe/en-US/consecration-hostie.md"
+    },
+    {
+      "source_identity": "C060:source:29:a9fc30099113c699a8975bb85746f39b1d210161cd3cc357d687778fded36f3d",
+      "sha256": "a9fc30099113c699a8975bb85746f39b1d210161cd3cc357d687778fded36f3d",
+      "byte_length": 8897,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/explication-messe/en-US/consecration-vin.md"
+    },
+    {
+      "source_identity": "C060:source:30:d159bdcaf79202ca57a65a32658189420139966f8c6ede7776af22a96f3f77f6",
+      "sha256": "d159bdcaf79202ca57a65a32658189420139966f8c6ede7776af22a96f3f77f6",
+      "byte_length": 6598,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/explication-messe/en-US/unde-et-memores.md"
+    },
+    {
+      "source_identity": "C060:source:31:29e5b48f6dbda51cb13a063fd1e8175efad561b03991ff9863e5c98ff5c301d1",
+      "sha256": "29e5b48f6dbda51cb13a063fd1e8175efad561b03991ff9863e5c98ff5c301d1",
+      "byte_length": 4114,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/explication-messe/en-US/supra-quae.md"
+    },
+    {
+      "source_identity": "C060:source:32:502498e53f8e5ef688b18a7a80bccbac39d10fef50b7976f8e2bb9ae3d8d0cc3",
+      "sha256": "502498e53f8e5ef688b18a7a80bccbac39d10fef50b7976f8e2bb9ae3d8d0cc3",
+      "byte_length": 5150,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/explication-messe/en-US/supplices.md"
+    },
+    {
+      "source_identity": "C060:source:33:6633e03a4101a37588da12a438545ba2715ccd2af39ffa0e4697d1ad75c9b8c1",
+      "sha256": "6633e03a4101a37588da12a438545ba2715ccd2af39ffa0e4697d1ad75c9b8c1",
+      "byte_length": 5813,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/explication-messe/en-US/memento-morts.md"
+    },
+    {
+      "source_identity": "C060:source:34:fc927699579582e6972059697e804248c3c7dcc392442acfe253885f683fe25e",
+      "sha256": "fc927699579582e6972059697e804248c3c7dcc392442acfe253885f683fe25e",
+      "byte_length": 7176,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/explication-messe/en-US/nobis-quoque.md"
+    },
+    {
+      "source_identity": "C060:source:35:8721815bbedf27656375fc8598bb54045bd4f1aa6b8216add9554f4f9d221bdf",
+      "sha256": "8721815bbedf27656375fc8598bb54045bd4f1aa6b8216add9554f4f9d221bdf",
+      "byte_length": 14893,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/explication-messe/en-US/per-quem.md"
+    },
+    {
+      "source_identity": "C060:source:36:3cccba68ba386ce1fbcb9efd9e13dcd62bebc6f519f5d4de49a93371267b3d45",
+      "sha256": "3cccba68ba386ce1fbcb9efd9e13dcd62bebc6f519f5d4de49a93371267b3d45",
+      "byte_length": 3763,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/explication-messe/en-US/oraison-dominicale.md"
+    },
+    {
+      "source_identity": "C060:source:37:6383d1f13e3fc6928a958d0ef32da88cba94e386d6044778dfa23a9ba131b8f8",
+      "sha256": "6383d1f13e3fc6928a958d0ef32da88cba94e386d6044778dfa23a9ba131b8f8",
+      "byte_length": 6085,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/explication-messe/en-US/libera-nos.md"
+    },
+    {
+      "source_identity": "C060:source:38:3787154f8245f43804350fef8c27199ef9deef1708112236fe051fa83f8c0dd7",
+      "sha256": "3787154f8245f43804350fef8c27199ef9deef1708112236fe051fa83f8c0dd7",
+      "byte_length": 1418,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/explication-messe/en-US/agnus-dei.md"
+    },
+    {
+      "source_identity": "C060:source:39:b578bd79f7f94e40501043b25c0654e45f3133c6d1008e5acfa33d80d463068a",
+      "sha256": "b578bd79f7f94e40501043b25c0654e45f3133c6d1008e5acfa33d80d463068a",
+      "byte_length": 7463,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/explication-messe/en-US/oraisons-avant-communion.md"
+    },
+    {
+      "source_identity": "C060:source:40:1defd65983c6ee1749415afc15a698315a60116f9761ca6bd9e8629463aabe2c",
+      "sha256": "1defd65983c6ee1749415afc15a698315a60116f9761ca6bd9e8629463aabe2c",
+      "byte_length": 5323,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/explication-messe/en-US/communion.md"
+    },
+    {
+      "source_identity": "C060:source:41:44a8851ceaf0c24b0149d4fd32ea4a1fc5e216ccda446b07e551857c20c34f3b",
+      "sha256": "44a8851ceaf0c24b0149d4fd32ea4a1fc5e216ccda446b07e551857c20c34f3b",
+      "byte_length": 1004,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/explication-messe/en-US/postcommunion.md"
+    },
+    {
+      "source_identity": "C060:source:42:32fdc6151bfdd4f972333e0988b2bd5ca8e78f51ec2c74d4b5234f1e98e571ff",
+      "sha256": "32fdc6151bfdd4f972333e0988b2bd5ca8e78f51ec2c74d4b5234f1e98e571ff",
+      "byte_length": 1861,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/explication-messe/en-US/ite-missa-est.md"
+    },
+    {
+      "source_identity": "C060:source:43:b0e4ad91b3c8184e8f3b24c425fa3679a95154e590198d513b573a7d307d1b3f",
+      "sha256": "b0e4ad91b3c8184e8f3b24c425fa3679a95154e590198d513b573a7d307d1b3f",
+      "byte_length": 749,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/explication-messe/en-US/benediction.md"
+    },
+    {
+      "source_identity": "C060:source:44:c1ab9d29555a14aea66d45624bfba616e07f9674273a1a39fab0dd2fe8bfc5e7",
+      "sha256": "c1ab9d29555a14aea66d45624bfba616e07f9674273a1a39fab0dd2fe8bfc5e7",
+      "byte_length": 59038,
+      "source_url": "https://github.com/gustavo-depaula/ember/blob/dc491d74dbffe26ba7d0fb978a9a32e881af48dc/content/books/gueranger-opera-omnia/explication-messe/en-US/dernier-evangile.md"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 45,
+    "nodes": 748,
+    "edges": 747,
+    "text_blocks": 702,
+    "reader_order": 702,
+    "search": 702,
+    "embedding_inputs": 719,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "HAS_SECTION": 747
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 719,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 2363392,
+    "sha256": "ed6acbc28e34d0727eae81faf64c9ff1790834b6bbdf68b30f22b3f527ee0928",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-23T20:26:28Z",
+  "archive": {
+    "format": "zstd",
+    "bytes": 483990,
+    "sha256": "594209cc2c6957c5ef09ee38a72d54b3e28f000f7c1e790e2d10e3f72bd731de",
+    "rawSha256": "ed6acbc28e34d0727eae81faf64c9ff1790834b6bbdf68b30f22b3f527ee0928",
+    "parts": [
+      {
+        "filename": "book.sqlite.zst",
+        "bytes": 483990,
+        "sha256": "594209cc2c6957c5ef09ee38a72d54b3e28f000f7c1e790e2d10e3f72bd731de"
+      }
+    ],
+    "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length.",
+    "verifiedBy": "Local compressed/decompressed digest, SQLite quick_check, foreign_key_check and all table counts checked against manifest."
+  }
+}

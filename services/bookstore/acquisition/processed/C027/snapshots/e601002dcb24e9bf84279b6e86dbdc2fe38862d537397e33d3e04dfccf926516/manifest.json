@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.1.0",
+  "catalogueId": "C027",
+  "title": "Summa Theologica: Tertia Pars",
+  "sourceStatus": "acquired",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "author": "Thomas Aquinas; English Dominican translation lineage",
+    "catalogueId": "C027",
+    "rights": "No complete rights clearance recorded; internal acquisition only, publication hold.",
+    "rightsEvidence": [
+      {
+        "checkedDate": "2026-12-23",
+        "evidenceUrl": "https://github.com/rebots-online/sanctissimissa-lite-v3.0.0-11dec2026-03h05/blob/05d0029395cee697416d1634d2d9a8c2adeb44d1/services/bookstore/acquisition/inbox/C027/pg-19950/metadata.yaml",
+        "licencePolicyUrl": "https://www.gutenberg.org/policy/license.html",
+        "metadataBlobSha": "6f69e6fbba5c5915cabc58d943182617d5b0a8f8",
+        "originalCatalogueUrl": "https://www.gutenberg.org/ebooks/19950",
+        "scope": "Source assertion only; US public domain, not territorial clearance or publication approval",
+        "sourceId": "19950",
+        "sourceSha256": "3730bef6765fe6b9ea927ade376614a282638ccb3c43e4260cc636b0eefde28a",
+        "statement": "Public domain in the USA."
+      }
+    ],
+    "sourceCompleteness": "exact acquisition batch source(s) verified; edition completeness and publication rights not yet verified",
+    "sourceUrls": [
+      "https://www.gutenberg.org/ebooks/19950"
+    ],
+    "status": "acquired",
+    "title": "Summa Theologica: Tertia Pars"
+  },
+  "sources": [
+    {
+      "source_identity": "C027:source:0:3730bef6765fe6b9ea927ade376614a282638ccb3c43e4260cc636b0eefde28a",
+      "sha256": "3730bef6765fe6b9ea927ade376614a282638ccb3c43e4260cc636b0eefde28a",
+      "byte_length": 2757589,
+      "source_url": "https://github.com/GITenberg/Summa-Theologica-Part-III--Tertia-Pars-From-the-Complete-American-Edition_19950/blob/master/19950.txt"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 1,
+    "nodes": 8493,
+    "edges": 9253,
+    "text_blocks": 7409,
+    "reader_order": 7409,
+    "search": 7409,
+    "embedding_inputs": 7456,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "CITES": 1843,
+    "HAS_SECTION": 7410
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 7456,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 19730432,
+    "sha256": "e601002dcb24e9bf84279b6e86dbdc2fe38862d537397e33d3e04dfccf926516",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-24T16:12:42Z",
+  "readerExclusions": {
+    "frontMatterBlocks": 0,
+    "linkParagraphs": 0
+  },
+  "phaseSeconds": 0.85,
+  "archive": {
+    "format": "zstd",
+    "bytes": 3371178,
+    "sha256": "8862c24ec1b0493974c7c9dcde58accb3f3099a2e3197be10a1bbb7a6e02fe42",
+    "rawSha256": "e601002dcb24e9bf84279b6e86dbdc2fe38862d537397e33d3e04dfccf926516",
+    "parts": [
+      {
+        "filename": "book.sqlite.zst.part000",
+        "bytes": 3000000,
+        "sha256": "a1b7a72dfc7b1cf7b91a13b79672541b851f4bdbcc15e980c732c05865cc37d2"
+      },
+      {
+        "filename": "book.sqlite.zst.part001",
+        "bytes": 371178,
+        "sha256": "ddc5e7ddf5991322d0a65444c4665581e0c4f4720ac20f436d520876515b0812"
+      }
+    ],
+    "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length."
+  }
+}

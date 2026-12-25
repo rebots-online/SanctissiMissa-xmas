@@ -1,0 +1,58 @@
+# Runs the real release functions for the parts that failed, on a branch.
+# Uses a throwaway signing key. Uploads and publishes nothing.
+name: Release check
+on:
+  push:
+    branches: ['claude/release-check-*']
+permissions:
+  contents: read
+jobs:
+  macos:
+    runs-on: macos-latest
+    timeout-minutes: 75
+    env: {CARGO_BUILD_JOBS: '2', CARGO_INCREMENTAL: '0'}
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false, lfs: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - uses: actions/setup-node@v4
+        with: {node-version: 24}
+      - name: Build the Mac release exactly as the release does
+        run: cd scripts && python3 -c "import release; release.lane('macos', release.git('rev-parse','HEAD'))"
+      - name: Open the built app for 40 seconds
+        run: |
+          dmg=$(ls dist/v*/*macos-release.dmg); ls -l "$dmg"; hdiutil attach "$dmg" -nobrowse -mountpoint /tmp/m
+          app=$(ls -d /tmp/m/*.app); defaults read "$app/Contents/Info" LSMinimumSystemVersion || true
+          bin="$app/Contents/MacOS/$(defaults read "$app/Contents/Info" CFBundleExecutable)"; otool -l "$bin" | grep -A4 LC_BUILD_VERSION; otool -L "$bin"
+          "$bin" > /tmp/app.log 2>&1 & pid=$!; sleep 40; if kill -0 $pid; then echo STILL-RUNNING; else echo EXITED; fi; head -50 /tmp/app.log
+          kill $pid || true
+  android:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 75
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {abi: arm64-v8a, triple: aarch64-linux-android}
+          - {abi: armeabi-v7a, triple: armv7-linux-androideabi}
+    env: {CARGO_BUILD_JOBS: '2', CARGO_INCREMENTAL: '0'}
+    steps:
+      - uses: actions/checkout@v4
+        with: {persist-credentials: false, lfs: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - uses: actions/setup-node@v4
+        with: {node-version: 24}
+      - uses: actions/setup-java@v4
+        with: {distribution: temurin, java-version: 21}
+      - run: bash scripts/reclaim-hosted-disk.sh
+      - name: Build one ABI exactly as the release does
+        run: |
+          rustup target add ${{ matrix.triple }}
+          ndk="$ANDROID_HOME/ndk/27.0.12077973"
+          if [ ! -d "$ndk" ]; then "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "ndk;27.0.12077973"; fi
+          export NDK_HOME="$ndk"
+          keytool -genkeypair -keystore /tmp/t.jks -storepass throwaway -keypass throwaway -alias t -keyalg RSA -validity 2 -dname CN=throwaway
+          export ANDROID_KEYSTORE_BASE64=$(base64 -w0 /tmp/t.jks) ANDROID_KEYSTORE_PASSWORD=throwaway ANDROID_KEY_ALIAS=t ANDROID_KEY_PASSWORD=throwaway
+          cd scripts && python3 -c "import release; release.native_abi_lane('${{ matrix.abi }}', release.git('rev-parse','HEAD'))"; df -h /

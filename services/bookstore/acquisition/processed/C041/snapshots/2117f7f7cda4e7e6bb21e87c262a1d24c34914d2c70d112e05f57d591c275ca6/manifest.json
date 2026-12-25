@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "scriptVersion": "1.0.0",
+  "catalogueId": "C041",
+  "title": "Spiritual Exercises",
+  "sourceStatus": "acquired",
+  "publication": "hold/internal-preparation",
+  "sourceAssessment": {
+    "archivedSources": [],
+    "author": "Ignatius of Loyola",
+    "catalogueId": "C041",
+    "rights": "CCEL source internally acquired; publication rights not adjudicated; CCEL terms recorded.",
+    "rightsEvidence": [
+      "https://www.ccel.org/ccel/ignatius/exercises/cache/exercises.txt",
+      "https://www.ccel.org/about/copyright.html"
+    ],
+    "sourceCompleteness": "Whole source download; no deliberate excerpts. CCEL full text includes source apparatus where present; printed-page completeness not independently certified.",
+    "sourceUrls": [
+      "https://www.ccel.org/ccel/ignatius/exercises.html"
+    ],
+    "status": "acquired",
+    "title": "Spiritual Exercises"
+  },
+  "sources": [
+    {
+      "source_identity": "C041:source:0:a2914792b4234cd61e5aaf2ea774aa652d226ebeb4caea347a36c2ddf7d6ffcb",
+      "sha256": "a2914792b4234cd61e5aaf2ea774aa652d226ebeb4caea347a36c2ddf7d6ffcb",
+      "byte_length": 206871,
+      "source_url": "https://www.ccel.org/ccel/ignatius/exercises/cache/exercises.txt"
+    }
+  ],
+  "processing": "graph-and-reader-ready",
+  "counts": {
+    "sources": 1,
+    "nodes": 1344,
+    "edges": 1343,
+    "text_blocks": 1342,
+    "reader_order": 1342,
+    "search": 1342,
+    "embedding_inputs": 1344,
+    "embeddings": 0
+  },
+  "edgeTypes": {
+    "HAS_SECTION": 1343
+  },
+  "embedding": {
+    "model": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+    "revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+    "policy": "qwen3-embedding-0.6b-q8_0:last:plain:prefix512:l2:f32le:v1",
+    "dimension": 512,
+    "dtype": "float32-le",
+    "actualRows": 0,
+    "expectedRows": 1344,
+    "batches": 0,
+    "batchRows": 0,
+    "tokens": 0,
+    "wallApiSeconds": 0,
+    "tokenFeesUsd": 0,
+    "runtimeReceipts": []
+  },
+  "sqlite": {
+    "filename": "book.sqlite",
+    "bytes": 2002944,
+    "sha256": "2117f7f7cda4e7e6bb21e87c262a1d24c34914d2c70d112e05f57d591c275ca6",
+    "quickCheck": "ok",
+    "foreignKeyCheck": "ok"
+  },
+  "updatedAt": "2026-12-23T20:26:28Z",
+  "archive": {
+    "format": "zstd",
+    "bytes": 517827,
+    "sha256": "09fdeb1021d8bdca7bfd58f014144d4b073c8d91f18a27579e5c9ab25e5be6d4",
+    "rawSha256": "2117f7f7cda4e7e6bb21e87c262a1d24c34914d2c70d112e05f57d591c275ca6",
+    "parts": [
+      {
+        "filename": "book.sqlite.zst",
+        "bytes": 517827,
+        "sha256": "09fdeb1021d8bdca7bfd58f014144d4b073c8d91f18a27579e5c9ab25e5be6d4"
+      }
+    ],
+    "reconstruction": "Concatenate ordered parts byte-for-byte, verify compressed SHA256, then zstd decompress; verify raw SQLite SHA256 and byte length.",
+    "verifiedBy": "Local compressed/decompressed digest, SQLite quick_check, foreign_key_check and all table counts checked against manifest."
+  }
+}

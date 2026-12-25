@@ -1,0 +1,46 @@
+_repo: The-glories-of-Mary_72411
+_version: 0.1.0
+alternative_title: Le glorie di Maria. English
+covers:
+- cover_type: archival
+  image_path: 72411-h/images/cover.jpg
+creator:
+  author:
+    agent_name: Liguori, Alfonso Maria de', Saint
+    aliases:
+    - Alphonsus Liguori, Saint
+    - De Liguori, Alfonso Maria, Saint
+    - Liguori, St. Alphonsus
+    birthdate: 1696
+    deathdate: 1787
+    gutenberg_agent_id: '56674'
+    url: http://www.gutenberg.org/2009/agents/56674
+    wikipedia:
+    - https://it.wikipedia.org/wiki/Alfonso_Maria_de%27_Liguori
+    - https://en.wikipedia.org/wiki/Alphonsus_Liguori
+description: ''
+edition_identifiers:
+  edition_id: http://www.gutenberg.org/ebooks/72411#The-glories-of-Mary
+edition_note: 2nd American edition.
+gutenberg_issued: '2023-12-14'
+gutenberg_type: Text
+identifiers:
+  gutenberg: '72411'
+  lccn: '46034909'
+language: en
+pgterms:marc904: https://archive.org/details/gloriesofmary00ligu
+pgterms:marc905: 20190521230533liguori
+pgterms:marc906: '1852'
+pgterms:marc907: US
+production_note: MFR and the Online Distributed Proofreading Team at https://www.pgdp.net
+  (This file was produced from images generously made available by The Internet Archive)
+publication_note: '  $aNew York :$bEdward Dunigan and Brother, $c1852.'
+publisher: Project Gutenberg
+rights: Public domain in the USA.
+rights_url: http://creativecommons.org/about/pdm
+subjects:
+- !lcsh 'Mary, Blessed Virgin, Saint -- Early works to 1800'
+- !lcc 'BT'
+- GITenberg
+title: The glories of Mary
+url: http://www.gutenberg.org/ebooks/72411
